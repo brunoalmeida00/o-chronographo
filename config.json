@@ -7,14 +7,20 @@
   "settings": {
     "request_timeout_seconds": 12,
     "section_max_items": 25,
+    "nichos_max_per_subtopic": 9,
     "banca_max_items": 30,
-    "banca_max_per_query": 6,
-    "ai_model": "gemini-2.5-flash",
+    "banca_max_per_query": 7,
+    "ai_model": "gemini-3.5-flash-lite",
+    "ai_models": [
+      "gemini-3.5-flash-lite",
+      "gemini-flash-latest",
+      "gemini-2.5-flash-lite"
+    ],
     "ai_max_items_per_run": 20,
     "ai_batch_size": 10,
     "ai_batch_delay_seconds": 4,
     "briefing_lookback_hours": 18,
-    "briefing_candidate_limit": 30,
+    "briefing_candidate_limit": 24,
     "briefing_min_items": 5,
     "briefing_max_items": 7,
     "briefing_windows": [
@@ -41,7 +47,7 @@
   "sections": [
     {
       "id": "politica-mundo",
-      "title": "Política e Mundo",
+      "title": "Política & Mundo",
       "default_open": true,
       "retention_hours": 36,
       "sources": [
@@ -73,7 +79,7 @@
     },
     {
       "id": "negocios-carreira",
-      "title": "Negócios e Carreira",
+      "title": "Negócios & Carreira",
       "default_open": false,
       "retention_hours": 36,
       "sources": [
@@ -111,7 +117,7 @@
     },
     {
       "id": "economia-investimentos",
-      "title": "Economia e Investimentos",
+      "title": "Economia & Investimentos",
       "default_open": false,
       "retention_hours": 36,
       "sources": [
@@ -137,7 +143,7 @@
     },
     {
       "id": "tech-ciencia",
-      "title": "Tecnologia e Ciência",
+      "title": "Tecnologia & Ciência",
       "default_open": false,
       "retention_hours": 36,
       "sources": [
@@ -174,53 +180,28 @@
       "retention_hours": 168,
       "sources": [
         {
-          "name": "Fratello Watches",
-          "domain": "fratellowatches.com",
-          "lang": "en",
+          "name": "Curadoria Relojoaria",
+          "domain": "",
+          "use_feed_source_name": true,
+          "lang": "pt",
           "subtopic": "Relojoaria",
-          "url": "https://www.fratellowatches.com/feed/"
+          "url": "https://news.google.com/rss/search?q=(%22alta+relojoaria%22+OR+%22rel%C3%B3gio+mec%C3%A2nico%22+OR+%22cron%C3%B3grafo%22+OR+Rolex+OR+Omega+OR+Seiko+OR+Tissot+OR+Patek+OR+Cartier+OR+Orient)+rel%C3%B3gio+-smartwatch+-apple+-samsung+-promo%C3%A7%C3%A3o+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
-          "name": "Hodinkee",
-          "domain": "hodinkee.com",
-          "lang": "en",
-          "subtopic": "Relojoaria",
-          "url": "https://www.hodinkee.com/articles/rss.xml"
-        },
-        {
-          "name": "Fragrantica Brasil",
-          "domain": "fragrantica.com.br",
+          "name": "Curadoria Perfumaria",
+          "domain": "",
+          "use_feed_source_name": true,
           "lang": "pt",
           "subtopic": "Perfumaria",
-          "url": "https://news.google.com/rss/search?q=site:fragrantica.com.br/novidades&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "url": "https://news.google.com/rss/search?q=(%22perfume+masculino%22+OR+%22perfumaria+masculina%22+OR+%22eau+de+parfum%22+OR+%22alta+perfumaria%22)+(lan%C3%A7amento+OR+fragr%C3%A2ncia+OR+notas+OR+%22Giorgio+Armani%22+OR+Dior+OR+Chanel+OR+Creed+OR+%22Acqua+di+Parma%22)+-promo%C3%A7%C3%A3o+-cupom+-oferta+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
-          "name": "Fragrantica News",
-          "domain": "fragrantica.com",
-          "lang": "en",
-          "subtopic": "Perfumaria",
-          "url": "https://news.google.com/rss/search?q=site:fragrantica.com/news&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "Play BPM",
-          "domain": "playbpm.com.br",
+          "name": "Curadoria Moda Masculina",
+          "domain": "",
+          "use_feed_source_name": true,
           "lang": "pt",
-          "subtopic": "Música Eletrônica",
-          "url": "https://news.google.com/rss/search?q=site:playbpm.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
-        },
-        {
-          "name": "House Mag",
-          "domain": "housemag.com.br",
-          "lang": "pt",
-          "subtopic": "Música Eletrônica",
-          "url": "https://news.google.com/rss/search?q=site:housemag.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
-        },
-        {
-          "name": "DJ Mag",
-          "domain": "djmag.com",
-          "lang": "en",
-          "subtopic": "Música Eletrônica",
-          "url": "https://news.google.com/rss/search?q=site:djmag.com&hl=en-US&gl=US&ceid=US:en"
+          "subtopic": "Moda Masculina",
+          "url": "https://news.google.com/rss/search?q=(%22moda+masculina%22+OR+%22alfaiataria+masculina%22+OR+%22estilo+masculino%22)+(cole%C3%A7%C3%A3o+OR+Armani+OR+Zegna+OR+%22Ralph+Lauren%22+OR+combina%C3%A7%C3%A3o+OR+cores+OR+cl%C3%A1ssico+OR+eleg%C3%A2ncia)+-bbb+-famosos+-novela+-cupom+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ]
     }
@@ -255,24 +236,6 @@
       "lang": "pt",
       "retention_hours": 36,
       "url": "https://news.google.com/rss/search?q=(ci%C3%AAncia+OR+%22pesquisa+cient%C3%ADfica%22+OR+astronomia+OR+biotecnologia)+-site:jornal.usp.br+-site:revistapesquisa.fapesp.br+-site:bbc.com+-site:agenciabrasil.ebc.com.br+-site:canaltech.com.br+-site:tecnoblog.net+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
-    },
-    {
-      "topic": "Relojoaria",
-      "lang": "pt",
-      "retention_hours": 168,
-      "url": "https://news.google.com/rss/search?q=(relojoaria+OR+%22alta+relojoaria%22+OR+%22rel%C3%B3gio+mec%C3%A2nico%22+OR+cron%C3%B3grafo)+-site:fratellowatches.com+-site:hodinkee.com+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
-    },
-    {
-      "topic": "Perfumaria",
-      "lang": "pt",
-      "retention_hours": 168,
-      "url": "https://news.google.com/rss/search?q=(perfumaria+OR+%22alta+perfumaria%22+OR+%22perfumes+de+nicho%22+OR+fragr%C3%A2ncia)+-site:fragrantica.com.br+-site:fragrantica.com+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
-    },
-    {
-      "topic": "Música Eletrônica",
-      "lang": "pt",
-      "retention_hours": 168,
-      "url": "https://news.google.com/rss/search?q=(%22m%C3%BAsica+eletr%C3%B4nica%22+OR+%22melodic+techno%22+OR+%22house+music%22+OR+techno+festival)+-site:playbpm.com.br+-site:housemag.com.br+-site:djmag.com+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
     }
   ],
   "filters": {
@@ -283,7 +246,15 @@
       "/artigos/",
       "/patrocinado/",
       "/perfume/",
-      "/board/"
+      "/board/",
+      "/adulto/",
+      "/sexo/",
+      "/erotico/",
+      "/sensual/",
+      "/apostas/",
+      "/loterias/",
+      "/policial/",
+      "/crime/"
     ],
     "blocked_keywords": [
       "lotomania",
@@ -328,7 +299,84 @@
       "loteria",
       "veja o vídeo",
       "page 1",
-      "page 2"
+      "page 2",
+      "truque caseiro",
+      "vaso sanitário",
+      "arquivo de ",
+      "página ",
+      "fofoca",
+      "celebridades",
+      "tapete vermelho",
+      "look da",
+      "looks da",
+      "influenciadora",
+      "ex-bbb",
+      "cantora",
+      "atriz",
+      "namorada",
+      "flagrada",
+      "decote",
+      "biquíni",
+      "liquidação",
+      "black friday",
+      "shein",
+      "shopee",
+      "+18",
+      "nsfw",
+      "pornô",
+      "porno",
+      "pornografia",
+      "onlyfans",
+      "privacy",
+      "conteúdo adulto",
+      "conteudo adulto",
+      "sexo explícito",
+      "sexo explicito",
+      "nudes",
+      "ensaio sensual",
+      "erótico",
+      "erotico",
+      "acompanhante",
+      "garota de programa",
+      "prostituição",
+      "prostituicao",
+      "fetiche",
+      "hentai",
+      "phishing",
+      "golpe do pix",
+      "golpe do whatsapp",
+      "novo golpe",
+      "caiu no golpe",
+      "tigrinho",
+      "fortune tiger",
+      "casa de apostas",
+      "pirâmide financeira",
+      "piramide financeira",
+      "dinheiro fácil",
+      "saque imediato",
+      "link falso",
+      "gore",
+      "decapitado",
+      "decapitação",
+      "esquartejado",
+      "esquartejamento",
+      "cadáver",
+      "cadaver",
+      "corpo encontrado",
+      "chacina",
+      "mutilado",
+      "mutilação",
+      "imagens fortes",
+      "cenas fortes",
+      "vídeo chocante",
+      "video chocante",
+      "suicídio",
+      "suicidio",
+      "automutilação",
+      "tortura",
+      "estupro",
+      "pedofilia",
+      "abuso sexual"
     ],
     "boost_keywords": [
       "Selic",
@@ -338,7 +386,7 @@
       "varejo",
       "calibre",
       "cronógrafo",
-      "melodic techno"
+      "alfaiataria"
     ]
   }
 }

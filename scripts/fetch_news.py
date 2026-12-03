@@ -1,27 +1,23 @@
 #!/usr/bin/env python3
 """
-Motor de coleta, filtragem editorial, curadoria e briefing com IA do projeto O Chronographo.
+Motor de coleta, filtragem de segurança editorial, curadoria e briefing com IA
+do projeto O Chronographo (Fase 4).
 
-Fluxo principal (Fase 3):
+Fluxo principal:
 1. Carrega regras editoriais de `config.json`.
-2. Lê `data/feed.json` existente para preservar o histórico dentro da janela de retenção
-   e reaproveitar resumos/traduções já gerados pela IA (cache persistente).
-3. Coleta feeds RSS das 5 seções editoriais e das consultas da aba Banca com timeout e
-   resiliência individual por fonte.
-4. Limpa HTML, normaliza URLs (removendo parâmetros de tracking), aplica filtros rigorosos
-   (URLs bloqueadas, `/perfume/`, `/board/`, palavras-chave bloqueadas, títulos opinativos,
-   caracteres CJK e boost) e converte datas para ISO 8601 em America/Sao_Paulo (UTC-3).
-5. Mescla, deduplica, remove itens expirados (prune), ordena do mais recente para o
-   mais antigo e aplica limites por seção (25) e na Banca (30).
-6. Camada de IA (`gemini-2.5-flash` via `google-genai`) em ordem estrita de prioridade
-   para nunca estourar limites RPM:
-   a) PRIMEIRO gera `data/briefing.json` (1 única chamada enviando os 30 fatos mais
-      recentes das últimas 18h, retornando `lead`, `epigraph` e 5-7 fatos centrais).
-   b) DEPOIS resume/traduz no máximo 20 matérias inéditas do `feed.json` (priorizando
-      `lang == "en"` e depois as mais recentes em PT), em no máximo 2 lotes de 10 com
-      pausa de 4 segundos entre requisições.
-7. Em caso de erro na API Gemini, imprime traceback completo no stdout para diagnóstico
-   no GitHub Actions e aciona fallback gracioso sem quebrar o pipeline.
+2. Lê `data/feed.json` existente para preservar histórico dentro da janela de retenção
+   e reaproveitar resumos/traduções já processados pela IA (cache persistente).
+3. Coleta feeds RSS dos 5 cadernos (incluindo `Nichos` em português com balanceamento
+   por subtema: Relojoaria, Perfumaria e Moda Masculina) e das 5 consultas da Banca.
+4. Aplica filtros rigorosos de qualidade e segurança editorial (URLs bloqueadas, +18,
+   golpes/phishing, violência extrema/gore, loterias, tabloides, CJK e títulos opinativos).
+5. Camada de IA (`google-genai`) com cadeia de fallback de modelos gratuitos:
+   `gemini-3.5-flash-lite` -> `gemini-flash-latest` -> `gemini-2.5-flash-lite`
+   e extração robusta de JSON (`extract_json`):
+   a) PRIORIDADE 1: Briefing Editorial + Epígrafe (até 24 notícias recentes em payload enxuto).
+   b) PRIORIDADE 2: Até 20 matérias inéditas do feed em lotes de 10 com pausa entre chamadas.
+6. Em falha extrema de todos os modelos, grava `ai_error` diagnóstico no `briefing.json`
+   (nunca exibido na UI), imprime traceback completo no stdout e aciona fallback balanceado.
 """
 
 from __future__ import annotations
@@ -57,13 +53,19 @@ except ImportError:
 
 
 # ---------------------------------------------------------------------------
-# Constantes, epígrafes clássicas de fallback e logging
+# Constantes, modelos Gemini, epígrafes clássicas e logging
 # ---------------------------------------------------------------------------
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_CONFIG_PATH = ROOT_DIR / "config.json"
 FEED_OUTPUT_PATH = ROOT_DIR / "data" / "feed.json"
 BRIEFING_OUTPUT_PATH = ROOT_DIR / "data" / "briefing.json"
+
+DEFAULT_AI_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-flash-latest",
+    "gemini-2.5-flash-lite",
+]
 
 BROWSER_HEADERS = {
     "User-Agent": (
@@ -102,7 +104,19 @@ TRACKING_QUERY_PARAMS = {
 
 TRACKING_PARAM_PREFIXES = ("utm_", "gaa_", "ns_", "ito_")
 
-HARD_BLOCKED_URL_PATTERNS = ("/perfume/", "/board/")
+HARD_BLOCKED_URL_PATTERNS = (
+    "/perfume/",
+    "/board/",
+    "/adulto/",
+    "/sexo/",
+    "/erotico/",
+    "/sensual/",
+    "/apostas/",
+    "/loterias/",
+    "/policial/",
+    "/crime/",
+)
+
 CJK_REGEX = re.compile(r"[\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]")
 OPINION_TITLE_REGEX = re.compile(
     r"(?:^[\s\"'“”‘’\[\(]*opiniao(?:\b|[:.\-|])|\bopiniao\s*[:.])",
@@ -117,6 +131,7 @@ PRIORITY_BRIEFING_SECTIONS = [
 ]
 
 MAX_SUMMARY_CHARS = 180
+BRIEFING_SUMMARY_TRUNCATE = 160
 
 FALLBACK_EPIGRAPHS: list[dict[str, str]] = [
     {
@@ -171,7 +186,7 @@ logger = logging.getLogger("o_chronographo")
 
 
 # ---------------------------------------------------------------------------
-# Utilitários de fuso horário, texto, URLs e datas
+# Utilitários de fuso horário, texto, URLs, datas e extração robusta de JSON
 # ---------------------------------------------------------------------------
 
 
@@ -307,6 +322,48 @@ def enforce_max_length(text: str, max_chars: int = MAX_SUMMARY_CHARS) -> str:
     return truncated.rstrip(" ,;:-") + "…"
 
 
+def extract_json(text: str) -> Any:
+    """
+    Extrai de forma robusta o primeiro objeto `{...}` ou array `[...]` JSON válido
+    de uma resposta textual do modelo, removendo cercas markdown e texto auxiliar.
+    """
+    if not text or not isinstance(text, str):
+        raise ValueError("Resposta vazia recebida do modelo.")
+
+    cleaned = text.strip()
+    # Remove cercas ```json ... ``` ou ``` ... ```
+    fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)\s*```", cleaned, flags=re.IGNORECASE)
+    if fence_match:
+        cleaned = fence_match.group(1).strip()
+
+    # 1. Tentativa direta
+    try:
+        return json.loads(cleaned)
+    except json.JSONDecodeError:
+        pass
+
+    # 2. Localiza primeiro '{' ou '[' e decodifica com JSONDecoder().raw_decode
+    decoder = json.JSONDecoder()
+    candidates = [idx for idx in (cleaned.find("{"), cleaned.find("[")) if idx != -1]
+    candidates.sort()
+
+    for start_idx in candidates:
+        pos = start_idx
+        while pos < len(cleaned):
+            try:
+                obj, _end = decoder.raw_decode(cleaned, pos)
+                return obj
+            except json.JSONDecodeError:
+                next_obj = cleaned.find("{", pos + 1)
+                next_arr = cleaned.find("[", pos + 1)
+                next_positions = [p for p in (next_obj, next_arr) if p != -1]
+                if not next_positions:
+                    break
+                pos = min(next_positions)
+
+    raise ValueError(f"Não foi possível extrair JSON válido da resposta: {cleaned[:240]}")
+
+
 def parse_entry_datetime(entry: Any, tz: timezone | ZoneInfo, fallback_now: datetime) -> datetime:
     """Extrai e normaliza a data de publicação de uma entrada RSS para America/Sao_Paulo."""
     dt: datetime | None = None
@@ -356,7 +413,7 @@ def parse_iso_datetime(iso_str: str | None, tz: timezone | ZoneInfo) -> datetime
 
 
 # ---------------------------------------------------------------------------
-# Filtros editoriais de qualidade
+# Filtros editoriais de qualidade e segurança
 # ---------------------------------------------------------------------------
 
 
@@ -366,7 +423,7 @@ def has_cjk_characters(text: str) -> bool:
 
 
 def is_opinion_title(title: str) -> bool:
-    """Bloqueia colunas e textos opinativos identificados no título (ex.: OPINIÃO: / OPINIÃO.)."""
+    """Bloqueia colunas e textos opinativos identificados no título."""
     if not title:
         return False
     normalized = strip_accents(title.lower())
@@ -374,7 +431,7 @@ def is_opinion_title(title: str) -> bool:
 
 
 def is_blocked_url(raw_url: str, normalized_url: str, blocked_patterns: list[str]) -> bool:
-    """Retorna True se a URL contiver padrão bloqueado (incluindo /perfume/ e /board/)."""
+    """Retorna True se a URL contiver padrão bloqueado (opinião, adulto, apostas, policial, etc.)."""
     urls_to_check = (raw_url.lower(), normalized_url.lower())
     all_patterns = list(blocked_patterns) + list(HARD_BLOCKED_URL_PATTERNS)
     for pattern in all_patterns:
@@ -388,8 +445,9 @@ def is_blocked_url(raw_url: str, normalized_url: str, blocked_patterns: list[str
 
 def compile_keyword_patterns(keywords: list[str]) -> list[re.Pattern[str]]:
     """
-    Compila regexes insensíveis a caixa/acento para filtros e boost.
-    Preserva espaços finais (ex.: 'concurso ') e pontuação (ex.: 'opinião:', 'opinião.').
+    Compila regexes insensíveis a caixa/acento para filtros de segurança e boost.
+    Trata corretamente espaços finais ('concurso ', 'página '), pontuação ('opinião:')
+    e símbolos iniciais ('+18').
     """
     compiled: list[re.Pattern[str]] = []
     for kw in keywords:
@@ -400,7 +458,11 @@ def compile_keyword_patterns(keywords: list[str]) -> list[re.Pattern[str]]:
         if not norm:
             continue
         escaped = re.escape(norm)
-        if has_trailing_space:
+
+        if not norm[0].isalnum():
+            # Símbolos como "+18" exigem não ser precedido/seguido por dígito
+            pattern = rf"(?<!\d){escaped}(?!\d)"
+        elif has_trailing_space:
             pattern = rf"(?<!\w){escaped}\s"
         elif len(norm) <= 3 and norm.isalnum():
             pattern = rf"(?<!\w){escaped}(?:\d*(?!\w))"
@@ -426,7 +488,7 @@ def should_discard_item(
     blocked_url_patterns: list[str],
     blocked_kw_patterns: list[re.Pattern[str]],
 ) -> bool:
-    """Aplica todos os critérios editoriais de descarte sobre uma matéria."""
+    """Aplica todos os critérios de segurança e qualidade editorial sobre uma matéria."""
     if is_blocked_url(raw_url, normalized_url, blocked_url_patterns):
         return True
     if is_opinion_title(title):
@@ -536,11 +598,12 @@ def extract_entry_metadata(
 
         if source_name and raw_title.endswith(f" - {source_name}"):
             raw_title = raw_title[: -(len(source_name) + 3)].strip()
-        elif " - " in raw_title and not default_source_name:
+        elif " - " in raw_title and (not default_source_name or not source_domain):
             parts = raw_title.rsplit(" - ", 1)
             if len(parts[1]) <= 45:
                 raw_title = parts[0].strip()
-                source_name = parts[1].strip()
+                if not source_name or source_name == default_source_name:
+                    source_name = parts[1].strip()
 
         norm_title = normalize_text_for_match(raw_title)
         norm_summary = normalize_text_for_match(summary_raw)
@@ -564,14 +627,96 @@ def extract_entry_metadata(
 
 
 # ---------------------------------------------------------------------------
-# Fallback determinístico e utilitários da Camada de IA (Gemini 2.5 Flash)
+# Camada de IA (google-genai) com Cadeia de Fallback de Modelos Gratuitos
 # ---------------------------------------------------------------------------
 
 
 def print_ai_error(context: str, exc: Exception) -> None:
-    """Imprime erro detalhado e traceback no stdout para diagnóstico no GitHub Actions."""
+    """Imprime erro detalhado e traceback completo no stdout para diagnóstico no Actions."""
     print(f"\n[ERRO GEMINI API - {context}] {type(exc).__name__}: {exc}", flush=True)
     print(traceback.format_exc(), flush=True)
+
+
+def get_ai_model_chain(config: dict[str, Any]) -> list[str]:
+    """Retorna a cadeia ordenada de modelos Gemini configurada para fallback automático."""
+    settings = config.get("settings", {})
+    configured = settings.get("ai_models")
+    if isinstance(configured, list) and configured:
+        models = [str(m).strip() for m in configured if str(m).strip()]
+        if models:
+            return models
+    single = str(settings.get("ai_model") or "").strip()
+    if single and single not in DEFAULT_AI_MODELS:
+        return [single, *DEFAULT_AI_MODELS]
+    return list(DEFAULT_AI_MODELS)
+
+
+def init_gemini_client() -> tuple[Any | None, str | None]:
+    """
+    Inicializa o cliente `google-genai` validando `GEMINI_API_KEY` com `.strip()`.
+    Retorna `(client, error_reason)`.
+    """
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        msg = "GEMINI_API_KEY não configurada ou vazia."
+        logger.info("%s Rodando em modo fallback gracioso.", msg)
+        return None, msg
+    if genai is None or genai_types is None:
+        msg = "Biblioteca google-genai não instalada."
+        logger.warning("%s Rodando em modo fallback gracioso.", msg)
+        return None, msg
+
+    try:
+        client = genai.Client(api_key=api_key)
+        logger.info("Cliente Gemini inicializado com sucesso (google-genai).")
+        return client, None
+    except Exception as exc:
+        print_ai_error("init_gemini_client", exc)
+        return None, f"init_gemini_client: {type(exc).__name__}: {exc}"
+
+
+def generate_json_with_fallback(
+    client: Any,
+    models: list[str],
+    prompt: str,
+    temperature: float,
+    context_label: str,
+) -> tuple[Any, str]:
+    """
+    Executa geração JSON tentando em ordem a cadeia de modelos gratuitos
+    (`gemini-3.5-flash-lite` -> `gemini-flash-latest` -> `gemini-2.5-flash-lite`).
+    Em caso de erro 404/429/503 ou resposta inválida, registra o erro no stdout e
+    avança automaticamente para o próximo modelo da cadeia.
+    """
+    errors: list[str] = []
+
+    for idx, model_name in enumerate(models):
+        try:
+            logger.info("[%s] Chamando modelo '%s'...", context_label, model_name)
+            response = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=genai_types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=temperature,
+                ),
+            )
+            raw_text = getattr(response, "text", None) or ""
+            parsed = extract_json(raw_text)
+            logger.info("[%s] Sucesso com modelo '%s'.", context_label, model_name)
+            return parsed, model_name
+        except Exception as exc:
+            err_str = f"{model_name}: {type(exc).__name__}: {str(exc)[:220]}"
+            errors.append(err_str)
+            print_ai_error(f"{context_label} ({model_name})", exc)
+
+            # Breve espera antes de tentar o próximo modelo em caso de cota/sobrecarga
+            if idx < len(models) - 1:
+                lower_msg = str(exc).lower()
+                if any(code in lower_msg for code in ("429", "503", "resource_exhausted", "unavailable")):
+                    time.sleep(2)
+
+    raise RuntimeError(" | ".join(errors))
 
 
 def build_fallback_summary(item: dict[str, Any]) -> str:
@@ -599,40 +744,8 @@ def pick_fallback_epigraph(edition_id: str) -> dict[str, str]:
     return dict(FALLBACK_EPIGRAPHS[idx])
 
 
-def strip_json_fences(raw_text: str) -> str:
-    """Remove cercas ```json ... ``` caso o modelo as inclua na resposta."""
-    cleaned = (raw_text or "").strip()
-    if cleaned.startswith("```"):
-        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.IGNORECASE)
-        cleaned = re.sub(r"\s*```$", "", cleaned)
-    return cleaned.strip()
-
-
-def init_gemini_client() -> Any | None:
-    """Inicializa o cliente oficial `google-genai` se `GEMINI_API_KEY` estiver configurada."""
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        logger.info(
-            "GEMINI_API_KEY não configurada. Rodando em modo fallback gracioso (resumos limpos do RSS)."
-        )
-        return None
-    if genai is None or genai_types is None:
-        logger.warning(
-            "Biblioteca `google-genai` não instalada. Rodando em modo fallback gracioso."
-        )
-        return None
-
-    try:
-        client = genai.Client(api_key=api_key)
-        logger.info("Cliente Gemini inicializado com sucesso (google-genai).")
-        return client
-    except Exception as exc:
-        print_ai_error("init_gemini_client", exc)
-        return None
-
-
 # ---------------------------------------------------------------------------
-# PRIORIDADE 1 DA IA: Briefing Editorial + Epígrafe (1 chamada única à API)
+# PRIORIDADE 1 DA IA: Briefing Editorial + Epígrafe (payload leve <= 24 itens)
 # ---------------------------------------------------------------------------
 
 
@@ -642,11 +755,10 @@ def resolve_briefing_window(
     force_briefing: bool,
 ) -> dict[str, Any] | None:
     """
-    Identifica se o horário atual em Brasília está em uma das 3 janelas de edição:
+    Janelas de edição em Brasília:
     - Manhã: 05h00–08h59 (pronta para as 06h)
     - Meio-Dia: 11h00–14h59 (pronta para as 12h)
     - Noite: 17h00–20h59 (pronta para as 18h)
-    Com `force_briefing=True`, escolhe a edição mais coerente com o período atual.
     """
     hour = now.hour
     for window in windows:
@@ -671,40 +783,29 @@ def collect_briefing_candidates(
     now: datetime,
     tz: timezone | ZoneInfo,
     lookback_hours: int,
-    candidate_limit: int = 30,
+    candidate_limit: int = 24,
 ) -> list[dict[str, Any]]:
     """
-    Seleciona os `candidate_limit` (padrão: 30) fatos mais recentes das últimas
-    `lookback_hours` (padrão: 18h), priorizando Política e Mundo, Economia e Investimentos,
-    Negócios e Carreira e Tecnologia e Ciência.
+    Seleciona até `candidate_limit` (padrão: 24) notícias mais recentes das últimas
+    `lookback_hours` (18h), balanceadas entre os 4 cadernos principais.
     """
     cutoff = now - timedelta(hours=lookback_hours)
     section_titles = {s["id"]: s["title"] for s in sections_list}
-    priority_rank = {sid: idx for idx, sid in enumerate(PRIORITY_BRIEFING_SECTIONS)}
 
-    priority_items: list[dict[str, Any]] = []
-    secondary_items: list[dict[str, Any]] = []
-
+    by_sec: dict[str, list[dict[str, Any]]] = {sid: [] for sid in PRIORITY_BRIEFING_SECTIONS}
     for section in sections_list:
         sid = section["id"]
+        if sid not in by_sec:
+            continue
         for item in section.get("items", []):
             pub_dt = parse_iso_datetime(item.get("published_at"), tz)
             if pub_dt is None or pub_dt < cutoff:
                 continue
-            enriched = {**item, "_section_title": section_titles.get(sid, sid)}
-            if sid in priority_rank:
-                priority_items.append(enriched)
-            else:
-                secondary_items.append(enriched)
+            by_sec[sid].append({**item, "_section_title": section_titles.get(sid, sid)})
 
-    # Garante diversidade entre os 4 cadernos prioritários + recência e boost
-    priority_items.sort(key=lambda it: it.get("published_at") or "", reverse=True)
-    priority_items.sort(key=lambda it: 0 if it.get("boosted") else 1)
-
-    # Intercala por caderno prioritário para evitar que um único caderno domine os 30 candidatos
-    by_sec: dict[str, list[dict[str, Any]]] = {sid: [] for sid in PRIORITY_BRIEFING_SECTIONS}
-    for it in priority_items:
-        by_sec[it["section_id"]].append(it)
+    # Dentro de cada caderno, prioriza recência (mais recente primeiro)
+    for sid in PRIORITY_BRIEFING_SECTIONS:
+        by_sec[sid].sort(key=lambda it: it.get("published_at") or "", reverse=True)
 
     candidates: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
@@ -725,15 +826,6 @@ def collect_briefing_candidates(
             break
         round_idx += 1
 
-    if len(candidates) < 10 and secondary_items:
-        secondary_items.sort(key=lambda it: it.get("published_at") or "", reverse=True)
-        for cand in secondary_items:
-            if cand["id"] not in seen_ids:
-                candidates.append(cand)
-                seen_ids.add(cand["id"])
-            if len(candidates) >= min(candidate_limit, 15):
-                break
-
     return candidates
 
 
@@ -742,30 +834,27 @@ def build_fallback_briefing(
     edition_label: str,
     now: datetime,
     candidates: list[dict[str, Any]],
-    min_items: int,
-    max_items: int,
+    max_items: int = 7,
+    ai_error: str | None = None,
 ) -> dict[str, Any]:
-    """Cria um briefing estruturado de fallback (com epígrafe clássica) quando a IA falha."""
+    """
+    Fallback transparente e balanceado: seleciona até 7 notícias dos 4 cadernos principais
+    (máximo de 2 por caderno, priorizando as mais recentes).
+    """
+    ordered = sorted(candidates, key=lambda it: it.get("published_at") or "", reverse=True)
     selected: list[dict[str, Any]] = []
-    seen_sections: dict[str, int] = {}
+    per_section_count: dict[str, int] = {}
 
-    for item in candidates:
-        sec_title = item.get("_section_title", "Geral")
-        if seen_sections.get(sec_title, 0) >= 2 and len(candidates) > max_items:
+    for item in ordered:
+        sid = item.get("section_id", "")
+        if sid not in PRIORITY_BRIEFING_SECTIONS:
+            continue
+        if per_section_count.get(sid, 0) >= 2:
             continue
         selected.append(item)
-        seen_sections[sec_title] = seen_sections.get(sec_title, 0) + 1
+        per_section_count[sid] = per_section_count.get(sid, 0) + 1
         if len(selected) >= max_items:
             break
-
-    if len(selected) < min_items:
-        selected_ids = {it["id"] for it in selected}
-        for item in candidates:
-            if item["id"] not in selected_ids:
-                selected.append(item)
-                selected_ids.add(item["id"])
-            if len(selected) >= min_items:
-                break
 
     briefing_items = [
         {
@@ -782,7 +871,7 @@ def build_fallback_briefing(
         for it in selected
     ]
 
-    return {
+    payload: dict[str, Any] = {
         "edition_id": edition_id,
         "edition_label": edition_label,
         "edition_date": now.strftime("%Y-%m-%d"),
@@ -792,10 +881,15 @@ def build_fallback_briefing(
         "epigraph": pick_fallback_epigraph(edition_id),
         "items": briefing_items,
     }
+    if ai_error:
+        payload["ai_error"] = ai_error[:400]
+    return payload
 
 
 def maybe_generate_briefing(
     client: Any | None,
+    init_error: str | None,
+    models: list[str],
     sections_list: list[dict[str, Any]],
     config: dict[str, Any],
     now: datetime,
@@ -804,16 +898,15 @@ def maybe_generate_briefing(
     dry_run: bool,
 ) -> bool:
     """
-    Executa como PRIORIDADE 1 da IA: gera `data/briefing.json` em 1 única chamada à API.
-    Retorna True se uma chamada à API Gemini foi efetivamente realizada (para controle de pausa).
+    Executa como PRIORIDADE 1 da IA: gera `data/briefing.json` com cadeia de fallback
+    de modelos gratuitos e diretrizes rígidas de segurança editorial.
     """
     settings = config.get("settings", {})
     windows = settings.get("briefing_windows", [])
     lookback_hours = int(settings.get("briefing_lookback_hours", 18))
-    candidate_limit = int(settings.get("briefing_candidate_limit", 30))
+    candidate_limit = int(settings.get("briefing_candidate_limit", 24))
     min_items = int(settings.get("briefing_min_items", 5))
     max_items = int(settings.get("briefing_max_items", 7))
-    model_name = settings.get("ai_model", "gemini-2.5-flash")
 
     window = resolve_briefing_window(now, windows, force_briefing)
     if window is None:
@@ -832,19 +925,11 @@ def maybe_generate_briefing(
     existing_has_ai = bool(existing.get("ai_generated", False))
 
     if same_edition and existing_has_ai and not force_briefing:
-        logger.info(
-            "Briefing: '%s' (%s) já foi gerado com IA hoje. Pulando.",
-            edition_label,
-            edition_id,
-        )
+        logger.info("Briefing: '%s' (%s) já foi gerado com IA hoje. Pulando.", edition_label, edition_id)
         return False
 
     if same_edition and not existing_has_ai and client is None and not force_briefing:
-        logger.info(
-            "Briefing: '%s' (%s) já existe em fallback e sem GEMINI_API_KEY. Pulando.",
-            edition_label,
-            edition_id,
-        )
+        logger.info("Briefing: '%s' (%s) já existe em fallback e sem GEMINI_API_KEY. Pulando.", edition_label, edition_id)
         return False
 
     candidates = collect_briefing_candidates(
@@ -855,10 +940,7 @@ def maybe_generate_briefing(
         candidate_limit=candidate_limit,
     )
     if not candidates:
-        logger.warning(
-            "Briefing: nenhuma matéria encontrada nas últimas %dh. Mantendo briefing anterior.",
-            lookback_hours,
-        )
+        logger.warning("Briefing: nenhuma matéria encontrada nas últimas %dh.", lookback_hours)
         return False
 
     prev_epigraph_author = ""
@@ -866,30 +948,34 @@ def maybe_generate_briefing(
         prev_epigraph_author = str(existing["epigraph"].get("author") or "").strip()
 
     briefing_payload: dict[str, Any] | None = None
+    ai_error_summary: str | None = init_error
     called_gemini = False
 
     if client is not None:
         called_gemini = True
         logger.info(
-            "[Prioridade 1 IA] Gerando '%s' (%s) com %s usando %d matérias das últimas %dh.",
+            "[Prioridade 1 IA] Gerando '%s' (%s) com %d candidatos das últimas %dh (modelos: %s).",
             edition_label,
             edition_id,
-            model_name,
             len(candidates),
             lookback_hours,
+            ", ".join(models),
         )
         candidate_map = {item["id"]: item for item in candidates}
         url_to_candidate = {item["url"]: item for item in candidates}
 
+        # Payload leve: apenas id, title, summary (160 chars), source, category, url
         prompt_items = [
             {
                 "id": item["id"],
-                "category": item.get("_section_title", ""),
-                "source": item.get("source", ""),
-                "published_at": item.get("published_at", ""),
-                "boosted": bool(item.get("boosted", False)),
                 "title": item.get("title_pt") or item.get("title", ""),
-                "summary": (item.get("summary_pt") or item.get("summary_raw") or "")[:360],
+                "summary": enforce_max_length(
+                    item.get("summary_pt") or item.get("summary_raw") or "",
+                    BRIEFING_SUMMARY_TRUNCATE,
+                ),
+                "source": item.get("source", ""),
+                "category": item.get("_section_title", ""),
+                "url": item.get("url", ""),
             }
             for item in candidates
         ]
@@ -902,44 +988,35 @@ def maybe_generate_briefing(
 
         prompt = (
             f"Você é o editor-chefe de 'O Chronographo', preparando a {edition_label} ({edition_date}).\n"
-            f"A partir das {len(prompt_items)} notícias das últimas {lookback_hours} horas abaixo, "
-            f"produza uma síntese jornalística de alto padrão (estilo The Economist / Nexo) com {min_items} a {max_items} fatos centrais.\n\n"
+            f"A partir das {len(prompt_items)} notícias recentes abaixo, sintetize os {min_items} a {max_items} fatos mais relevantes.\n\n"
             "Regras editoriais obrigatórias:\n"
-            "1. `lead`: 1 frase editorial concisa, sóbria e neutra resumindo o tom do período. "
-            "PROIBIDO usar clichês de IA ('Mergulhe em...', 'Confira tudo...', 'Em um cenário dinâmico...', 'Fique por dentro...').\n"
-            "2. `epigraph`: objeto {\"text\": \"...\", \"author\": \"...\"} contendo uma Frase do Dia real, "
-            "concisa e inspiradora em português de um grande pensador, filósofo ou escritor (ex.: Sêneca, "
-            "Marco Aurélio, Montaigne, Machado de Assis, Fernando Pessoa, Epicteto, Aristóteles, Schopenhauer, "
-            f"Blaise Pascal, Baltasar Gracián).{avoid_author_clause}\n"
-            "3. `items`: entre 5 e 7 fatos mais relevantes, priorizando Política e Mundo, Economia e Investimentos, "
-            "Negócios e Carreira e Tecnologia e Ciência. Agrupe coberturas sobre o mesmo evento em um só item. "
-            "Tom de redação séria, zero viés político, sem sensacionalismo.\n"
-            "   Cada item deve ter:\n"
-            "   - `title`: manchete factual e direta em português brasileiro.\n"
-            "   - `summary`: 2 a 3 frases objetivas, densas e informativas.\n"
-            "   - `category`: nome exato do caderno ('Política e Mundo', 'Economia e Investimentos', "
-            "'Negócios e Carreira', 'Tecnologia e Ciência').\n"
-            "   - `source_ids`: array com 1 a 3 IDs exatos das matérias de entrada que embasam o fato.\n"
-            "4. Retorne APENAS JSON válido no formato:\n"
+            "1. SEGURANÇA EDITORIAL: JAMAIS selecione notícias de conteúdo adulto (+18), golpes/phishing, "
+            "violência gráfica/gore, sensacionalismo policial, loterias ou fofocas.\n"
+            "2. `lead`: 1 frase editorial concisa, sóbria e neutra resumindo o tom do período (sem clichês de IA).\n"
+            "3. `epigraph`: objeto {\"text\": \"...\", \"author\": \"...\"} com uma Frase do Dia real, concisa e "
+            "inspiradora em português de grandes pensadores/escritores (Sêneca, Marco Aurélio, Montaigne, "
+            f"Machado de Assis, Fernando Pessoa, Epicteto, Aristóteles, Schopenhauer, Pascal).{avoid_author_clause}\n"
+            "4. `items`: 5 a 7 fatos centrais equilibrados entre 'Política & Mundo', 'Economia & Investimentos', "
+            "'Negócios & Carreira' e 'Tecnologia & Ciência', tom de redação séria (The Economist / Nexo), zero viés político.\n"
+            "   Cada item deve ter `title`, `summary` (2 a 3 frases objetivas e densas), `category` (nome exato do caderno) "
+            "e `source_ids` (array com 1 a 3 IDs exatos das notícias enviadas).\n"
+            "5. Retorne APENAS JSON válido no formato:\n"
             '{"lead": "...", "epigraph": {"text": "...", "author": "..."}, '
             '"items": [{"title": "...", "summary": "...", "category": "...", "source_ids": ["..."]}]}\n\n'
-            f"Notícias candidatas:\n{json.dumps(prompt_items, ensure_ascii=False)}"
+            f"Notícias:\n{json.dumps(prompt_items, ensure_ascii=False)}"
         )
 
         try:
-            response = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-                config=genai_types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.25,
-                ),
+            parsed, used_model = generate_json_with_fallback(
+                client=client,
+                models=models,
+                prompt=prompt,
+                temperature=0.25,
+                context_label="Briefing Editorial",
             )
-            raw_response_text = response.text or ""
-            parsed = json.loads(strip_json_fences(raw_response_text))
             raw_items = parsed.get("items") if isinstance(parsed, dict) else None
             if not isinstance(raw_items, list) or not raw_items:
-                raise ValueError(f"Resposta de briefing da IA sem itens válidos: {raw_response_text[:300]}")
+                raise ValueError("Resposta de briefing da IA sem lista `items` válida.")
 
             validated_items: list[dict[str, Any]] = []
             for entry in raw_items[:max_items]:
@@ -965,7 +1042,6 @@ def maybe_generate_briefing(
                             )
                             seen_urls.add(src_item["url"])
 
-                # Aceita também `sources` diretos se a URL pertencer aos candidatos reais
                 if not sources and isinstance(entry.get("sources"), list):
                     for src_obj in entry["sources"]:
                         if not isinstance(src_obj, dict):
@@ -1011,6 +1087,7 @@ def maybe_generate_briefing(
                     "edition_date": edition_date,
                     "updated_at": now.isoformat(timespec="seconds"),
                     "ai_generated": True,
+                    "ai_model": used_model,
                     "lead": str(parsed.get("lead") or "").strip(),
                     "epigraph": epigraph,
                     "items": validated_items,
@@ -1018,7 +1095,8 @@ def maybe_generate_briefing(
             else:
                 raise ValueError("Briefing da IA não retornou itens com fontes válidas.")
         except Exception as exc:
-            print_ai_error("Briefing Editorial", exc)
+            ai_error_summary = f"{type(exc).__name__}: {exc}"
+            print_ai_error("Briefing Editorial (todos os modelos)", exc)
 
     if briefing_payload is None:
         briefing_payload = build_fallback_briefing(
@@ -1026,17 +1104,16 @@ def maybe_generate_briefing(
             edition_label=edition_label,
             now=now,
             candidates=candidates,
-            min_items=min_items,
             max_items=max_items,
+            ai_error=ai_error_summary,
         )
 
     if dry_run:
         logger.info(
-            "[DRY-RUN] Briefing '%s' montado com %d itens (ai_generated=%s, epígrafe=%s).",
+            "[DRY-RUN] Briefing '%s' montado com %d itens (ai_generated=%s).",
             edition_label,
             len(briefing_payload["items"]),
             briefing_payload["ai_generated"],
-            briefing_payload["epigraph"]["author"],
         )
     else:
         save_json_file(BRIEFING_OUTPUT_PATH, briefing_payload)
@@ -1052,7 +1129,7 @@ def maybe_generate_briefing(
 
 
 # ---------------------------------------------------------------------------
-# PRIORIDADE 2 DA IA: Resumo e tradução do Feed (máx. 20 itens / 2 lotes de 10)
+# PRIORIDADE 2 DA IA: Resumo/Tradução de até 20 itens inéditos do feed
 # ---------------------------------------------------------------------------
 
 
@@ -1060,20 +1137,13 @@ def select_items_for_ai_enrichment(
     all_items: list[dict[str, Any]],
     max_items_per_run: int,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """
-    Separa matérias inéditas em:
-    - `selected`: até `max_items_per_run` (20) matérias priorizando `lang == "en"` primeiro
-      e depois as mais recentes em português.
-    - `deferred`: excedentes acima da cota da execução (recebem fallback limpo agora e
-      permanecem com `ai_processed=False` para a próxima execução).
-    """
+    """Seleciona até `max_items_per_run` (20) matérias inéditas priorizando EN e recência."""
     pending = [
         item
         for item in all_items
         if not (item.get("ai_processed") and item.get("summary_pt"))
     ]
 
-    # Deduplica por ID mantendo referência a todos os objetos com o mesmo ID
     unique_pending: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
     for item in pending:
@@ -1081,27 +1151,21 @@ def select_items_for_ai_enrichment(
             unique_pending.append(item)
             seen_ids.add(item["id"])
 
-    # Prioridade: 1) lang == "en" (tradução obrigatória), 2) mais recentes primeiro
     unique_pending.sort(key=lambda it: it.get("published_at") or "", reverse=True)
     unique_pending.sort(key=lambda it: 0 if it.get("lang") == "en" else 1)
 
-    selected = unique_pending[:max_items_per_run]
-    deferred = unique_pending[max_items_per_run:]
-    return selected, deferred
+    return unique_pending[:max_items_per_run], unique_pending[max_items_per_run:]
 
 
 def enrich_new_items_with_ai(
     client: Any,
+    models: list[str],
     items_to_process: list[dict[str, Any]],
-    model_name: str,
     batch_size: int = 10,
     batch_delay_seconds: int = 4,
     initial_delay: bool = False,
 ) -> int:
-    """
-    Envia até 20 matérias inéditas em no máximo 2 lotes de 10 (com `time.sleep(4)` entre
-    requisições) para gerar `summary_pt` e `title_pt` (para fontes em inglês).
-    """
+    """Resume/traduz até 20 matérias inéditas em lotes de 10 usando a cadeia de fallback de modelos."""
     if not items_to_process:
         logger.info("Cache de IA: nenhuma matéria inédita para resumir/traduzir.")
         return 0
@@ -1110,13 +1174,11 @@ def enrich_new_items_with_ai(
         logger.info("Aguardando %ds após o Briefing para respeitar limite RPM...", batch_delay_seconds)
         time.sleep(batch_delay_seconds)
 
-    en_count = sum(1 for it in items_to_process if it.get("lang") == "en")
     logger.info(
-        "[Prioridade 2 IA] Enviando %d matéria(s) inédita(s) (%d em EN) para %s em lotes de %d.",
+        "[Prioridade 2 IA] Enviando %d matéria(s) inédita(s) em lotes de %d (modelos: %s).",
         len(items_to_process),
-        en_count,
-        model_name,
         batch_size,
+        ", ".join(models),
     )
 
     processed_count = 0
@@ -1136,35 +1198,32 @@ def enrich_new_items_with_ai(
                 "lang": item.get("lang", "pt"),
                 "source": item.get("source", ""),
                 "title": item.get("title", ""),
-                "raw_summary": (item.get("summary_raw") or "")[:500],
+                "raw_summary": enforce_max_length(item.get("summary_raw") or "", 300),
             }
             for item in batch
         ]
 
         prompt = (
             "Você é o editor de texto do jornal digital 'O Chronographo'.\n"
-            "Processe cada item do JSON de entrada seguindo rigorosamente estas regras:\n"
+            "Processe cada item do JSON de entrada seguindo estas regras:\n"
             "1. Gere `summary_pt` em português brasileiro: neutro, direto, factual, zero viés político, "
-            "no máximo 2 frases curtas e ESTRITAMENTE no máximo 180 caracteres.\n"
-            "2. Não invente dados que não estejam no título ou no raw_summary. Se raw_summary estiver vazio, "
-            "formule uma síntese objetiva baseada estritamente no título sem repeti-lo literalmente.\n"
-            "3. Se `lang` for \"en\", traduza `title` naturalmente para português brasileiro em `title_pt` "
-            "(tom jornalístico). Se `lang` for \"pt\", devolva o próprio título original em `title_pt`.\n"
-            "4. Retorne APENAS um array JSON válido no formato:\n"
+            "no máximo 2 frases curtas e ESTRITAMENTE até 180 caracteres.\n"
+            "2. Não invente dados fora do título/raw_summary. Se raw_summary estiver vazio, sintetize o fato "
+            "sem repetir literalmente o título.\n"
+            "3. Se `lang` for \"en\", traduza `title` naturalmente para português em `title_pt`; se \"pt\", mantenha `title`.\n"
+            "4. Retorne APENAS um array JSON válido:\n"
             '[{"id": "...", "summary_pt": "...", "title_pt": "..."}]\n\n'
-            f"Itens de entrada:\n{json.dumps(payload, ensure_ascii=False)}"
+            f"Itens:\n{json.dumps(payload, ensure_ascii=False)}"
         )
 
         try:
-            response = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-                config=genai_types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.2,
-                ),
+            parsed, _used_model = generate_json_with_fallback(
+                client=client,
+                models=models,
+                prompt=prompt,
+                temperature=0.2,
+                context_label=f"Lote Feed {batch_idx + 1}/{total_batches}",
             )
-            parsed = json.loads(strip_json_fences(response.text or ""))
             if not isinstance(parsed, list):
                 raise ValueError("Resposta da IA para o lote não retornou uma lista JSON.")
 
@@ -1198,7 +1257,7 @@ def enrich_new_items_with_ai(
                 processed_count += 1
 
         except Exception as exc:
-            print_ai_error(f"Lote Feed {batch_idx + 1}/{total_batches}", exc)
+            print_ai_error(f"Lote Feed {batch_idx + 1}/{total_batches} (todos os modelos)", exc)
             apply_fallback_to_items(batch)
 
     logger.info("Curadoria de feed concluída: %d/%d matéria(s) processada(s) com IA.", processed_count, len(items_to_process))
@@ -1206,7 +1265,45 @@ def enrich_new_items_with_ai(
 
 
 # ---------------------------------------------------------------------------
-# Pipeline principal (Coleta -> Filtros -> Merge & Prune -> Briefing IA -> Feed IA)
+# Balanceamento de Nichos por subtema (máx. 8-10 itens por subtema, total <= 25)
+# ---------------------------------------------------------------------------
+
+
+def balance_section_by_subtopic(
+    items: list[dict[str, Any]],
+    tz: timezone | ZoneInfo,
+    max_per_subtopic: int,
+    section_max_items: int,
+) -> list[dict[str, Any]]:
+    """
+    Garante equilíbrio entre os subtemas de `nichos` (ex.: Relojoaria, Perfumaria,
+    Moda Masculina), limitando cada subtema a `max_per_subtopic` (padrão: 9) e
+    ordenando o conjunto final da matéria mais recente para a mais antiga.
+    """
+    by_subtopic: dict[str, list[dict[str, Any]]] = {}
+    for item in items:
+        sub = item.get("subtopic") or "Geral"
+        by_subtopic.setdefault(sub, []).append(item)
+
+    balanced: list[dict[str, Any]] = []
+    for sub, bucket in by_subtopic.items():
+        bucket.sort(
+            key=lambda it: parse_iso_datetime(it.get("published_at"), tz)
+            or datetime.min.replace(tzinfo=tz),
+            reverse=True,
+        )
+        balanced.extend(bucket[:max_per_subtopic])
+
+    balanced.sort(
+        key=lambda it: parse_iso_datetime(it.get("published_at"), tz)
+        or datetime.min.replace(tzinfo=tz),
+        reverse=True,
+    )
+    return balanced[:section_max_items]
+
+
+# ---------------------------------------------------------------------------
+# Pipeline principal
 # ---------------------------------------------------------------------------
 
 
@@ -1263,7 +1360,7 @@ def merge_with_cache(
 
 
 def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool = False) -> None:
-    """Executa todo o pipeline de coleta, filtragem, Briefing IA e curadoria do feed."""
+    """Executa todo o pipeline de coleta, segurança editorial, Briefing IA e curadoria do feed."""
     config = load_json_file(config_path, default={})
     if not config or "sections" not in config:
         logger.error("Arquivo de configuração inválido ou ausente: %s", config_path)
@@ -1279,9 +1376,10 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
 
     timeout_seconds = int(settings_cfg.get("request_timeout_seconds", 12))
     section_max_items = int(settings_cfg.get("section_max_items", 25))
+    nichos_max_per_subtopic = int(settings_cfg.get("nichos_max_per_subtopic", 9))
     banca_max_items = int(settings_cfg.get("banca_max_items", 30))
-    banca_max_per_query = int(settings_cfg.get("banca_max_per_query", 6))
-    ai_model = settings_cfg.get("ai_model", "gemini-2.5-flash")
+    banca_max_per_query = int(settings_cfg.get("banca_max_per_query", 7))
+    ai_models = get_ai_model_chain(config)
     ai_max_items_per_run = int(settings_cfg.get("ai_max_items_per_run", 20))
     ai_batch_size = int(settings_cfg.get("ai_batch_size", 10))
     ai_batch_delay_seconds = int(settings_cfg.get("ai_batch_delay_seconds", 4))
@@ -1303,7 +1401,7 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
     session.headers.update(BROWSER_HEADERS)
 
     # -----------------------------------------------------------------------
-    # 1. Coleta, filtros editoriais e Merge & Prune das 5 Seções
+    # 1. Coleta, filtros de segurança e Merge & Prune das 5 Seções
     # -----------------------------------------------------------------------
     output_sections: list[dict[str, Any]] = []
     all_section_urls: set[str] = set()
@@ -1315,6 +1413,11 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
         retention_hours = int(section.get("retention_hours", 36))
         cutoff = now - timedelta(hours=retention_hours)
 
+        active_subtopics = {
+            src["subtopic"] for src in section.get("sources", []) if src.get("subtopic")
+        }
+        active_langs = {src.get("lang", "pt") for src in section.get("sources", [])}
+
         logger.info("=== Caderno: %s (retenção: %dh) ===", stitle, retention_hours)
 
         merged_items: dict[str, dict[str, Any]] = {}
@@ -1322,6 +1425,12 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
             pub_dt = parse_iso_datetime(old_item.get("published_at"), tz)
             if pub_dt is None or pub_dt < cutoff:
                 continue
+            # Em seções com subtemas (Nichos), descarta subtemas ou idiomas removidos do config
+            if active_subtopics and old_item.get("subtopic") not in active_subtopics:
+                continue
+            if active_langs and old_item.get("lang", "pt") not in active_langs:
+                continue
+
             old_title = old_item.get("title", "")
             old_summary = old_item.get("summary_raw", "")
             if should_discard_item(
@@ -1346,6 +1455,10 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
             src_lang = source.get("lang", "pt")
             src_subtopic = source.get("subtopic")
             src_url = source["url"]
+            use_feed_source_name = bool(
+                source.get("use_feed_source_name")
+                or (not src_domain and "news.google.com" in src_url.lower())
+            )
 
             parsed_feed = fetch_rss_feed(session, src_url, src_name, timeout_seconds)
             if not parsed_feed:
@@ -1353,10 +1466,10 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
 
             added_from_source = 0
             for entry in parsed_feed.entries:
-                raw_url, title, summary_raw, _resolved_source, resolved_domain = extract_entry_metadata(
+                raw_url, title, summary_raw, resolved_source, resolved_domain = extract_entry_metadata(
                     entry,
                     feed_url=src_url,
-                    default_source_name=src_name,
+                    default_source_name="" if use_feed_source_name else src_name,
                     default_source_domain=src_domain,
                 )
                 norm_url = normalize_url(raw_url)
@@ -1377,6 +1490,12 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
                 if pub_dt < cutoff:
                     continue
 
+                display_source = (
+                    (resolved_source or resolved_domain or src_subtopic or src_name)
+                    if use_feed_source_name
+                    else src_name
+                )
+
                 candidate_item = {
                     "id": make_item_id(norm_url),
                     "url": norm_url,
@@ -1384,7 +1503,7 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
                     "title_pt": title,
                     "summary_raw": summary_raw,
                     "summary_pt": "",
-                    "source": src_name,
+                    "source": display_source,
                     "source_domain": resolved_domain or src_domain,
                     "lang": src_lang,
                     "section_id": sid,
@@ -1401,12 +1520,20 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
 
             logger.info("  • %s: %d item(ns) válido(s) na janela.", src_name, added_from_source)
 
-        sorted_items = sorted(
-            merged_items.values(),
-            key=lambda it: parse_iso_datetime(it.get("published_at"), tz)
-            or datetime.min.replace(tzinfo=tz),
-            reverse=True,
-        )[:section_max_items]
+        if sid == "nichos" and active_subtopics:
+            sorted_items = balance_section_by_subtopic(
+                items=list(merged_items.values()),
+                tz=tz,
+                max_per_subtopic=nichos_max_per_subtopic,
+                section_max_items=section_max_items,
+            )
+        else:
+            sorted_items = sorted(
+                merged_items.values(),
+                key=lambda it: parse_iso_datetime(it.get("published_at"), tz)
+                or datetime.min.replace(tzinfo=tz),
+                reverse=True,
+            )[:section_max_items]
 
         for it in sorted_items:
             all_section_urls.add(it["url"])
@@ -1423,13 +1550,14 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
         )
 
     # -----------------------------------------------------------------------
-    # 2. Coleta, filtros e Merge & Prune da aba "Banca"
+    # 2. Coleta, filtros e Merge & Prune da aba "Banca" (apenas 5 temas gerais)
     # -----------------------------------------------------------------------
-    logger.info("=== Aba Banca (fontes externas via Google News RSS) ===")
+    logger.info("=== Aba Banca (descoberta complementar via Google News RSS) ===")
     banca_retention_by_topic = {
         q["topic"]: int(q.get("retention_hours", 36))
         for q in config.get("banca_queries", [])
     }
+    active_banca_topics = set(banca_retention_by_topic.keys())
 
     merged_banca: dict[str, dict[str, Any]] = {}
     for norm_url, old_item in existing_banca.items():
@@ -1438,6 +1566,9 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
         if domain_matches(old_item.get("source_domain", ""), section_domains):
             continue
         topic = old_item.get("subtopic") or ""
+        # Remove automaticamente temas excluídos da Banca (ex.: Nichos antigos)
+        if topic not in active_banca_topics:
+            continue
         ret_hours = banca_retention_by_topic.get(topic, 36)
         pub_dt = parse_iso_datetime(old_item.get("published_at"), tz)
         if pub_dt is None or pub_dt < (now - timedelta(hours=ret_hours)):
@@ -1539,13 +1670,14 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
     )[:banca_max_items]
 
     # -----------------------------------------------------------------------
-    # 3. Camada de IA — ORDEM ESTRITA DE PRIORIDADE (anti-estouro RPM)
+    # 3. Camada de IA — PRIORIDADE 1: Briefing -> PRIORIDADE 2: Feed
     # -----------------------------------------------------------------------
-    gemini_client = init_gemini_client()
+    gemini_client, init_error = init_gemini_client()
 
-    # PRIORIDADE 1: Briefing Editorial + Epígrafe (1 chamada única)
     briefing_called_ai = maybe_generate_briefing(
         client=gemini_client,
+        init_error=init_error,
+        models=ai_models,
         sections_list=output_sections,
         config=config,
         now=now,
@@ -1554,7 +1686,6 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
         dry_run=dry_run,
     )
 
-    # PRIORIDADE 2: Até 20 itens inéditos do feed (EN primeiro, lotes de 10 com sleep 4s)
     all_final_items: list[dict[str, Any]] = []
     for sec in output_sections:
         all_final_items.extend(sec["items"])
@@ -1568,8 +1699,8 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
     if gemini_client is not None:
         enrich_new_items_with_ai(
             client=gemini_client,
+            models=ai_models,
             items_to_process=selected_for_ai,
-            model_name=ai_model,
             batch_size=ai_batch_size,
             batch_delay_seconds=ai_batch_delay_seconds,
             initial_delay=briefing_called_ai,
@@ -1584,7 +1715,6 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
     else:
         apply_fallback_to_items(selected_for_ai + deferred_for_next_run)
 
-    # Garantia final de integridade dos campos em todos os itens
     apply_fallback_to_items(
         [it for it in all_final_items if not it.get("summary_pt") or not it.get("title_pt")]
     )

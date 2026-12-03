@@ -3,8 +3,8 @@
  * - Stale-While-Revalidate para o App Shell (HTML, CSS, JS, ícones)
  */
 
-const STATIC_CACHE = 'o-chronographo-static-v2';
-const DATA_CACHE = 'o-chronographo-data-v2';
+const STATIC_CACHE = 'o-chronographo-static-v3';
+const DATA_CACHE = 'o-chronographo-data-v3';
 
 const APP_SHELL_ASSETS = [
   './',

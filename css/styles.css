@@ -150,7 +150,9 @@ a {
 }
 
 .masthead__brand {
-  display: inline-block;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
   min-width: 0;
 }
 
@@ -162,6 +164,17 @@ a {
   letter-spacing: -0.02em;
   line-height: 1.1;
   color: var(--brand);
+}
+
+.masthead__kicker {
+  margin-top: 4px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  color: var(--meta);
 }
 
 .masthead__actions {
@@ -748,7 +761,8 @@ html[data-theme="dark"] .bottom-nav__item.is-active {
   color: var(--brand);
 }
 
-.text-filter.is-active {
+.text-filter.is-active,
+.text-filter.active {
   color: var(--brand);
   font-weight: 600;
 }
@@ -765,7 +779,8 @@ html[data-theme="dark"] .bottom-nav__item.is-active {
   transition: transform var(--ease-editorial);
 }
 
-.text-filter.is-active::after {
+.text-filter.is-active::after,
+.text-filter.active::after {
   transform: scaleX(1);
 }
 
@@ -859,6 +874,7 @@ html[data-theme="dark"] .bottom-nav__item.is-active {
 }
 
 .story__headline a {
+  display: block;
   transition: color var(--ease-editorial);
 }
 
@@ -879,6 +895,50 @@ html[data-theme="dark"] .bottom-nav__item.is-active {
 
 .story--lead .story__summary {
   -webkit-line-clamp: 4;
+}
+
+/* Indicador discreto de notícia já aberta ("Lida") nos feeds */
+.read-indicator {
+  display: none;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--meta);
+}
+
+.story.is-read .read-indicator,
+.briefing-item.is-read .read-indicator {
+  display: inline;
+}
+
+.story.is-read .story__headline,
+.story.is-read .story__summary,
+.briefing-item.is-read .briefing-item__title,
+.briefing-item.is-read .briefing-item__summary {
+  opacity: 0.58;
+  transition: opacity var(--ease-editorial);
+}
+
+html[data-theme="dark"] .story.is-read .story__headline,
+html[data-theme="dark"] .story.is-read .story__summary,
+html[data-theme="dark"] .briefing-item.is-read .briefing-item__title,
+html[data-theme="dark"] .briefing-item.is-read .briefing-item__summary {
+  opacity: 0.62;
+}
+
+/* Abertura editorial compartilhada (Edição & Banca) */
+.tab-intro {
+  margin-bottom: 18px;
+}
+
+.tab-intro__eyebrow {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.tab-intro__subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
 }
 
 /* Botão discreto de Marca-página (44px touch area no mobile) */
@@ -1021,36 +1081,47 @@ html[data-theme="dark"] .bottom-nav__item.is-active {
 .drawer__title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.18rem;
+  font-size: 1.12rem;
   font-weight: 600;
+  white-space: nowrap;
   color: var(--brand);
 }
 
 .drawer__subtitle {
   margin: 2px 0 0;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   color: var(--meta);
 }
 
 .drawer__header-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 2px;
+  flex-shrink: 0;
 }
 
 .drawer__text-btn {
   min-height: 44px;
-  padding: 0 8px;
-  font-size: 0.78rem;
+  padding: 0 6px;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--meta);
+  white-space: nowrap;
   transition: color var(--ease-editorial);
 }
 
 .drawer__text-btn:hover {
   color: var(--accent);
+}
+
+.drawer__text-btn--accent {
+  color: var(--accent);
+}
+
+.drawer__text-btn--accent:hover {
+  color: var(--brand);
 }
 
 .drawer__body {
@@ -1097,6 +1168,15 @@ html[data-theme="dark"] .bottom-nav__item.is-active {
 
 .saved-item__title a:hover {
   color: var(--accent);
+}
+
+.saved-item__read-tag {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.saved-item.is-read .saved-item__title {
+  opacity: 0.65;
 }
 
 .saved-item__remove {

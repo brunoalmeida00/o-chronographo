@@ -1,11 +1,12 @@
 /**
- * O Chronographo — Aplicação Editorial Estática (Fase 3 · ES Modules)
+ * O Chronographo — Aplicação Editorial Estática (Fase 4 · ES Modules)
  * Zero frameworks, zero etapa de build, estética jornalística minimalista.
  */
 
 const STORAGE_KEYS = {
   THEME: 'chronographo_theme',
   SAVED: 'chronographo_saved_v1',
+  READ_URLS: 'chronographo_read_urls',
 };
 
 const DATA_URLS = {
@@ -14,7 +15,34 @@ const DATA_URLS = {
 };
 
 const PAGE_SIZE = 5;
-const DEFAULT_NICHOS_TOPICS = ['Relojoaria', 'Perfumaria', 'Música Eletrônica'];
+const MAX_READ_URLS = 300;
+const DEFAULT_NICHOS_TOPICS = ['Relojoaria', 'Perfumaria', 'Moda Masculina'];
+const BANCA_CORE_TOPICS = ['Política', 'Economia', 'Negócios', 'Tecnologia', 'Ciência'];
+
+const SECTION_DISPLAY_TITLES = {
+  'politica-mundo': 'Política & Mundo',
+  'negocios-carreira': 'Negócios & Carreira',
+  'economia-investimentos': 'Economia & Investimentos',
+  'tech-ciencia': 'Tecnologia & Ciência',
+  nichos: 'Nichos',
+};
+
+const TRACKING_PARAMS = new Set([
+  'fbclid',
+  'gclid',
+  'dclid',
+  'msclkid',
+  'mc_cid',
+  'mc_eid',
+  'ref',
+  'ref_src',
+  'ref_url',
+  'cmpid',
+  'oc',
+  'yclid',
+  'igshid',
+  'si',
+]);
 
 const FALLBACK_EPIGRAPHS = [
   { text: 'Não é que tenhamos pouco tempo; é que perdemos muito dele.', author: 'Sêneca' },
@@ -36,11 +64,13 @@ const state = {
   nichosSubtopic: 'Todos',
   bancaTopic: 'Todos',
   savedMap: new Map(),
+  readUrls: [], // Array ordenado do mais antigo para o mais recente (máx. 300)
+  readUrlSet: new Set(),
   toastTimer: null,
 };
 
 // ---------------------------------------------------------------------------
-// Utilitários de segurança, datas e formatação
+// Utilitários de segurança, URLs normalizadas, datas e formatação
 // ---------------------------------------------------------------------------
 
 function escapeHtml(value) {
@@ -64,6 +94,34 @@ function sanitizeUrl(url) {
     return '#';
   }
   return '#';
+}
+
+function normalizeUrlForRead(url) {
+  const safe = sanitizeUrl(url);
+  if (!safe || safe === '#') return '';
+  try {
+    const parsed = new URL(safe);
+    parsed.hash = '';
+    const kept = [];
+    for (const [k, v] of parsed.searchParams.entries()) {
+      const lower = k.toLowerCase();
+      if (lower.startsWith('utm_') || lower.startsWith('gaa_') || TRACKING_PARAMS.has(lower)) {
+        continue;
+      }
+      kept.push([k, v]);
+    }
+    kept.sort((a, b) => a[0].localeCompare(b[0]));
+    parsed.search = '';
+    for (const [k, v] of kept) {
+      parsed.searchParams.append(k, v);
+    }
+    if (parsed.pathname.length > 1 && parsed.pathname.endsWith('/')) {
+      parsed.pathname = parsed.pathname.replace(/\/+$/, '');
+    }
+    return parsed.href;
+  } catch {
+    return safe;
+  }
 }
 
 function normalizeForCompare(text) {
@@ -137,6 +195,17 @@ function getCompletionMessage(briefingData) {
   return 'Edição concluída — você encerra o dia bem informado.';
 }
 
+function formatCategoryLabel(category) {
+  const raw = String(category || 'Destaque').trim();
+  const map = {
+    'Política e Mundo': 'Política & Mundo',
+    'Negócios e Carreira': 'Negócios & Carreira',
+    'Economia e Investimentos': 'Economia & Investimentos',
+    'Tecnologia e Ciência': 'Tecnologia & Ciência',
+  };
+  return map[raw] || raw;
+}
+
 // ---------------------------------------------------------------------------
 // Ícones SVG finos (stroke 1.5px)
 // ---------------------------------------------------------------------------
@@ -177,7 +246,7 @@ function trashIconSvg() {
 }
 
 // ---------------------------------------------------------------------------
-// Persistência: Tema & Leituras Salvas (localStorage)
+// Persistência: Tema, Leituras Salvas & Matérias Lidas (localStorage)
 // ---------------------------------------------------------------------------
 
 function applyTheme(theme, { persist = true } = {}) {
@@ -203,6 +272,73 @@ function applyTheme(theme, { persist = true } = {}) {
       // Ignora restrição de armazenamento
     }
   }
+}
+
+function loadReadUrls() {
+  state.readUrls = [];
+  state.readUrlSet.clear();
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.READ_URLS);
+    if (!raw) return;
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) {
+      for (const entry of parsed) {
+        if (typeof entry === 'string' && entry.trim()) {
+          const norm = normalizeUrlForRead(entry);
+          if (norm && !state.readUrlSet.has(norm)) {
+            state.readUrls.push(norm);
+            state.readUrlSet.add(norm);
+          }
+        }
+      }
+      if (state.readUrls.length > MAX_READ_URLS) {
+        state.readUrls = state.readUrls.slice(-MAX_READ_URLS);
+        state.readUrlSet = new Set(state.readUrls);
+      }
+    }
+  } catch {
+    state.readUrls = [];
+    state.readUrlSet.clear();
+  }
+}
+
+function persistReadUrls() {
+  try {
+    localStorage.setItem(STORAGE_KEYS.READ_URLS, JSON.stringify(state.readUrls));
+  } catch {
+    // Ignora restrição de armazenamento
+  }
+}
+
+function isUrlRead(url) {
+  const norm = normalizeUrlForRead(url);
+  return Boolean(norm && state.readUrlSet.has(norm));
+}
+
+function markUrlAsRead(url) {
+  const norm = normalizeUrlForRead(url);
+  if (!norm) return;
+
+  if (state.readUrlSet.has(norm)) {
+    // Move para o final (mais recente)
+    state.readUrls = state.readUrls.filter((u) => u !== norm);
+  }
+  state.readUrls.push(norm);
+  if (state.readUrls.length > MAX_READ_URLS) {
+    state.readUrls = state.readUrls.slice(-MAX_READ_URLS);
+  }
+  state.readUrlSet = new Set(state.readUrls);
+  persistReadUrls();
+
+  // Atualiza visual imediatamente em todas as ocorrências na página sem recarregar
+  document.querySelectorAll('[data-item-read-url]').forEach((el) => {
+    if (el.dataset.itemReadUrl === norm) {
+      el.classList.add('is-read');
+    }
+  });
+
+  // Atualiza também o painel de Salvos (mostrando "✓ Lido" e "Limpar lidos")
+  renderSavedDrawerBody();
 }
 
 function loadSavedItems() {
@@ -278,6 +414,30 @@ function toggleSavedItem(payload) {
   }
 }
 
+function clearReadSavedItems() {
+  const removedUrls = [];
+  for (const [url] of state.savedMap.entries()) {
+    if (isUrlRead(url)) {
+      removedUrls.push(url);
+    }
+  }
+  if (removedUrls.length === 0) return;
+
+  for (const url of removedUrls) {
+    state.savedMap.delete(url);
+    syncBookmarkButtonsForUrl(url, false);
+  }
+  persistSavedItems();
+  updateSavedBadge();
+  renderSavedDrawerBody();
+
+  const msg =
+    removedUrls.length === 1
+      ? '1 leitura concluída removida'
+      : `${removedUrls.length} leituras concluídas removidas`;
+  showToast(msg);
+}
+
 function clearAllSavedItems() {
   if (state.savedMap.size === 0) return;
   const urls = Array.from(state.savedMap.keys());
@@ -318,14 +478,11 @@ function updateScrollIndicators() {
   const completionEl = document.getElementById('briefing-completion');
   const backToTopBtn = document.getElementById('btn-back-to-top');
 
-  // 1. Progresso de leitura — ativo apenas na aba Briefing
   const isBriefing = state.activeTab === 'briefing' && Boolean(state.briefing?.items?.length);
   if (progressTrack && progressFill) {
     progressTrack.classList.toggle('is-visible', isBriefing);
 
     if (isBriefing) {
-      const panel = document.getElementById('panel-briefing');
-      const rect = panel ? panel.getBoundingClientRect() : null;
       const totalScrollable = Math.max(
         1,
         document.documentElement.scrollHeight - window.innerHeight
@@ -333,11 +490,9 @@ function updateScrollIndicators() {
       let pct;
       if (document.documentElement.scrollHeight <= window.innerHeight + 40) {
         pct = 100;
-      } else if (rect) {
+      } else {
         const scrolled = Math.max(0, window.scrollY);
         pct = Math.min(100, Math.max(0, Math.round((scrolled / totalScrollable) * 100)));
-      } else {
-        pct = 0;
       }
 
       progressFill.style.width = `${pct}%`;
@@ -352,7 +507,6 @@ function updateScrollIndicators() {
     }
   }
 
-  // 2. Botão "Voltar ao topo" — exclusivo da aba Edição após 450px de rolagem
   if (backToTopBtn) {
     const showBackToTop = state.activeTab === 'edicao' && window.scrollY > 450;
     if (showBackToTop) {
@@ -371,6 +525,9 @@ function updateScrollIndicators() {
 
 function renderStory(item, { isLead = false, showTopic = false } = {}) {
   const safeUrl = sanitizeUrl(item.url);
+  const normReadUrl = normalizeUrlForRead(safeUrl);
+  const read = Boolean(normReadUrl && state.readUrlSet.has(normReadUrl));
+
   const headline = (item.title_pt || item.title || '').trim();
   const rawSummary = (item.summary_pt || item.summary_raw || '').trim();
   const showSummary =
@@ -405,10 +562,12 @@ function renderStory(item, { isLead = false, showTopic = false } = {}) {
     metaParts.push(`<span class="story__lang">${wasTranslated ? 'Traduzido' : 'EN'}</span>`);
   }
 
-  const metaHtml = metaParts.join('<span class="story__sep" aria-hidden="true">·</span>');
+  const metaHtml =
+    metaParts.join('<span class="story__sep" aria-hidden="true">·</span>') +
+    `<span class="read-indicator"> <span class="story__sep" aria-hidden="true">·</span> Lido</span>`;
 
   return `
-    <article class="story${isLead ? ' story--lead' : ''}">
+    <article class="story${isLead ? ' story--lead' : ''}${read ? ' is-read' : ''}" data-item-read-url="${escapeHtml(normReadUrl)}">
       <div class="story__top">
         <div class="story__meta">${metaHtml}</div>
         <button
@@ -429,7 +588,7 @@ function renderStory(item, { isLead = false, showTopic = false } = {}) {
       </div>
 
       <h3 class="story__headline">
-        <a href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(headline)}</a>
+        <a href="${escapeHtml(safeUrl)}" data-read-url="${escapeHtml(normReadUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(headline)}</a>
       </h3>
 
       ${showSummary ? `<p class="story__summary">${escapeHtml(rawSummary)}</p>` : ''}
@@ -482,26 +641,34 @@ function renderBriefing() {
       const sources = Array.isArray(item.sources) ? item.sources : [];
       const primarySource = sources[0] || null;
       const primaryUrl = primarySource ? sanitizeUrl(primarySource.url) : '#';
+      const normPrimaryUrl = normalizeUrlForRead(primaryUrl);
       const isSaved = primaryUrl !== '#' && state.savedMap.has(primaryUrl);
+      const isRead =
+        Boolean(normPrimaryUrl && state.readUrlSet.has(normPrimaryUrl)) ||
+        sources.some((s) => isUrlRead(s.url));
 
       const sourcesHtml = sources
         .map((src) => {
           const href = sanitizeUrl(src.url);
-          return `<a class="source-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name || 'Fonte')} <span aria-hidden="true">↗</span></a>`;
+          const normSrc = normalizeUrlForRead(href);
+          return `<a class="source-link" href="${escapeHtml(href)}" data-read-url="${escapeHtml(normSrc)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name || 'Fonte')} <span aria-hidden="true">↗</span></a>`;
         })
         .join('<span class="source-sep" aria-hidden="true">·</span>');
 
       const titleMarkup =
         primaryUrl !== '#'
-          ? `<a href="${escapeHtml(primaryUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || '')}</a>`
+          ? `<a href="${escapeHtml(primaryUrl)}" data-read-url="${escapeHtml(normPrimaryUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || '')}</a>`
           : escapeHtml(item.title || '');
 
       return `
-        <li class="briefing-item">
+        <li class="briefing-item${isRead ? ' is-read' : ''}" data-item-read-url="${escapeHtml(normPrimaryUrl)}">
           <div class="briefing-item__num" aria-hidden="true">${num}</div>
           <div class="briefing-item__content">
             <div class="briefing-item__top">
-              <span class="briefing-item__category">${escapeHtml(item.category || 'Destaque')}</span>
+              <div class="briefing-item__category">
+                <span>${escapeHtml(formatCategoryLabel(item.category))}</span>
+                <span class="read-indicator"> <span class="story__sep" aria-hidden="true">·</span> Lido</span>
+              </div>
               ${
                 primaryUrl !== '#'
                   ? `
@@ -534,10 +701,10 @@ function renderBriefing() {
     .join('');
 
   const completionText = getCompletionMessage(data);
-  const fallbackNote =
-    data.ai_generated === false
-      ? `<p class="briefing-colophon">Síntese automática em modo de contingência.</p>`
-      : '';
+  const colophonText =
+    data.ai_generated === true
+      ? 'Síntese e curadoria geradas por modelo de IA calibrado para O Chronographo.'
+      : 'Síntese automática organizada a partir das manchetes mais recentes.';
 
   root.innerHTML = `
     <div class="briefing-header">
@@ -564,60 +731,45 @@ function renderBriefing() {
       <p class="briefing-completion__text">${escapeHtml(completionText)}</p>
     </div>
 
-    ${fallbackNote}
+    <p class="briefing-colophon">${escapeHtml(colophonText)}</p>
   `;
 
   updateScrollIndicators();
 }
 
 // ---------------------------------------------------------------------------
-// Aba 2 — Edição (Accordion Exclusivo + Hierarquia Editorial)
+// Aba 2 — Edição (Accordion Exclusivo + Hierarquia + Subfiltros Nichos)
 // ---------------------------------------------------------------------------
 
 function getNichosTopics(section) {
-  const topics = new Set(DEFAULT_NICHOS_TOPICS);
+  const allowed = new Set(DEFAULT_NICHOS_TOPICS);
   for (const item of section.items || []) {
-    if (item.subtopic) topics.add(item.subtopic);
+    if (item.subtopic && item.subtopic !== 'Música Eletrônica') {
+      allowed.add(item.subtopic);
+    }
   }
-  return ['Todos', ...Array.from(topics)];
+  return ['Todos', ...Array.from(allowed)];
 }
 
 function getFilteredSectionItems(section) {
   const items = Array.isArray(section.items) ? section.items : [];
-  if (section.id === 'nichos' && state.nichosSubtopic !== 'Todos') {
-    return items.filter((it) => it.subtopic === state.nichosSubtopic);
+  if (section.id === 'nichos') {
+    const allowedSet = new Set(DEFAULT_NICHOS_TOPICS);
+    const cleaned = items.filter((it) => !it.subtopic || allowedSet.has(it.subtopic));
+    if (state.nichosSubtopic !== 'Todos') {
+      return cleaned.filter((it) => it.subtopic === state.nichosSubtopic);
+    }
+    return cleaned;
   }
   return items;
 }
 
-function renderSectionBody(section) {
+function renderSectionStoriesMarkup(section) {
   const isNichos = section.id === 'nichos';
   const filteredItems = getFilteredSectionItems(section);
   const visibleLimit = state.visibleCounts.get(section.id) || PAGE_SIZE;
   const visibleItems = filteredItems.slice(0, visibleLimit);
   const remaining = filteredItems.length - visibleItems.length;
-
-  let subfilterHtml = '';
-  if (isNichos) {
-    const topics = getNichosTopics(section);
-    const links = topics
-      .map((topic) => {
-        const active = state.nichosSubtopic === topic;
-        return `
-          <button
-            type="button"
-            class="text-filter${active ? ' is-active' : ''}"
-            data-action="filter-nichos"
-            data-topic="${escapeHtml(topic)}"
-            aria-pressed="${active ? 'true' : 'false'}"
-          >
-            ${escapeHtml(topic)}
-          </button>
-        `;
-      })
-      .join('');
-    subfilterHtml = `<div class="text-filter-bar" role="group" aria-label="Filtrar subtemas de Nichos">${links}</div>`;
-  }
 
   let listHtml = '';
   if (visibleItems.length === 0) {
@@ -655,7 +807,35 @@ function renderSectionBody(section) {
     `;
   }
 
-  return `${subfilterHtml}${listHtml}${paginationHtml}`;
+  return `${listHtml}${paginationHtml}`;
+}
+
+function renderSectionBody(section) {
+  if (section.id === 'nichos') {
+    const topics = getNichosTopics(section);
+    const links = topics
+      .map((topic) => {
+        const active = state.nichosSubtopic === topic;
+        return `
+          <button
+            type="button"
+            class="text-filter${active ? ' is-active active' : ''}"
+            role="tab"
+            aria-selected="${active ? 'true' : 'false'}"
+            data-action="filter-nichos"
+            data-topic="${escapeHtml(topic)}"
+          >
+            ${escapeHtml(topic)}
+          </button>
+        `;
+      })
+      .join('');
+    return `
+      <div id="nichos-filter-bar" class="text-filter-bar" role="tablist" aria-label="Filtrar subtemas de Nichos">${links}</div>
+      <div id="nichos-list-container">${renderSectionStoriesMarkup(section)}</div>
+    `;
+  }
+  return renderSectionStoriesMarkup(section);
 }
 
 function renderEdicao() {
@@ -687,7 +867,15 @@ function renderEdicao() {
   const html = sections
     .map((section) => {
       const isOpen = state.openSectionId === section.id;
-      const totalCount = Array.isArray(section.items) ? section.items.length : 0;
+      const displayTitle = SECTION_DISPLAY_TITLES[section.id] || section.title || section.id;
+      const totalCount =
+        section.id === 'nichos'
+          ? (section.items || []).filter(
+              (it) => !it.subtopic || DEFAULT_NICHOS_TOPICS.includes(it.subtopic)
+            ).length
+          : Array.isArray(section.items)
+            ? section.items.length
+            : 0;
       const countText = totalCount === 1 ? '1 nota' : `${totalCount} notas`;
       const bodyId = `section-body-${section.id}`;
 
@@ -701,7 +889,7 @@ function renderEdicao() {
             aria-expanded="${isOpen ? 'true' : 'false'}"
             aria-controls="${escapeHtml(bodyId)}"
           >
-            <h2 class="section-block__title">${escapeHtml(section.title || section.id)}</h2>
+            <h2 class="section-block__title">${escapeHtml(displayTitle)}</h2>
             <span class="section-block__right">
               <span class="section-block__count">${countText}</span>
               ${chevronDownSvg()}
@@ -715,7 +903,13 @@ function renderEdicao() {
     })
     .join('');
 
-  root.innerHTML = `<div class="sections-list">${html}</div>`;
+  root.innerHTML = `
+    <div class="tab-intro">
+      <span class="eyebrow tab-intro__eyebrow">Edição Completa</span>
+      <p class="tab-intro__subtitle">Seu feed de notícias organizado por caderno, direto das fontes selecionadas.</p>
+    </div>
+    <div class="sections-list">${html}</div>
+  `;
 }
 
 function handleExclusiveAccordionToggle(sectionId) {
@@ -724,15 +918,11 @@ function handleExclusiveAccordionToggle(sectionId) {
 
   state.openSectionId = wasOpen ? null : sectionId;
 
-  // Fecha o caderno anterior (accordion exclusivo)
   if (previousId && previousId !== sectionId) {
     updateSectionDom(previousId);
   }
-
-  // Abre/fecha o caderno clicado
   updateSectionDom(sectionId);
 
-  // Se o caderno recém-aberto ficou fora da área visível superior (ex.: no mobile), rola suavemente até ele
   if (!wasOpen) {
     const newlyOpened = document.querySelector(
       `.section-block[data-section-id="${CSS.escape(sectionId)}"]`
@@ -767,35 +957,73 @@ function updateSectionDom(sectionId) {
   if (trigger) trigger.setAttribute('aria-expanded', String(isOpen));
   if (body) {
     body.hidden = !isOpen;
-    if (isOpen) {
-      body.innerHTML = renderSectionBody(section);
-    } else {
-      body.innerHTML = '';
-    }
+    body.innerHTML = isOpen ? renderSectionBody(section) : '';
+  }
+}
+
+function handleNichosFilterClick(button, topic) {
+  const section = state.feed?.sections?.find((s) => s.id === 'nichos');
+  if (!section) return;
+
+  state.nichosSubtopic = topic;
+  state.visibleCounts.set('nichos', PAGE_SIZE);
+
+  // Atualiza APENAS o estado ativo dos botões sem reconstruir a barra (preserva scrollLeft)
+  const bar = document.getElementById('nichos-filter-bar');
+  if (bar) {
+    bar.querySelectorAll('.text-filter').forEach((btn) => {
+      const active = btn.dataset.topic === topic;
+      btn.classList.toggle('is-active', active);
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-selected', String(active));
+    });
+  }
+  button.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+
+  const listContainer = document.getElementById('nichos-list-container');
+  if (listContainer) {
+    listContainer.innerHTML = renderSectionStoriesMarkup(section);
   }
 }
 
 // ---------------------------------------------------------------------------
-// Aba 3 — Banca (Grade Editorial de 2 Colunas)
+// Aba 3 — Banca (Grade 2 Colunas + Barra de Filtros sem reset de rolagem)
 // ---------------------------------------------------------------------------
 
+function getBancaItems() {
+  const raw = Array.isArray(state.feed?.banca?.items) ? state.feed.banca.items : [];
+  // Exclui eventuais itens legados de nichos antes do próximo ciclo do Actions
+  const excludedNiches = new Set(['Relojoaria', 'Perfumaria', 'Música Eletrônica', 'Moda Masculina']);
+  return raw.filter((it) => !excludedNiches.has(it.subtopic));
+}
+
 function getBancaTopics(items) {
-  const preferredOrder = [
-    'Política',
-    'Economia',
-    'Negócios',
-    'Tecnologia',
-    'Ciência',
-    'Relojoaria',
-    'Perfumaria',
-    'Música Eletrônica',
-  ];
   const present = new Set(items.map((it) => it.subtopic).filter(Boolean));
-  const ordered = preferredOrder.filter((t) => present.has(t));
+  const ordered = BANCA_CORE_TOPICS.filter((t) => present.has(t));
   for (const t of present) {
     if (!ordered.includes(t)) ordered.push(t);
   }
   return ['Todos', ...ordered];
+}
+
+function renderBancaListOnly() {
+  const container = document.getElementById('banca-list-container');
+  if (!container) return;
+
+  const items = getBancaItems();
+  const filtered =
+    state.bancaTopic === 'Todos'
+      ? items
+      : items.filter((it) => it.subtopic === state.bancaTopic);
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<p class="loading-text">Nenhuma matéria encontrada neste tema.</p>`;
+    return;
+  }
+
+  container.innerHTML = `<div class="banca-grid">${filtered
+    .map((item) => renderStory(item, { showTopic: true }))
+    .join('')}</div>`;
 }
 
 function renderBanca() {
@@ -813,12 +1041,12 @@ function renderBanca() {
     return;
   }
 
-  const items = state.feed?.banca?.items;
-  if (!Array.isArray(items) || items.length === 0) {
+  const items = getBancaItems();
+  if (items.length === 0) {
     root.innerHTML = `
       <div class="editorial-state">
         <h2 class="editorial-state__title">Banca sem matérias no momento</h2>
-        <p class="editorial-state__text">Novos veículos externos aparecerão na próxima coleta.</p>
+        <p class="editorial-state__text">Novas publicações aparecerão na próxima coleta.</p>
       </div>
     `;
     return;
@@ -829,21 +1057,17 @@ function renderBanca() {
     state.bancaTopic = 'Todos';
   }
 
-  const filtered =
-    state.bancaTopic === 'Todos'
-      ? items
-      : items.filter((it) => it.subtopic === state.bancaTopic);
-
   const filtersHtml = topics
     .map((topic) => {
       const active = state.bancaTopic === topic;
       return `
         <button
           type="button"
-          class="text-filter${active ? ' is-active' : ''}"
+          class="text-filter${active ? ' is-active active' : ''}"
+          role="tab"
+          aria-selected="${active ? 'true' : 'false'}"
           data-action="filter-banca"
           data-topic="${escapeHtml(topic)}"
-          aria-pressed="${active ? 'true' : 'false'}"
         >
           ${escapeHtml(topic)}
         </button>
@@ -851,34 +1075,52 @@ function renderBanca() {
     })
     .join('');
 
-  const gridHtml =
-    filtered.length === 0
-      ? `<p class="loading-text">Nenhuma matéria encontrada neste tema.</p>`
-      : `<div class="banca-grid">${filtered.map((item) => renderStory(item, { showTopic: true })).join('')}</div>`;
-
+  // Renderiza a barra de filtros apenas UMA vez na carga dos dados
   root.innerHTML = `
-    <div class="banca-intro">
-      <span class="eyebrow banca-intro__eyebrow">Banca Aberta</span>
-      <p class="banca-intro__subtitle">Descoberta em veículos complementares fora dos cadernos fixos.</p>
+    <div class="tab-intro">
+      <span class="eyebrow tab-intro__eyebrow">Banca</span>
+      <p class="tab-intro__subtitle">Outras perspectivas e publicações selecionadas fora dos cadernos fixos.</p>
     </div>
-    <div class="text-filter-bar" role="group" aria-label="Filtrar Banca por tema">${filtersHtml}</div>
-    ${gridHtml}
+    <div id="banca-filter-bar" class="text-filter-bar" role="tablist" aria-label="Filtrar Banca por tema">${filtersHtml}</div>
+    <div id="banca-list-container"></div>
   `;
+
+  renderBancaListOnly();
+}
+
+function handleBancaFilterClick(button, topic) {
+  state.bancaTopic = topic;
+
+  // Atualiza APENAS classe ativa e aria-selected sem reconstruir #banca-filter-bar (preserva scrollLeft!)
+  const bar = document.getElementById('banca-filter-bar');
+  if (bar) {
+    bar.querySelectorAll('.text-filter').forEach((btn) => {
+      const active = btn.dataset.topic === topic;
+      btn.classList.toggle('is-active', active);
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-selected', String(active));
+    });
+  }
+
+  button.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+  renderBancaListOnly();
 }
 
 // ---------------------------------------------------------------------------
-// Painel de Leituras Salvas
+// Painel de Leituras Salvas (com destaque "✓ Lido" e "Limpar lidos")
 // ---------------------------------------------------------------------------
 
 function renderSavedDrawerBody() {
   const body = document.getElementById('saved-drawer-body');
   const subtitle = document.getElementById('saved-drawer-subtitle');
   const clearBtn = document.getElementById('btn-saved-clear');
+  const clearReadBtn = document.getElementById('btn-saved-clear-read');
   if (!body) return;
 
   const items = Array.from(state.savedMap.values()).sort((a, b) =>
     String(b.saved_at || '').localeCompare(String(a.saved_at || ''))
   );
+  const readCount = items.filter((it) => isUrlRead(it.url)).length;
 
   if (subtitle) {
     subtitle.textContent =
@@ -886,6 +1128,9 @@ function renderSavedDrawerBody() {
   }
   if (clearBtn) {
     clearBtn.hidden = items.length === 0;
+  }
+  if (clearReadBtn) {
+    clearReadBtn.hidden = readCount === 0;
   }
 
   if (items.length === 0) {
@@ -898,16 +1143,20 @@ function renderSavedDrawerBody() {
   body.innerHTML = items
     .map((item) => {
       const safeUrl = sanitizeUrl(item.url);
+      const normUrl = normalizeUrlForRead(safeUrl);
+      const read = Boolean(normUrl && state.readUrlSet.has(normUrl));
       const timeLabel = formatRelativeTime(item.published_at || item.saved_at);
+
       return `
-        <article class="saved-item">
+        <article class="saved-item${read ? ' is-read' : ''}" data-item-read-url="${escapeHtml(normUrl)}">
           <div class="saved-item__content">
             <div class="saved-item__meta">
               <span class="saved-item__source">${escapeHtml(item.source || 'O Chronographo')}</span>
               ${timeLabel ? ` · ${escapeHtml(timeLabel)}` : ''}
+              ${read ? ` · <span class="saved-item__read-tag">✓ Lido</span>` : ''}
             </div>
             <h3 class="saved-item__title">
-              <a href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
+              <a href="${escapeHtml(safeUrl)}" data-read-url="${escapeHtml(normUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
             </h3>
           </div>
           <button
@@ -1103,6 +1352,7 @@ function bindEvents() {
   document.getElementById('btn-saved-close')?.addEventListener('click', closeSavedDrawer);
   document.getElementById('saved-backdrop')?.addEventListener('click', closeSavedDrawer);
   document.getElementById('btn-saved-clear')?.addEventListener('click', clearAllSavedItems);
+  document.getElementById('btn-saved-clear-read')?.addEventListener('click', clearReadSavedItems);
 
   // Botão Voltar ao topo (Edição)
   document.getElementById('btn-back-to-top')?.addEventListener('click', () => {
@@ -1125,7 +1375,21 @@ function bindEvents() {
   window.addEventListener('scroll', scheduleScrollUpdate, { passive: true });
   window.addEventListener('resize', scheduleScrollUpdate, { passive: true });
 
-  // Delegação de eventos
+  // Rastreamento instantâneo de matérias abertas ("Lidas") em clique esquerdo ou clique do meio
+  const handleReadLinkActivation = (event) => {
+    const link = event.target.closest('a[data-read-url]');
+    if (!link) return;
+    const readUrl = link.dataset.readUrl || link.href;
+    if (readUrl) {
+      markUrlAsRead(readUrl);
+    }
+  };
+  document.addEventListener('click', handleReadLinkActivation);
+  document.addEventListener('auxclick', (event) => {
+    if (event.button === 1) handleReadLinkActivation(event);
+  });
+
+  // Delegação de ações interativas
   document.addEventListener('click', (event) => {
     const target = event.target.closest('[data-action]');
     if (!target) return;
@@ -1160,20 +1424,25 @@ function bindEvents() {
       if (!sectionId) return;
       const current = state.visibleCounts.get(sectionId) || PAGE_SIZE;
       state.visibleCounts.set(sectionId, current + PAGE_SIZE);
+      if (sectionId === 'nichos') {
+        const sec = state.feed?.sections?.find((s) => s.id === 'nichos');
+        const listContainer = document.getElementById('nichos-list-container');
+        if (sec && listContainer) {
+          listContainer.innerHTML = renderSectionStoriesMarkup(sec);
+          return;
+        }
+      }
       updateSectionDom(sectionId);
       return;
     }
 
     if (action === 'filter-nichos') {
-      state.nichosSubtopic = target.dataset.topic || 'Todos';
-      state.visibleCounts.set('nichos', PAGE_SIZE);
-      updateSectionDom('nichos');
+      handleNichosFilterClick(target, target.dataset.topic || 'Todos');
       return;
     }
 
     if (action === 'filter-banca') {
-      state.bancaTopic = target.dataset.topic || 'Todos';
-      renderBanca();
+      handleBancaFilterClick(target, target.dataset.topic || 'Todos');
       return;
     }
 
@@ -1193,6 +1462,7 @@ function registerServiceWorker() {
 
 function init() {
   applyTheme(document.documentElement.dataset.theme || 'light', { persist: false });
+  loadReadUrls();
   loadSavedItems();
   updateSavedBadge();
   updateMastheadMeta();
