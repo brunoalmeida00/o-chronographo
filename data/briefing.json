@@ -1,85 +1,89 @@
 {
-  "edition_id": "2026-12-02-noite",
+  "edition_id": "2026-12-03-noite",
   "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-02",
-  "updated_at": "2026-12-02T21:59:45-03:00",
+  "edition_date": "2026-12-03",
+  "updated_at": "2026-12-03T19:38:04-03:00",
   "ai_generated": false,
-  "lead": "Principais destaques coletados nas últimas horas para a Edição da Noite (modo fallback sem IA).",
+  "lead": "Os principais acontecimentos reunidos nas últimas horas para a Edição da Noite.",
+  "epigraph": {
+    "text": "A pressa é inimiga da perfeição, mas a atenção é sua aliada silenciosa.",
+    "author": "Baltasar Gracián"
+  },
   "items": [
     {
-      "title": "A inteligência artificial dá retorno? CEOs ainda têm dificuldade para medir",
-      "summary": "A inteligência artificial já aparece entre os fatores que impulsionam a produtividade das empresas brasileiras, mas medir quanto esses investimentos geram de retorno ainda é um…",
-      "category": "Negócios e Carreira",
-      "sources": [
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/inovacao/a-inteligencia-artificial-da-retorno-ceos-ainda-tem-dificuldade-para-medir"
-        }
-      ]
-    },
-    {
-      "title": "Carrefour integra Modo IA do Google; saiba como montar o carrinho de compras pela ferramenta",
-      "summary": "Algumas tarefas do dia a dia, como fazer a lista do supermercado, podem ficar mais simples com o uso da Inteligência Artificial (IA).",
-      "category": "Negócios e Carreira",
-      "sources": [
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/02/12/2026/tecnologia/carrefour-integra-modo-ia-do-google-saiba-como-montar-o-carrinho-de-compras-pela-ferramenta"
-        }
-      ]
-    },
-    {
-      "title": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark",
-      "summary": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark A ASUS Brasil anunciou, nesta quarta-feira (2), os primeiros computadores equipados com o chiplet…",
-      "category": "Tecnologia e Ciência",
-      "sources": [
-        {
-          "name": "Canaltech",
-          "url": "https://canaltech.com.br/notebook/asus-anuncia-proart-p16-e-mini-pc-gr1x-no-brasil-com-chiplet-nvidia-rtx-spark-veja-precos"
-        }
-      ]
-    },
-    {
-      "title": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
-      "summary": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a liberação gratuita do Tasks (Tarefas) do Gemini no Brasil…",
-      "category": "Tecnologia e Ciência",
-      "sources": [
-        {
-          "name": "Canaltech",
-          "url": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce"
-        }
-      ]
-    },
-    {
-      "title": "Temer elogia Alckmin na Segurança Pública: “Escolha acertada”",
-      "summary": "Ex-presidente aprovou o nome do vice-presidente para o ministério, mas afirmou que tarefa será “difícil”",
+      "title": "Avanço da IA aumenta risco de ciberataques? Álvaro Machado detalha riscos",
+      "summary": "Em entrevista ao CNN 360º, especialista em IA analisa como a inteligência artificial potencializa ataques cibernéticos e coloca em risco os padrões atuais de criptografia",
       "category": "Política e Mundo",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-seguranca-publica/temer-elogia-alckmin-na-seguranca-publica-escolha-acertada"
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/avanco-da-ia-aumenta-risco-de-ciberataques-alvaro-machado-detalha-riscos"
         }
       ]
     },
     {
-      "title": "Hackers podem tomar o controle do seu carro com um ataque cibernético?",
-      "summary": "Maioria dos engenheiros de segurança da indústria automotiva britânica acredita que, em intervalo de três anos, carros estarão mais vulneráveis a invasões",
-      "category": "Política e Mundo",
-      "sources": [
-        {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ckvg21y430l6o"
-        }
-      ]
-    },
-    {
-      "title": "Dia de Sorte: confira o resultado do concurso 1362 sorteado nesta quarta (2)",
-      "summary": "O prêmio estimado para este concurso era de R$ 1,2 milhão",
+      "title": "Quase metade dos posts do LinkedIn é feita com IA, aponta estudo",
+      "summary": "Conteúdo gerado por inteligência artificial seguiu em alta mesmo após a plataforma intensificar medidas contra publicações consideradas de baixa qualidade",
       "category": "Economia e Investimentos",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1362-sorteado-nesta-quarta-2"
+          "url": "https://www.infomoney.com.br/carreira/quase-metade-dos-posts-do-linkedin-e-feita-com-ia-aponta-estudo"
+        }
+      ]
+    },
+    {
+      "title": "Americanas quer ampliar presença durante o Natal",
+      "summary": "Com as festa de fim de ano se aproximando, a Americanas apresenta sua campanha de Natal. Criada em parceria com a agência Suno e intitulada “Natal Americanas – Descubra o Natal…",
+      "category": "Negócios e Carreira",
+      "sources": [
+        {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/comunicacao/americanas-amplia-presenca-no-varejo-durante-o-natal"
+        }
+      ]
+    },
+    {
+      "title": "LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
+      "summary": "Levantamento classificou 40% das publicações como geradas por inteligência artificial. LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
+      "category": "Tecnologia e Ciência",
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/linkedin-quer-reduzir-ia-nos-posts-mas-dados-mostram-o-oposto"
+        }
+      ]
+    },
+    {
+      "title": "Ao vivo: Flávio faz live sobre assuntos da semana de 3 de dezembro",
+      "summary": "O senador faz a live dos Estados Unidos nesta 5ª feira (3.dez.2026)",
+      "category": "Política e Mundo",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-videos/ao-vivo-flavio-faz-live-sobre-assuntos-da-semana-de-3-de-dezembro"
+        }
+      ]
+    },
+    {
+      "title": "Inteligência artificial precisa provar que dá dinheiro em 2027: Citi rebaixa três ações de tecnologia e elege a favorita",
+      "summary": "Banco adota postura mais seletiva com o setor de tecnologia e avalia o potencial de valorização das empresas",
+      "category": "Economia e Investimentos",
+      "sources": [
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/inteligencia-artificial-tera-de-provar-que-da-dinheiro-em-2027-citi-rebaixa-tres-acoes-de-tecnologia-e-elege-suas-favoritas-jcav"
+        }
+      ]
+    },
+    {
+      "title": "CEO da Nvidia defende controles de exportação, mas admite saber de desvio de tecnologia à China",
+      "summary": "O CEO da Nvidia, Jensen Huang, afirmou que cumprir as regras de exportação é essencial para proteger a segurança nacional e destacou que os Estados Unidos “saem ganhando” quando…",
+      "category": "Negócios e Carreira",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/03/12/2026/noticias/ceo-da-nvidia-defende-controles-de-exportacao-mas-admite-saber-de-desvio-de-tecnologia-a-china"
         }
       ]
     }
