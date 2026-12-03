@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "publication": "O Chronographo",
+    "generated_at": null,
+    "timezone": "America/Sao_Paulo",
+    "ai_enabled": false,
+    "total_items": 0
+  },
+  "sections": [
+    {
+      "id": "politica-mundo",
+      "title": "Política e Mundo",
+      "default_open": true,
+      "retention_hours": 36,
+      "items": []
+    },
+    {
+      "id": "negocios-carreira",
+      "title": "Negócios e Carreira",
+      "default_open": false,
+      "retention_hours": 36,
+      "items": []
+    },
+    {
+      "id": "economia-investimentos",
+      "title": "Economia e Investimentos",
+      "default_open": false,
+      "retention_hours": 36,
+      "items": []
+    },
+    {
+      "id": "tech-ciencia",
+      "title": "Tecnologia e Ciência",
+      "default_open": false,
+      "retention_hours": 36,
+      "items": []
+    },
+    {
+      "id": "nichos",
+      "title": "Nichos",
+      "default_open": false,
+      "retention_hours": 168,
+      "items": []
+    }
+  ],
+  "banca": {
+    "title": "Banca",
+    "items": []
+  }
+}

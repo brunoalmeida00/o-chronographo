@@ -1,0 +1,307 @@
+{
+  "publication": {
+    "name": "O Chronographo",
+    "timezone": "America/Sao_Paulo",
+    "language": "pt-BR"
+  },
+  "settings": {
+    "request_timeout_seconds": 12,
+    "section_max_items": 25,
+    "banca_max_items": 30,
+    "banca_max_per_query": 6,
+    "ai_model": "gemini-2.5-flash",
+    "ai_batch_size": 15,
+    "briefing_lookback_hours": 18,
+    "briefing_min_items": 5,
+    "briefing_max_items": 7,
+    "briefing_windows": [
+      {
+        "slug": "manha",
+        "label": "Edição da Manhã",
+        "start_hour": 6,
+        "end_hour": 9
+      },
+      {
+        "slug": "tarde",
+        "label": "Edição da Tarde",
+        "start_hour": 12,
+        "end_hour": 15
+      },
+      {
+        "slug": "noite",
+        "label": "Edição da Noite",
+        "start_hour": 18,
+        "end_hour": 21
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "politica-mundo",
+      "title": "Política e Mundo",
+      "default_open": true,
+      "retention_hours": 36,
+      "sources": [
+        {
+          "name": "Poder360",
+          "domain": "poder360.com.br",
+          "lang": "pt",
+          "url": "https://www.poder360.com.br/feed/"
+        },
+        {
+          "name": "CNN Brasil",
+          "domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "url": "https://www.cnnbrasil.com.br/feed/"
+        },
+        {
+          "name": "BBC News Brasil",
+          "domain": "bbc.com",
+          "lang": "pt",
+          "url": "https://feeds.bbci.co.uk/portuguese/rss.xml"
+        },
+        {
+          "name": "Agência Brasil",
+          "domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+        }
+      ]
+    },
+    {
+      "id": "negocios-carreira",
+      "title": "Negócios e Carreira",
+      "default_open": false,
+      "retention_hours": 36,
+      "sources": [
+        {
+          "name": "Brazil Journal",
+          "domain": "braziljournal.com",
+          "lang": "pt",
+          "url": "https://braziljournal.com/feed/"
+        },
+        {
+          "name": "Mercado & Consumo",
+          "domain": "mercadoeconsumo.com.br",
+          "lang": "pt",
+          "url": "https://mercadoeconsumo.com.br/feed/"
+        },
+        {
+          "name": "Startups",
+          "domain": "startups.com.br",
+          "lang": "pt",
+          "url": "https://startups.com.br/feed/"
+        },
+        {
+          "name": "Meio & Mensagem",
+          "domain": "meioemensagem.com.br",
+          "lang": "pt",
+          "url": "https://www.meioemensagem.com.br/feed"
+        },
+        {
+          "name": "NeoFeed",
+          "domain": "neofeed.com.br",
+          "lang": "pt",
+          "url": "https://neofeed.com.br/feed/"
+        }
+      ]
+    },
+    {
+      "id": "economia-investimentos",
+      "title": "Economia e Investimentos",
+      "default_open": false,
+      "retention_hours": 36,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "domain": "infomoney.com.br",
+          "lang": "pt",
+          "url": "https://www.infomoney.com.br/feed/"
+        },
+        {
+          "name": "Bloomberg Línea Brasil",
+          "domain": "bloomberglinea.com.br",
+          "lang": "pt",
+          "url": "https://www.bloomberglinea.com.br/arc/outboundfeeds/rss.xml"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "domain": "seudinheiro.com",
+          "lang": "pt",
+          "url": "https://www.seudinheiro.com/feed/"
+        }
+      ]
+    },
+    {
+      "id": "tech-ciencia",
+      "title": "Tecnologia e Ciência",
+      "default_open": false,
+      "retention_hours": 36,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "domain": "tecnoblog.net",
+          "lang": "pt",
+          "url": "https://tecnoblog.net/feed/"
+        },
+        {
+          "name": "Jornal da USP",
+          "domain": "jornal.usp.br",
+          "lang": "pt",
+          "url": "https://jornal.usp.br/feed/"
+        },
+        {
+          "name": "Pesquisa FAPESP",
+          "domain": "revistapesquisa.fapesp.br",
+          "lang": "pt",
+          "url": "https://revistapesquisa.fapesp.br/feed/"
+        },
+        {
+          "name": "Canaltech",
+          "domain": "canaltech.com.br",
+          "lang": "pt",
+          "url": "https://canaltech.com.br/rss/"
+        }
+      ]
+    },
+    {
+      "id": "nichos",
+      "title": "Nichos",
+      "default_open": false,
+      "retention_hours": 168,
+      "sources": [
+        {
+          "name": "Fratello Watches",
+          "domain": "fratellowatches.com",
+          "lang": "en",
+          "subtopic": "Relojoaria",
+          "url": "https://www.fratellowatches.com/feed/"
+        },
+        {
+          "name": "Hodinkee",
+          "domain": "hodinkee.com",
+          "lang": "en",
+          "subtopic": "Relojoaria",
+          "url": "https://www.hodinkee.com/articles/rss.xml"
+        },
+        {
+          "name": "Fragrantica Brasil",
+          "domain": "fragrantica.com.br",
+          "lang": "pt",
+          "subtopic": "Perfumaria",
+          "url": "https://news.google.com/rss/search?q=site:fragrantica.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        },
+        {
+          "name": "Fragrantica News",
+          "domain": "fragrantica.com",
+          "lang": "en",
+          "subtopic": "Perfumaria",
+          "url": "https://news.google.com/rss/search?q=site:fragrantica.com&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Play BPM",
+          "domain": "playbpm.com.br",
+          "lang": "pt",
+          "subtopic": "Música Eletrônica",
+          "url": "https://news.google.com/rss/search?q=site:playbpm.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        },
+        {
+          "name": "House Mag",
+          "domain": "housemag.com.br",
+          "lang": "pt",
+          "subtopic": "Música Eletrônica",
+          "url": "https://news.google.com/rss/search?q=site:housemag.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        },
+        {
+          "name": "DJ Mag",
+          "domain": "djmag.com",
+          "lang": "en",
+          "subtopic": "Música Eletrônica",
+          "url": "https://news.google.com/rss/search?q=site:djmag.com&hl=en-US&gl=US&ceid=US:en"
+        }
+      ]
+    }
+  ],
+  "banca_queries": [
+    {
+      "topic": "Política",
+      "lang": "pt",
+      "retention_hours": 36,
+      "url": "https://news.google.com/rss/search?q=(pol%C3%ADtica+Brasil+OR+congresso+OR+governo+OR+geopol%C3%ADtica)+-site:poder360.com.br+-site:cnnbrasil.com.br+-site:bbc.com+-site:agenciabrasil.ebc.com.br+-site:infomoney.com.br+-site:bloomberglinea.com.br+-site:braziljournal.com+-site:neofeed.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "topic": "Economia",
+      "lang": "pt",
+      "retention_hours": 36,
+      "url": "https://news.google.com/rss/search?q=(economia+Brasil+OR+Selic+OR+infla%C3%A7%C3%A3o+OR+mercado+financeiro)+-site:infomoney.com.br+-site:bloomberglinea.com.br+-site:seudinheiro.com+-site:poder360.com.br+-site:cnnbrasil.com.br+-site:agenciabrasil.ebc.com.br+-site:braziljournal.com+-site:neofeed.com.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "topic": "Negócios",
+      "lang": "pt",
+      "retention_hours": 36,
+      "url": "https://news.google.com/rss/search?q=(neg%C3%B3cios+OR+varejo+OR+e-commerce+OR+empresas+OR+carreira)+-site:braziljournal.com+-site:mercadoeconsumo.com.br+-site:startups.com.br+-site:meioemensagem.com.br+-site:neofeed.com.br+-site:infomoney.com.br+-site:bloomberglinea.com.br+-site:seudinheiro.com+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "topic": "Tecnologia",
+      "lang": "pt",
+      "retention_hours": 36,
+      "url": "https://news.google.com/rss/search?q=(tecnologia+OR+%22intelig%C3%AAncia+artificial%22+OR+inova%C3%A7%C3%A3o+OR+semicondutores)+-site:tecnoblog.net+-site:canaltech.com.br+-site:startups.com.br+-site:neofeed.com.br+-site:jornal.usp.br+-site:revistapesquisa.fapesp.br+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "topic": "Ciência",
+      "lang": "pt",
+      "retention_hours": 36,
+      "url": "https://news.google.com/rss/search?q=(ci%C3%AAncia+OR+%22pesquisa+cient%C3%ADfica%22+OR+astronomia+OR+biotecnologia)+-site:jornal.usp.br+-site:revistapesquisa.fapesp.br+-site:bbc.com+-site:agenciabrasil.ebc.com.br+-site:canaltech.com.br+-site:tecnoblog.net+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "topic": "Relojoaria",
+      "lang": "pt",
+      "retention_hours": 168,
+      "url": "https://news.google.com/rss/search?q=(relojoaria+OR+%22alta+relojoaria%22+OR+%22rel%C3%B3gio+mec%C3%A2nico%22+OR+cron%C3%B3grafo)+-site:fratellowatches.com+-site:hodinkee.com+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "topic": "Perfumaria",
+      "lang": "pt",
+      "retention_hours": 168,
+      "url": "https://news.google.com/rss/search?q=(perfumaria+OR+%22alta+perfumaria%22+OR+%22perfumes+de+nicho%22+OR+fragr%C3%A2ncia)+-site:fragrantica.com.br+-site:fragrantica.com+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "topic": "Música Eletrônica",
+      "lang": "pt",
+      "retention_hours": 168,
+      "url": "https://news.google.com/rss/search?q=(%22m%C3%BAsica+eletr%C3%B4nica%22+OR+%22melodic+techno%22+OR+%22house+music%22+OR+techno+festival)+-site:playbpm.com.br+-site:housemag.com.br+-site:djmag.com+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    }
+  ],
+  "filters": {
+    "blocked_url_patterns": [
+      "/opiniao/",
+      "/colunas/",
+      "/blogs/",
+      "/artigos/",
+      "/patrocinado/"
+    ],
+    "blocked_keywords": [
+      "BBB",
+      "famosos",
+      "horóscopo",
+      "novela",
+      "influenciador",
+      "web reage",
+      "viraliza",
+      "cupom",
+      "aposta",
+      "loteria",
+      "veja o vídeo"
+    ],
+    "boost_keywords": [
+      "Selic",
+      "Copom",
+      "Inteligência Artificial",
+      "e-commerce",
+      "varejo",
+      "calibre",
+      "cronógrafo",
+      "melodic techno"
+    ]
+  }
+}
