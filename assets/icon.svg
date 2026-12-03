@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="O Chronographo">
+  <defs>
+    <radialGradient id="dialBg" cx="50%" cy="44%" r="58%">
+      <stop offset="0%" stop-color="#1C2E4A"/>
+      <stop offset="100%" stop-color="#152238"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CFA65B"/>
+      <stop offset="55%" stop-color="#A67C37"/>
+      <stop offset="100%" stop-color="#8A6427"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo Prussian Blue -->
+  <rect width="512" height="512" fill="url(#dialBg)"/>
+
+  <!-- Coroa e botão sutil de cronógrafo no topo -->
+  <rect x="242" y="48" width="28" height="18" rx="4" fill="url(#brass)"/>
+  <rect x="250" y="64" width="12" height="14" fill="#A67C37"/>
+  <g transform="rotate(34 256 264)">
+    <rect x="248" y="62" width="16" height="16" rx="3" fill="#A67C37" opacity="0.9"/>
+  </g>
+  <g transform="rotate(-34 256 264)">
+    <rect x="248" y="62" width="16" height="16" rx="3" fill="#A67C37" opacity="0.9"/>
+  </g>
+
+  <!-- Aro externo duplo em Latão -->
+  <circle cx="256" cy="264" r="176" fill="none" stroke="url(#brass)" stroke-width="10"/>
+  <circle cx="256" cy="264" r="158" fill="none" stroke="#A67C37" stroke-width="2" opacity="0.45"/>
+
+  <!-- Marcadores de horas (12 posições) -->
+  <g stroke="#C49A52" stroke-linecap="round">
+    <!-- Cardinais (12, 3, 6, 9) -->
+    <line x1="256" y1="112" x2="256" y2="138" stroke-width="7"/>
+    <line x1="408" y1="264" x2="382" y2="264" stroke-width="7"/>
+    <line x1="256" y1="416" x2="256" y2="394" stroke-width="7"/>
+    <line x1="104" y1="264" x2="130" y2="264" stroke-width="7"/>
+  </g>
+  <g stroke="#A67C37" stroke-width="4" stroke-linecap="round" opacity="0.85">
+    <line x1="332" y1="132" x2="322" y2="149"/>
+    <line x1="388" y1="188" x2="371" y2="198"/>
+    <line x1="388" y1="340" x2="371" y2="330"/>
+    <line x1="332" y1="396" x2="322" y2="379"/>
+    <line x1="180" y1="396" x2="190" y2="379"/>
+    <line x1="124" y1="340" x2="141" y2="330"/>
+    <line x1="124" y1="188" x2="141" y2="198"/>
+    <line x1="180" y1="132" x2="190" y2="149"/>
+  </g>
+
+  <!-- Submostrador discreto de cronógrafo às 6h -->
+  <circle cx="256" cy="338" r="34" fill="none" stroke="#A67C37" stroke-width="2.5" opacity="0.7"/>
+  <line x1="256" y1="338" x2="256" y2="313" stroke="#C49A52" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="256" cy="338" r="4" fill="#C49A52"/>
+
+  <!-- Ponteiros clássicos às 10:10 -->
+  <line x1="256" y1="264" x2="188" y2="212" stroke="#F9F8F6" stroke-width="11" stroke-linecap="round"/>
+  <line x1="256" y1="264" x2="344" y2="194" stroke="#F9F8F6" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Ponteiro fino de segundos em Latão -->
+  <line x1="256" y1="292" x2="256" y2="146" stroke="#C49A52" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Pivô central -->
+  <circle cx="256" cy="264" r="11" fill="#C49A52"/>
+  <circle cx="256" cy="264" r="4.5" fill="#152238"/>
+</svg>
