@@ -1,9 +1,87 @@
 {
-  "edition_id": null,
-  "edition_label": null,
-  "edition_date": null,
-  "updated_at": null,
+  "edition_id": "2026-12-02-noite",
+  "edition_label": "Edição da Noite",
+  "edition_date": "2026-12-02",
+  "updated_at": "2026-12-02T21:59:45-03:00",
   "ai_generated": false,
-  "lead": "",
-  "items": []
+  "lead": "Principais destaques coletados nas últimas horas para a Edição da Noite (modo fallback sem IA).",
+  "items": [
+    {
+      "title": "A inteligência artificial dá retorno? CEOs ainda têm dificuldade para medir",
+      "summary": "A inteligência artificial já aparece entre os fatores que impulsionam a produtividade das empresas brasileiras, mas medir quanto esses investimentos geram de retorno ainda é um…",
+      "category": "Negócios e Carreira",
+      "sources": [
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/inovacao/a-inteligencia-artificial-da-retorno-ceos-ainda-tem-dificuldade-para-medir"
+        }
+      ]
+    },
+    {
+      "title": "Carrefour integra Modo IA do Google; saiba como montar o carrinho de compras pela ferramenta",
+      "summary": "Algumas tarefas do dia a dia, como fazer a lista do supermercado, podem ficar mais simples com o uso da Inteligência Artificial (IA).",
+      "category": "Negócios e Carreira",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/02/12/2026/tecnologia/carrefour-integra-modo-ia-do-google-saiba-como-montar-o-carrinho-de-compras-pela-ferramenta"
+        }
+      ]
+    },
+    {
+      "title": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark",
+      "summary": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark A ASUS Brasil anunciou, nesta quarta-feira (2), os primeiros computadores equipados com o chiplet…",
+      "category": "Tecnologia e Ciência",
+      "sources": [
+        {
+          "name": "Canaltech",
+          "url": "https://canaltech.com.br/notebook/asus-anuncia-proart-p16-e-mini-pc-gr1x-no-brasil-com-chiplet-nvidia-rtx-spark-veja-precos"
+        }
+      ]
+    },
+    {
+      "title": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
+      "summary": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a liberação gratuita do Tasks (Tarefas) do Gemini no Brasil…",
+      "category": "Tecnologia e Ciência",
+      "sources": [
+        {
+          "name": "Canaltech",
+          "url": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce"
+        }
+      ]
+    },
+    {
+      "title": "Temer elogia Alckmin na Segurança Pública: “Escolha acertada”",
+      "summary": "Ex-presidente aprovou o nome do vice-presidente para o ministério, mas afirmou que tarefa será “difícil”",
+      "category": "Política e Mundo",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-seguranca-publica/temer-elogia-alckmin-na-seguranca-publica-escolha-acertada"
+        }
+      ]
+    },
+    {
+      "title": "Hackers podem tomar o controle do seu carro com um ataque cibernético?",
+      "summary": "Maioria dos engenheiros de segurança da indústria automotiva britânica acredita que, em intervalo de três anos, carros estarão mais vulneráveis a invasões",
+      "category": "Política e Mundo",
+      "sources": [
+        {
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ckvg21y430l6o"
+        }
+      ]
+    },
+    {
+      "title": "Dia de Sorte: confira o resultado do concurso 1362 sorteado nesta quarta (2)",
+      "summary": "O prêmio estimado para este concurso era de R$ 1,2 milhão",
+      "category": "Economia e Investimentos",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1362-sorteado-nesta-quarta-2"
+        }
+      ]
+    }
+  ]
 }
