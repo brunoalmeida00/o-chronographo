@@ -2,88 +2,94 @@
   "edition_id": "2026-12-03-noite",
   "edition_label": "Edição da Noite",
   "edition_date": "2026-12-03",
-  "updated_at": "2026-12-03T19:38:04-03:00",
-  "ai_generated": false,
-  "lead": "Os principais acontecimentos reunidos nas últimas horas para a Edição da Noite.",
+  "updated_at": "2026-12-03T20:53:54-03:00",
+  "ai_generated": true,
+  "ai_model": "gemini-3.5-flash-lite",
+  "lead": "A articulação legislativa em torno da regulação digital e as movimentações econômicas estruturais marcam o cenário institucional do período.",
   "epigraph": {
-    "text": "A pressa é inimiga da perfeição, mas a atenção é sua aliada silenciosa.",
-    "author": "Baltasar Gracián"
+    "text": "Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.",
+    "author": "Sêneca"
   },
   "items": [
     {
-      "title": "Avanço da IA aumenta risco de ciberataques? Álvaro Machado detalha riscos",
-      "summary": "Em entrevista ao CNN 360º, especialista em IA analisa como a inteligência artificial potencializa ataques cibernéticos e coloca em risco os padrões atuais de criptografia",
-      "category": "Política e Mundo",
+      "title": "Câmara aprova PL das Big Techs e envia proposta para análise do Senado",
+      "summary": "A Câmara dos Deputados aprovou o projeto de lei voltado à fiscalização de plataformas digitais e à regulação da concorrência nos mercados digitais. A proposta, que gerou debates acalorados no parlamento, concede novos poderes ao Cade e segue agora para apreciação no Senado.",
+      "category": "Negócios & Carreira",
+      "sources": [
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/poder/camara-envia-mensagem-no-grupo-o-controverso-projeto-de-lei-das-big-techs-foi-para-o-senado"
+        },
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais"
+        },
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/03/12/2026/noticias/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais"
+        }
+      ]
+    },
+    {
+      "title": "Governo e Congresso apresentam ao STF proposta para rastreabilidade de emendas",
+      "summary": "Executivo e Legislativo encaminharam ao Supremo Tribunal Federal uma proposta de código único para o rastreamento de emendas parlamentares. O mecanismo prevê implementação gradual em atendimento a determinações da Corte para maior transparência fiscal.",
+      "category": "Política & Mundo",
       "sources": [
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/avanco-da-ia-aumenta-risco-de-ciberataques-alvaro-machado-detalha-riscos"
+          "url": "https://www.cnnbrasil.com.br/politica/governo-e-congresso-propoem-ao-stf-codigo-unico-para-rastrear-emendas"
         }
       ]
     },
     {
-      "title": "Quase metade dos posts do LinkedIn é feita com IA, aponta estudo",
-      "summary": "Conteúdo gerado por inteligência artificial seguiu em alta mesmo após a plataforma intensificar medidas contra publicações consideradas de baixa qualidade",
-      "category": "Economia e Investimentos",
+      "title": "Reestruturação ministerial transfere Polícia Federal para nova pasta",
+      "summary": "O governo federal assinou medida provisória que transfere a Polícia Federal para o recém-criado Ministério da Segurança Pública. A medida foi oficializada durante cerimônia de promulgação da PEC da Segurança no Congresso Nacional.",
+      "category": "Economia & Investimentos",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/carreira/quase-metade-dos-posts-do-linkedin-e-feita-com-ia-aponta-estudo"
+          "url": "https://www.infomoney.com.br/politica/governo-transfere-pf-para-ministerio-da-seguranca-publica-abin-ficara-na-justica"
         }
       ]
     },
     {
-      "title": "Americanas quer ampliar presença durante o Natal",
-      "summary": "Com as festa de fim de ano se aproximando, a Americanas apresenta sua campanha de Natal. Criada em parceria com a agência Suno e intitulada “Natal Americanas – Descubra o Natal…",
-      "category": "Negócios e Carreira",
-      "sources": [
-        {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/comunicacao/americanas-amplia-presenca-no-varejo-durante-o-natal"
-        }
-      ]
-    },
-    {
-      "title": "LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
-      "summary": "Levantamento classificou 40% das publicações como geradas por inteligência artificial. LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
-      "category": "Tecnologia e Ciência",
-      "sources": [
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/linkedin-quer-reduzir-ia-nos-posts-mas-dados-mostram-o-oposto"
-        }
-      ]
-    },
-    {
-      "title": "Ao vivo: Flávio faz live sobre assuntos da semana de 3 de dezembro",
-      "summary": "O senador faz a live dos Estados Unidos nesta 5ª feira (3.dez.2026)",
-      "category": "Política e Mundo",
+      "title": "Turistas estrangeiros injetam R$ 53 bilhões na economia brasileira até outubro",
+      "summary": "Dados do Ministério do Turismo apontam que o país superou a meta anual de visitantes internacionais no período acumulado até outubro. O desempenho robusto do setor contribuiu para a geração de 2,44 milhões de postos de trabalho.",
+      "category": "Política & Mundo",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-videos/ao-vivo-flavio-faz-live-sobre-assuntos-da-semana-de-3-de-dezembro"
+          "url": "https://www.poder360.com.br/poder-economia/turistas-estrangeiros-gastaram-r-53-bilhoes-no-brasil-ate-outubro"
         }
       ]
     },
     {
-      "title": "Inteligência artificial precisa provar que dá dinheiro em 2027: Citi rebaixa três ações de tecnologia e elege a favorita",
-      "summary": "Banco adota postura mais seletiva com o setor de tecnologia e avalia o potencial de valorização das empresas",
-      "category": "Economia e Investimentos",
-      "sources": [
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/inteligencia-artificial-tera-de-provar-que-da-dinheiro-em-2027-citi-rebaixa-tres-acoes-de-tecnologia-e-elege-suas-favoritas-jcav"
-        }
-      ]
-    },
-    {
-      "title": "CEO da Nvidia defende controles de exportação, mas admite saber de desvio de tecnologia à China",
-      "summary": "O CEO da Nvidia, Jensen Huang, afirmou que cumprir as regras de exportação é essencial para proteger a segurança nacional e destacou que os Estados Unidos “saem ganhando” quando…",
-      "category": "Negócios e Carreira",
+      "title": "Aquisições e expansão movimentam o setor corporativo e de tecnologia",
+      "summary": "A plataforma catarinense Next Fit foi adquirida pela americana ABC Fitness, ampliando a consolidação no segmento de tecnologia para gestão. Paralelamente, a rede global Mixue iniciou sua expansão no interior paulista com a abertura de novas unidades.",
+      "category": "Negócios & Carreira",
       "sources": [
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/03/12/2026/noticias/ceo-da-nvidia-defende-controles-de-exportacao-mas-admite-saber-de-desvio-de-tecnologia-a-china"
+          "url": "https://mercadoeconsumo.com.br/03/12/2026/foodservice/mixue-maior-rede-de-fast-food-do-mundo-chega-ao-abc-paulista-e-acelera-expansao-no-brasil"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital"
+        }
+      ]
+    },
+    {
+      "title": "Meta lança assistente automatizado e Instagram endurece regras para imagens de IA",
+      "summary": "A Meta apresentou o assistente Muse, voltado à automação de rotinas complexas e produtividade digital, diferenciando-se de ferramentas conversacionais tradicionais. Simultaneamente, o Instagram anunciou medidas punitivas para conteúdos hiper-realistas gerados por inteligência artificial sem identificação prévia.",
+      "category": "Tecnologia & Ciência",
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/responde/para-que-serve-o-muse-da-meta-saiba-por-que-e-diferente-da-meta-ai"
+        },
+        {
+          "name": "Canaltech",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2NlM3ZHcUt6QmFYM0F0UTMzMWdCNFVUYnRRSFd3QTdJdkNOanBCSG54WTNqZjQ1cW96ZlIyUjJHM1hQZWZHdjJQTVU2VjFFNFh0Ri1xYTNoSzZQMW5XLTEwUWY0MXRtTm9MUE5mUFF0LUtOSnZHc3l0bmpKZXV2dE42T05tYlVfOWt0Wk13dUFvR1I4dzdKM25Sc2drZXBRdWQ0QUtHX1p1T2VVMnJnb3M1VVd4eVJUWFgyeA"
         }
       ]
     }
