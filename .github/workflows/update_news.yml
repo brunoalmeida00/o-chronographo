@@ -2,8 +2,8 @@ name: Atualizar Notícias - O Chronographo
 
 on:
   schedule:
-    # Executa automaticamente a cada 2 horas (UTC)
-    - cron: '0 */2 * * *'
+    # Executa a cada 2h no minuto 30 (UTC) — 05:30, 11:30 e 17:30 em Brasília
+    - cron: '30 */2 * * *'
   workflow_dispatch:
     inputs:
       force_briefing:

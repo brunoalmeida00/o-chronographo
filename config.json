@@ -10,28 +10,31 @@
     "banca_max_items": 30,
     "banca_max_per_query": 6,
     "ai_model": "gemini-2.5-flash",
-    "ai_batch_size": 15,
+    "ai_max_items_per_run": 20,
+    "ai_batch_size": 10,
+    "ai_batch_delay_seconds": 4,
     "briefing_lookback_hours": 18,
+    "briefing_candidate_limit": 30,
     "briefing_min_items": 5,
     "briefing_max_items": 7,
     "briefing_windows": [
       {
         "slug": "manha",
         "label": "Edição da Manhã",
-        "start_hour": 6,
-        "end_hour": 9
+        "start_hour": 5,
+        "end_hour": 8
       },
       {
-        "slug": "tarde",
-        "label": "Edição da Tarde",
-        "start_hour": 12,
-        "end_hour": 15
+        "slug": "meio-dia",
+        "label": "Edição do Meio-Dia",
+        "start_hour": 11,
+        "end_hour": 14
       },
       {
         "slug": "noite",
         "label": "Edição da Noite",
-        "start_hour": 18,
-        "end_hour": 21
+        "start_hour": 17,
+        "end_hour": 20
       }
     ]
   },
@@ -160,7 +163,7 @@
           "name": "Canaltech",
           "domain": "canaltech.com.br",
           "lang": "pt",
-          "url": "https://canaltech.com.br/rss/"
+          "url": "https://news.google.com/rss/search?q=site:canaltech.com.br+(inteligencia-artificial+OR+ciencia+OR+mercado+OR+empresas)&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ]
     },
@@ -189,14 +192,14 @@
           "domain": "fragrantica.com.br",
           "lang": "pt",
           "subtopic": "Perfumaria",
-          "url": "https://news.google.com/rss/search?q=site:fragrantica.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "url": "https://news.google.com/rss/search?q=site:fragrantica.com.br/novidades&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
           "name": "Fragrantica News",
           "domain": "fragrantica.com",
           "lang": "en",
           "subtopic": "Perfumaria",
-          "url": "https://news.google.com/rss/search?q=site:fragrantica.com&hl=en-US&gl=US&ceid=US:en"
+          "url": "https://news.google.com/rss/search?q=site:fragrantica.com/news&hl=en-US&gl=US&ceid=US:en"
         },
         {
           "name": "Play BPM",
@@ -278,20 +281,54 @@
       "/colunas/",
       "/blogs/",
       "/artigos/",
-      "/patrocinado/"
+      "/patrocinado/",
+      "/perfume/",
+      "/board/"
     ],
     "blocked_keywords": [
-      "BBB",
+      "lotomania",
+      "lotofácil",
+      "lotofacil",
+      "mega-sena",
+      "megasena",
+      "quina",
+      "dia de sorte",
+      "dupla sena",
+      "timemania",
+      "loteria federal",
+      "federal:",
+      "concurso ",
+      "dezenas sorteadas",
+      "resultado sorteado",
+      "números sorteados",
+      "opinião.",
+      "opinião:",
+      "opiniao:",
+      "coluna:",
+      "artigo:",
+      "unboxing",
+      "ficha técnica",
+      "vale a pena comprar",
+      "review:",
+      "mouse gamer",
+      "teclado mecânico",
+      "headset",
+      "cupom",
+      "oferta",
+      "promoção",
+      "desconto",
+      "bbb",
       "famosos",
       "horóscopo",
       "novela",
       "influenciador",
       "web reage",
       "viraliza",
-      "cupom",
       "aposta",
       "loteria",
-      "veja o vídeo"
+      "veja o vídeo",
+      "page 1",
+      "page 2"
     ],
     "boost_keywords": [
       "Selic",

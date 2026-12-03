@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>O Chronographo — Edição Digital</title>
-  <meta name="description" content="O Chronographo: jornal digital pessoal de curadoria editorial sóbria e leitura rápida.">
+  <title>O Chronographo</title>
+  <meta name="description" content="O Chronographo — Jornal digital pessoal de curadoria editorial sóbria.">
 
   <!-- PWA & iOS Safari Meta Tags -->
-  <meta name="theme-color" content="#152238" id="meta-theme-color">
+  <meta name="theme-color" content="#F9F8F6" id="meta-theme-color">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Chronographo">
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
   <link rel="apple-touch-icon" sizes="192x192" href="./assets/icon-192.png">
 
-  <!-- Google Fonts: Lora (editorial serif) & Inter (UI sans) -->
+  <!-- Google Fonts: Lora (400, 500, 600 + italic) & Inter (400, 500, 600) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 
   <!-- Inicialização síncrona do tema para evitar flash claro/escuro -->
   <script>
@@ -31,7 +31,7 @@
         var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
         document.documentElement.dataset.theme = theme;
         var meta = document.getElementById('meta-theme-color');
-        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0B121E' : '#152238');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0B121E' : '#F9F8F6');
       } catch (e) {}
     })();
   </script>
@@ -39,14 +39,16 @@
   <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
-  <!-- Cabeçalho Editorial (Masthead) -->
+  <!-- Barra mínima de progresso de leitura (2px em Latão, visível apenas na aba Briefing) -->
+  <div id="reading-progress-track" class="reading-progress-track" aria-hidden="true">
+    <div id="reading-progress-fill" class="reading-progress-fill"></div>
+  </div>
+
+  <!-- Cabeçalho Editorial (Masthead sólido com safe-area para iPhone) -->
   <header class="masthead" role="banner">
     <div class="container masthead__inner">
       <div class="masthead__top">
-        <div class="masthead__spacer" aria-hidden="true"></div>
-
         <a href="./" class="masthead__brand" aria-label="O Chronographo — Início">
-          <img src="./assets/icon.svg" alt="" class="masthead__emblem" width="26" height="26">
           <h1 class="masthead__title">O Chronographo</h1>
         </a>
 
@@ -54,31 +56,29 @@
           <button
             type="button"
             id="btn-saved-open"
-            class="icon-btn"
-            aria-label="Abrir matérias salvas"
+            class="masthead__action-btn"
+            aria-label="Abrir leituras salvas"
             aria-controls="saved-drawer"
             aria-expanded="false"
-            title="Matérias salvas"
+            title="Leituras salvas"
           >
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
             </svg>
-            <span id="saved-count-badge" class="icon-btn__badge" hidden>0</span>
+            <span id="saved-count-badge" class="masthead__saved-count" hidden>0</span>
           </button>
 
           <button
             type="button"
             id="btn-theme-toggle"
-            class="icon-btn"
+            class="masthead__action-btn"
             aria-label="Alternar tema claro e escuro"
             title="Alternar tema"
           >
-            <!-- Lua (modo claro -> mudar para escuro) -->
-            <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
             </svg>
-            <!-- Sol (modo escuro -> mudar para claro) -->
-            <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"/>
               <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
             </svg>
@@ -86,80 +86,93 @@
         </div>
       </div>
 
-      <div class="masthead__rule" aria-hidden="true"></div>
-
-      <div class="masthead__meta">
+      <div class="masthead__dateline">
         <time id="masthead-date" class="masthead__date"></time>
         <span class="masthead__sep" aria-hidden="true">·</span>
         <span id="masthead-updated" class="masthead__updated">Carregando edição…</span>
       </div>
-    </div>
 
-    <!-- Navegação Desktop (≥ 768px) -->
-    <nav class="desktop-tabs" aria-label="Navegação principal">
-      <div class="container desktop-tabs__list" role="tablist">
-        <button type="button" class="desktop-tab is-active" role="tab" aria-selected="true" aria-controls="panel-briefing" data-tab="briefing">
-          Briefing
-        </button>
-        <button type="button" class="desktop-tab" role="tab" aria-selected="false" aria-controls="panel-edicao" data-tab="edicao">
-          Edição
-        </button>
-        <button type="button" class="desktop-tab" role="tab" aria-selected="false" aria-controls="panel-banca" data-tab="banca">
-          Banca
-        </button>
-      </div>
-    </nav>
+      <!-- Navegação Desktop (≥ 768px): texto puro com sublinhado fino em Latão -->
+      <nav class="desktop-tabs" aria-label="Navegação principal">
+        <div class="desktop-tabs__list" role="tablist">
+          <button type="button" class="desktop-tab is-active" role="tab" aria-selected="true" aria-controls="panel-briefing" data-tab="briefing">
+            Briefing
+          </button>
+          <button type="button" class="desktop-tab" role="tab" aria-selected="false" aria-controls="panel-edicao" data-tab="edicao">
+            Edição
+          </button>
+          <button type="button" class="desktop-tab" role="tab" aria-selected="false" aria-controls="panel-banca" data-tab="banca">
+            Banca
+          </button>
+        </div>
+      </nav>
+    </div>
   </header>
 
   <!-- Conteúdo Principal -->
-  <main id="app-main" class="main container" tabindex="-1">
+  <main id="app-main" class="main" tabindex="-1">
     <!-- Aba 1: Briefing (padrão) -->
-    <section id="panel-briefing" class="tab-panel is-active" role="tabpanel" aria-label="Briefing Editorial">
+    <section id="panel-briefing" class="tab-panel container is-active" role="tabpanel" aria-label="Briefing Editorial">
       <div id="briefing-root"></div>
     </section>
 
-    <!-- Aba 2: Edição (5 Cadernos Recolhíveis) -->
-    <section id="panel-edicao" class="tab-panel" role="tabpanel" aria-label="Cadernos da Edição" hidden>
+    <!-- Aba 2: Edição (5 Cadernos — Accordion Exclusivo) -->
+    <section id="panel-edicao" class="tab-panel container" role="tabpanel" aria-label="Cadernos da Edição" hidden>
       <div id="edicao-root"></div>
     </section>
 
-    <!-- Aba 3: Banca (Descoberta Dinâmica) -->
-    <section id="panel-banca" class="tab-panel" role="tabpanel" aria-label="Banca de Notícias" hidden>
+    <!-- Aba 3: Banca (Descoberta Dinâmica — Grade Editorial 2 colunas no desktop) -->
+    <section id="panel-banca" class="tab-panel container container--wide" role="tabpanel" aria-label="Banca de Notícias" hidden>
       <div id="banca-root"></div>
     </section>
   </main>
 
   <!-- Rodapé Editorial Discreto -->
   <footer class="site-footer container">
-    <p class="site-footer__text">O Chronographo · Edição digital pessoal</p>
+    <p class="site-footer__text">O Chronographo · Jornal digital pessoal</p>
   </footer>
 
-  <!-- Navegação Mobile Fixa Inferior (< 768px) -->
+  <!-- Botão "Voltar ao topo" (exclusivo da aba Edição após 450px de rolagem) -->
+  <button
+    type="button"
+    id="btn-back-to-top"
+    class="back-to-top"
+    aria-label="Voltar ao topo da Edição"
+    title="Voltar ao topo"
+    hidden
+  >
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"/>
+      <polyline points="5 12 12 5 19 12"/>
+    </svg>
+  </button>
+
+  <!-- Navegação Mobile Fixa Inferior (< 768px): fundo sólido e traço fino 1.5px -->
   <nav class="bottom-nav" aria-label="Navegação inferior">
     <button type="button" class="bottom-nav__item is-active" data-tab="briefing" aria-current="page">
-      <svg class="bottom-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg class="bottom-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M4 6h16M4 12h16M4 18h10"/>
       </svg>
       <span class="bottom-nav__label">Briefing</span>
     </button>
 
     <button type="button" class="bottom-nav__item" data-tab="edicao">
-      <svg class="bottom-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>
+      <svg class="bottom-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 5h16M4 10h16M4 15h16M4 20h16"/>
       </svg>
       <span class="bottom-nav__label">Edição</span>
     </button>
 
     <button type="button" class="bottom-nav__item" data-tab="banca">
-      <svg class="bottom-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg class="bottom-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <circle cx="12" cy="12" r="9"/>
-        <polygon points="15.8 8.2 13.7 13.7 8.2 15.8 10.3 10.3 15.8 8.2"/>
+        <polygon points="15.6 8.4 13.6 13.6 8.4 15.6 10.4 10.4 15.6 8.4"/>
       </svg>
       <span class="bottom-nav__label">Banca</span>
     </button>
   </nav>
 
-  <!-- Painel de Matérias Salvas (Drawer Desktop / Bottom-Sheet Mobile) -->
+  <!-- Painel de Leituras Salvas -->
   <div id="saved-backdrop" class="drawer-backdrop" hidden></div>
   <aside
     id="saved-drawer"
@@ -169,16 +182,15 @@
     aria-labelledby="saved-drawer-title"
     hidden
   >
-    <div class="drawer__handle" aria-hidden="true"></div>
     <div class="drawer__header">
       <div>
-        <h2 id="saved-drawer-title" class="drawer__title">Leituras Salvas</h2>
-        <p id="saved-drawer-subtitle" class="drawer__subtitle">0 itens guardados neste dispositivo</p>
+        <h2 id="saved-drawer-title" class="drawer__title">Leituras salvas</h2>
+        <p id="saved-drawer-subtitle" class="drawer__subtitle">0 itens guardados</p>
       </div>
       <div class="drawer__header-actions">
-        <button type="button" id="btn-saved-clear" class="text-btn" hidden>Limpar</button>
-        <button type="button" id="btn-saved-close" class="icon-btn" aria-label="Fechar painel de salvos">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <button type="button" id="btn-saved-clear" class="drawer__text-btn" hidden>Limpar</button>
+        <button type="button" id="btn-saved-close" class="masthead__action-btn" aria-label="Fechar leituras salvas">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="18" y1="6" x2="6" y2="18"/>
             <line x1="6" y1="6" x2="18" y2="18"/>
           </svg>
@@ -188,7 +200,7 @@
     <div id="saved-drawer-body" class="drawer__body"></div>
   </aside>
 
-  <!-- Toast sutil para feedback de ações (Salvar/Remover) -->
+  <!-- Aviso discreto para ações de salvamento -->
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script type="module" src="./js/app.js"></script>
