@@ -2,24 +2,35 @@
   "edition_id": "2026-12-03-noite",
   "edition_label": "Edição da Noite",
   "edition_date": "2026-12-03",
-  "updated_at": "2026-12-03T21:30:01-03:00",
+  "updated_at": "2026-12-03T21:56:03-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação do projeto de lei das big techs na Câmara, a cobrança do Supremo sobre o adiamento da reforma tributária e a transferência da Polícia Federal para o Ministério da Segurança Pública concentram as atenções desta noite.",
+  "lead": "A transferência da Polícia Federal para o Ministério da Segurança Pública e a aprovação do projeto de lei das big techs na Câmara concentram as atenções desta noite.",
   "epigraph": {
-    "text": "Não há vento favorável para quem não sabe para onde vai.",
-    "author": "Sêneca"
+    "text": "A primeira regra é manter o espírito sereno. A segunda é encarar as coisas face a face e saber o que elas são.",
+    "author": "Marco Aurélio"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Câmara aprova PL das Big Techs e STF cobra posicionamento sobre reforma tributária",
-      "body": "A Câmara dos Deputados aprovou o projeto de lei para regular os mercados digitais e fiscalizar plataformas, enviando o texto ao Senado em meio a debates acalorados sobre a atuação do Cade. Paralelamente, o ministro Dias Toffoli deu um prazo de cinco dias para que o governo federal, o Congresso e órgãos econômicos se pronunciem sobre uma ação que pede a suspensão da cobrança da CBS e do IBS em 2027. Essas movimentações legislativas e judiciais redefinem o eixo de regulação econômica e fiscal no país para os próximos anos.",
+      "kicker": "BRASÍLIA & GOVERNO",
+      "headline": "Governo realoca a Polícia Federal e debate comando da corporação",
+      "body": "Uma medida provisória transferiu a estrutura da Polícia Federal para o recém-criado Ministério da Segurança Pública, enquanto a Abin foi alocada na pasta da Justiça. A mudança gerou movimentações nos bastidores de Brasília, com alas da corporação cobrando uma definição rápida sobre a permanência de Andrei Rodrigues no comando no próximo mandato. A reorganização busca redesenhar as atribuições de segurança e inteligência do governo federal.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/toffoli-manda-governo-se-pronunciar-sobre-adiamento-da-reforma-tributaria"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/governo-transfere-pf-para-ministerio-da-seguranca-publica-abin-ficara-na-justica"
         },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/ala-da-pf-quer-definicao-rapida-de-comando-da-corporacao-no-lula-4"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & MERCADO",
+      "headline": "Câmara aprova regulação de plataformas digitais e envio ao Senado",
+      "body": "A Câmara dos Deputados aprovou, após debates intensos e resistência da oposição, o projeto de lei que estabelece regras para a concorrência em mercados digitais e amplia os poderes do Cade na fiscalização das big techs. A proposta seguiu agora para análise e votação no Senado Federal. A medida pretende impor marcos regulatórios mais claros sobre a atuação de gigantes tecnológicas no país.",
+      "sources": [
         {
           "name": "NeoFeed",
           "url": "https://neofeed.com.br/poder/camara-envia-mensagem-no-grupo-o-controverso-projeto-de-lei-das-big-techs-foi-para-o-senado"
@@ -35,47 +46,17 @@
       ]
     },
     {
-      "kicker": "GOVERNO & SEGURANÇA",
-      "headline": "Executivo cria Ministério da Segurança Pública com a transferência da Polícia Federal",
-      "body": "O governo federal oficializou a criação do Ministério da Segurança Pública e transferiu a estrutura da Polícia Federal para a nova pasta, enquanto a Abin permanecerá vinculada à Justiça. A medida foi assinada por meio de medida provisória durante a promulgação da PEC da Segurança no Congresso. A reconfiguração da Esplanada busca dar nova tração institucional ao combate ao crime, alterando o comando das principais forças investigativas do país.",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/governo-transfere-pf-para-ministerio-da-seguranca-publica-abin-ficara-na-justica"
-        }
-      ]
-    },
-    {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Carga tributária elevada impulsiona mercado ilegal e estrangeiros injetam bilhões no turismo",
-      "body": "Um levantamento recente aponta que 73% dos brasileiros justificam a compra de produtos ilegais devido aos altos impostos cobrados no país, evidenciando o peso da tributação no consumo. Em contrapartida, o setor externo mostra resiliência com turistas estrangeiros injetando R$ 53 bilhões na economia nacional até outubro. Enquanto o ambiente interno lida com pressões fiscais, gestores financeiros avaliam que o Brasil mantém vantagens competitivas relevantes para investimentos na América Latina frente a vizinhos regionais.",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/73-dos-brasileiros-apontam-impostos-altos-como-motivo-para-comprar-produtos-ilegais"
-        },
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/brasil-ainda-e-melhor-que-argentina-para-investir-e-essas-sao-as-4-acoes-da-itau-asset-para-isso-lils"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/turistas-estrangeiros-gastaram-r-53-bilhoes-no-brasil-ate-outubro"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & TECNOLOGIA",
-      "headline": "Gigante chinesa expande operações no Brasil e o Instagram endurece regras para inteligência artificial",
-      "body": "A rede de fast food chinesa Mixue inaugurou sua primeira unidade fora da capital paulista, acelerando sua estratégia de expansão no mercado brasileiro. No setor tecnológico, o Instagram anunciou que passará a punir usuários que publicarem imagens realistas geradas por inteligência artificial sem aviso prévio. As novidades refletem tanto a atração do mercado consumidor interno para marcas globais quanto a urgência de transparência no ecossistema digital.",
+      "kicker": "NEGÓCIOS & EMPRESAS",
+      "headline": "Aquisição no setor de startups e expansão global no varejo",
+      "body": "O mercado corporativo registra o avanço de fusões e aquisições, destacando-se a compra da plataforma catarinense Next Fit pela americana ABC Fitness. Paralelamente, a gigante de fast food Mixue inaugurou sua primeira unidade fora da capital paulista, acelerando sua estratégia de expansão no estado de São Paulo. As movimentações refletem o dinamismo nos investimentos e no setor de serviços ao consumidor.",
       "sources": [
         {
           "name": "Mercado & Consumo",
           "url": "https://mercadoeconsumo.com.br/03/12/2026/foodservice/mixue-maior-rede-de-fast-food-do-mundo-chega-ao-abc-paulista-e-acelera-expansao-no-brasil"
         },
         {
-          "name": "Canaltech",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2NlM3ZHcUt6QmFYM0F0UTMzMWdCNFVUYnRRSFd3QTdJdkNOanBCSG54WTNqZjQ1cW96ZlIyUjJHM1hQZWZHdjJQTVU2VjFFNFh0Ri1xYTNoSzZQMW5XLTEwUWY0MXRtTm9MUE5mUFF0LUtOSnZHc3l0bmpKZXV2dE42T05tYlVfOWt0Wk13dUFvR1I4dzdKM25Sc2drZXBRdWQ0QUtHX1p1T2VVMnJnb3M1VVd4eVJUWFgyeA"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital"
         }
       ]
     }
