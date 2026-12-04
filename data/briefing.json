@@ -1,62 +1,70 @@
 {
-  "edition_id": "2026-12-03-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-03",
-  "updated_at": "2026-12-03T21:56:03-03:00",
+  "edition_id": "2026-12-04-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-04",
+  "updated_at": "2026-12-04T06:47:28-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A transferência da Polícia Federal para o Ministério da Segurança Pública e a aprovação do projeto de lei das big techs na Câmara concentram as atenções desta noite.",
+  "lead": "A aprovação do PL das Big Techs na Câmara para ampliar os poderes do Cade e a pauta de julgamentos do STF nesta sexta-feira concentram as atenções institucionais. Paralelamente, o mercado financeiro absorve indicadores como o payroll e os impactos potenciais do fenômeno El Niño sobre a inflação de alimentos em 2027.",
   "epigraph": {
-    "text": "A primeira regra é manter o espírito sereno. A segunda é encarar as coisas face a face e saber o que elas são.",
-    "author": "Marco Aurélio"
+    "text": "A primeira regra é ter um espírito reto: não desejar nada que seja impróprio, não fazer nada que seja injusto.",
+    "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & GOVERNO",
-      "headline": "Governo realoca a Polícia Federal e debate comando da corporação",
-      "body": "Uma medida provisória transferiu a estrutura da Polícia Federal para o recém-criado Ministério da Segurança Pública, enquanto a Abin foi alocada na pasta da Justiça. A mudança gerou movimentações nos bastidores de Brasília, com alas da corporação cobrando uma definição rápida sobre a permanência de Andrei Rodrigues no comando no próximo mandato. A reorganização busca redesenhar as atribuições de segurança e inteligência do governo federal.",
+      "kicker": "BRASÍLIA & JUSTIÇA",
+      "headline": "Câmara aprova regulação de plataformas e STF define pauta do dia",
+      "body": "A Câmara dos Deputados aprovou o projeto de lei conhecido como PL das Big Techs, que concede novas atribuições ao Cade para fiscalizar a atuação de plataformas digitais no país, dependendo ainda de aval do Senado. Enquanto isso, o Supremo Tribunal Federal inicia sessão virtual com temas relevantes como a lei da dosimetria e eleições para o governo estadual do Rio de Janeiro. No Executivo, ministros dividem agendas entre compromissos oficiais em capitais brasileiras e discussões relativas ao bloco do Mercosul.",
       "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/governo-transfere-pf-para-ministerio-da-seguranca-publica-abin-ficara-na-justica"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/ala-da-pf-quer-definicao-rapida-de-comando-da-corporacao-no-lula-4"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & MERCADO",
-      "headline": "Câmara aprova regulação de plataformas digitais e envio ao Senado",
-      "body": "A Câmara dos Deputados aprovou, após debates intensos e resistência da oposição, o projeto de lei que estabelece regras para a concorrência em mercados digitais e amplia os poderes do Cade na fiscalização das big techs. A proposta seguiu agora para análise e votação no Senado Federal. A medida pretende impor marcos regulatórios mais claros sobre a atuação de gigantes tecnológicas no país.",
-      "sources": [
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/poder/camara-envia-mensagem-no-grupo-o-controverso-projeto-de-lei-das-big-techs-foi-para-o-senado"
-        },
         {
           "name": "Tecnoblog",
           "url": "https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais"
         },
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/03/12/2026/noticias/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/saiba-quais-acoes-estao-na-pauta-do-stf-nesta-6a-feira"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & EMPRESAS",
-      "headline": "Aquisição no setor de startups e expansão global no varejo",
-      "body": "O mercado corporativo registra o avanço de fusões e aquisições, destacando-se a compra da plataforma catarinense Next Fit pela americana ABC Fitness. Paralelamente, a gigante de fast food Mixue inaugurou sua primeira unidade fora da capital paulista, acelerando sua estratégia de expansão no estado de São Paulo. As movimentações refletem o dinamismo nos investimentos e no setor de serviços ao consumidor.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Indicadores econômicos e riscos climáticos movem expectativas para 2027",
+      "body": "Os mercados financeiros operam atentos à divulgação de dados cruciais como o payroll norte-americano, a balança comercial e o pacote fiscal doméstico. Analistas ajustam carteiras recomendadas para o fim do ano com foco em setores menos expostos ao câmbio. Além disso, entidades do setor produtivo alertam que os reflexos do El Niño poderão ameaçar a produtividade agrícola e encarecer a alimentação animal e os preços de insumos até 2027.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/03/12/2026/foodservice/mixue-maior-rede-de-fast-food-do-mundo-chega-ao-abc-paulista-e-acelera-expansao-no-brasil"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/payroll-balanca-comercial-pacote-fiscal-agenda-04122026"
         },
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital"
+          "name": "Bloomberg Línea Brasil",
+          "url": "https://www.bloomberglinea.com.br/mercados/as-acoes-recomendadas-para-dezembro-apos-efeito-trabuco-segundo-10-corretoras-e-bancos"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/el-nino-ameaca-produtividade-e-pode-encarecer-alimentacao-animal-em-2027"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "Avanço da inteligência artificial pressiona segurança digital e regulação",
+      "body": "A rápida evolução de ferramentas baseadas em inteligência artificial gera novos desafios de segurança e criptografia para corporações globais, impactando valuations no setor. Ferramentas automatizadas e agentes conversacionais ganham espaço corporativo, enquanto o debate regulatório sobre deepfakes e a integridade de dados se intensifica. No ecossistema tecnológico, empresas de mobilidade aérea limpa preparam plantas fabris totalmente renováveis no interior paulista.",
+      "sources": [
+        {
+          "name": "Canaltech",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFdaMlRUVVFURGwwMGlyeWdEbVBYSExocFZXVkhGSXJJTnFVRlVJMTJyTjJPdEZwaHVuTDJpTU5BRlZKajlFNGM1bkh3Rlo0UjhNeEV5dnBsRUstU1FqclVFUXVscVBDeXpmYXloN1RLdktQOEh0V2pYdnluNkduQTVYa2g2ZXBpWVhZSlktM2JMV3BYVTQ2aXFsSGl6QWN1bE9IS2h2Z3RnWTFHblFPdElUc0Y3YnNxN3d6b1plWmVKYlpZaWhmVk5hdGFaaU0tR19saEw4TQ"
+        },
+        {
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ckj05nppm9v0o"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/eve-air-mobility-planeja-produzir-480-aeronaves-anuais-com-energia-100-renovavel"
+        },
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/responde/para-que-serve-o-muse-da-meta-saiba-por-que-e-diferente-da-meta-ai"
         }
       ]
     }
