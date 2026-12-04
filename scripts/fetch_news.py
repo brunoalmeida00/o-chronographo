@@ -23,6 +23,7 @@ Fluxo principal:
 from __future__ import annotations
 
 import argparse
+from difflib import SequenceMatcher
 import hashlib
 import html
 import json
@@ -132,6 +133,27 @@ PRIORITY_BRIEFING_SECTIONS = [
 
 MAX_SUMMARY_CHARS = 180
 BRIEFING_SUMMARY_TRUNCATE = 160
+
+PT_STOPWORDS = {
+    "a", "o", "as", "os", "de", "da", "do", "das", "dos", "em", "no", "na",
+    "nos", "nas", "para", "pra", "por", "com", "sem", "sobre", "apos", "entre",
+    "que", "e", "ou", "um", "uma", "uns", "umas", "sao", "foi", "era", "tem",
+    "mais", "menos", "ser", "vai", "vao", "pode", "podem", "como", "se", "ao",
+    "aos", "pela", "pelo", "pelas", "pelos", "ate", "diz", "afirma", "aponta",
+    "revela", "segundo", "nesta", "neste", "nessa", "nesse", "hoje", "ontem",
+    "agora", "ja", "mas", "tambem", "contra", "durante", "antes", "depois",
+    "novo", "nova", "novos", "novas", "brasil", "pais", "ano", "anos", "dia",
+    "dias", "mundo", "sua", "seu", "suas", "seus", "ele", "ela", "eles", "elas",
+    "esta", "este", "esse", "essa", "isso", "isto", "muito", "muita", "todo",
+    "toda", "todos", "todas", "ainda", "onde", "quando", "quem", "qual",
+}
+
+BRIEFING_SECTION_KICKERS = {
+    "politica-mundo": "BRASÍLIA & POLÍTICA",
+    "economia-investimentos": "ECONOMIA & MERCADOS",
+    "negocios-carreira": "EMPRESAS & NEGÓCIOS",
+    "tech-ciencia": "TECNOLOGIA & CIÊNCIA",
+}
 
 FALLBACK_EPIGRAPHS: list[dict[str, str]] = [
     {
@@ -834,42 +856,81 @@ def build_fallback_briefing(
     edition_label: str,
     now: datetime,
     candidates: list[dict[str, Any]],
-    max_items: int = 7,
+    max_items: int = 6,
     ai_error: str | None = None,
 ) -> dict[str, Any]:
     """
-    Fallback transparente e balanceado: seleciona até 7 notícias dos 4 cadernos principais
-    (máximo de 2 por caderno, priorizando as mais recentes).
+    Fallback estruturado no formato Correspondente (`sections`): agrupa até 6 notícias
+    recentes pelos cadernos principais em blocos narrativos coerentes.
     """
     ordered = sorted(candidates, key=lambda it: it.get("published_at") or "", reverse=True)
-    selected: list[dict[str, Any]] = []
-    per_section_count: dict[str, int] = {}
+    grouped: dict[str, list[dict[str, Any]]] = {}
+    total_picked = 0
 
     for item in ordered:
         sid = item.get("section_id", "")
         if sid not in PRIORITY_BRIEFING_SECTIONS:
             continue
-        if per_section_count.get(sid, 0) >= 2:
+        bucket = grouped.setdefault(sid, [])
+        if len(bucket) >= 2:
             continue
-        selected.append(item)
-        per_section_count[sid] = per_section_count.get(sid, 0) + 1
-        if len(selected) >= max_items:
+        bucket.append(item)
+        total_picked += 1
+        if total_picked >= max_items:
             break
 
-    briefing_items = [
-        {
-            "title": it.get("title_pt") or it.get("title", ""),
-            "summary": it.get("summary_pt") or build_fallback_summary(it),
-            "category": it.get("_section_title", "Geral"),
-            "sources": [
-                {
-                    "name": it.get("source", "Fonte"),
-                    "url": it.get("url", ""),
-                }
-            ],
-        }
-        for it in selected
-    ]
+    sections_payload: list[dict[str, Any]] = []
+    lead_highlights: list[str] = []
+
+    for sid in PRIORITY_BRIEFING_SECTIONS:
+        bucket = grouped.get(sid)
+        if not bucket:
+            continue
+
+        lead_item = bucket[0]
+        lead_title = (lead_item.get("title_pt") or lead_item.get("title") or "").strip()
+        if lead_title and len(lead_highlights) < 2:
+            lead_highlights.append(lead_title)
+
+        sentences: list[str] = []
+        sources: list[dict[str, str]] = []
+        seen_urls: set[str] = set()
+        seen_source_names: set[str] = set()
+
+        for it in bucket:
+            t = (it.get("title_pt") or it.get("title") or "").strip().rstrip(".")
+            s = (it.get("summary_pt") or it.get("summary_raw") or "").strip()
+            if s and normalize_text_for_match(s) != normalize_text_for_match(t):
+                sentence = s if s.endswith((".", "!", "?", "…")) else f"{s}."
+                sentences.append(sentence)
+            elif t:
+                sentences.append(f"{t}.")
+
+            src_name = it.get("source", "Fonte")
+            src_url = it.get("url", "")
+            if src_url and src_url not in seen_urls and src_name.lower() not in seen_source_names:
+                sources.append({"name": src_name, "url": src_url})
+                seen_urls.add(src_url)
+                seen_source_names.add(src_name.lower())
+
+        sections_payload.append(
+            {
+                "kicker": BRIEFING_SECTION_KICKERS.get(sid, "NO RADAR"),
+                "headline": lead_title,
+                "body": " ".join(sentences),
+                "sources": sources,
+            }
+        )
+
+    if len(lead_highlights) >= 2:
+        concrete_lead = (
+            f"{lead_highlights[0]} e {lead_highlights[1].lower() if lead_highlights[1][:1].isupper() and not lead_highlights[1][:2].isupper() else lead_highlights[1]} "
+            f"puxam os destaques desta {edition_label}."
+        )
+    elif lead_highlights:
+        concrete_lead = f"{lead_highlights[0]} abre os destaques desta {edition_label}."
+    else:
+        concrete_lead = f"Principais fatos reunidos para a {edition_label}."
 
     payload: dict[str, Any] = {
         "edition_id": edition_id,
@@ -877,9 +938,9 @@ def build_fallback_briefing(
         "edition_date": now.strftime("%Y-%m-%d"),
         "updated_at": now.isoformat(timespec="seconds"),
         "ai_generated": False,
-        "lead": f"Os principais acontecimentos reunidos nas últimas horas para a {edition_label}.",
+        "lead": concrete_lead,
         "epigraph": pick_fallback_epigraph(edition_id),
-        "items": briefing_items,
+        "sections": sections_payload,
     }
     if ai_error:
         payload["ai_error"] = ai_error[:400]
@@ -898,15 +959,13 @@ def maybe_generate_briefing(
     dry_run: bool,
 ) -> bool:
     """
-    Executa como PRIORIDADE 1 da IA: gera `data/briefing.json` com cadeia de fallback
-    de modelos gratuitos e diretrizes rígidas de segurança editorial.
+    Executa como PRIORIDADE 1 da IA: gera `data/briefing.json` em formato
+    Despacho de Correspondente (`sections` narrativos + `lead` concreto + `epigraph`).
     """
     settings = config.get("settings", {})
     windows = settings.get("briefing_windows", [])
     lookback_hours = int(settings.get("briefing_lookback_hours", 18))
     candidate_limit = int(settings.get("briefing_candidate_limit", 24))
-    min_items = int(settings.get("briefing_min_items", 5))
-    max_items = int(settings.get("briefing_max_items", 7))
 
     window = resolve_briefing_window(now, windows, force_briefing)
     if window is None:
@@ -923,12 +982,13 @@ def maybe_generate_briefing(
     existing = load_json_file(BRIEFING_OUTPUT_PATH, default={})
     same_edition = existing.get("edition_id") == edition_id
     existing_has_ai = bool(existing.get("ai_generated", False))
+    existing_has_sections = isinstance(existing.get("sections"), list) and len(existing["sections"]) > 0
 
-    if same_edition and existing_has_ai and not force_briefing:
-        logger.info("Briefing: '%s' (%s) já foi gerado com IA hoje. Pulando.", edition_label, edition_id)
+    if same_edition and existing_has_ai and existing_has_sections and not force_briefing:
+        logger.info("Briefing: '%s' (%s) já foi gerado com IA (formato correspondente) hoje. Pulando.", edition_label, edition_id)
         return False
 
-    if same_edition and not existing_has_ai and client is None and not force_briefing:
+    if same_edition and not existing_has_ai and existing_has_sections and client is None and not force_briefing:
         logger.info("Briefing: '%s' (%s) já existe em fallback e sem GEMINI_API_KEY. Pulando.", edition_label, edition_id)
         return False
 
@@ -954,7 +1014,7 @@ def maybe_generate_briefing(
     if client is not None:
         called_gemini = True
         logger.info(
-            "[Prioridade 1 IA] Gerando '%s' (%s) com %d candidatos das últimas %dh (modelos: %s).",
+            "[Prioridade 1 IA] Gerando despacho '%s' (%s) com %d candidatos das últimas %dh (modelos: %s).",
             edition_label,
             edition_id,
             len(candidates),
@@ -964,7 +1024,6 @@ def maybe_generate_briefing(
         candidate_map = {item["id"]: item for item in candidates}
         url_to_candidate = {item["url"]: item for item in candidates}
 
-        # Payload leve: apenas id, title, summary (160 chars), source, category, url
         prompt_items = [
             {
                 "id": item["id"],
@@ -987,23 +1046,33 @@ def maybe_generate_briefing(
         )
 
         prompt = (
-            f"Você é o editor-chefe de 'O Chronographo', preparando a {edition_label} ({edition_date}).\n"
-            f"A partir das {len(prompt_items)} notícias recentes abaixo, sintetize os {min_items} a {max_items} fatos mais relevantes.\n\n"
-            "Regras editoriais obrigatórias:\n"
-            "1. SEGURANÇA EDITORIAL: JAMAIS selecione notícias de conteúdo adulto (+18), golpes/phishing, "
-            "violência gráfica/gore, sensacionalismo policial, loterias ou fofocas.\n"
-            "2. `lead`: 1 frase editorial concisa, sóbria e neutra resumindo o tom do período (sem clichês de IA).\n"
-            "3. `epigraph`: objeto {\"text\": \"...\", \"author\": \"...\"} com uma Frase do Dia real, concisa e "
-            "inspiradora em português de grandes pensadores/escritores (Sêneca, Marco Aurélio, Montaigne, "
-            f"Machado de Assis, Fernando Pessoa, Epicteto, Aristóteles, Schopenhauer, Pascal).{avoid_author_clause}\n"
-            "4. `items`: 5 a 7 fatos centrais equilibrados entre 'Política & Mundo', 'Economia & Investimentos', "
-            "'Negócios & Carreira' e 'Tecnologia & Ciência', tom de redação séria (The Economist / Nexo), zero viés político.\n"
-            "   Cada item deve ter `title`, `summary` (2 a 3 frases objetivas e densas), `category` (nome exato do caderno) "
-            "e `source_ids` (array com 1 a 3 IDs exatos das notícias enviadas).\n"
-            "5. Retorne APENAS JSON válido no formato:\n"
+            f"Você é o correspondente sênior do jornal digital 'O Chronographo', redigindo a {edition_label} ({edition_date}) "
+            "para um leitor inteligente que tem apenas 2 minutos (estilo The Economist Espresso / Nexo).\n"
+            f"A partir das {len(prompt_items)} notícias das últimas {lookback_hours} horas abaixo, escreva um Despacho de Correspondente.\n\n"
+            "Regras editoriais inegociáveis:\n"
+            "1. SEGURANÇA EDITORIAL: JAMAIS inclua notícias de conteúdo adulto (+18), golpes/phishing, violência gráfica/gore, "
+            "sensacionalismo policial, loterias ou fofocas.\n"
+            "2. TOM: linguagem concreta, clara, analítica, direta, zero jargão burocrático e ZERO viés político.\n"
+            "3. `lead` (abertura): 1 a 2 frases CONCRETAS citando nominalmente os 2 ou 3 fatos reais que puxam esta edição "
+            "(ex.: 'O avanço do PL das Big Techs na Câmara, o acordo de rastreamento de emendas no STF e a mudança na estrutura "
+            "da Polícia Federal concentram as atenções desta noite.'). "
+            "ESTRITAMENTE PROIBIDO usar abstrações genéricas como 'marcam o cenário institucional', 'movimentações estruturais', "
+            "'cenário dinâmico', 'confira os destaques' ou 'mergulhe em'.\n"
+            "4. `epigraph`: objeto {\"text\": \"...\", \"author\": \"...\"} com uma Frase do Dia real, concisa e inspiradora "
+            "em português de grandes pensadores/escritores (Sêneca, Marco Aurélio, Montaigne, Machado de Assis, Fernando Pessoa, "
+            f"Epicteto, Aristóteles, Schopenhauer, Blaise Pascal, Baltasar Gracián).{avoid_author_clause}\n"
+            "5. `sections`: agrupe os fatos mais importantes em 3 a 4 blocos temáticos coerentes "
+            "(ex.: 'BRASÍLIA & POLÍTICA', 'ECONOMIA & MERCADOS', 'EMPRESAS & TECNOLOGIA', 'NO RADAR').\n"
+            "   Cada bloco deve conter:\n"
+            "   - `kicker`: rótulo temático curto em CAIXA-ALTA.\n"
+            "   - `headline`: título curto e jornalístico de 1 linha resumindo o bloco.\n"
+            "   - `body`: UM único parágrafo fluido e denso de 3 a 5 frases em texto corrido conectando os acontecimentos "
+            "daquele tema, explicando o que aconteceu e seu impacto prático (sem tópicos soltos nem listas).\n"
+            "   - `source_ids`: array com os IDs exatos das notícias de entrada usadas naquele bloco.\n"
+            "6. Retorne APENAS JSON válido no formato:\n"
             '{"lead": "...", "epigraph": {"text": "...", "author": "..."}, '
-            '"items": [{"title": "...", "summary": "...", "category": "...", "source_ids": ["..."]}]}\n\n'
-            f"Notícias:\n{json.dumps(prompt_items, ensure_ascii=False)}"
+            '"sections": [{"kicker": "...", "headline": "...", "body": "...", "source_ids": ["..."]}]}\n\n'
+            f"Notícias candidatas:\n{json.dumps(prompt_items, ensure_ascii=False)}"
         )
 
         try:
@@ -1011,36 +1080,37 @@ def maybe_generate_briefing(
                 client=client,
                 models=models,
                 prompt=prompt,
-                temperature=0.25,
-                context_label="Briefing Editorial",
+                temperature=0.3,
+                context_label="Briefing Correspondente",
             )
-            raw_items = parsed.get("items") if isinstance(parsed, dict) else None
-            if not isinstance(raw_items, list) or not raw_items:
-                raise ValueError("Resposta de briefing da IA sem lista `items` válida.")
+            raw_sections = parsed.get("sections") if isinstance(parsed, dict) else None
+            if not isinstance(raw_sections, list) or not raw_sections:
+                raise ValueError("Resposta de briefing da IA sem lista `sections` válida.")
 
-            validated_items: list[dict[str, Any]] = []
-            for entry in raw_items[:max_items]:
+            validated_sections: list[dict[str, Any]] = []
+            for entry in raw_sections[:4]:
                 if not isinstance(entry, dict):
                     continue
-                title = str(entry.get("title") or "").strip()
-                summary = str(entry.get("summary") or "").strip()
-                category = str(entry.get("category") or "Geral").strip()
+                kicker = str(entry.get("kicker") or "NO RADAR").strip().upper()
+                headline = str(entry.get("headline") or "").strip()
+                body = str(entry.get("body") or "").strip()
 
                 sources: list[dict[str, str]] = []
                 seen_urls: set[str] = set()
+                seen_names: set[str] = set()
 
                 source_ids = entry.get("source_ids") or []
                 if isinstance(source_ids, list):
                     for sid in source_ids:
                         src_item = candidate_map.get(str(sid))
-                        if src_item and src_item["url"] not in seen_urls:
-                            sources.append(
-                                {
-                                    "name": src_item.get("source", "Fonte"),
-                                    "url": src_item["url"],
-                                }
-                            )
-                            seen_urls.add(src_item["url"])
+                        if not src_item:
+                            continue
+                        u = src_item["url"]
+                        name = src_item.get("source", "Fonte")
+                        if u not in seen_urls and name.lower() not in seen_names:
+                            sources.append({"name": name, "url": u})
+                            seen_urls.add(u)
+                            seen_names.add(name.lower())
 
                 if not sources and isinstance(entry.get("sources"), list):
                     for src_obj in entry["sources"]:
@@ -1049,20 +1119,18 @@ def maybe_generate_briefing(
                         norm_u = normalize_url(str(src_obj.get("url") or ""))
                         matched = url_to_candidate.get(norm_u)
                         if matched and matched["url"] not in seen_urls:
-                            sources.append(
-                                {
-                                    "name": matched.get("source") or str(src_obj.get("name") or "Fonte"),
-                                    "url": matched["url"],
-                                }
-                            )
-                            seen_urls.add(matched["url"])
+                            name = matched.get("source") or str(src_obj.get("name") or "Fonte")
+                            if name.lower() not in seen_names:
+                                sources.append({"name": name, "url": matched["url"]})
+                                seen_urls.add(matched["url"])
+                                seen_names.add(name.lower())
 
-                if title and summary and sources:
-                    validated_items.append(
+                if headline and body and sources:
+                    validated_sections.append(
                         {
-                            "title": title,
-                            "summary": summary,
-                            "category": category,
+                            "kicker": kicker,
+                            "headline": headline,
+                            "body": body,
                             "sources": sources,
                         }
                     )
@@ -1080,7 +1148,7 @@ def maybe_generate_briefing(
             else:
                 epigraph = pick_fallback_epigraph(edition_id)
 
-            if validated_items:
+            if validated_sections:
                 briefing_payload = {
                     "edition_id": edition_id,
                     "edition_label": edition_label,
@@ -1090,13 +1158,13 @@ def maybe_generate_briefing(
                     "ai_model": used_model,
                     "lead": str(parsed.get("lead") or "").strip(),
                     "epigraph": epigraph,
-                    "items": validated_items,
+                    "sections": validated_sections,
                 }
             else:
-                raise ValueError("Briefing da IA não retornou itens com fontes válidas.")
+                raise ValueError("Briefing da IA não retornou blocos `sections` com fontes válidas.")
         except Exception as exc:
             ai_error_summary = f"{type(exc).__name__}: {exc}"
-            print_ai_error("Briefing Editorial (todos os modelos)", exc)
+            print_ai_error("Briefing Correspondente (todos os modelos)", exc)
 
     if briefing_payload is None:
         briefing_payload = build_fallback_briefing(
@@ -1104,24 +1172,24 @@ def maybe_generate_briefing(
             edition_label=edition_label,
             now=now,
             candidates=candidates,
-            max_items=max_items,
+            max_items=6,
             ai_error=ai_error_summary,
         )
 
     if dry_run:
         logger.info(
-            "[DRY-RUN] Briefing '%s' montado com %d itens (ai_generated=%s).",
+            "[DRY-RUN] Briefing '%s' montado com %d blocos narrativos (ai_generated=%s).",
             edition_label,
-            len(briefing_payload["items"]),
+            len(briefing_payload["sections"]),
             briefing_payload["ai_generated"],
         )
     else:
         save_json_file(BRIEFING_OUTPUT_PATH, briefing_payload)
         logger.info(
-            "Briefing salvo em %s (%s, %d itens, ai_generated=%s).",
+            "Briefing salvo em %s (%s, %d blocos narrativos, ai_generated=%s).",
             BRIEFING_OUTPUT_PATH,
             edition_label,
-            len(briefing_payload["items"]),
+            len(briefing_payload["sections"]),
             briefing_payload["ai_generated"],
         )
 
@@ -1265,6 +1333,164 @@ def enrich_new_items_with_ai(
 
 
 # ---------------------------------------------------------------------------
+# Anti-repetição semântica (Agrupamento de fatos repetidos -> related_sources)
+# ---------------------------------------------------------------------------
+
+
+def normalize_title_for_similarity(title: str) -> str:
+    """Normaliza título em minúsculas, sem acentos e sem pontuação."""
+    no_accents = strip_accents((title or "").lower())
+    alnum_only = re.sub(r"[^a-z0-9\s]", " ", no_accents)
+    return re.sub(r"\s+", " ", alnum_only).strip()
+
+
+def extract_relevant_tokens(normalized_title: str) -> set[str]:
+    """Extrai palavras relevantes removendo stopwords comuns em português."""
+    return {
+        tok
+        for tok in normalized_title.split()
+        if len(tok) >= 2 and tok not in PT_STOPWORDS
+    }
+
+
+def titles_represent_same_event(
+    norm_a: str,
+    tokens_a: set[str],
+    norm_b: str,
+    tokens_b: set[str],
+) -> bool:
+    """
+    Compara dois títulos usando similaridade combinada:
+    - SequenceMatcher >= 0.68 OU
+    - Sobreposição de Jaccard das palavras relevantes >= 0.55.
+    """
+    if not norm_a or not norm_b:
+        return False
+    if norm_a == norm_b:
+        return True
+    if SequenceMatcher(None, norm_a, norm_b).ratio() >= 0.68:
+        return True
+    if len(tokens_a) >= 2 and len(tokens_b) >= 2:
+        union = tokens_a | tokens_b
+        if union and (len(tokens_a & tokens_b) / len(union)) >= 0.55:
+            return True
+    return False
+
+
+def pick_primary_item(cluster: list[dict[str, Any]]) -> dict[str, Any]:
+    """
+    Escolhe o item principal de um cluster de matérias sobre o mesmo fato:
+    prioriza o item com resumo mais completo e/ou publicação mais recente.
+    """
+    def score(it: dict[str, Any]) -> tuple[int, str, int]:
+        summary_text = (it.get("summary_pt") or it.get("summary_raw") or "").strip()
+        title_text = (it.get("title_pt") or it.get("title") or "").strip()
+        has_distinct_summary = (
+            1
+            if len(summary_text) >= 40
+            and normalize_text_for_match(summary_text) != normalize_text_for_match(title_text)
+            else 0
+        )
+        return (has_distinct_summary, it.get("published_at") or "", len(summary_text))
+
+    return max(cluster, key=score)
+
+
+def deduplicate_and_cluster(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """
+    Agrupa matérias semanticamente equivalentes dentro de uma lista, mantendo 1 item
+    principal e anexando as fontes excedentes em `related_sources: [{name, url}]`
+    (sem repetir o nome da própria fonte principal nem duplicar veículos).
+    """
+    if len(items) <= 1:
+        return [dict(it) for it in items]
+
+    prepared = []
+    for it in items:
+        title = it.get("title_pt") or it.get("title") or ""
+        norm = normalize_title_for_similarity(title)
+        tokens = extract_relevant_tokens(norm)
+        prepared.append((it, norm, tokens))
+
+    clusters: list[list[tuple[dict[str, Any], str, set[str]]]] = []
+    for entry in prepared:
+        _item, norm, tokens = entry
+        matched_cluster = None
+        for cluster in clusters:
+            # Compara com os representantes do cluster
+            if any(
+                titles_represent_same_event(norm, tokens, c_norm, c_tokens)
+                for _c_item, c_norm, c_tokens in cluster
+            ):
+                matched_cluster = cluster
+                break
+        if matched_cluster is not None:
+            matched_cluster.append(entry)
+        else:
+            clusters.append([entry])
+
+    result: list[dict[str, Any]] = []
+    for cluster in clusters:
+        cluster_items = [c[0] for c in cluster]
+        primary = dict(pick_primary_item(cluster_items))
+
+        primary_source_norm = normalize_text_for_match(primary.get("source", ""))
+        primary_url_norm = normalize_url(primary.get("url", ""))
+
+        related: list[dict[str, str]] = []
+        seen_names: set[str] = {primary_source_norm} if primary_source_norm else set()
+        seen_urls: set[str] = {primary_url_norm} if primary_url_norm else set()
+
+        # Preserva eventuais related_sources prévios do item principal
+        for prev_rel in primary.get("related_sources") or []:
+            if not isinstance(prev_rel, dict):
+                continue
+            r_name = str(prev_rel.get("name") or "").strip()
+            r_url = normalize_url(str(prev_rel.get("url") or ""))
+            r_name_norm = normalize_text_for_match(r_name)
+            if r_name and r_url and r_name_norm not in seen_names and r_url not in seen_urls:
+                related.append({"name": r_name, "url": r_url})
+                seen_names.add(r_name_norm)
+                seen_urls.add(r_url)
+
+        # Anexa fontes excedentes dos demais itens do cluster
+        for other in cluster_items:
+            if other.get("id") == primary.get("id"):
+                continue
+            o_name = str(other.get("source") or "").strip()
+            o_url = normalize_url(str(other.get("url") or ""))
+            o_name_norm = normalize_text_for_match(o_name)
+            if o_name and o_url and o_name_norm not in seen_names and o_url not in seen_urls:
+                related.append({"name": o_name, "url": o_url})
+                seen_names.add(o_name_norm)
+                seen_urls.add(o_url)
+
+            for sub_rel in other.get("related_sources") or []:
+                if not isinstance(sub_rel, dict):
+                    continue
+                sr_name = str(sub_rel.get("name") or "").strip()
+                sr_url = normalize_url(str(sub_rel.get("url") or ""))
+                sr_name_norm = normalize_text_for_match(sr_name)
+                if sr_name and sr_url and sr_name_norm not in seen_names and sr_url not in seen_urls:
+                    related.append({"name": sr_name, "url": sr_url})
+                    seen_names.add(sr_name_norm)
+                    seen_urls.add(sr_url)
+
+            # Propaga boost caso alguma matéria do mesmo evento tenha batido boost_keywords
+            if other.get("boosted"):
+                primary["boosted"] = True
+
+        if related:
+            primary["related_sources"] = related
+        elif "related_sources" in primary:
+            primary.pop("related_sources", None)
+
+        result.append(primary)
+
+    return result
+
+
+# ---------------------------------------------------------------------------
 # Balanceamento de Nichos por subtema (máx. 8-10 itens por subtema, total <= 25)
 # ---------------------------------------------------------------------------
 
@@ -1277,8 +1503,8 @@ def balance_section_by_subtopic(
 ) -> list[dict[str, Any]]:
     """
     Garante equilíbrio entre os subtemas de `nichos` (ex.: Relojoaria, Perfumaria,
-    Moda Masculina), limitando cada subtema a `max_per_subtopic` (padrão: 9) e
-    ordenando o conjunto final da matéria mais recente para a mais antiga.
+    Moda Masculina), aplicando anti-repetição em cada subtema, limitando cada subtema
+    a `max_per_subtopic` (padrão: 9) e ordenando do mais recente para o mais antigo.
     """
     by_subtopic: dict[str, list[dict[str, Any]]] = {}
     for item in items:
@@ -1286,13 +1512,14 @@ def balance_section_by_subtopic(
         by_subtopic.setdefault(sub, []).append(item)
 
     balanced: list[dict[str, Any]] = []
-    for sub, bucket in by_subtopic.items():
-        bucket.sort(
+    for _sub, bucket in by_subtopic.items():
+        deduped_bucket = deduplicate_and_cluster(bucket)
+        deduped_bucket.sort(
             key=lambda it: parse_iso_datetime(it.get("published_at"), tz)
             or datetime.min.replace(tzinfo=tz),
             reverse=True,
         )
-        balanced.extend(bucket[:max_per_subtopic])
+        balanced.extend(deduped_bucket[:max_per_subtopic])
 
     balanced.sort(
         key=lambda it: parse_iso_datetime(it.get("published_at"), tz)
@@ -1528,8 +1755,9 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
                 section_max_items=section_max_items,
             )
         else:
+            clustered_items = deduplicate_and_cluster(list(merged_items.values()))
             sorted_items = sorted(
-                merged_items.values(),
+                clustered_items,
                 key=lambda it: parse_iso_datetime(it.get("published_at"), tz)
                 or datetime.min.replace(tzinfo=tz),
                 reverse=True,
@@ -1662,8 +1890,18 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
 
         logger.info("  • Banca [%s]: %d item(ns) novo(s) selecionado(s).", topic, added_for_topic)
 
+    # Anti-repetição semântica dentro de cada tema da Banca e no conjunto final
+    banca_by_topic: dict[str, list[dict[str, Any]]] = {}
+    for item in merged_banca.values():
+        banca_by_topic.setdefault(item.get("subtopic") or "Geral", []).append(item)
+
+    deduped_banca_pool: list[dict[str, Any]] = []
+    for _topic, bucket in banca_by_topic.items():
+        deduped_banca_pool.extend(deduplicate_and_cluster(bucket))
+    deduped_banca_pool = deduplicate_and_cluster(deduped_banca_pool)
+
     sorted_banca = sorted(
-        merged_banca.values(),
+        deduped_banca_pool,
         key=lambda it: parse_iso_datetime(it.get("published_at"), tz)
         or datetime.min.replace(tzinfo=tz),
         reverse=True,

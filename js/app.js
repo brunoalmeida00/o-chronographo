@@ -1,6 +1,6 @@
 /**
- * O Chronographo — Aplicação Editorial Estática (Fase 4 · ES Modules)
- * Zero frameworks, zero etapa de build, estética jornalística minimalista.
+ * O Chronographo — Aplicação Editorial Estática (Fase 5 · ES Modules)
+ * Briefing estilo Correspondente, anti-repetição (related_sources), marcação de lidas e UX mobile.
  */
 
 const STORAGE_KEYS = {
@@ -16,7 +16,7 @@ const DATA_URLS = {
 
 const PAGE_SIZE = 5;
 const MAX_READ_URLS = 300;
-const DEFAULT_NICHOS_TOPICS = ['Relojoaria', 'Perfumaria', 'Moda Masculina'];
+const NICHOS_TOPICS = ['Relojoaria', 'Perfumaria', 'Moda Masculina'];
 const BANCA_CORE_TOPICS = ['Política', 'Economia', 'Negócios', 'Tecnologia', 'Ciência'];
 
 const SECTION_DISPLAY_TITLES = {
@@ -64,7 +64,7 @@ const state = {
   nichosSubtopic: 'Todos',
   bancaTopic: 'Todos',
   savedMap: new Map(),
-  readUrls: [], // Array ordenado do mais antigo para o mais recente (máx. 300)
+  readUrls: [], // Array ordenado (máx. 300 URLs normalizadas)
   readUrlSet: new Set(),
   toastTimer: null,
 };
@@ -187,23 +187,75 @@ function getCompletionMessage(briefingData) {
   const label = String(briefingData?.edition_label || '').toLowerCase();
 
   if (id.includes('manha') || label.includes('manhã')) {
-    return 'Edição concluída — você está preparado para começar o dia.';
+    return 'Resumo concluído — você está preparado para começar o dia.';
   }
   if (id.includes('meio-dia') || id.includes('tarde') || label.includes('meio-dia') || label.includes('tarde')) {
-    return 'Edição concluída — você está atualizado para a segunda metade do dia.';
+    return 'Resumo concluído — você está atualizado para o restante do dia.';
   }
-  return 'Edição concluída — você encerra o dia bem informado.';
+  return 'Resumo concluído — você encerra o dia bem informado.';
 }
 
-function formatCategoryLabel(category) {
-  const raw = String(category || 'Destaque').trim();
-  const map = {
-    'Política e Mundo': 'Política & Mundo',
-    'Negócios e Carreira': 'Negócios & Carreira',
-    'Economia e Investimentos': 'Economia & Investimentos',
-    'Tecnologia e Ciência': 'Tecnologia & Ciência',
+function normalizeBriefingSections(data) {
+  if (Array.isArray(data?.sections) && data.sections.length > 0) {
+    return data.sections;
+  }
+
+  // Compatibilidade limpa para JSON legado (`items`) antes da próxima rodada do Actions:
+  // agrupa em blocos narrativos contínuos (sem lista numerada 01..06).
+  const legacyItems = Array.isArray(data?.items) ? data.items : [];
+  if (legacyItems.length === 0) return [];
+
+  const kickerMap = {
+    'Política & Mundo': 'BRASÍLIA & POLÍTICA',
+    'Política e Mundo': 'BRASÍLIA & POLÍTICA',
+    'Economia & Investimentos': 'ECONOMIA & MERCADOS',
+    'Economia e Investimentos': 'ECONOMIA & MERCADOS',
+    'Negócios & Carreira': 'EMPRESAS & NEGÓCIOS',
+    'Negócios e Carreira': 'EMPRESAS & NEGÓCIOS',
+    'Tecnologia & Ciência': 'TECNOLOGIA & CIÊNCIA',
+    'Tecnologia e Ciência': 'TECNOLOGIA & CIÊNCIA',
   };
-  return map[raw] || raw;
+
+  const grouped = new Map();
+  for (const item of legacyItems) {
+    const kicker = kickerMap[item.category] || String(item.category || 'NO RADAR').toUpperCase();
+    if (!grouped.has(kicker)) grouped.set(kicker, []);
+    grouped.get(kicker).push(item);
+  }
+
+  const blocks = [];
+  for (const [kicker, group] of grouped.entries()) {
+    const leadItem = group[0];
+    const bodyParts = [];
+    const sources = [];
+    const seenUrls = new Set();
+    const seenNames = new Set();
+
+    for (const it of group) {
+      const summary = String(it.summary || '').trim();
+      if (summary) {
+        bodyParts.push(/[.!?…]$/.test(summary) ? summary : `${summary}.`);
+      }
+      for (const src of Array.isArray(it.sources) ? it.sources : []) {
+        const u = sanitizeUrl(src.url);
+        const name = String(src.name || 'Fonte').trim();
+        if (u !== '#' && !seenUrls.has(u) && !seenNames.has(name.toLowerCase())) {
+          sources.push({ name, url: u });
+          seenUrls.add(u);
+          seenNames.add(name.toLowerCase());
+        }
+      }
+    }
+
+    blocks.push({
+      kicker,
+      headline: String(leadItem.title || '').trim(),
+      body: bodyParts.join(' '),
+      sources,
+    });
+  }
+
+  return blocks;
 }
 
 // ---------------------------------------------------------------------------
@@ -320,7 +372,6 @@ function markUrlAsRead(url) {
   if (!norm) return;
 
   if (state.readUrlSet.has(norm)) {
-    // Move para o final (mais recente)
     state.readUrls = state.readUrls.filter((u) => u !== norm);
   }
   state.readUrls.push(norm);
@@ -336,8 +387,12 @@ function markUrlAsRead(url) {
       el.classList.add('is-read');
     }
   });
+  document.querySelectorAll('a.source-link[data-read-url]').forEach((el) => {
+    if (el.dataset.readUrl === norm) {
+      el.classList.add('is-read');
+    }
+  });
 
-  // Atualiza também o painel de Salvos (mostrando "✓ Lido" e "Limpar lidos")
   renderSavedDrawerBody();
 }
 
@@ -478,11 +533,14 @@ function updateScrollIndicators() {
   const completionEl = document.getElementById('briefing-completion');
   const backToTopBtn = document.getElementById('btn-back-to-top');
 
-  const isBriefing = state.activeTab === 'briefing' && Boolean(state.briefing?.items?.length);
-  if (progressTrack && progressFill) {
-    progressTrack.classList.toggle('is-visible', isBriefing);
+  const hasBriefingContent =
+    state.activeTab === 'briefing' &&
+    normalizeBriefingSections(state.briefing).length > 0;
 
-    if (isBriefing) {
+  if (progressTrack && progressFill) {
+    progressTrack.classList.toggle('is-visible', hasBriefingContent);
+
+    if (hasBriefingContent) {
       const totalScrollable = Math.max(
         1,
         document.documentElement.scrollHeight - window.innerHeight
@@ -520,13 +578,16 @@ function updateScrollIndicators() {
 }
 
 // ---------------------------------------------------------------------------
-// Componente Editorial de Matéria (Edição & Banca — Zero Cards)
+// Componente Editorial de Matéria (Edição & Banca — Zero Cards + related_sources)
 // ---------------------------------------------------------------------------
 
 function renderStory(item, { isLead = false, showTopic = false } = {}) {
   const safeUrl = sanitizeUrl(item.url);
   const normReadUrl = normalizeUrlForRead(safeUrl);
-  const read = Boolean(normReadUrl && state.readUrlSet.has(normReadUrl));
+  const relatedSources = Array.isArray(item.related_sources) ? item.related_sources : [];
+  const read =
+    Boolean(normReadUrl && state.readUrlSet.has(normReadUrl)) ||
+    relatedSources.some((r) => isUrlRead(r.url));
 
   const headline = (item.title_pt || item.title || '').trim();
   const rawSummary = (item.summary_pt || item.summary_raw || '').trim();
@@ -566,6 +627,24 @@ function renderStory(item, { isLead = false, showTopic = false } = {}) {
     metaParts.join('<span class="story__sep" aria-hidden="true">·</span>') +
     `<span class="read-indicator"> <span class="story__sep" aria-hidden="true">·</span> Lido</span>`;
 
+  let relatedHtml = '';
+  if (relatedSources.length > 0) {
+    const links = relatedSources
+      .map((src) => {
+        const href = sanitizeUrl(src.url);
+        const normRel = normalizeUrlForRead(href);
+        return `<a class="story__related-link" href="${escapeHtml(href)}" data-read-url="${escapeHtml(normRel)}" data-parent-read-url="${escapeHtml(normReadUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name || 'Fonte')} <span aria-hidden="true">↗</span></a>`;
+      })
+      .join('<span class="story__sep" aria-hidden="true">·</span>');
+
+    relatedHtml = `
+      <div class="story__related">
+        <span class="story__related-label">Também em:</span>
+        ${links}
+      </div>
+    `;
+  }
+
   return `
     <article class="story${isLead ? ' story--lead' : ''}${read ? ' is-read' : ''}" data-item-read-url="${escapeHtml(normReadUrl)}">
       <div class="story__top">
@@ -592,12 +671,13 @@ function renderStory(item, { isLead = false, showTopic = false } = {}) {
       </h3>
 
       ${showSummary ? `<p class="story__summary">${escapeHtml(rawSummary)}</p>` : ''}
+      ${relatedHtml}
     </article>
   `;
 }
 
 // ---------------------------------------------------------------------------
-// Aba 1 — Briefing Editorial
+// Aba 1 — Briefing (Formato Despacho de Correspondente — Leitura Contínua)
 // ---------------------------------------------------------------------------
 
 function renderBriefing() {
@@ -616,11 +696,13 @@ function renderBriefing() {
   }
 
   const data = state.briefing;
-  if (!data || !Array.isArray(data.items) || data.items.length === 0) {
+  const blocks = normalizeBriefingSections(data);
+
+  if (!data || blocks.length === 0) {
     root.innerHTML = `
       <div class="editorial-state">
         <h2 class="editorial-state__title">Briefing em preparação</h2>
-        <p class="editorial-state__text">A próxima síntese será publicada automaticamente antes da janela de leitura.</p>
+        <p class="editorial-state__text">O próximo despacho editorial será publicado automaticamente antes da janela de leitura.</p>
       </div>
     `;
     return;
@@ -635,67 +717,33 @@ function renderBriefing() {
       ? data.epigraph
       : pickClientFallbackEpigraph(data.edition_id || data.edition_date || 'chronographo');
 
-  const itemsHtml = data.items
-    .map((item, idx) => {
-      const num = String(idx + 1).padStart(2, '0');
-      const sources = Array.isArray(item.sources) ? item.sources : [];
-      const primarySource = sources[0] || null;
-      const primaryUrl = primarySource ? sanitizeUrl(primarySource.url) : '#';
-      const normPrimaryUrl = normalizeUrlForRead(primaryUrl);
-      const isSaved = primaryUrl !== '#' && state.savedMap.has(primaryUrl);
-      const isRead =
-        Boolean(normPrimaryUrl && state.readUrlSet.has(normPrimaryUrl)) ||
-        sources.some((s) => isUrlRead(s.url));
+  const sectionsHtml = blocks
+    .map((block) => {
+      const kicker = String(block.kicker || 'NO RADAR').trim();
+      const headline = String(block.headline || '').trim();
+      const body = String(block.body || '').trim();
+      const sources = Array.isArray(block.sources) ? block.sources : [];
 
       const sourcesHtml = sources
         .map((src) => {
           const href = sanitizeUrl(src.url);
           const normSrc = normalizeUrlForRead(href);
-          return `<a class="source-link" href="${escapeHtml(href)}" data-read-url="${escapeHtml(normSrc)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name || 'Fonte')} <span aria-hidden="true">↗</span></a>`;
+          const read = Boolean(normSrc && state.readUrlSet.has(normSrc));
+          return `<a class="source-link${read ? ' is-read' : ''}" href="${escapeHtml(href)}" data-read-url="${escapeHtml(normSrc)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name || 'Fonte')} <span aria-hidden="true">↗</span></a>`;
         })
         .join('<span class="source-sep" aria-hidden="true">·</span>');
 
-      const titleMarkup =
-        primaryUrl !== '#'
-          ? `<a href="${escapeHtml(primaryUrl)}" data-read-url="${escapeHtml(normPrimaryUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || '')}</a>`
-          : escapeHtml(item.title || '');
-
       return `
-        <li class="briefing-item${isRead ? ' is-read' : ''}" data-item-read-url="${escapeHtml(normPrimaryUrl)}">
-          <div class="briefing-item__num" aria-hidden="true">${num}</div>
-          <div class="briefing-item__content">
-            <div class="briefing-item__top">
-              <div class="briefing-item__category">
-                <span>${escapeHtml(formatCategoryLabel(item.category))}</span>
-                <span class="read-indicator"> <span class="story__sep" aria-hidden="true">·</span> Lido</span>
-              </div>
-              ${
-                primaryUrl !== '#'
-                  ? `
-                    <button
-                      type="button"
-                      class="bookmark-btn${isSaved ? ' is-saved' : ''}"
-                      data-action="toggle-save"
-                      data-id="${escapeHtml(primaryUrl)}"
-                      data-url="${escapeHtml(primaryUrl)}"
-                      data-title="${escapeHtml(item.title || '')}"
-                      data-source="${escapeHtml(primarySource?.name || 'Briefing')}"
-                      data-published="${escapeHtml(data.updated_at || '')}"
-                      aria-pressed="${isSaved ? 'true' : 'false'}"
-                      aria-label="${isSaved ? 'Remover dos salvos' : 'Salvar matéria'}"
-                      title="${isSaved ? 'Remover dos salvos' : 'Salvar matéria'}"
-                    >
-                      ${bookmarkIconSvg()}
-                    </button>
-                  `
-                  : ''
-              }
-            </div>
-            <h2 class="briefing-item__title">${titleMarkup}</h2>
-            ${item.summary ? `<p class="briefing-item__summary">${escapeHtml(item.summary)}</p>` : ''}
-            ${sourcesHtml ? `<div class="briefing-item__sources">${sourcesHtml}</div>` : ''}
-          </div>
-        </li>
+        <article class="dispatch-block">
+          <span class="dispatch-block__kicker">${escapeHtml(kicker)}</span>
+          ${headline ? `<h2 class="dispatch-block__headline">${escapeHtml(headline)}</h2>` : ''}
+          ${body ? `<p class="dispatch-block__body">${escapeHtml(body)}</p>` : ''}
+          ${
+            sourcesHtml
+              ? `<div class="dispatch-block__sources"><span class="dispatch-block__sources-label">Fontes:</span> ${sourcesHtml}</div>`
+              : ''
+          }
+        </article>
       `;
     })
     .join('');
@@ -722,9 +770,9 @@ function renderBriefing() {
 
     ${cleanLead ? `<p class="briefing-lead">${escapeHtml(cleanLead)}</p>` : ''}
 
-    <ol class="briefing-list">
-      ${itemsHtml}
-    </ol>
+    <div class="dispatch-sections">
+      ${sectionsHtml}
+    </div>
 
     <div id="briefing-completion" class="briefing-completion">
       ${checkIconSvg()}
@@ -738,23 +786,17 @@ function renderBriefing() {
 }
 
 // ---------------------------------------------------------------------------
-// Aba 2 — Edição (Accordion Exclusivo + Hierarquia + Subfiltros Nichos)
+// Aba 2 — Edição (Accordion Exclusivo + Hierarquia + Nichos)
 // ---------------------------------------------------------------------------
 
-function getNichosTopics(section) {
-  const allowed = new Set(DEFAULT_NICHOS_TOPICS);
-  for (const item of section.items || []) {
-    if (item.subtopic && item.subtopic !== 'Música Eletrônica') {
-      allowed.add(item.subtopic);
-    }
-  }
-  return ['Todos', ...Array.from(allowed)];
+function getNichosTopics() {
+  return ['Todos', ...NICHOS_TOPICS];
 }
 
 function getFilteredSectionItems(section) {
   const items = Array.isArray(section.items) ? section.items : [];
   if (section.id === 'nichos') {
-    const allowedSet = new Set(DEFAULT_NICHOS_TOPICS);
+    const allowedSet = new Set(NICHOS_TOPICS);
     const cleaned = items.filter((it) => !it.subtopic || allowedSet.has(it.subtopic));
     if (state.nichosSubtopic !== 'Todos') {
       return cleaned.filter((it) => it.subtopic === state.nichosSubtopic);
@@ -812,7 +854,7 @@ function renderSectionStoriesMarkup(section) {
 
 function renderSectionBody(section) {
   if (section.id === 'nichos') {
-    const topics = getNichosTopics(section);
+    const topics = getNichosTopics();
     const links = topics
       .map((topic) => {
         const active = state.nichosSubtopic === topic;
@@ -871,7 +913,7 @@ function renderEdicao() {
       const totalCount =
         section.id === 'nichos'
           ? (section.items || []).filter(
-              (it) => !it.subtopic || DEFAULT_NICHOS_TOPICS.includes(it.subtopic)
+              (it) => !it.subtopic || NICHOS_TOPICS.includes(it.subtopic)
             ).length
           : Array.isArray(section.items)
             ? section.items.length
@@ -968,7 +1010,6 @@ function handleNichosFilterClick(button, topic) {
   state.nichosSubtopic = topic;
   state.visibleCounts.set('nichos', PAGE_SIZE);
 
-  // Atualiza APENAS o estado ativo dos botões sem reconstruir a barra (preserva scrollLeft)
   const bar = document.getElementById('nichos-filter-bar');
   if (bar) {
     bar.querySelectorAll('.text-filter').forEach((btn) => {
@@ -992,17 +1033,13 @@ function handleNichosFilterClick(button, topic) {
 
 function getBancaItems() {
   const raw = Array.isArray(state.feed?.banca?.items) ? state.feed.banca.items : [];
-  // Exclui eventuais itens legados de nichos antes do próximo ciclo do Actions
-  const excludedNiches = new Set(['Relojoaria', 'Perfumaria', 'Música Eletrônica', 'Moda Masculina']);
-  return raw.filter((it) => !excludedNiches.has(it.subtopic));
+  const allowedCore = new Set(BANCA_CORE_TOPICS);
+  return raw.filter((it) => !it.subtopic || allowedCore.has(it.subtopic));
 }
 
 function getBancaTopics(items) {
   const present = new Set(items.map((it) => it.subtopic).filter(Boolean));
   const ordered = BANCA_CORE_TOPICS.filter((t) => present.has(t));
-  for (const t of present) {
-    if (!ordered.includes(t)) ordered.push(t);
-  }
   return ['Todos', ...ordered];
 }
 
@@ -1075,7 +1112,6 @@ function renderBanca() {
     })
     .join('');
 
-  // Renderiza a barra de filtros apenas UMA vez na carga dos dados
   root.innerHTML = `
     <div class="tab-intro">
       <span class="eyebrow tab-intro__eyebrow">Banca</span>
@@ -1091,7 +1127,6 @@ function renderBanca() {
 function handleBancaFilterClick(button, topic) {
   state.bancaTopic = topic;
 
-  // Atualiza APENAS classe ativa e aria-selected sem reconstruir #banca-filter-bar (preserva scrollLeft!)
   const bar = document.getElementById('banca-filter-bar');
   if (bar) {
     bar.querySelectorAll('.text-filter').forEach((btn) => {
@@ -1336,25 +1371,21 @@ async function loadEditionData() {
 // ---------------------------------------------------------------------------
 
 function bindEvents() {
-  // Troca de tema
   document.getElementById('btn-theme-toggle')?.addEventListener('click', () => {
     const current = document.documentElement.dataset.theme;
     applyTheme(current === 'dark' ? 'light' : 'dark');
   });
 
-  // Navegação entre abas
   document.querySelectorAll('[data-tab]').forEach((btn) => {
     btn.addEventListener('click', () => setActiveTab(btn.dataset.tab));
   });
 
-  // Painel de salvos
   document.getElementById('btn-saved-open')?.addEventListener('click', openSavedDrawer);
   document.getElementById('btn-saved-close')?.addEventListener('click', closeSavedDrawer);
   document.getElementById('saved-backdrop')?.addEventListener('click', closeSavedDrawer);
   document.getElementById('btn-saved-clear')?.addEventListener('click', clearAllSavedItems);
   document.getElementById('btn-saved-clear-read')?.addEventListener('click', clearReadSavedItems);
 
-  // Botão Voltar ao topo (Edição)
   document.getElementById('btn-back-to-top')?.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
@@ -1363,7 +1394,6 @@ function bindEvents() {
     if (event.key === 'Escape') closeSavedDrawer();
   });
 
-  // Scroll & resize para progresso de leitura e botão voltar ao topo
   let scrollRaf = 0;
   const scheduleScrollUpdate = () => {
     if (scrollRaf) return;
@@ -1383,13 +1413,16 @@ function bindEvents() {
     if (readUrl) {
       markUrlAsRead(readUrl);
     }
+    const parentReadUrl = link.dataset.parentReadUrl;
+    if (parentReadUrl && parentReadUrl !== readUrl) {
+      markUrlAsRead(parentReadUrl);
+    }
   };
   document.addEventListener('click', handleReadLinkActivation);
   document.addEventListener('auxclick', (event) => {
     if (event.button === 1) handleReadLinkActivation(event);
   });
 
-  // Delegação de ações interativas
   document.addEventListener('click', (event) => {
     const target = event.target.closest('[data-action]');
     if (!target) return;
@@ -1454,8 +1487,18 @@ function bindEvents() {
 
 function registerServiceWorker() {
   if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+    let reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (reloading) return;
+      reloading = true;
+      window.location.reload();
+    });
+
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker
+        .register('./sw.js', { updateViaCache: 'none' })
+        .then((reg) => reg.update().catch(() => {}))
+        .catch(() => {});
     });
   }
 }

@@ -1,16 +1,17 @@
-/* Service Worker — O Chronographo PWA
- * - Network-First para data/*.json (prioriza sempre a edição mais recente, com fallback offline)
- * - Stale-While-Revalidate para o App Shell (HTML, CSS, JS, ícones)
+/* Service Worker — O Chronographo PWA (v5)
+ * - Network-First para data/*.json e para o App Shell (HTML/CSS/JS), garantindo
+ *   que atualizações do GitHub Pages apareçam imediatamente no desktop e no iPhone PWA,
+ *   com fallback completo offline via cache.
  */
 
-const STATIC_CACHE = 'o-chronographo-static-v3';
-const DATA_CACHE = 'o-chronographo-data-v3';
+const CACHE_NAME = 'o-chronographo-v5';
+const DATA_CACHE = 'o-chronographo-data-v5';
 
 const APP_SHELL_ASSETS = [
   './',
   './index.html',
-  './css/styles.css',
-  './js/app.js',
+  './css/styles.css?v=5',
+  './js/app.js?v=5',
   './manifest.json',
   './assets/icon.svg',
   './assets/icon-192.png',
@@ -20,14 +21,14 @@ const APP_SHELL_ASSETS = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
-      .open(STATIC_CACHE)
+      .open(CACHE_NAME)
       .then((cache) => cache.addAll(APP_SHELL_ASSETS))
       .then(() => self.skipWaiting())
   );
 });
 
 self.addEventListener('activate', (event) => {
-  const validCaches = new Set([STATIC_CACHE, DATA_CACHE]);
+  const validCaches = new Set([CACHE_NAME, DATA_CACHE]);
   event.waitUntil(
     caches
       .keys()
@@ -46,8 +47,8 @@ function isDataRequest(url) {
   return /\/data\/[^/]+\.json$/i.test(url.pathname);
 }
 
-async function networkFirstData(request) {
-  const cache = await caches.open(DATA_CACHE);
+async function networkFirst(request, cacheName, { fallbackToIndex = false } = {}) {
+  const cache = await caches.open(cacheName);
   try {
     const networkResponse = await fetch(request, { cache: 'no-store' });
     if (networkResponse && networkResponse.ok) {
@@ -59,39 +60,12 @@ async function networkFirstData(request) {
     if (cachedResponse) {
       return cachedResponse;
     }
+    if (fallbackToIndex) {
+      const indexResponse = await cache.match('./index.html');
+      if (indexResponse) return indexResponse;
+    }
     throw error;
   }
-}
-
-async function staleWhileRevalidate(request) {
-  const cache = await caches.open(STATIC_CACHE);
-  const cachedResponse = await cache.match(request);
-
-  const networkPromise = fetch(request)
-    .then((networkResponse) => {
-      if (networkResponse && networkResponse.ok) {
-        cache.put(request, networkResponse.clone());
-      }
-      return networkResponse;
-    })
-    .catch(() => null);
-
-  if (cachedResponse) {
-    return cachedResponse;
-  }
-
-  const networkResponse = await networkPromise;
-  if (networkResponse) {
-    return networkResponse;
-  }
-
-  // Fallback para navegação offline
-  if (request.mode === 'navigate') {
-    const fallbackIndex = await cache.match('./index.html');
-    if (fallbackIndex) return fallbackIndex;
-  }
-
-  return new Response('Offline', { status: 503, statusText: 'Offline' });
 }
 
 self.addEventListener('fetch', (event) => {
@@ -102,8 +76,12 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (isDataRequest(url)) {
-    event.respondWith(networkFirstData(request));
+    event.respondWith(networkFirst(request, DATA_CACHE));
   } else {
-    event.respondWith(staleWhileRevalidate(request));
+    event.respondWith(
+      networkFirst(request, CACHE_NAME, { fallbackToIndex: request.mode === 'navigate' }).catch(
+        () => new Response('Offline', { status: 503, statusText: 'Offline' })
+      )
+    );
   }
 });
