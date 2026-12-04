@@ -2,20 +2,24 @@
   "edition_id": "2026-12-03-noite",
   "edition_label": "Edição da Noite",
   "edition_date": "2026-12-03",
-  "updated_at": "2026-12-03T20:53:54-03:00",
+  "updated_at": "2026-12-03T21:30:01-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A articulação legislativa em torno da regulação digital e as movimentações econômicas estruturais marcam o cenário institucional do período.",
+  "lead": "A aprovação do projeto de lei das big techs na Câmara, a cobrança do Supremo sobre o adiamento da reforma tributária e a transferência da Polícia Federal para o Ministério da Segurança Pública concentram as atenções desta noite.",
   "epigraph": {
-    "text": "Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.",
+    "text": "Não há vento favorável para quem não sabe para onde vai.",
     "author": "Sêneca"
   },
-  "items": [
+  "sections": [
     {
-      "title": "Câmara aprova PL das Big Techs e envia proposta para análise do Senado",
-      "summary": "A Câmara dos Deputados aprovou o projeto de lei voltado à fiscalização de plataformas digitais e à regulação da concorrência nos mercados digitais. A proposta, que gerou debates acalorados no parlamento, concede novos poderes ao Cade e segue agora para apreciação no Senado.",
-      "category": "Negócios & Carreira",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Câmara aprova PL das Big Techs e STF cobra posicionamento sobre reforma tributária",
+      "body": "A Câmara dos Deputados aprovou o projeto de lei para regular os mercados digitais e fiscalizar plataformas, enviando o texto ao Senado em meio a debates acalorados sobre a atuação do Cade. Paralelamente, o ministro Dias Toffoli deu um prazo de cinco dias para que o governo federal, o Congresso e órgãos econômicos se pronunciem sobre uma ação que pede a suspensão da cobrança da CBS e do IBS em 2027. Essas movimentações legislativas e judiciais redefinem o eixo de regulação econômica e fiscal no país para os próximos anos.",
       "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/toffoli-manda-governo-se-pronunciar-sobre-adiamento-da-reforma-tributaria"
+        },
         {
           "name": "NeoFeed",
           "url": "https://neofeed.com.br/poder/camara-envia-mensagem-no-grupo-o-controverso-projeto-de-lei-das-big-techs-foi-para-o-senado"
@@ -31,20 +35,9 @@
       ]
     },
     {
-      "title": "Governo e Congresso apresentam ao STF proposta para rastreabilidade de emendas",
-      "summary": "Executivo e Legislativo encaminharam ao Supremo Tribunal Federal uma proposta de código único para o rastreamento de emendas parlamentares. O mecanismo prevê implementação gradual em atendimento a determinações da Corte para maior transparência fiscal.",
-      "category": "Política & Mundo",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/governo-e-congresso-propoem-ao-stf-codigo-unico-para-rastrear-emendas"
-        }
-      ]
-    },
-    {
-      "title": "Reestruturação ministerial transfere Polícia Federal para nova pasta",
-      "summary": "O governo federal assinou medida provisória que transfere a Polícia Federal para o recém-criado Ministério da Segurança Pública. A medida foi oficializada durante cerimônia de promulgação da PEC da Segurança no Congresso Nacional.",
-      "category": "Economia & Investimentos",
+      "kicker": "GOVERNO & SEGURANÇA",
+      "headline": "Executivo cria Ministério da Segurança Pública com a transferência da Polícia Federal",
+      "body": "O governo federal oficializou a criação do Ministério da Segurança Pública e transferiu a estrutura da Polícia Federal para a nova pasta, enquanto a Abin permanecerá vinculada à Justiça. A medida foi assinada por meio de medida provisória durante a promulgação da PEC da Segurança no Congresso. A reconfiguração da Esplanada busca dar nova tração institucional ao combate ao crime, alterando o comando das principais forças investigativas do país.",
       "sources": [
         {
           "name": "InfoMoney",
@@ -53,10 +46,18 @@
       ]
     },
     {
-      "title": "Turistas estrangeiros injetam R$ 53 bilhões na economia brasileira até outubro",
-      "summary": "Dados do Ministério do Turismo apontam que o país superou a meta anual de visitantes internacionais no período acumulado até outubro. O desempenho robusto do setor contribuiu para a geração de 2,44 milhões de postos de trabalho.",
-      "category": "Política & Mundo",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Carga tributária elevada impulsiona mercado ilegal e estrangeiros injetam bilhões no turismo",
+      "body": "Um levantamento recente aponta que 73% dos brasileiros justificam a compra de produtos ilegais devido aos altos impostos cobrados no país, evidenciando o peso da tributação no consumo. Em contrapartida, o setor externo mostra resiliência com turistas estrangeiros injetando R$ 53 bilhões na economia nacional até outubro. Enquanto o ambiente interno lida com pressões fiscais, gestores financeiros avaliam que o Brasil mantém vantagens competitivas relevantes para investimentos na América Latina frente a vizinhos regionais.",
       "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/73-dos-brasileiros-apontam-impostos-altos-como-motivo-para-comprar-produtos-ilegais"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/brasil-ainda-e-melhor-que-argentina-para-investir-e-essas-sao-as-4-acoes-da-itau-asset-para-isso-lils"
+        },
         {
           "name": "Poder360",
           "url": "https://www.poder360.com.br/poder-economia/turistas-estrangeiros-gastaram-r-53-bilhoes-no-brasil-ate-outubro"
@@ -64,28 +65,13 @@
       ]
     },
     {
-      "title": "Aquisições e expansão movimentam o setor corporativo e de tecnologia",
-      "summary": "A plataforma catarinense Next Fit foi adquirida pela americana ABC Fitness, ampliando a consolidação no segmento de tecnologia para gestão. Paralelamente, a rede global Mixue iniciou sua expansão no interior paulista com a abertura de novas unidades.",
-      "category": "Negócios & Carreira",
+      "kicker": "NEGÓCIOS & TECNOLOGIA",
+      "headline": "Gigante chinesa expande operações no Brasil e o Instagram endurece regras para inteligência artificial",
+      "body": "A rede de fast food chinesa Mixue inaugurou sua primeira unidade fora da capital paulista, acelerando sua estratégia de expansão no mercado brasileiro. No setor tecnológico, o Instagram anunciou que passará a punir usuários que publicarem imagens realistas geradas por inteligência artificial sem aviso prévio. As novidades refletem tanto a atração do mercado consumidor interno para marcas globais quanto a urgência de transparência no ecossistema digital.",
       "sources": [
         {
           "name": "Mercado & Consumo",
           "url": "https://mercadoeconsumo.com.br/03/12/2026/foodservice/mixue-maior-rede-de-fast-food-do-mundo-chega-ao-abc-paulista-e-acelera-expansao-no-brasil"
-        },
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/startups/gigante-americana-compra-next-fit-e-da-saida-para-domo-vc-e-cloud9-capital"
-        }
-      ]
-    },
-    {
-      "title": "Meta lança assistente automatizado e Instagram endurece regras para imagens de IA",
-      "summary": "A Meta apresentou o assistente Muse, voltado à automação de rotinas complexas e produtividade digital, diferenciando-se de ferramentas conversacionais tradicionais. Simultaneamente, o Instagram anunciou medidas punitivas para conteúdos hiper-realistas gerados por inteligência artificial sem identificação prévia.",
-      "category": "Tecnologia & Ciência",
-      "sources": [
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/responde/para-que-serve-o-muse-da-meta-saiba-por-que-e-diferente-da-meta-ai"
         },
         {
           "name": "Canaltech",

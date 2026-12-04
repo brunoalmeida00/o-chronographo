@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-03T20:53:54-03:00",
+    "generated_at": "2026-12-03T21:30:01-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 155
@@ -13,6 +13,91 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "9b5903dc5fb536db",
+          "url": "https://www.poder360.com.br/poder-justica/toffoli-manda-governo-se-pronunciar-sobre-adiamento-da-reforma-tributaria",
+          "title": "Toffoli manda governo se pronunciar sobre adiamento da reforma tributária",
+          "title_pt": "Toffoli manda governo se pronunciar sobre adiamento da reforma tributária",
+          "summary_raw": "Ministro deu 5 dias para Congresso, Fazenda, Receita e Comitê Gestor se manifestarem sobre ação que pede suspensão da cobrança de CBS e IS em 2027",
+          "summary_pt": "O ministro deu prazo de 5 dias para órgãos federais e o Congresso se manifestarem sobre ação que pede suspensão de impostos.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T21:21:24-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "a5f4e3103990925d",
+          "url": "https://www.poder360.com.br/poder-economia/entenda-a-proposta-de-taxa-de-r-15-para-turistas-no-rio",
+          "title": "Entenda a proposta de taxa de R$ 15 para turistas no Rio",
+          "title_pt": "Entenda a proposta de taxa de R$ 15 para turistas no Rio",
+          "summary_raw": "Proposta estabelece cobrança diária por visitante; Comissão de Turismo é contrária e fala sobre riscos",
+          "summary_pt": "A proposta cria taxa diária por visitante na cidade. A Comissão de Turismo se posicionou contra a medida.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T21:15:43-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "1a1d295e68aa5432",
+          "url": "https://www.poder360.com.br/poder-partidos-politicos/flavio-critica-valdemar-e-rejeita-aproximacao-do-pl-com-lula",
+          "title": "Flávio critica Valdemar e rejeita aproximação do PL com Lula",
+          "title_pt": "Flávio critica Valdemar e rejeita aproximação do PL com Lula",
+          "summary_raw": "Senador descarta apoio a indicações do petista ao STF e questiona estratégia de negociação sobre os presos do 8 de Janeiro",
+          "summary_pt": "O senador rejeitou aproximação com o governo, descartou apoio a indicações ao STF e criticou negociações.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T21:07:13-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "91841bdef2b24ad3",
+          "url": "https://www.cnnbrasil.com.br/politica/aliados-derrotados-ainda-aguardam-posicao-de-lula-sobre-futuro-politico",
+          "title": "Aliados derrotados ainda aguardam posição de Lula sobre futuro político",
+          "title_pt": "Aliados derrotados ainda aguardam posição de Lula sobre futuro político",
+          "summary_raw": "Segundo apuração de Pedro Venceslau, 13 nomes esperam contato do petista; incerteza e apreensão marcam os bastidores do início do próximo mandato",
+          "summary_pt": "Treze nomes aguardam contato do presidente para definir rumos políticos. Bastidores são marcados por incerteza.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T21:00:12-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "e13503e7588790bc",
+          "url": "https://www.cnnbrasil.com.br/politica/policial-suspeito-de-integrar-a-turma-tem-prisao-mantida-pelo-stf",
+          "title": "Policial suspeito de integrar “A Turma” tem prisão mantida pelo STF",
+          "title_pt": "Policial suspeito de integrar “A Turma” tem prisão mantida pelo STF",
+          "summary_raw": "Anderson Wander da Silva Lima é apontado como responsável por monitorar, espionar e intimidar adversários de Vorcaro a mando do ex-banqueiro",
+          "summary_pt": "O STF manteve a prisão de policial suspeito de monitorar e intimidar adversários a mando de ex-banqueiro.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T21:00:08-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
         {
           "id": "0393b9cd0c377a25",
           "url": "https://www.poder360.com.br/poder-economia/turistas-estrangeiros-gastaram-r-53-bilhoes-no-brasil-ate-outubro",
@@ -31,6 +116,23 @@
           "ai_processed": true
         },
         {
+          "id": "ba2bebf97aa7da7c",
+          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/decisivo-no-vitoria-rene-e-eleito-revelacao-do-brasileirao-2026",
+          "title": "Decisivo no Vitória, Renê é eleito revelação do Brasileirão 2026",
+          "title_pt": "Decisivo no Vitória, Renê é eleito revelação do Brasileirão 2026",
+          "summary_raw": "Atacante marcou 13 gols na Série A e ajudou o clube a permanecer na elite para 2027",
+          "summary_pt": "O atacante marcou 13 gols na Série A e foi fundamental para a permanência do clube na elite do futebol.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T20:48:14-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
           "id": "1ee70000a5946ec6",
           "url": "https://www.poder360.com.br/poder-infra/combustivel-de-aviacao-encarece-107-e-pressiona-setor-diz-abear",
           "title": "Combustível de aviação encarece 107% e pressiona setor, diz Abear",
@@ -44,6 +146,23 @@
           "subtopic": null,
           "published_at": "2026-12-03T20:43:24-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "0616b6210f50c8fb",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-define-proximos-passos-apos-pedido-de-rescisao-de-yuri-alberto",
+          "title": "Corinthians define próximos passos após pedido de rescisão de Yuri Alberto",
+          "title_pt": "Corinthians define próximos passos após pedido de rescisão de Yuri Alberto",
+          "summary_raw": "Presidente do Corinthians, Osmar Stabile, revela não ter sido avisado sobre ação do atacante; audiência está marcada para próxima semana",
+          "summary_pt": "A diretoria informou não ter sido avisada sobre a ação do atleta. Audiência sobre o caso ocorrerá na próxima semana.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T20:40:21-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
           "boosted": false,
           "ai_processed": true
         },
@@ -95,7 +214,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T20:28:52-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": true
         },
         {
@@ -150,6 +269,23 @@
           "ai_processed": true
         },
         {
+          "id": "9ff00bf93f0d4af9",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor",
+          "title": "Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor",
+          "title_pt": "Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor",
+          "summary_raw": "A Empresa Brasil de Comunicação (EBC) promove, de 9 a 12 de dezembro, em Brasília (DF), o II Encontro da Rede Nacional de Comunicação Pública (RNCP) deste ano. Com o tema “Rumos da Comunicação Pública nos 20 anos da EBC”, a programação vai reunir representantes das emissoras parceiras para fazer um balanço da atuação da Rede, fortalecer a articulação institucional e discutir as perspectivas para o futuro da comunicação pública. A agenda também marca o início das comemorações pelos 20 anos da EBC, celebrados em 2027. As atividades de quinta-feira (10) e sexta-feira (11) pela manhã serão abertas ao público geral e acontecem na sala 3 do Cinesystem Caixa, no Casa Park. Na sexta-feira à tarde, a sede da EBC também recebe uma reunião aberta do Sistema Nacional de Participação Social na Comunicação Pública (Sinpas). A programação se estende até sábado (12), quando as emissoras estão convidadas a acompanhar a final do Festival de Música Rádio Nacional, que integra as celebrações pelos 90 anos da emissora. “A EBC chega aos seus 20 anos reafirmando o protagonismo da comunicação pública em um momento de profundas transformações tecnológicas e sociais. A expansão da RNCP e a liderança da EBC na implantação da TV 3.0 nos colocam diante de uma oportunidade histórica de ressignificar o papel da comunicação pública no Brasil. Queremos que essa nova etapa seja construída coletivamente, com a participação das emissoras parceiras e da sociedade, tendo como horizonte a democratização do acesso à informação e à cultura, a valorização da diversidade brasileira e o fortalecimento da democracia”, afirma a diretora-presidente da EBC, Antonia Pellegrino. A expansão e o fortalecimento da RNCP também são destacados pelo diretor-geral da EBC, Thiago Regotto. “Fizemos história ao longo deste ano com a expansão recorde da RNCP, que atualmente conta com 119 parceiras de televisão e outras 172 de rádio distribuídas em todo o Brasil, parte delas já em funcionamento e outras em implantação. Essa integração funciona nos dois sentidos: a EBC leva a programação de seus veículos a novas localidades, enquanto conteúdos produzidos pelas emissoras parceiras podem ganhar projeção nacional por meio da TV Brasil, da Rádio Nacional e da Rádio MEC. Uma das estratégias foi a reorganização das nossas grades para facilitar essa troca e ampliar a participação das parceiras em nossas emissoras. A cobertura das eleições, que mobilizou dezenas de emissoras de rádio e TV de todas as regiões do país, é um dos exemplos que mostrou a força dessa união”, ressalta Regotto. O diretor-geral complementa que o II Encontro da RNCP deste ano deve ajudar a transformar o diálogo entre as emissoras e a sociedade em caminhos para o futuro. “Queremos reunir diferentes experiências, identificar mais possibilidades de cooperação e construir uma visão comum para os próximos anos. É dessa conexão que podem surgir novas formas de fortalecer a rede, a comunicação pública e a própria democracia”, diz Regotto. Programação As atividades começam na quarta-feira (9), com duas agendas de articulação institucional. Às 10h30, no auditório do segundo andar da Agência Nacional de Telecomunicações (Anatel), será lançada a trilha de cursos “Comunicação Pública e Audiovisual”, desenvolvida pela EBC em parceria com a Escola Solano Trindade de Cultura e Economia Criativa (Escult), do Ministério da Cultura (MinC). À tarde, às 14h30, no mesmo auditório, será realizado o evento anual de encerramento do Programa Brasil Digital. Coordenada pelo Ministério das Comunicações, a política pública implanta estações de televisão digital e amplia a presença dos canais da EBC e Câmara dos Deputados em municípios ainda não atendidos. Foi graças ao programa Brasil Digital que a RNCP avançou de forma histórica em 2026. Na quinta-feira (10), começam as atividades próprias do encontro da RNCP, com abertura oficial às 10h, no Cinesystem Caixa, Casa Park, sala 3. A programação aberta ao público inclui o lançamento do Selo EBC 20 anos e o painel “EBC 3.0: Perspectivas para o futuro da Empresa Brasil de Comunicação”. O painel de abertura tratará das perspectivas para a empresa e da transição para um novo ciclo. Serão apresentados documentos preparados para contribuir com esse debate, entre eles o relatório do Grupo de Trabalho EBC 3.0, elaborado com a participação de mais de 400 profissionais da Empresa. As propostas englobam temas relacionados à modernização institucional, transformação digital, sustentabilidade financeira, valorização dos profissionais e fortalecimento da RNCP. Às 14h30 da quinta-feira (10), os integrantes da RNCP se reúnem na Sala de Capacitação da sede da EBC para fazer um balanço da atuação da rede e discutir perspectivas para o próximo período. Na sexta-feira (11), a partir das 10h, também no Cinesystem Caixa, acontece o debate “Rumos da Comunicação Pública nos 20 anos da EBC”, aberto à sociedade. No mesmo dia, às 14h30, a sede da EBC recebe reunião aberta do Sistema Nacional de Participação Social na Comunicação Pública (Sinpas). Às 16h30, a programação prevê visita à estação de TV 3.0 e outras instalações da empresa. No sábado (12) pela manhã, os participantes do Encontro visitam o Parque do Rodeador, em Brazlândia (DF), onde está instalado o complexo de transmissão de rádio da EBC, reconhecido como um dos maiores da América Latina. À noite, as parceiras da Rede estão convidadas para a final do Festival de Música Rádio Nacional, na Caixa Cultural Brasília. O evento vai reunir os artistas finalistas e terá show especial de Teresa Cristina, em celebração aos 90 anos da emissora. Programação 09/12 - quarta-feira 10h30 - Auditório Anatel – 2º andar: Lançamento da trilha de cursos Escult \"Comunicação Pública e Audiovisual\" em parceria com o Ministério da Cultura. 14h30 - Auditório Anatel – 2º andar: Evento de Encerramento Anual do Programa Brasil Digital. 10/12 - quinta-feira 10h às 13h - Cinesystem Caixa - Casa Park – Sala 3: Abertura encontro RNCP Lançamento do Selo EBC 20 anos Painel EBC 3.0: Perspectivas para o futuro da Empresa Brasil de Comunicação 14h30 - EBC - Sala de Capacitação Reunião da RNCP: Balanço e Perspectivas 11/12 - sexta-feira 10h - Cinesystem Caixa - Casa Park – Sala 3 - Rumos da Comunicação Pública nos 20 anos da EBC 11h30 - Encerramento Encontro RNCP 14h30 - EBC - Sala de Capacitação: Reunião aberta do Sistema Nacional de Participação Social na Comunicação Pública (Sinpas). 16h30 - Visita à estação de TV 3.0 e à sede da EBC em Brasília 12/12 - sábado 09h - Visita ao Parque do Rodeador 19h - Grande final do 17º Festival da Rádio Nacional e show de 90 anos da Rádio Nacional com Teresa Cristina, na Caixa Cultural Brasília.",
+          "summary_pt": "Evento em Brasília reúne representantes de emissoras parceiras para discutir os rumos do setor nos 20 anos da EBC.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T20:23:00-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
           "id": "6159bc4655f3af94",
           "url": "https://www.cnnbrasil.com.br/agro/reforma-tributaria-e-escala-6x1-preocupam-setor-de-alimentacao-animal",
           "title": "Reforma tributária e escala 6×1 preocupam setor de alimentação animal",
@@ -163,6 +299,23 @@
           "subtopic": null,
           "published_at": "2026-12-03T20:22:19-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "20b09d342ed3d003",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte",
+          "title": "Incêndio de grandes proporções destrói supermercado em Belo Horizonte",
+          "title_pt": "Incêndio de grandes proporções destrói supermercado em Belo Horizonte",
+          "summary_raw": "Um incêndio de grandes proporções tomou conta de um supermercado em Belo Horizonte na tarde desta quinta-feira (3). Segundo o Corpo de Bombeiros, o fogo começou por volta das 13h07 em uma academia que funcionava no mesmo prédio, localizado no bairro Santa Efigênia, e se espalhou pelo supermercado. Ao menos três pessoas foram levadas ao hospital devido à inalação de fumaça. Não há informações sobre mortos. Dez viaturas do Corpo de Bombeiros foram para o local. Perto das 17h, as equipes ainda combatiam o fogo. A densa fumaça escura podia ser vista de vários pontos da cidade, de acordo com vídeos postados nas redes sociais. A Polícia Militar (PM) chegou no local antes dos bombeiros e isolou a área. “Ajudamos na retirada das pessoas que ainda estavam próximas ao supermercado ou ao local do incêndio”, explicou à imprensa o capitão da PM Franco Assunção. Segundo a imprensa local, o Hospital das Clínicas da Universidade Federal de Minas Gerais, localizado próximo ao supermercado, teve que ser evacuado parcialmente. Com o incêndio, parte do teto do prédio onde ficam o supermercado e a academia cedeu . As autoridades investigam as causas do incêndio. *Com informações da TV Brasil",
+          "summary_pt": "O fogo começou em uma academia e atingiu o estabelecimento comercial na capital mineira. Bombeiros atuaram no local.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-03T20:21:00-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
           "boosted": false,
           "ai_processed": true
         },
@@ -172,7 +325,7 @@
           "title": "Setor de ração animal deve crescer até 4% em 2027, aponta Sindirações",
           "title_pt": "Setor de ração animal deve crescer até 4% em 2027, aponta Sindirações",
           "summary_raw": "Entidade alerta para maior pressão nos custos de produção e orienta foco na rentabilidade em ano desafiador",
-          "summary_pt": "Entidade alerta para maior pressão nos custos de produção e orienta foco na rentabilidade em ano desafiador",
+          "summary_pt": "O setor de ração animal projeta crescimento de até 4% em 2027. A entidade aponta custos maiores e foca na rentabilidade.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -180,8 +333,8 @@
           "subtopic": null,
           "published_at": "2026-12-03T20:15:27-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
+          "boosted": true,
+          "ai_processed": true
         },
         {
           "id": "faf40ca4a1480435",
@@ -189,7 +342,7 @@
           "title": "Presidente do Cruzeiro aponta permanência de Gabigol: “Ficar no Santos”",
           "title_pt": "Presidente do Cruzeiro aponta permanência de Gabigol: “Ficar no Santos”",
           "summary_raw": "Pedro Lourenço revela desejo do atacante em permanecer no Peixe, mas descarta novo empréstimo",
-          "summary_pt": "Pedro Lourenço revela desejo do atacante em permanecer no Peixe, mas descarta novo empréstimo",
+          "summary_pt": "O presidente do Cruzeiro indicou a permanência de Gabigol no Santos. Dirigente revelou o desejo do atleta, mas descartou novo empréstimo.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -198,7 +351,7 @@
           "published_at": "2026-12-03T20:15:16-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "c7947b66d8cb3c11",
@@ -206,7 +359,7 @@
           "title": "Durigan diz ter adiado benefícios às aéreas por causa das eleições",
           "title_pt": "Durigan diz ter adiado benefícios às aéreas por causa das eleições",
           "summary_raw": "Ministro da Fazenda afirma ter discutido com seu sucessor, Luiz Carlos Trabuco, demandas tributárias do setor aéreo",
-          "summary_pt": "Ministro da Fazenda afirma ter discutido com seu sucessor, Luiz Carlos Trabuco, demandas tributárias do setor aéreo",
+          "summary_pt": "O Ministério da Fazenda afirmou ter adiado benefícios fiscais para companhias aéreas devido às eleições. O tema foi debatido com demandas do setor.",
           "source": "Poder360",
           "source_domain": "poder360.com.br",
           "lang": "pt",
@@ -215,7 +368,7 @@
           "published_at": "2026-12-03T20:09:23-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "967628a5edbe178f",
@@ -223,7 +376,7 @@
           "title": "França enfrentou o ano mais quente já registrado em 2026",
           "title_pt": "França enfrentou o ano mais quente já registrado em 2026",
           "summary_raw": "Índice ficou 3,3 °C acima dos níveis pré-industriais — período definido entre 1850 e 1900, antes da disseminação do uso de combustíveis fósseis",
-          "summary_pt": "Índice ficou 3,3 °C acima dos níveis pré-industriais — período definido entre 1850 e 1900, antes da disseminação do uso de combustíveis fósseis",
+          "summary_pt": "A França registrou em 2026 o seu ano mais quente da história. A temperatura ficou 3,3 °C acima dos níveis pré-industriais.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -232,7 +385,7 @@
           "published_at": "2026-12-03T20:04:42-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "3ac2f9ea4391987b",
@@ -240,7 +393,7 @@
           "title": "EUA e Peru firmam acordo para detecção de grupos criminosos e terroristas",
           "title_pt": "EUA e Peru firmam acordo para detecção de grupos criminosos e terroristas",
           "summary_raw": "Tratado, firmado no âmbito do Programa de Alertas Migratórios Transnacionais de Identificação Biométrica dos Estados Unidos permite o intercâmbio de dados migratórios entre as nações",
-          "summary_pt": "Tratado, firmado no âmbito do Programa de Alertas Migratórios Transnacionais de Identificação Biométrica dos Estados Unidos permite o intercâmbio de dados migratórios entre as…",
+          "summary_pt": "Estados Unidos e Peru assinaram acordo para detectar grupos criminosos e terroristas. O tratado prevê troca de dados migratórios.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -249,7 +402,7 @@
           "published_at": "2026-12-03T20:03:38-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "dfd5d49129cdd820",
@@ -257,7 +410,7 @@
           "title": "São Paulo quer redução salarial de Lucas Moura para renovar contrato",
           "title_pt": "São Paulo quer redução salarial de Lucas Moura para renovar contrato",
           "summary_raw": "Com contrato se encerrando, meia-atacante segue nos planos para 2027, mas presidente Harry Massis defende corte nos vencimentos",
-          "summary_pt": "Com contrato se encerrando, meia-atacante segue nos planos para 2027, mas presidente Harry Massis defende corte nos vencimentos",
+          "summary_pt": "O São Paulo estuda a renovação do meia-atacante Lucas Moura para 2027. A diretoria avalia propor uma redução nos salários do atleta.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -266,7 +419,7 @@
           "published_at": "2026-12-03T20:00:19-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "cac23ac908affff3",
@@ -274,7 +427,7 @@
           "title": "Fuvest realiza segunda fase do vestibular entre domingo e segunda-feira",
           "title_pt": "Fuvest realiza segunda fase do vestibular entre domingo e segunda-feira",
           "summary_raw": "Realizam o teste 31.682 vestibulandos convocados para esta etapa, que disputam 8.147 vagas na Universidade de São Paulo; os portões abrem às 12h e fecham às 13h",
-          "summary_pt": "Realizam o teste 31.682 vestibulandos convocados para esta etapa, que disputam 8.147 vagas na Universidade de São Paulo; os portões abrem às 12h e fecham às 13h",
+          "summary_pt": "A Fuvest realiza a segunda fase de seu vestibular com mais de 31 mil candidatos. O processo disputa vagas disponíveis na Universidade de São Paulo.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -283,160 +436,7 @@
           "published_at": "2026-12-03T19:56:42-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
           "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "bd9ff2d65ef114fb",
-          "url": "https://www.poder360.com.br/poder-economia/elo-compra-naming-rights-do-mane-garrincha-por-5-anos",
-          "title": "Elo compra naming rights do Mané Garrincha por 5 anos",
-          "title_pt": "Elo compra naming rights do Mané Garrincha por 5 anos",
-          "summary_raw": "Estádio de Brasília passa a se chamar Arena Elo Mané Garrincha; valor do contrato não foi divulgado",
-          "summary_pt": "Estádio de Brasília passa a se chamar Arena Elo Mané Garrincha; valor do contrato não foi divulgado",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:49:37-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "f6937740dd419e2a",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
-          "title": "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
-          "title_pt": "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
-          "summary_raw": "O governo federal anunciou nesta quinta-feira (3) medidas econômicas de ajuda ao setor aéreo. O objetivo é reduzir o impacto do preço do querosene de aviação no custo dos voos e, consequentemente, contribuir para a redução no preço das passagens. São três medidas de auxílio ao setor. A primeira é a abertura de uma linha de crédito de até R$ 3 bilhões para capital de giro. Essas linhas serão operadas pelo Banco do Brasil com garantia da União. Notícias relacionadas: CMN regulamenta linha emergencial para auxílio a companhias aéreas. Petrobras reajusta preço médio do querosene de aviação em 0,8%. “A concessão dependerá do cumprimento dos critérios e de declarações das empresas sobre inexistência de impedimentos à contratação (inclusive judiciais e extrajudiciais, nacionais ou internacionais), impactos negativos da alta dos combustíveis, efeitos sobre a capacidade operacional e compatibilidade entre o fluxo de caixa previsto e as obrigações assumidas”, informou o Planalto. A outra medida é a prorrogação de cobranças de tarifa de navegação aérea. Foi postergada para dezembro, com previsão de uma nova postergação para dezembro de 2027. Essa tarifa é cobrada das empresas aéreas pelo uso das instalações e serviços do aeroporto, do ambiente aeroportuário, de navegação aérea ou segurança da aviação, incluindo instalações e serviços correlatos. A terceira medida de auxílio ao setor aéreo diz respeito à alíquota no leasing de aeronaves e motores. A MP mantém, durante 2027, a alíquota de 3% do Imposto de Renda Retido na Fonte (IRRF) sobre pagamentos ao exterior referentes ao arrendamento mercantil (leasing) de aeronaves e motores. A MP evita o aumento para 15%, como estava previsto para janeiro de 2027. O leasing é uma modalidade de arrendamento amplamente utilizada pelas companhias aéreas para compor e renovar suas frotas, atualizar tecnologias e adequar a capacidade de operação. Segundo dados do setor, os contratos de arrendamento de aeronaves e motores representam cerca de 12% a 15% dos custos operacionais das empresas. “O que nós estamos fazendo hoje é mitigando o impacto sob a pressão dos preços das passagens, que cresceram por questões que fogem às definições do nosso governo, que são questões geopolíticas, da guerra, por exemplo, entre os Estados Unidos e o Irã, que fez com que nós tivéssemos o preço do querosene de aviação aumentado”, explicou o ministro de Portos e Aeroportos, Tomé Barros. De acordo com o presidente da Associação Brasileira das Empresas Aéreas (Abear), Juliano Noman, o custo das empresas aéreas com combustível aumentou de 30% para 46%. Por isso, ele agradeceu o governo pelas medidas anunciadas hoje. “O sentimento de confiança está renovado no setor. Confiança que nos faz, com todas as adversidades, continuar investindo”. As ações foram tomadas a partir de uma Medida Provisória (MP) assinada pelo presidente Luiz Inácio Lula da Silva antes de embarcar para Montevidéu , onde participará da 69ª Cúpula do Mercosul. O anúncio foi feito pelo vice-presidente, Geraldo Alckmin, e os ministros da Fazenda, Dario Durigan, e de Portos e Aeroportos, Tomé Barros.",
-          "summary_pt": "O governo federal anunciou nesta quinta-feira (3) medidas econômicas de ajuda ao setor aéreo. O objetivo é reduzir o impacto do preço do querosene de aviação no custo dos voos e…",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:46:00-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "25dd6c42eedf9a81",
-          "url": "https://www.cnnbrasil.com.br/nacional/centro-oeste/go/justica-mantem-fornecimento-de-remedio-contra-cancer-fora-do-sus-a-idoso",
-          "title": "Justiça mantém fornecimento de remédio contra câncer fora do SUS a idoso",
-          "title_pt": "Justiça mantém fornecimento de remédio contra câncer fora do SUS a idoso",
-          "summary_raw": "Tratamento do paciente prevê uso diário de medicamento, cujo custo mensal é estimado em R$ 9,7 mil, enquanto o valor anual chega a cerca de R$ 116,5 mil",
-          "summary_pt": "Tratamento do paciente prevê uso diário de medicamento, cujo custo mensal é estimado em R$ 9,7 mil, enquanto o valor anual chega a cerca de R$ 116,5 mil",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:43:48-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "bd57d8454ec1a253",
-          "url": "https://www.cnnbrasil.com.br/internacional/maior-passagem-de-fauna-do-mundo-e-inaugurada-na-california",
-          "title": "Maior passagem de fauna do mundo é inaugurada na Califórnia",
-          "title_pt": "Maior passagem de fauna do mundo é inaugurada na Califórnia",
-          "summary_raw": "Passarela Wallis Annenberg, coberta por plantas nativas, foi construída sobre 10 faixas da movimentada rodovia 101 em Agoura Hills, a noroeste de Los Angeles",
-          "summary_pt": "Passarela Wallis Annenberg, coberta por plantas nativas, foi construída sobre 10 faixas da movimentada rodovia 101 em Agoura Hills, a noroeste de Los Angeles",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:42:56-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "6e4d79f088ca2258",
-          "url": "https://www.cnnbrasil.com.br/nacional/brasil/chileno-acusado-de-racismo-em-voo-deixa-o-brasil-quem-me-conhece-sabe",
-          "title": "Chileno acusado de racismo em voo deixa o Brasil: “Quem me conhece sabe”",
-          "title_pt": "Chileno acusado de racismo em voo deixa o Brasil: “Quem me conhece sabe”",
-          "summary_raw": "Germán Naranjo Maldini teve medidas cautelares reduzidas pela Justiça brasileira; ao desembarcar, afirmou que não estava em pleno controle de suas faculdades mentais durante o episódio",
-          "summary_pt": "Germán Naranjo Maldini teve medidas cautelares reduzidas pela Justiça brasileira; ao desembarcar, afirmou que não estava em pleno controle de suas faculdades mentais durante o…",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:41:03-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "1d8832b11b729566",
-          "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/premio-brasil-olimpico-rebeca-andrade-e-lucas-pinheiro-sao-atletas-do-ano",
-          "title": "Prêmio Brasil Olímpico: Rebeca Andrade e Lucas Pinheiro são Atletas do Ano",
-          "title_pt": "Prêmio Brasil Olímpico: Rebeca Andrade e Lucas Pinheiro são Atletas do Ano",
-          "summary_raw": "Ginasta teve ano de retomada com título mundial; esquiador fez história com primeiro ouro do Brasil em Jogos de Inverno",
-          "summary_pt": "Ginasta teve ano de retomada com título mundial; esquiador fez história com primeiro ouro do Brasil em Jogos de Inverno",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:41:02-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "19bad771e8182b02",
-          "url": "https://www.poder360.com.br/poder-governo/governo-anuncia-r-3-bilhoes-em-credito-para-companhias-aereas",
-          "title": "Governo anuncia R$ 3 bilhões em crédito para companhias aéreas",
-          "title_pt": "Governo anuncia R$ 3 bilhões em crédito para companhias aéreas",
-          "summary_raw": "Pacote mantém alíquota de 3% do Imposto de Renda sobre o arrendamento de aeronaves e adia pagamento de tarifas de navegação",
-          "summary_pt": "Pacote mantém alíquota de 3% do Imposto de Renda sobre o arrendamento de aeronaves e adia pagamento de tarifas de navegação",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:40:43-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "dbed8e154e025823",
-          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-de-ny-fecham-sem-coesao-e-acoes-ligadas-a-cripto-tombam-apos-alerta",
-          "title": "Bolsas de NY fecham sem coesão e ações ligadas a cripto tombam após alerta",
-          "title_pt": "Bolsas de NY fecham sem coesão e ações ligadas a cripto tombam após alerta",
-          "summary_raw": "Mercado espera dados do payroll enquando digerem audiência do CEO da Nvidia, Jensen Huang, no Congresso norte-americano",
-          "summary_pt": "Mercado espera dados do payroll enquando digerem audiência do CEO da Nvidia, Jensen Huang, no Congresso norte-americano",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:40:19-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "01552c6e8ea8b64f",
-          "url": "https://www.cnnbrasil.com.br/infra/absae-ve-conteudo-local-e-desagio-de-dois-digitos-no-2o-leilao-de-baterias",
-          "title": "Absae vê conteúdo local e deságio de dois dígitos no 2º leilão de baterias",
-          "title_pt": "Absae vê conteúdo local e deságio de dois dígitos no 2º leilão de baterias",
-          "summary_raw": "Presidente da associação vê vantagem no crédito público para equipamentos produzidos no Brasil; mercado espera contratação de até 2 GW na sexta-feira (4)",
-          "summary_pt": "Presidente da associação vê vantagem no crédito público para equipamentos produzidos no Brasil; mercado espera contratação de até 2 GW na sexta-feira (4)",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-03T19:35:09-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         }
       ]
     },
@@ -446,6 +446,23 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "46e9e44a282504c3",
+          "url": "https://www.meioemensagem.com.br/gente/acontece-no-meio/daniell-rezende-assume-criacao-executiva-da-leo",
+          "title": "Daniell Rezende assume criação executiva da Leo",
+          "title_pt": "Daniell Rezende assume criação executiva da Leo",
+          "summary_raw": "A Leo anuncia a chegada de Daniell Rezende como diretor-executivo de criação. O executivo passa a integrar a liderança da área comandada por Vinicius Stanzione, diretor criativo da agência. Com mais de duas décadas de trajetória no mercado publicitário, o executivo soma passagens por agências no Brasil e no exterior. Nos últimos dois anos, atuou como diretor-executivo de criação da Lovely, foi diretor de criação da AlmapBBDO e teve passagens por Africa, Publicis Groupe, Artplan,...",
+          "summary_pt": "O profissional chega para integrar a liderança da área criativa sob o comando de Vinicius Stanzione.",
+          "source": "Meio & Mensagem",
+          "source_domain": "meioemensagem.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-03T21:09:10-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
         {
           "id": "e4a667a61cf54e5a",
           "url": "https://neofeed.com.br/poder/camara-envia-mensagem-no-grupo-o-controverso-projeto-de-lei-das-big-techs-foi-para-o-senado",
@@ -477,7 +494,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T19:05:46-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -596,7 +613,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T17:21:12-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -732,7 +749,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T15:59:43-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -800,7 +817,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T15:13:00-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -834,7 +851,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T14:59:25-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -851,24 +868,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T14:55:00-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "4a0f3cb822f3f34b",
-          "url": "https://www.meioemensagem.com.br/marketing/befour-investe-r-20-milhoes-e-assume-teatro-gazeta",
-          "title": "Befoür investe R$ 20 milhões e assume Teatro Gazeta",
-          "title_pt": "Befoür investe R$ 20 milhões e assume Teatro Gazeta",
-          "summary_raw": "A Befoür assume a gestão e a operação do Teatro Gazeta, localizado na Avenida Paulista, em São Paulo. A agência de brand experience e live marketing prevê investir R$ 20 milhões na reforma do espaço, com planos de reinauguração para o fim de 2027. A operação ocorre em parceria com a Fundação Cásper Líbero, que encerrou o contrato com a R&M Brasil Produções, responsável pela gestão do Teatro Gazeta por 23 anos. Como será a...",
-          "summary_pt": "A Befoür assume a gestão e a operação do Teatro Gazeta, localizado na Avenida Paulista, em São Paulo.",
-          "source": "Meio & Mensagem",
-          "source_domain": "meioemensagem.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-03T14:51:16-03:00",
-          "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         }
       ]
@@ -902,7 +902,7 @@
           "title": "Governo transfere PF para Ministério da Segurança Pública; Abin ficará na Justiça",
           "title_pt": "Governo transfere PF para Ministério da Segurança Pública; Abin ficará na Justiça",
           "summary_raw": "Presidente assinou medida provisória que cria ministério durante promulgação da PEC da Segurança em cerimônia no Congresso",
-          "summary_pt": "Presidente assinou medida provisória que cria ministério durante promulgação da PEC da Segurança em cerimônia no Congresso",
+          "summary_pt": "Uma medida provisória transferiu a Polícia Federal para o Ministério da Segurança Pública. A Abin foi alocada na pasta da Justiça.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -911,7 +911,7 @@
           "published_at": "2026-12-03T19:41:12-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "bb4dde6dd0714847",
@@ -919,7 +919,7 @@
           "title": "Trump sinaliza que seu apoio a Jensen Huang, da Nvidia, tem limites",
           "title_pt": "Trump sinaliza que seu apoio a Jensen Huang, da Nvidia, tem limites",
           "summary_raw": "O presidente Trump disse ao The New York Times que os republicanos devem se sentir à vontade para investigar Huang e sua empresa. As declarações ocorrem enquanto o apoio do presidente ao CEO da Nvidia se torna um passivo político",
-          "summary_pt": "O presidente Trump disse ao The New York Times que os republicanos devem se sentir à vontade para investigar Huang e sua empresa.",
+          "summary_pt": "O presidente Donald Trump afirmou que seu apoio ao CEO da Nvidia, Jensen Huang, possui limites. Ele indicou que investigações republicanas são possíveis.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -927,8 +927,8 @@
           "subtopic": null,
           "published_at": "2026-12-03T19:36:22-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
-          "ai_processed": false
+          "boosted": true,
+          "ai_processed": true
         },
         {
           "id": "ab684d601c6b1600",
@@ -961,7 +961,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T19:30:02-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1080,7 +1080,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T18:52:33-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1097,7 +1097,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T18:50:47-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1165,7 +1165,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T16:01:00-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1199,7 +1199,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T13:29:00-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1233,7 +1233,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T09:00:00-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1284,7 +1284,7 @@
           "subtopic": null,
           "published_at": "2026-12-02T20:25:46-03:00",
           "fetched_at": "2026-12-02T21:59:45-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1428,7 +1428,7 @@
           "subtopic": null,
           "published_at": "2026-12-03T17:28:38-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1462,23 +1462,6 @@
           "subtopic": null,
           "published_at": "2026-12-03T16:58:00-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "c2a4d0fdcd7981d2",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUtiRDVqTFdwS0tZOHNyQThWVGs0MnRRWE8xRl8zVGdfTlBvRS1CNlVOaW84T3hLNWt3UURfYlZDTG9RYjRselJFeDRCUWszdTZnNjVZVVN2Q2ZhX0hUanN0VFNsdzlPSTZWZ0xoYU5HTDNwRlhLc2R2RGxIWV9heGNOaFM4Rnh6ejdPYmViRnBRTktCRS1UQmNPckc3M1laQWpZaHRtNndqc1l0RG5mRTNn",
-          "title": "Claro confirma fim da TV via satélite: 1,2 milhão de assinantes terão que migrar",
-          "title_pt": "Claro confirma fim da TV via satélite: 1,2 milhão de assinantes terão que migrar",
-          "summary_raw": "",
-          "summary_pt": "Claro confirma fim da TV via satélite: 1,2 milhão de assinantes terão que migrar",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tech-ciencia",
-          "subtopic": null,
-          "published_at": "2026-12-03T16:25:35-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
           "boosted": false,
           "ai_processed": false
         },
@@ -1736,6 +1719,23 @@
           "fetched_at": "2026-12-03T19:38:04-03:00",
           "boosted": false,
           "ai_processed": false
+        },
+        {
+          "id": "d311c46375076a77",
+          "url": "https://tecnoblog.net/noticias/mercado-de-tablets-piratas-cresceu-50-no-brasil-diz-abinee",
+          "title": "Mercado de tablets piratas cresceu 50% no Brasil, diz Abinee",
+          "title_pt": "Mercado de tablets piratas cresceu 50% no Brasil, diz Abinee",
+          "summary_raw": "Entidade estima que 300 mil aparelhos foram vendidos fora do mercado oficial em 2026. No setor de smartphones, mercado irregular recuou de 15% para 13%. Mercado de tablets piratas cresceu 50% no Brasil, diz Abinee",
+          "summary_pt": "Entidade estima que 300 mil aparelhos foram vendidos fora do mercado oficial em 2026. No setor de smartphones, mercado irregular recuou de 15% para 13%.",
+          "source": "Tecnoblog",
+          "source_domain": "tecnoblog.net",
+          "lang": "pt",
+          "section_id": "tech-ciencia",
+          "subtopic": null,
+          "published_at": "2026-12-03T13:43:08-03:00",
+          "fetched_at": "2026-12-03T21:30:01-03:00",
+          "boosted": false,
+          "ai_processed": false
         }
       ]
     },
@@ -1759,7 +1759,7 @@
           "subtopic": "Relojoaria",
           "published_at": "2026-12-03T18:32:21-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1810,7 +1810,7 @@
           "subtopic": "Relojoaria",
           "published_at": "2026-12-03T12:35:00-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1861,7 +1861,7 @@
           "subtopic": "Relojoaria",
           "published_at": "2026-12-03T07:46:21-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1878,7 +1878,7 @@
           "subtopic": "Relojoaria",
           "published_at": "2026-12-03T06:32:17-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1895,7 +1895,7 @@
           "subtopic": "Perfumaria",
           "published_at": "2026-12-03T05:11:54-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -1963,8 +1963,14 @@
           "subtopic": "Perfumaria",
           "published_at": "2026-12-02T16:50:26-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "O Imparcial",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNlNEUjZueHpBcXBMTzZaMndDRFNPaExSWHNBRmFqWl9iS3cyOTZ5RVFkYjdTSFRzX0kyNWhvSFplbTBFR2pWY3VWYlhDQ0dOQXJ4Z2xGX09mdEl0TEpaM2h0ekxWRjhvNUNFbVB0NkRiN3ViVWhza3JjQU1GaEZPbmpOZFUzY2pNM2tLTXNtOG5ueFg2WGZFcFVucG9iRG9JYmxyVDVaSWYxVC1nT0RsLWprQ19qc1FUTHVkQ29fSldHT1lTdHgxMjQ4VHhRTUZiQUE"
+            }
+          ]
         },
         {
           "id": "d1cf91c971ce4890",
@@ -1997,7 +2003,7 @@
           "subtopic": "Relojoaria",
           "published_at": "2026-12-02T15:18:08-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -2014,7 +2020,7 @@
           "subtopic": "Perfumaria",
           "published_at": "2026-12-02T15:15:00-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -2031,7 +2037,7 @@
           "subtopic": "Relojoaria",
           "published_at": "2026-12-02T09:30:00-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -2065,7 +2071,7 @@
           "subtopic": "Perfumaria",
           "published_at": "2026-12-01T19:57:19-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -2133,7 +2139,7 @@
           "subtopic": "Moda Masculina",
           "published_at": "2026-11-29T02:00:00-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -2167,7 +2173,7 @@
           "subtopic": "Moda Masculina",
           "published_at": "2026-11-27T16:35:00-03:00",
           "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": false
         }
       ]
@@ -2182,7 +2188,7 @@
         "title": "Chefe da segurança cibernética alemã alerta que empresas e Estado não estão preparados para ataques de IA",
         "title_pt": "Chefe da segurança cibernética alemã alerta que empresas e Estado não estão preparados para ataques de IA",
         "summary_raw": "",
-        "summary_pt": "Chefe da segurança cibernética alemã alerta que empresas e Estado não estão preparados para ataques de IA",
+        "summary_pt": "A segurança cibernética alemã alerta para vulnerabilidades corporativas e estatais diante de ataques com inteligência artificial.",
         "source": "UOL Notícias",
         "source_domain": "noticias.uol.com.br",
         "lang": "pt",
@@ -2191,7 +2197,7 @@
         "published_at": "2026-12-03T19:49:31-03:00",
         "fetched_at": "2026-12-03T20:53:54-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "7ab19f84f4e5c0cd",
@@ -2225,7 +2231,13 @@
         "published_at": "2026-12-03T18:35:00-03:00",
         "fetched_at": "2026-12-03T20:53:54-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": false,
+        "related_sources": [
+          {
+            "name": "Portal do Holanda",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1pFUWdGbzQ2S09YUXY3SzFUOUJFNWVqMUVZN3FhcXpHYXNJSmlRcjc5OHYtMjB6U05SOXFQRzN3MzMtbEVWMERfbkNSWjBzdXMxakdRbGhOTTZ0UDBWRDZwU3pfbzQ3eDY3QnlYNmNYR0VhUmU0azQyY1Q2azdvSW55a1BReTNfOXY4aV9R"
+          }
+        ]
       },
       {
         "id": "ea973c78ffcf9ee8",
@@ -2258,6 +2270,23 @@
         "subtopic": "Negócios",
         "published_at": "2026-12-03T17:38:00-03:00",
         "fetched_at": "2026-12-03T19:38:04-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "42ab0e62d1418bdd",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdGZNQ09LZ0hlX2xzYm9HejhfcVIwQmFJMDhTbk9iaGdkVkJLTGZWT3ZialdENVJvd01ndUJjR2dYM2phdWdmZlBETXFBTDhkdW9LTmVLRmJoVGtFckMxaHBsRGZYOTZ0MXZ5RmN2Z2FjZFZzSkJXRFl5OUxNYTNWOUZyblozcVY4MDZxU29HUWdPc3p4Rm1LcDhBYUx5aXlvWHJDQTB5MWlVSXg1cE5vYWxHdk9uV3I2dTZ5YWc0LWtqd3BVRHpJRUlJdkxLbHlMcWtVLTl1YzFtcHQzbGxMdXBmamo5dTA2LU9VeVhobFdSWWlSV3JPblpONjQ3NUNFa1R1QUdB0gGUAkFVX3lxTE54a2JkWEthOE0tcGZHOXNXTU5zOTU3V2VVYTQzRHo2bzhUUnNZT3RRSnNfVHJGblNYODU0VktPaUgteGM5Y2F2bDNFTC1Da05uaXAwUGJlTEJNM2Z3NmJmamFoQ201RlFPRzdFRWRvSUs4aHVycGpyczZ2bFVnUUtXMV9wbFlRalEyVmk0MmFHV2hRT2pOOVdOTlJMRm9EaW5nSmZqQVNuNmtETVJpS0RIS1VDSnFXbE96akp2TlgyUXRJR044dllpV2JxaFB3dnlBcHJNMlBYQWRjMHhwbnZLSnBYTG9GekxlTVhEZ1ZHWXBZeU1lU19qbkxOcDhoc2UwWFZuNDY0ZUtYdURVRU1QSVA1RQ",
+        "title": "A IA sugere, o policial decide: as regras da tecnologia na investigação",
+        "title_pt": "A IA sugere, o policial decide: as regras da tecnologia na investigação",
+        "summary_raw": "",
+        "summary_pt": "A IA sugere, o policial decide: as regras da tecnologia na investigação",
+        "source": "G1",
+        "source_domain": "g1.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-03T17:29:32-03:00",
+        "fetched_at": "2026-12-03T21:30:01-03:00",
         "boosted": false,
         "ai_processed": false
       },
@@ -2309,7 +2338,7 @@
         "subtopic": "Política",
         "published_at": "2026-12-03T16:19:17-03:00",
         "fetched_at": "2026-12-03T19:38:04-03:00",
-        "boosted": false,
+        "boosted": true,
         "ai_processed": false
       },
       {
@@ -2327,7 +2356,17 @@
         "published_at": "2026-12-03T15:00:00-03:00",
         "fetched_at": "2026-12-03T19:38:04-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": false,
+        "related_sources": [
+          {
+            "name": "O GLOBO",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0xsZEdhcVEwaEpZbEF6bnlLa085emNSekpkaURuQU9aNElNYzFzMXVGUFJ2aDhrMXZYSFZZa0I2OVNVWnItdDlpWTZGMjhibm1aZ3BPZlhaMkJEaWFtbFJ3akVHVng4Wm5iTWh3bm1vc2dUMVpTX3ZvY1pOVkFNb3I2Tkpma1RlMkgyRDlNRm9NRnIzZ0hZR2VfS0FYek5nQm1kYlhick5Qbl9sZk5xdjJMUjlkajA0Z1gtTnVQYVhPVmFLbll6UtIB1wFBVV95cUxNNm9rUHdidVE4YXJDbjZuRHIxU0hmWG10ZzRfS0h3LWpKQk1mTU0yYlhJSS1kUzYtTl9CVDA3RnlOZ0ZnOEtLUENiQzN0R3IxclJhMTN0QXJxMUtoS1kyZG1odGh3V2FONU5jMlRJZDlfRTlIeUtZaFBidFl4c2drdHBXYWRWak92QmVpM05yRU9VRXBVZUZlQkhzekhSeGUtV05DQnNwRC1Td0lNbHRxQUF4VVhmdlFyRTF1MVU0a2VzVmVfOWQ1bUtoX2JGaG5mNVRLZ1J1RQ"
+          },
+          {
+            "name": "UOL",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0VlMElnaXZQdmptcmRRWXlSOHZPeWk4eExleFBIdllvS1VtSGRENWhQbVBmWTBseWQwTUhWdW5VTThSaWtMVFJlbE9WR2hBcl8xQlQ2SVJmQkxYZl9zSzNCeHViQlktcXh0dGVuV20waGo0bU9wS2xIN1paeGJYMjJGYVRibHY3N3BnMnJVNVNrOTJSd2tfZ2VtdmtjUFdzdEJhTVRXT2NDbHFVS19oQnd2cmxKaWs"
+          }
+        ]
       },
       {
         "id": "a5f083864f160fac",
@@ -2342,23 +2381,6 @@
         "section_id": "banca",
         "subtopic": "Política",
         "published_at": "2026-12-03T14:55:00-03:00",
-        "fetched_at": "2026-12-03T20:53:54-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "252f033f3c292238",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0xsZEdhcVEwaEpZbEF6bnlLa085emNSekpkaURuQU9aNElNYzFzMXVGUFJ2aDhrMXZYSFZZa0I2OVNVWnItdDlpWTZGMjhibm1aZ3BPZlhaMkJEaWFtbFJ3akVHVng4Wm5iTWh3bm1vc2dUMVpTX3ZvY1pOVkFNb3I2Tkpma1RlMkgyRDlNRm9NRnIzZ0hZR2VfS0FYek5nQm1kYlhick5Qbl9sZk5xdjJMUjlkajA0Z1gtTnVQYVhPVmFLbll6UtIB1wFBVV95cUxNNm9rUHdidVE4YXJDbjZuRHIxU0hmWG10ZzRfS0h3LWpKQk1mTU0yYlhJSS1kUzYtTl9CVDA3RnlOZ0ZnOEtLUENiQzN0R3IxclJhMTN0QXJxMUtoS1kyZG1odGh3V2FONU5jMlRJZDlfRTlIeUtZaFBidFl4c2drdHBXYWRWak92QmVpM05yRU9VRXBVZUZlQkhzekhSeGUtV05DQnNwRC1Td0lNbHRxQUF4VVhmdlFyRTF1MVU0a2VzVmVfOWQ1bUtoX2JGaG5mNVRLZ1J1RQ",
-        "title": "My BloomBox chega ao Brasil com kits de ciência e descoberta",
-        "title_pt": "My BloomBox chega ao Brasil com kits de ciência e descoberta",
-        "summary_raw": "",
-        "summary_pt": "My BloomBox chega ao Brasil com kits de ciência e descoberta",
-        "source": "O GLOBO",
-        "source_domain": "oglobo.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-03T14:08:01-03:00",
         "fetched_at": "2026-12-03T20:53:54-03:00",
         "boosted": false,
         "ai_processed": false
@@ -2446,23 +2468,6 @@
         "published_at": "2026-12-03T10:53:23-03:00",
         "fetched_at": "2026-12-03T19:38:04-03:00",
         "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "24f933fe2a2ca578",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1pFUWdGbzQ2S09YUXY3SzFUOUJFNWVqMUVZN3FhcXpHYXNJSmlRcjc5OHYtMjB6U05SOXFQRzN3MzMtbEVWMERfbkNSWjBzdXMxakdRbGhOTTZ0UDBWRDZwU3pfbzQ3eDY3QnlYNmNYR0VhUmU0azQyY1Q2azdvSW55a1BReTNfOXY4aV9R",
-        "title": "Fechamento do mercado financeiro",
-        "title_pt": "Fechamento do mercado financeiro",
-        "summary_raw": "",
-        "summary_pt": "Fechamento do mercado financeiro",
-        "source": "Portal do Holanda",
-        "source_domain": "novo2026.portaldoholanda.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Economia",
-        "published_at": "2026-12-03T10:35:00-03:00",
-        "fetched_at": "2026-12-03T19:38:04-03:00",
-        "boosted": false,
         "ai_processed": false
       },
       {
@@ -2585,23 +2590,6 @@
         "ai_processed": false
       },
       {
-        "id": "63add2d0fc9110dc",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmZtR04yR0taa3doTHhLcXhIZ1FnMlV5MGF3TzUzSk1yckZ1ODU1aEF6SWJlX0lYUEVJSXpjVS1YWXN6QTk3T1Z3T3ZHVFlfM2hYTXpsdVhuTFRqX0pGYzBlbXZ3WFVydjhqTkFKeFJSLU5YOWN2bXUwV1ZWYTFJSTk4LUYxZDluZWpQQW5LS3IxTVFvS3Iw",
-        "title": "Congresso promulga PEC da Segurança Pública; veja o que muda",
-        "title_pt": "Congresso promulga PEC da Segurança Pública; veja o que muda",
-        "summary_raw": "",
-        "summary_pt": "Congresso promulga PEC da Segurança Pública; veja o que muda",
-        "source": "Band",
-        "source_domain": "band.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Política",
-        "published_at": "2026-12-03T05:00:00-03:00",
-        "fetched_at": "2026-12-03T19:38:04-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
         "id": "c39dd7f85cb99f0c",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLThIOGFsb1VpZDh5WldTcmF3SlZjdXF6S0djVDVfZWpTRlAzWGJsV0NRNFAyTzQwWkExN205RFBOZEp6bmRBOGFFU3VscjBNZ2VMaEItT0JSejg3VzZ1SWNaMEZUZk85Mk9uYk9nVm1XXzMxaDJaaFRLck05OXpsUFRRZDZPclpDR3hXb3pGbEd3UXVoQmxkUE9BSFBwSUZJWTJibElTZHhwV2ExRnNPbHJuX1RIUdIBxAFBVV95cUxNWWdkR0ZRQWt2WEZ3cFAtMkJta01FME91UXBwYlBOaWNjM1ZxU05rVUp1TmJBbHc2WDF4bkhfT3lWb2pPZXoxT2lURG9tVFRLWHl4bEhBdXVOVjRHZDJLRGNEVWZWb0FIVXBVNXFDdldib0tHWU93ZUdwQjFMOUt0UEtxenUtcmxfY1F5QV9teU5kQ3VyVXBsak5lM3dSTUFVbDE3Y2xZRVc4bzVtTkVjRFBPZWliYmczUHJRQXVVMzl2MFBL",
         "title": "Quem são e o que fazem os diretores financeiros no Brasil",
@@ -2613,6 +2601,23 @@
         "lang": "pt",
         "section_id": "banca",
         "subtopic": "Negócios",
+        "published_at": "2026-12-03T05:00:00-03:00",
+        "fetched_at": "2026-12-03T19:38:04-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "63add2d0fc9110dc",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmZtR04yR0taa3doTHhLcXhIZ1FnMlV5MGF3TzUzSk1yckZ1ODU1aEF6SWJlX0lYUEVJSXpjVS1YWXN6QTk3T1Z3T3ZHVFlfM2hYTXpsdVhuTFRqX0pGYzBlbXZ3WFVydjhqTkFKeFJSLU5YOWN2bXUwV1ZWYTFJSTk4LUYxZDluZWpQQW5LS3IxTVFvS3Iw",
+        "title": "Congresso promulga PEC da Segurança Pública; veja o que muda",
+        "title_pt": "Congresso promulga PEC da Segurança Pública; veja o que muda",
+        "summary_raw": "",
+        "summary_pt": "Congresso promulga PEC da Segurança Pública; veja o que muda",
+        "source": "Band",
+        "source_domain": "band.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
         "published_at": "2026-12-03T05:00:00-03:00",
         "fetched_at": "2026-12-03T19:38:04-03:00",
         "boosted": false,
@@ -2632,7 +2637,7 @@
         "subtopic": "Ciência",
         "published_at": "2026-12-03T05:00:00-03:00",
         "fetched_at": "2026-12-03T20:53:54-03:00",
-        "boosted": false,
+        "boosted": true,
         "ai_processed": false
       },
       {
@@ -2684,6 +2689,23 @@
         "published_at": "2026-12-02T21:00:00-03:00",
         "fetched_at": "2026-12-03T20:53:54-03:00",
         "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "5998ed77d32dee6c",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcWtvd3VveTZXNVpyWXlXeFZZOTJ3X1N6cTRZWS1hVG55VXRoTHlVQ05Tc0ZRcDdhYXZ6NFliSnZNQ0NjNlExNFBwVXdZekIzZ1RyNVQ5SExPMzg0aHBXTmI5RTQ4alBQOHFaRVdGbUxKdWNkaXJiRElrZGxidG9TejlFNmFpZWdBdmlKVmdhdGRCRHppZzg5QzExZ29laGVUbFhQNi1zNk1fd1Q2eXdlSThWSWZCQVFsQ09BVjFNXzkxd1daT0N6LXlzMk0",
+        "title": "Vaivém: Após investir R$ 700 milhões, empresa chinesa lança biotecnologia para soja",
+        "title_pt": "Vaivém: Após investir R$ 700 milhões, empresa chinesa lança biotecnologia para soja",
+        "summary_raw": "",
+        "summary_pt": "Vaivém: Após investir R$ 700 milhões, empresa chinesa lança biotecnologia para soja",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Ciência",
+        "published_at": "2026-12-02T18:45:00-03:00",
+        "fetched_at": "2026-12-03T21:30:01-03:00",
+        "boosted": true,
         "ai_processed": false
       }
     ]
