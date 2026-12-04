@@ -1,17 +1,17 @@
-/* Service Worker — O Chronographo PWA (v5)
+/* Service Worker — O Chronographo PWA (v6)
  * - Network-First para data/*.json e para o App Shell (HTML/CSS/JS), garantindo
  *   que atualizações do GitHub Pages apareçam imediatamente no desktop e no iPhone PWA,
  *   com fallback completo offline via cache.
  */
 
-const CACHE_NAME = 'o-chronographo-v5';
-const DATA_CACHE = 'o-chronographo-data-v5';
+const CACHE_NAME = 'o-chronographo-v6';
+const DATA_CACHE = 'o-chronographo-data-v6';
 
 const APP_SHELL_ASSETS = [
   './',
   './index.html',
-  './css/styles.css?v=5',
-  './js/app.js?v=5',
+  './css/styles.css?v=6',
+  './js/app.js?v=6',
   './manifest.json',
   './assets/icon.svg',
   './assets/icon-192.png',
