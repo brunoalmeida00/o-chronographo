@@ -1,72 +1,59 @@
 {
-  "edition_id": "2026-12-04-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-04-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-04",
-  "updated_at": "2026-12-04T06:47:28-03:00",
-  "ai_generated": true,
-  "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação do PL das Big Techs na Câmara para ampliar os poderes do Cade e a pauta de julgamentos do STF nesta sexta-feira concentram as atenções institucionais. Paralelamente, o mercado financeiro absorve indicadores como o payroll e os impactos potenciais do fenômeno El Niño sobre a inflação de alimentos em 2027.",
+  "updated_at": "2026-12-04T11:32:09-03:00",
+  "ai_generated": false,
+  "lead": "Zanin vota para rejeitar ação do PSD que pede 2º turno no Rio e kremlin questiona negociações com europa após suposta conversa entre macron e burnham puxam os destaques desta Edição do Meio-Dia.",
   "epigraph": {
-    "text": "A primeira regra é ter um espírito reto: não desejar nada que seja impróprio, não fazer nada que seja injusto.",
-    "author": "Sêneca"
+    "text": "O tempo é um tecido invisível em que se pode bordar tudo.",
+    "author": "Machado de Assis"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & JUSTIÇA",
-      "headline": "Câmara aprova regulação de plataformas e STF define pauta do dia",
-      "body": "A Câmara dos Deputados aprovou o projeto de lei conhecido como PL das Big Techs, que concede novas atribuições ao Cade para fiscalizar a atuação de plataformas digitais no país, dependendo ainda de aval do Senado. Enquanto isso, o Supremo Tribunal Federal inicia sessão virtual com temas relevantes como a lei da dosimetria e eleições para o governo estadual do Rio de Janeiro. No Executivo, ministros dividem agendas entre compromissos oficiais em capitais brasileiras e discussões relativas ao bloco do Mercosul.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Zanin vota para rejeitar ação do PSD que pede 2º turno no Rio",
+      "body": "Partido de Eduardo Paes pede suspensão de decisão do TSE que levou à vitória de Ruas no 1º turno. Plenário virtual do Supremo julga validade das regras que podem beneficiar Jair Bolsonaro, condenado por tentativa de golpe.",
       "sources": [
         {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais"
-        },
-        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/saiba-quais-acoes-estao-na-pauta-do-stf-nesta-6a-feira"
+          "url": "https://www.poder360.com.br/poder-justica/zanin-vota-para-rejeitar-acao-do-psd-que-pede-2o-turno-no-rio"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Indicadores econômicos e riscos climáticos movem expectativas para 2027",
-      "body": "Os mercados financeiros operam atentos à divulgação de dados cruciais como o payroll norte-americano, a balança comercial e o pacote fiscal doméstico. Analistas ajustam carteiras recomendadas para o fim do ano com foco em setores menos expostos ao câmbio. Além disso, entidades do setor produtivo alertam que os reflexos do El Niño poderão ameaçar a produtividade agrícola e encarecer a alimentação animal e os preços de insumos até 2027.",
+      "headline": "Kremlin questiona negociações com Europa após suposta conversa entre Macron e Burnham",
+      "body": "O Reino Unido e a França denunciaram a transcrição como uma falsificação grosseira, mas Moscou afirmou que era autêntica e convocou os embaixadores de ambos os países para apresentar protestos diplomáticos. Ministro considera constitucional mudança aprovada pelo Congresso; julgamento no STF segue até 15 de dezembro e pode alterar cálculo das condenações.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/payroll-balanca-comercial-pacote-fiscal-agenda-04122026"
-        },
-        {
-          "name": "Bloomberg Línea Brasil",
-          "url": "https://www.bloomberglinea.com.br/mercados/as-acoes-recomendadas-para-dezembro-apos-efeito-trabuco-segundo-10-corretoras-e-bancos"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/agro/el-nino-ameaca-produtividade-e-pode-encarecer-alimentacao-animal-em-2027"
+          "url": "https://www.infomoney.com.br/mundo/kremlin-questiona-negociacoes-com-europa-apos-suposta-conversa-entre-macron-e-burnham"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Avanço da inteligência artificial pressiona segurança digital e regulação",
-      "body": "A rápida evolução de ferramentas baseadas em inteligência artificial gera novos desafios de segurança e criptografia para corporações globais, impactando valuations no setor. Ferramentas automatizadas e agentes conversacionais ganham espaço corporativo, enquanto o debate regulatório sobre deepfakes e a integridade de dados se intensifica. No ecossistema tecnológico, empresas de mobilidade aérea limpa preparam plantas fabris totalmente renováveis no interior paulista.",
+      "kicker": "EMPRESAS & NEGÓCIOS",
+      "headline": "BIYS nomeia Terence Gargantini como co-CEO",
+      "body": "A Biys anuncia a chegada de Terence Gargantini como co-CEO. O executivo assume a função ao lado do co-CEO e Eduardo Musa, sócio e cofundador da empresa lançada em setembro em parceria com a sócia e conselheira Marcia Esteves. Com mais de uma década de experiência na Nike Inc., incluindo liderança em iniciativas de marketing esportivo no Brasil e na sede europeia, o executivo ainda acumula passagens por empresas como ElevenSports.com (parte do grupo DAZN),...",
+      "sources": [
+        {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/gente/acontece-no-meio/biys-nomeia-terence-gargantini-como-co-ceo"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
+      "body": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida.",
       "sources": [
         {
           "name": "Canaltech",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFdaMlRUVVFURGwwMGlyeWdEbVBYSExocFZXVkhGSXJJTnFVRlVJMTJyTjJPdEZwaHVuTDJpTU5BRlZKajlFNGM1bkh3Rlo0UjhNeEV5dnBsRUstU1FqclVFUXVscVBDeXpmYXloN1RLdktQOEh0V2pYdnluNkduQTVYa2g2ZXBpWVhZSlktM2JMV3BYVTQ2aXFsSGl6QWN1bE9IS2h2Z3RnWTFHblFPdElUc0Y3YnNxN3d6b1plWmVKYlpZaWhmVk5hdGFaaU0tR19saEw4TQ"
-        },
-        {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ckj05nppm9v0o"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/eve-air-mobility-planeja-produzir-480-aeronaves-anuais-com-energia-100-renovavel"
-        },
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/responde/para-que-serve-o-muse-da-meta-saiba-por-que-e-diferente-da-meta-ai"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjVLY0dsbGlwbWVBaTJtckctMWREOTllTC1EdHVySy12R0VaUXBwdXdXWjRjZnhMOWFJUjdlUWpDQ1llQjFDelhMSmRTYmpjTDBmdzM3ZEdJVFlyalZrcm15Rkgtd3RDd0JHWGhoeER6LWRrcG1oVUJ0NjdVdVNoYlhKWjBXT3FpSjQ5TlY5UXgxa2NHSEQ4ZUxrUXZGNWpFTG5XUmJZbUZLeVZHM1dlOUtzNFhuOVNiVElFM2w5WXJFaGM"
         }
       ]
     }
-  ]
+  ],
+  "ai_error": "RuntimeError: gemini-3.5-flash-lite: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-flash-latest: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand"
 }
