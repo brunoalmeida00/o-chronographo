@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-04T22:50:33-03:00",
+    "generated_at": "2026-12-04T23:30:28-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 155
@@ -14,11 +14,142 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "1d70f97e2c0cb4f4",
+          "url": "https://www.poder360.com.br/poder-justica/mp-rj-aciona-academicos-de-niteroi-por-discriminacao-contra-evangelicos",
+          "title": "MP-RJ aciona Acadêmicos de Niterói por discriminação contra evangélicos",
+          "title_pt": "MP-RJ aciona Acadêmicos de Niterói por discriminação contra evangélicos",
+          "summary_raw": "Promotoria cobra R$ 2,15 mi da escola de samba por ala \"Neoconservadores em Conserva\" no desfile do Carnaval de 2026 no Rio",
+          "summary_pt": "O Ministério Público do Rio de Janeiro cobra R$ 2,15 milhões da escola de samba Acadêmicos de Niterói por suposta discriminação.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T23:26:27-03:00",
+          "fetched_at": "2026-12-04T23:30:28-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Agência Brasil",
+              "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile"
+            }
+          ]
+        },
+        {
+          "id": "8192975a468274ab",
+          "url": "https://www.poder360.com.br/poder-governo/no-uruguai-lula-e-orsi-discutem-nova-ponte-na-fronteira",
+          "title": "No Uruguai, Lula e Orsi discutem nova ponte na fronteira",
+          "title_pt": "No Uruguai, Lula e Orsi discutem nova ponte na fronteira",
+          "summary_raw": "Líderes planejam construir uma nova ponte sobre o Rio Jaguarão, ligando o Rio Grande do Sul ao país vizinho",
+          "summary_pt": "Presidente brasileiro e líder uruguaio discutem a construção de uma nova ponte sobre o Rio Jaguarão na fronteira.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T23:15:50-03:00",
+          "fetched_at": "2026-12-04T23:30:28-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "b0ecea2a5a19ebf4",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-cobra-que-fed-reduza-juros-apos-payroll-e-anuncia-investimento-maior-da-tsmc-nos-eua",
+          "title": "Trump pressiona Fed por corte de juros após dados fracos do payroll",
+          "title_pt": "Trump pressiona Fed por corte de juros após dados fracos do payroll",
+          "summary_raw": "Presidente norte-americano cita dados fracos do mercado de trabalho e defende juros menores para impulsionar o crescimento econômico do país",
+          "summary_pt": "Presidente dos EUA defende redução na taxa de juros após divulgação de dados fracos do mercado de trabalho.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T23:13:05-03:00",
+          "fetched_at": "2026-12-04T23:30:28-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "7b7458516a92dd34",
+          "url": "https://www.poder360.com.br/poder-eleicoes-2026/por-unanimidade-tse-aprova-contas-da-chapa-de-lula-e-alckmin",
+          "title": "Por unanimidade, TSE aprova contas da chapa de Lula e Alckmin",
+          "title_pt": "Por unanimidade, TSE aprova contas da chapa de Lula e Alckmin",
+          "summary_raw": "A aprovação das contas se deu sem ressalvas; a Corte Eleitoral também aprovou a totalização de votos das eleições de 2026",
+          "summary_pt": "Tribunal Superior Eleitoral aprova sem ressalvas as contas de campanha e a totalização de votos.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T22:59:39-03:00",
+          "fetched_at": "2026-12-04T23:30:28-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Agência Brasil",
+              "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin"
+            }
+          ]
+        },
+        {
+          "id": "200e288efdd31bd4",
+          "url": "https://www.cnnbrasil.com.br/politica/com-participacao-de-lula-janones-e-homenageado-em-jantar-do-prerrogativas",
+          "title": "Com participação de Lula, Janones é homenageado em jantar do Prerrogativas",
+          "title_pt": "Com participação de Lula, Janones é homenageado em jantar do Prerrogativas",
+          "summary_raw": "Evento em São Paulo reuniu aliados políticos do presidente; deputado reeleito por MG foi homenageado por atuação na campanha digital nas eleições",
+          "summary_pt": "Deputado federal é homenageado em evento em São Paulo com a presença de aliados políticos.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T22:55:42-03:00",
+          "fetched_at": "2026-12-04T23:30:28-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "bd0876cc77b6b2c5",
+          "url": "https://www.cnnbrasil.com.br/internacional/huang-disse-nao-me-recordo-mais-de-130-vezes-em-depoimento-afirma-comite",
+          "title": "Huang disse “não me recordo” mais de 130 vezes em depoimento, afirma comitê",
+          "title_pt": "Huang disse “não me recordo” mais de 130 vezes em depoimento, afirma comitê",
+          "summary_raw": "CEO da Nvidia também afirmou \"não sei\" cerca de 122 vezes; reuniões acontecem após o executivo se relacionar com uma mulher acusada por autoridades americanas de ter ligação com a inteligência chinesa",
+          "summary_pt": "Comitê aponta que CEO da Nvidia respondeu repetidas vezes que não se recordava ou não sabia em depoimento.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T22:55:16-03:00",
+          "fetched_at": "2026-12-04T23:30:28-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "4faa855a2c863702",
+          "url": "https://www.poder360.com.br/poder-tech/nvidia-adia-balanco-trimestral-e-admite-falhas-em-investigacao-sobre-ceo",
+          "title": "Nvidia adia balanço trimestral e admite falhas em investigação sobre CEO",
+          "title_pt": "Nvidia adia balanço trimestral e admite falhas em investigação sobre CEO",
+          "summary_raw": "Apuração do conselho envolve relação de Jensen Huang com ex-executiva da Megaspeed, regras de exportação e falhas nos controles internos",
+          "summary_pt": "Empresa de tecnologia adia divulgação de resultados financeiros e admite falhas internas em apuração.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T22:54:00-03:00",
+          "fetched_at": "2026-12-04T23:30:28-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
           "id": "d9f5a75bc05d54c1",
           "url": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o",
           "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
           "title_pt": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-          "summary_raw": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro.",
+          "summary_raw": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro. Se relatório de Alexandre de Moraes for acompanhado por mais um ministro, será formada maioria para chancelar lei criada pelo Congresso.",
           "summary_pt": "O STF tem cinco votos para manter a lei da dosimetria. A medida pode reduzir penas de condenados pelo 8 de janeiro.",
           "source": "BBC News Brasil",
           "source_domain": "bbc.com",
@@ -318,125 +449,6 @@
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": true,
           "ai_processed": true
-        },
-        {
-          "id": "a2db9da138c6b131",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/defesa-civil-de-bh-interdita-supermercado-atingido-por-incendio",
-          "title": "Defesa Civil de BH interdita supermercado atingido por incêndio",
-          "title_pt": "Defesa Civil de BH interdita supermercado atingido por incêndio",
-          "summary_raw": "Vistoria do órgão apontou risco de desabamento no telhado e na fachada do imóvel atingido por incêndio no bairro Santa Efigênia; um corpo carbonizado também foi encontrado nesta sexta (4)",
-          "summary_pt": "Defesa Civil interditou supermercado em Belo Horizonte devido a risco de desabamento após incêndio. Um corpo carbonizado foi localizado no local.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:48:00-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "a38c00666bee87fd",
-          "url": "https://www.cnnbrasil.com.br/politica/analise-pacote-fiscal-e-escolhas-ministeriais-sao-pendencias-para-lula",
-          "title": "Análise: Pacote fiscal e escolhas ministeriais são pendências para Lula",
-          "title_pt": "Análise: Pacote fiscal e escolhas ministeriais são pendências para Lula",
-          "summary_raw": "Enquanto negocia comando das principais pautas, governo precisa articular também avanço de medidas às contas públicas no Congresso",
-          "summary_pt": "O governo federal enfrenta pendências relacionadas ao pacote fiscal e a negociações ministeriais. A articulação no Congresso é o principal desafio atual.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:34:59-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "28f73ddd5babea6f",
-          "url": "https://www.poder360.com.br/poder-midia/tv-gazeta-demite-20-funcionarios-e-altera-programacao",
-          "title": "“TV Gazeta” demite 20 funcionários e altera programação",
-          "title_pt": "“TV Gazeta” demite 20 funcionários e altera programação",
-          "summary_raw": "Cortes em cargos de liderança e alteração no \"Gazeta News\" marcam reestruturação na emissora",
-          "summary_pt": "A emissora TV Gazeta demitiu 20 funcionários e modificou sua grade de programação. As mudanças fazem parte de uma reestruturação interna.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:34:02-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "2942acc65f8a94d7",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
-          "title": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
-          "title_pt": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
-          "summary_raw": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou ação civil pública contra o Grêmio Recreativo Escola de Samba Acadêmicos de Niterói pela suposta prática de discriminação religiosa contra evangélicos em uma das alas da escola durante o desfile realizado na Marquês de Sapucaí, em 15 de fevereiro de 2026. A Promotoria de Justiça pede a responsabilização por danos morais coletivos e o pagamento de indenização de R$ 2,15 milhões. Segundo a ação, a ala denominada Neoconservadores em Conserva associou grupos religiosos evangélicos a segmentos identificados como defensores da ditadura militar, utilizando fantasias que reproduziam latas de conserva com personagens caracterizados como militares, em uma representação de conotação depreciativa. Notícias relacionadas: PGE: desfile de carnaval sobre Lula não foi propaganda antecipada. De acordo com a Promotoria de Justiça, a representação submeteu uma coletividade identificada por sua condição religiosa a uma caracterização estigmatizada e simplificada, atribuindo-lhe, de forma generalizada, uma identidade política e moral associada à repressão estatal e à supressão de liberdades fundamentais. “A associação ultrapassou os limites da crítica a determinadas posições políticas ou ideológicas ao vincular uma coletividade religiosa a concepções socialmente repudiadas, além de desconsiderar a diversidade de denominações e convicções existentes entre seus integrantes\", aponta a ação. Segundo o MP, a representação \"viola os direitos constitucionais à liberdade religiosa, à igualdade e à dignidade humana”. A Promotoria de Justiça destaca “que manifestações culturais dessa natureza são financiadas com recursos públicos e realizadas em espaços de grande visibilidade\". Na ação, requer a condenação solidária ao pagamento de R$ 2,15 milhões por danos morais coletivos, valor correspondente ao montante destinado pela Empresa de Turismo do Município do Rio de Janeiro (Riotur) à agremiação para a realização do carnaval. Na primeira participação da Acadêmicos de Niterói no desfile da Liga Independente das Escolas de Samba (Liesa), em 2026, a escola foi a última colocada e rebaixada para desfilar no grupo de acesso no desfile da Liga RJ. Posicionamento Em nota, a Acadêmicos de Niterói refuta a interpretação de que o desfile tenha promovido discriminação religiosa. Segundo a escola de samba, a concepção do desfile foi pautada pela liberdade de expressão artística, utilizando a linguagem histórica do carnaval, marcada pela sátira e pela crítica social e política, sem a intenção de ofender qualquer religião ou seus seguidores. “O mesmo desfile já foi objeto de questionamentos perante o Tribunal Superior Eleitoral (TSE), tendo a Procuradoria-Geral Eleitoral se manifestado contrariamente à aplicação de sanções, reconhecendo o caráter cultural e artístico da apresentação e a autonomia da agremiação.” A escola reafirma seu absoluto respeito a todas as crenças, especialmente à comunidade evangélica, e repudia qualquer forma de intolerância religiosa. A nota diz ainda que “a agremiação apresentará sua defesa nas instâncias competentes, confiante na Justiça e na proteção constitucional à liberdade de expressão artística, à liberdade religiosa e à pluralidade cultural”.",
-          "summary_pt": "Ministério Público do Rio de Janeiro ajuizou ação civil pública contra escola de samba. A acusação envolve suposta discriminação religiosa contra evangélicos.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:30:00-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "107340d167d97789",
-          "url": "https://www.cnnbrasil.com.br/internacional/caca-dos-eua-cai-perto-do-estreito-de-ormuz",
-          "title": "Caça dos EUA cai perto do Estreito de Ormuz; Trump diz que piloto está bem",
-          "title_pt": "Caça dos EUA cai perto do Estreito de Ormuz; Trump diz que piloto está bem",
-          "summary_raw": "Embarcação não tripulada e força tarefa de busca e salvamento atuaram para o resgate; ainda não está claro o motivo da queda da aeronave",
-          "summary_pt": "Um caça dos EUA caiu perto do Estreito de Ormuz. O piloto passa bem e equipes atuaram no resgate.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:25:29-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "d478b219fd0d213c",
-          "url": "https://www.cnnbrasil.com.br/internacional/huang-deve-fazer-novo-depoimento-ao-congresso-dos-eua-na-quinta-feira-10",
-          "title": "Huang deve fazer novo depoimento ao Congresso dos EUA na quinta-feira (10)",
-          "title_pt": "Huang deve fazer novo depoimento ao Congresso dos EUA na quinta-feira (10)",
-          "summary_raw": "CEO da Nvidia presta esclarecimentos ao Comitê de Inteligência da Câmara dos Representantes dos Estados Unidos; essa será a terceira vez que ele fala ao Capitólio",
-          "summary_pt": "O CEO da Nvidia, Huang, prestará novo depoimento ao Congresso dos EUA nesta quinta-feira. Será sua terceira fala no Capitólio.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:20:54-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "4796bbd8c39ea9cd",
-          "url": "https://www.poder360.com.br/poder-economia/presidente-do-fgc-e-afastado-apos-mensagens-com-vorcaro",
-          "title": "Presidente do FGC é afastado após mensagens com Vorcaro",
-          "title_pt": "Presidente do FGC é afastado após mensagens com Vorcaro",
-          "summary_raw": "Daniel Lima ocupava cargo desde 2019; decisão foi tomada após mensagens com ex-banqueiro serem divulgadas",
-          "summary_pt": "O presidente do FGC, Daniel Lima, foi afastado do cargo. A decisão ocorreu após a divulgação de mensagens com o ex-banqueiro Vorcaro.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:18:29-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -486,7 +498,7 @@
           "title": "On acelera no Brasil com Roger Federer e promete mais lojas",
           "title_pt": "On acelera no Brasil com Roger Federer e promete mais lojas",
           "summary_raw": "A chegada da primeira edição nacional do On Clubhouse Nights, evento global da On que une esporte, arte e cultura, ao Brasil é um marco para a expansão da marca suíça de sportswear no País. Com a presença de ícones do tênis como Roger Federer e o jovem talento João Fonseca como co-anfitriões, o evento que acontecerá neste sábado, 5, no Ginásio Poliesportivo da Mercado Livre Arena Pacaembu, em São Paulo, reforça o posicionamento da...",
-          "summary_pt": "A chegada da primeira edição nacional do On Clubhouse Nights, evento global da On que une esporte, arte e cultura, ao Brasil é um marco para a expansão da marca suíça de…",
+          "summary_pt": "Marca suíça de artigos esportivos expande operações no país com evento cultural e plano de novas lojas.",
           "source": "Meio & Mensagem",
           "source_domain": "meioemensagem.com.br",
           "lang": "pt",
@@ -495,7 +507,7 @@
           "published_at": "2026-12-04T18:45:43-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "270945a24a735521",
@@ -503,7 +515,7 @@
           "title": "Com gatilho para isenções, teto em precatórios e sem Previdência, novo pacote fiscal mira R$ 80 bilhões",
           "title_pt": "Com gatilho para isenções, teto em precatórios e sem Previdência, novo pacote fiscal mira R$ 80 bilhões",
           "summary_raw": "Brasília – De olho ainda no “velho” Congresso Nacional e nas melhores perspectivas que terá para passar novas medidas fiscais antes de os novos parlamentares tomarem posse, o governo está debruçado nos detalhes finais de seu novo pacote fiscal, que deverá ser enviado ao Legislativo na próxima segunda-feira, 7 de dezembro, apurou o NeoFeed. Segundo […]",
-          "summary_pt": "Brasília – De olho ainda no “velho” Congresso Nacional e nas melhores perspectivas que terá para passar novas medidas fiscais antes de os novos parlamentares tomarem posse, o…",
+          "summary_pt": "Governo prepara novo pacote fiscal com foco em isenções e teto em precatórios. A medida busca movimentar cerca de R$ 80 bilhões.",
           "source": "NeoFeed",
           "source_domain": "neofeed.com.br",
           "lang": "pt",
@@ -512,7 +524,7 @@
           "published_at": "2026-12-04T18:25:19-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "3eb6965d67399a5a",
@@ -1021,7 +1033,7 @@
           "title": "Corrida por ingressos de Sandy & Junior deixa fãs frustrados apesar de pré-venda da Elo",
           "title_pt": "Corrida por ingressos de Sandy & Junior deixa fãs frustrados apesar de pré-venda da Elo",
           "summary_raw": "Relatos de consumidores apontam longas filas virtuais, dificuldade para garantir ingressos e frustração entre fãs que chegaram a solicitar cartões Elo para participar da pré-venda",
-          "summary_pt": "Relatos de consumidores apontam longas filas virtuais, dificuldade para garantir ingressos e frustração entre fãs que chegaram a solicitar cartões Elo para participar da pré-venda",
+          "summary_pt": "Consumidores relataram longas filas virtuais e dificuldades para garantir entradas. A situação gerou frustração entre os fãs na pré-venda.",
           "source": "Seu Dinheiro",
           "source_domain": "seudinheiro.com",
           "lang": "pt",
@@ -1030,7 +1042,7 @@
           "published_at": "2026-12-04T18:26:07-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "f4e1aa2a8102ee4b",
@@ -1038,7 +1050,7 @@
           "title": "Goldman Sachs vê Brasil preso na pior combinação para 2027: economia fraca, inflação alta e juros sem cair",
           "title_pt": "Goldman Sachs vê Brasil preso na pior combinação para 2027: economia fraca, inflação alta e juros sem cair",
           "summary_raw": "Banco norte-americano projeta PIB quase zerado e inflação acima de 5%, um cenário difícil para a decisão sobre a taxa de juros",
-          "summary_pt": "Banco norte-americano projeta PIB quase zerado e inflação acima de 5%, um cenário difícil para a decisão sobre a taxa de juros",
+          "summary_pt": "Banco projeta PIB próximo de zero e inflação acima de 5% para o período. A combinação desafia a política de juros.",
           "source": "Seu Dinheiro",
           "source_domain": "seudinheiro.com",
           "lang": "pt",
@@ -1047,7 +1059,7 @@
           "published_at": "2026-12-04T18:10:00-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "8d567d401fdb90e1",
@@ -1318,7 +1330,7 @@
           "title": "Como usar o celular Android ou iPhone como webcam no PC",
           "title_pt": "Como usar o celular Android ou iPhone como webcam no PC",
           "summary_raw": "Recursos nativos do Windows e apps dedicados transformam a câmera do Android ou iPhone em webcam para garantir videochamadas mais nítidas no Meet, Zoom e Teams Como usar o celular Android ou iPhone como webcam no PC",
-          "summary_pt": "Recursos nativos do Windows e apps dedicados transformam a câmera do Android ou iPhone em webcam para garantir videochamadas mais nítidas no Meet, Zoom e Teams Como usar o…",
+          "summary_pt": "Sistemas operacionais e aplicativos permitem utilizar a câmera de smartphones como webcam em computadores.",
           "source": "Tecnoblog",
           "source_domain": "tecnoblog.net",
           "lang": "pt",
@@ -1327,7 +1339,7 @@
           "published_at": "2026-12-04T18:49:04-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "89bde4718c47c0ab",
@@ -1335,7 +1347,7 @@
           "title": "Galaxy Fit 3 custa menos de R$ 180 na Amazon e chega antes do Natal",
           "title_pt": "Galaxy Fit 3 custa menos de R$ 180 na Amazon e chega antes do Natal",
           "summary_raw": "Smartband da Samsung tem queda próxima a 70% em relação ao preço original Galaxy Fit 3 custa menos de R$ 180 na Amazon e chega antes do Natal",
-          "summary_pt": "Smartband da Samsung tem queda próxima a 70% em relação ao preço original Galaxy Fit 3 custa menos de R$ 180 na Amazon e chega antes do Natal",
+          "summary_pt": "Pulseira inteligente da Samsung registra queda expressiva de preço em plataforma de e-commerce.",
           "source": "Tecnoblog",
           "source_domain": "tecnoblog.net",
           "lang": "pt",
@@ -1344,7 +1356,7 @@
           "published_at": "2026-12-04T18:45:07-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "f41d1dd134a59edf",
@@ -1352,7 +1364,7 @@
           "title": "Qual streaming teve a melhor retrospectiva de 2026? Especialistas comentam",
           "title_pt": "Qual streaming teve a melhor retrospectiva de 2026? Especialistas comentam",
           "summary_raw": "",
-          "summary_pt": "Qual streaming teve a melhor retrospectiva de 2026? Especialistas comentam",
+          "summary_pt": "Especialistas analisam e comparam os balanços de retrospectiva divulgados por plataformas de streaming.",
           "source": "Canaltech",
           "source_domain": "canaltech.com.br",
           "lang": "pt",
@@ -1361,7 +1373,7 @@
           "published_at": "2026-12-04T18:00:10-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "06b7b045c69250ea",
@@ -1369,7 +1381,7 @@
           "title": "Os animais mais resistentes da Terra podem sobreviver em Marte por mil anos — mas há uma condição",
           "title_pt": "Os animais mais resistentes da Terra podem sobreviver em Marte por mil anos — mas há uma condição",
           "summary_raw": "",
-          "summary_pt": "Os animais mais resistentes da Terra podem sobreviver em Marte por mil anos — mas há uma condição",
+          "summary_pt": "Estudo aponta que organismos altamente resistentes poderiam sobreviver no planeta vermelho sob condições específicas.",
           "source": "Canaltech",
           "source_domain": "canaltech.com.br",
           "lang": "pt",
@@ -1378,7 +1390,7 @@
           "published_at": "2026-12-04T18:00:00-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "7f8fbbbe72d3d696",
@@ -1751,7 +1763,7 @@
           "title": "Port Vale x Leyton Orient: horário, canal de TV, forma, confronto e lesões | Copa da Inglaterra | All Football",
           "title_pt": "Port Vale x Leyton Orient: horário, canal de TV, forma, confronto e lesões | Copa da Inglaterra | All Football",
           "summary_raw": "",
-          "summary_pt": "Port Vale x Leyton Orient: horário, canal de TV, forma, confronto e lesões | Copa da Inglaterra | All Football",
+          "summary_pt": "Partida válida pela Copa da Inglaterra reúne Port Vale e Leyton Orient.",
           "source": "懂球帝",
           "source_domain": "m.dongqiudi.com",
           "lang": "pt",
@@ -1760,7 +1772,7 @@
           "published_at": "2026-12-04T18:35:53-03:00",
           "fetched_at": "2026-12-04T22:50:33-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "8704acc25d09960b",
@@ -1768,7 +1780,7 @@
           "title": "Avatim estreia na alta perfumaria com coleção Terroir de R$ 395",
           "title_pt": "Avatim estreia na alta perfumaria com coleção Terroir de R$ 395",
           "summary_raw": "",
-          "summary_pt": "Avatim estreia na alta perfumaria com coleção Terroir de R$ 395",
+          "summary_pt": "Marca expande sua atuação para o mercado de alta perfumaria com o lançamento de nova coleção.",
           "source": "Portal Business",
           "source_domain": "revistabusiness.com.br",
           "lang": "pt",
@@ -1777,7 +1789,7 @@
           "published_at": "2026-12-04T17:43:33-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "João Bidu",
@@ -2279,7 +2291,7 @@
         "title": "Record usa inteligência artificial para fazer pet de ex-Fazenda falar: 'Oi, papai'",
         "title_pt": "Record usa inteligência artificial para fazer pet de ex-Fazenda falar: 'Oi, papai'",
         "summary_raw": "",
-        "summary_pt": "Record usa inteligência artificial para fazer pet de ex-Fazenda falar: 'Oi, papai'",
+        "summary_pt": "Emissora utilizou recursos de inteligência artificial para simular a fala de um animal de estimação.",
         "source": "Notícias da TV",
         "source_domain": "noticiasdatv.uol.com.br",
         "lang": "pt",
@@ -2288,7 +2300,24 @@
         "published_at": "2026-12-04T18:44:00-03:00",
         "fetched_at": "2026-12-04T22:31:36-03:00",
         "boosted": true,
-        "ai_processed": false
+        "ai_processed": true
+      },
+      {
+        "id": "4f354ccdbf842cff",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqeTl1MEtwRmg4eHRQOU8wa19oYnA4NUVZSlEzZDlWcFZkSGNlRkxEd2g2X3Foa294RUdiNjVxU3dsb2FVNUdYUkhFaWV2TUxacWdyRU1BcS1LZVJwODdPWEhpMlZ6bGEwUWxYMEgtMXRub0pDWG1abW51dWxMYVU",
+        "title": "Carlos Nobre: a ciência que transforma",
+        "title_pt": "Carlos Nobre: a ciência que transforma",
+        "summary_raw": "",
+        "summary_pt": "Perfil e trajetória de Carlos Nobre destacam a importância da pesquisa científica.",
+        "source": "Nexo Jornal",
+        "source_domain": "nexojornal.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Ciência",
+        "published_at": "2026-12-04T18:40:26-03:00",
+        "fetched_at": "2026-12-04T23:30:28-03:00",
+        "boosted": false,
+        "ai_processed": true
       },
       {
         "id": "1fceda93c869e54a",
@@ -2296,7 +2325,7 @@
         "title": "Fechamento do mercado financeiro",
         "title_pt": "Fechamento do mercado financeiro",
         "summary_raw": "",
-        "summary_pt": "Fechamento do mercado financeiro",
+        "summary_pt": "Resumo das principais movimentações e indicadores do fechamento do mercado financeiro.",
         "source": "UOL Economia",
         "source_domain": "economia.uol.com.br",
         "lang": "pt",
@@ -2305,7 +2334,7 @@
         "published_at": "2026-12-04T18:32:00-03:00",
         "fetched_at": "2026-12-04T22:31:36-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "87d4f6a0ef2dbb16",
@@ -2679,23 +2708,6 @@
         "published_at": "2026-12-04T08:28:46-03:00",
         "fetched_at": "2026-12-04T16:02:25-03:00",
         "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "8d1e2d1cdf690de0",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR1VGUXpob25FbjI4bnRFTGhmODV3WXM0MVk5NU9MMEsyVHpaZnpFdUxJOXRkbVdfam9XVWlYZkN1a3N4ZTBOUTNoa0hxNG9OVHpnQjI4Nl8tNGE3VHYyaERsN2tHME1tUGkxRU9GcG1PQTNFTF9hcGlOd1VrRF9rNnpiQ2FFUkR4OTVCeVdmM0RHQmcxNFFndVhzMlphZXVzVFBHS2VsNk12R0VmTGpqa3l6Z252SkgwamtOUkFuU0ZPZWljczdqN2130gHPAUFVX3lxTE5PNlNJWEpGTV95Y3NWUmN6dEFfZ3V5SDl1bE9qRXhSSmNDYjFGVzFxenVidEtnLWFZYmJqYlptRE53Zi04ZUtWcVU5NmlzREJUa00wR3NxVTZ2SEs5R2FnRllYQUZreEI0XzMxRXJ2M0lBTXU4S0hkX2FULUk4OFdqc043Z2RVZC1KQ0V0OERobnVIN2JXYnNRQzNOVXhVVEdkZzNYT1BTUE12YkFzZFFmMzF3Z3lQbDFUSlRfODlRelJZRnZLVl93TXFlekl6WQ",
-        "title": "PIB global em 2026: OCDE eleva previsão para 3,2%, apesar de guerra e inflação alta; saiba por quê",
-        "title_pt": "PIB global em 2026: OCDE eleva previsão para 3,2%, apesar de guerra e inflação alta; saiba por quê",
-        "summary_raw": "",
-        "summary_pt": "PIB global em 2026: OCDE eleva previsão para 3,2%, apesar de guerra e inflação alta; saiba por quê",
-        "source": "Estadão",
-        "source_domain": "estadao.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Economia",
-        "published_at": "2026-12-04T08:10:00-03:00",
-        "fetched_at": "2026-12-04T16:02:25-03:00",
-        "boosted": true,
         "ai_processed": false
       }
     ]
