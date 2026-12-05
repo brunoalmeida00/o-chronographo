@@ -11,8 +11,8 @@ Fluxo principal:
    por subtema: Relojoaria, Perfumaria e Moda Masculina) e das 5 consultas da Banca.
 4. Aplica filtros rigorosos de qualidade e segurança editorial (URLs bloqueadas, +18,
    golpes/phishing, violência extrema/gore, loterias, tabloides, CJK e títulos opinativos).
-5. Camada de IA (`google-genai`) com cadeia de fallback de modelos gratuitos:
-   `gemini-3.5-flash-lite` -> `gemini-flash-latest` -> `gemini-2.5-flash-lite`
+5. Camada de IA (`google-genai`) com retry com backoff (10s, 20s) no modelo principal
+   e cadeia de fallback: `gemini-3.5-flash-lite` -> `gemini-flash-latest`
    e extração robusta de JSON (`extract_json`):
    a) PRIORIDADE 1: Briefing Editorial + Epígrafe (até 24 notícias recentes em payload enxuto).
    b) PRIORIDADE 2: Até 20 matérias inéditas do feed em lotes de 10 com pausa entre chamadas.
@@ -65,7 +65,33 @@ BRIEFING_OUTPUT_PATH = ROOT_DIR / "data" / "briefing.json"
 DEFAULT_AI_MODELS = [
     "gemini-3.5-flash-lite",
     "gemini-flash-latest",
+]
+
+DEPRECATED_AI_MODELS = {
     "gemini-2.5-flash-lite",
+}
+
+PRIMARY_MODEL_RETRY_DELAYS = (10, 20)  # até 3 tentativas no modelo principal (esperas de 10s e 20s)
+
+CONTINUOUS_BRIEFING_WINDOWS: list[dict[str, Any]] = [
+    {
+        "slug": "manha",
+        "label": "Edição da Manhã",
+        "start_hour": 5,
+        "end_hour": 10,
+    },
+    {
+        "slug": "meio-dia",
+        "label": "Edição do Meio-Dia",
+        "start_hour": 11,
+        "end_hour": 16,
+    },
+    {
+        "slug": "noite",
+        "label": "Edição da Noite",
+        "start_hour": 17,
+        "end_hour": 23,
+    },
 ]
 
 BROWSER_HEADERS = {
@@ -660,17 +686,42 @@ def print_ai_error(context: str, exc: Exception) -> None:
 
 
 def get_ai_model_chain(config: dict[str, Any]) -> list[str]:
-    """Retorna a cadeia ordenada de modelos Gemini configurada para fallback automático."""
+    """
+    Retorna a cadeia ordenada de modelos Gemini ativos para fallback automático,
+    descartando modelos obsoletos que retornam 404 (`gemini-2.5-flash-lite`).
+    """
     settings = config.get("settings", {})
     configured = settings.get("ai_models")
     if isinstance(configured, list) and configured:
-        models = [str(m).strip() for m in configured if str(m).strip()]
+        models = [
+            str(m).strip()
+            for m in configured
+            if str(m).strip() and str(m).strip() not in DEPRECATED_AI_MODELS
+        ]
         if models:
             return models
-    single = str(settings.get("ai_model") or "").strip()
-    if single and single not in DEFAULT_AI_MODELS:
-        return [single, *DEFAULT_AI_MODELS]
     return list(DEFAULT_AI_MODELS)
+
+
+def is_transient_ai_error(exc: Exception) -> bool:
+    """Identifica erros temporários elegíveis para retry (503, 429 ou timeout de rede)."""
+    if isinstance(exc, (TimeoutError, requests.Timeout, ConnectionError)):
+        return True
+    err_repr = f"{type(exc).__name__} {exc}".lower()
+    transient_markers = (
+        "503",
+        "serviceunavailable",
+        "service unavailable",
+        "unavailable",
+        "429",
+        "resource_exhausted",
+        "too many requests",
+        "timeout",
+        "timed out",
+        "deadline exceeded",
+        "504",
+    )
+    return any(marker in err_repr for marker in transient_markers)
 
 
 def init_gemini_client() -> tuple[Any | None, str | None]:
@@ -705,38 +756,67 @@ def generate_json_with_fallback(
     context_label: str,
 ) -> tuple[Any, str]:
     """
-    Executa geração JSON tentando em ordem a cadeia de modelos gratuitos
-    (`gemini-3.5-flash-lite` -> `gemini-flash-latest` -> `gemini-2.5-flash-lite`).
-    Em caso de erro 404/429/503 ou resposta inválida, registra o erro no stdout e
-    avança automaticamente para o próximo modelo da cadeia.
+    Executa geração JSON tentando em ordem `["gemini-3.5-flash-lite", "gemini-flash-latest"]`.
+    No modelo principal (`idx == 0`), realiza até 3 tentativas com backoff (10s e 20s) em
+    caso de erro temporário (503 ServiceUnavailable, 429 ou timeout de rede) antes de
+    passar ao modelo reserva ou ao fallback.
     """
     errors: list[str] = []
 
     for idx, model_name in enumerate(models):
-        try:
-            logger.info("[%s] Chamando modelo '%s'...", context_label, model_name)
-            response = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-                config=genai_types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=temperature,
-                ),
-            )
-            raw_text = getattr(response, "text", None) or ""
-            parsed = extract_json(raw_text)
-            logger.info("[%s] Sucesso com modelo '%s'.", context_label, model_name)
-            return parsed, model_name
-        except Exception as exc:
-            err_str = f"{model_name}: {type(exc).__name__}: {str(exc)[:220]}"
-            errors.append(err_str)
-            print_ai_error(f"{context_label} ({model_name})", exc)
+        is_primary = idx == 0
+        max_attempts = (1 + len(PRIMARY_MODEL_RETRY_DELAYS)) if is_primary else 1
 
-            # Breve espera antes de tentar o próximo modelo em caso de cota/sobrecarga
-            if idx < len(models) - 1:
-                lower_msg = str(exc).lower()
-                if any(code in lower_msg for code in ("429", "503", "resource_exhausted", "unavailable")):
-                    time.sleep(2)
+        for attempt in range(1, max_attempts + 1):
+            try:
+                logger.info(
+                    "[%s] Chamando modelo '%s' (tentativa %d/%d)...",
+                    context_label,
+                    model_name,
+                    attempt,
+                    max_attempts,
+                )
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=genai_types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=temperature,
+                    ),
+                )
+                raw_text = getattr(response, "text", None) or ""
+                parsed = extract_json(raw_text)
+                logger.info(
+                    "[%s] Sucesso com modelo '%s' (tentativa %d/%d).",
+                    context_label,
+                    model_name,
+                    attempt,
+                    max_attempts,
+                )
+                return parsed, model_name
+            except Exception as exc:
+                err_str = f"{model_name} (t{attempt}): {type(exc).__name__}: {str(exc)[:220]}"
+                errors.append(err_str)
+                print_ai_error(f"{context_label} ({model_name} tentativa {attempt}/{max_attempts})", exc)
+
+                should_retry_primary = (
+                    is_primary
+                    and attempt < max_attempts
+                    and is_transient_ai_error(exc)
+                )
+                if should_retry_primary:
+                    wait_seconds = PRIMARY_MODEL_RETRY_DELAYS[attempt - 1]
+                    logger.warning(
+                        "[%s] Erro temporário em '%s'. Aguardando %ds antes da tentativa %d/%d...",
+                        context_label,
+                        model_name,
+                        wait_seconds,
+                        attempt + 1,
+                        max_attempts,
+                    )
+                    time.sleep(wait_seconds)
+                    continue
+                break
 
     raise RuntimeError(" | ".join(errors))
 
@@ -773,31 +853,32 @@ def pick_fallback_epigraph(edition_id: str) -> dict[str, str]:
 
 def resolve_briefing_window(
     now: datetime,
-    windows: list[dict[str, Any]],
-    force_briefing: bool,
+    windows: list[dict[str, Any]] | None = None,
+    force_briefing: bool = False,
 ) -> dict[str, Any] | None:
     """
-    Janelas de edição em Brasília:
-    - Manhã: 05h00–08h59 (pronta para as 06h)
-    - Meio-Dia: 11h00–14h59 (pronta para as 12h)
-    - Noite: 17h00–20h59 (pronta para as 18h)
+    Janelas contínuas de edição em Brasília (alinhadas ao cron-job.org):
+    - Manhã: 05h00–10h59
+    - Meio-Dia: 11h00–16h59
+    - Noite: 17h00–23h59
     """
+    effective_windows = windows if windows else CONTINUOUS_BRIEFING_WINDOWS
     hour = now.hour
-    for window in windows:
+    for window in effective_windows:
         if int(window["start_hour"]) <= hour <= int(window["end_hour"]):
             return window
 
     if not force_briefing:
         return None
 
-    by_slug = {w["slug"]: w for w in windows}
+    by_slug = {w["slug"]: w for w in effective_windows}
     if hour < 11 and "manha" in by_slug:
         return by_slug["manha"]
     if hour < 17 and "meio-dia" in by_slug:
         return by_slug["meio-dia"]
     if "noite" in by_slug:
         return by_slug["noite"]
-    return windows[0] if windows else None
+    return effective_windows[0] if effective_windows else None
 
 
 def collect_briefing_candidates(
@@ -963,14 +1044,14 @@ def maybe_generate_briefing(
     Despacho de Correspondente (`sections` narrativos + `lead` concreto + `epigraph`).
     """
     settings = config.get("settings", {})
-    windows = settings.get("briefing_windows", [])
+    windows = CONTINUOUS_BRIEFING_WINDOWS
     lookback_hours = int(settings.get("briefing_lookback_hours", 18))
     candidate_limit = int(settings.get("briefing_candidate_limit", 24))
 
     window = resolve_briefing_window(now, windows, force_briefing)
     if window is None:
         logger.info(
-            "Briefing: horário em Brasília (%s) fora das janelas (05h-08h59, 11h-14h59, 17h-20h59).",
+            "Briefing: horário em Brasília (%s) fora das janelas contínuas (05h-10h59, 11h-16h59, 17h-23h59).",
             now.strftime("%H:%M"),
         )
         return False
