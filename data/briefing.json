@@ -1,58 +1,51 @@
 {
-  "edition_id": "2026-12-04-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-04",
-  "updated_at": "2026-12-04T22:50:33-03:00",
+  "edition_id": "2026-12-05-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-05",
+  "updated_at": "2026-12-05T05:30:28-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O avanço do julgamento sobre a lei da dosimetria no STF, a proposta do novo pacote fiscal mirado em R$ 80 bilhões e a transição para o funcionamento de 23 horas diárias nas bolsas de Nova York concentram as atitudes e expectativas desta noite.",
+  "lead": "A aprovação do novo pacote fiscal de R$ 80 bilhões pelo governo, os leilões pioneiros de baterias que movimentaram R$ 20,4 bilhões e os debates estratégicos na cúpula do Mercosul definem os rumos econômicos e institucionais desta sexta-feira.",
   "epigraph": {
     "text": "Não há vento favorável para quem não sabe para onde vai.",
     "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "STF avança em votação sobre dosimetria e governo articula pacote fiscal",
-      "body": "O Supremo Tribunal Federal registrou cinco votos favoráveis para manter a lei da dosimetria, decisão que pode reduzir a pena do ex-presidente Jair Bolsonaro e de centenas de outros condenados pelos atos de janeiro de 2023. Paralelamente, o governo federal articula um novo pacote fiscal de R$ 80 bilhões que aposta em gatilhos para isenções e em um novo teto para precatórios, buscando equilibrar as contas públicas sem mexer na Previdência. As medidas refletem a tentativa do Executivo e do Judiciário de destravar pautas cruciais antes das mudanças na composição do Congresso.",
+      "kicker": "BRASÍLIA & ECONOMIA",
+      "headline": "Governo articula pacote fiscal e leilões de baterias movimentam bilhões",
+      "body": "O governo federal preparou um novo pacote fiscal com foco em isenções e teto em precatórios, projetando um impacto de R$ 80 bilhões aos cofres públicos. Paralelamente, o setor de energia registrou um marco com a conclusão dos primeiros leilões de baterias do país, que contrataram quase 3 mil megawatts distribuídos em 93 projetos. Esses certames atraíram investimentos de R$ 20,4 bilhões e contaram com deságio médio expressivo, evidenciando o apetite do mercado por infraestrutura verde.",
       "sources": [
-        {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o"
-        },
         {
           "name": "NeoFeed",
           "url": "https://neofeed.com.br/poder/com-gatilho-para-isencoes-teto-em-precatorios-e-sem-previdencia-novo-pacote-fiscal-mira-r-80-bilhoes"
-        }
-      ]
-    },
-    {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Bolsas de NY preparam pregão estendido e empresas anunciam proventos",
-      "body": "Os mercados globais se preparam para uma mudança histórica com o início do funcionamento das bolsas de Nova York por 23 horas diárias a partir do próximo domingo, ampliando as janelas de negociação para investidores internacionais. No cenário corporativo brasileiro, a RD Saúde aprovou a distribuição de R$ 165,8 milhões em proventos aos acionistas, enquanto as Casas Bahia adiaram novamente a divulgação de seus resultados trimestrais para o final de dezembro. Em Wall Street e no Ibovespa, o nervosismo recente com dados macroeconômicos continuou a testar o apetite ao risco dos investidores.",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/rd-saude-radl3-aprova-r-1658-mi-em-proventos"
         },
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/wall-street-4-12-26-lils"
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/infra/leiloes-de-baterias-contratam-quase-3-mil-mw-e-movimentam-r-204-bilhoes"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & SOCIEDADE",
-      "headline": "Leilão de baterias atrai grupos diversos e Anvisa entra na mira regulatória",
-      "body": "O setor de infraestrutura verde brasileiro registrou um marco importante com a definição dos vinte grupos vencedores nos primeiros leilões de baterias do país, sinalizando novos investimentos em armazenamento de energia. Enquanto isso, uma brecha regulatória identificada na Anvisa abriu espaço para a proliferação de um mercado paralelo bilionário em torno das chamadas canetas emagrecedoras, exigindo maior fiscalização das autoridades sanitárias. Na pauta internacional, a cúpula do Mercosul em Montevidéu evidenciou os impasses e a urgência de reformas estruturais para evitar a irrelevância comercial do bloco.",
+      "kicker": "NEGÓCIOS & INTERNACIONAL",
+      "headline": "Tensão no Mercosul e expansão de marcas movimentam o cenário global",
+      "body": "A reunião de cúpula do Mercosul em Montevidéu colocou o bloco em uma encruzilhada crítica entre reformas estruturais e o risco de irrelevância institucional, repercutindo declarações recentes sobre a diplomacia comercial brasileira. No setor corporativo, a marca suíça On acelera sua presença no Brasil com o apoio de Roger Federer e planos de novas lojas físicas. Enquanto isso, conflitos geopolíticos no Mar Negro continuam ameaçando cadeias globais de suprimentos, com milhões de toneladas de trigo retidas em portos.",
       "sources": [
         {
           "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/quem-sao-as-maiores-vencedoras-dos-primeiros-leiloes-de-baterias-no-brasil"
+          "url": "https://neofeed.com.br/economia/mercosul-chega-a-encruzilhada-entre-a-reforma-e-a-irrelevancia"
         },
         {
-          "name": "Brazil Journal",
-          "url": "https://braziljournal.com/a-brecha-na-anvisa-que-criou-um-mercado-ilegal-de-bilhoes"
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/declaracao-de-lula-pode-ser-mudanca-de-visao-sobre-mercosul-diz-professora"
+        },
+        {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/marketing/on-acelera-no-brasil-com-roger-federer-e-promete-mais-lojas"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/ataques-contra-navios-e-portos-no-mar-negro-ameacam-a-cadeia-global-de-alimentos"
         }
       ]
     }
