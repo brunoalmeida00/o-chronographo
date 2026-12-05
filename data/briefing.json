@@ -1,58 +1,62 @@
 {
-  "edition_id": "2026-12-05-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-05-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-05",
-  "updated_at": "2026-12-05T11:30:36-03:00",
+  "updated_at": "2026-12-05T17:30:31-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A queda acentuada do Ibovespa e a derrocada do bitcoin pressionam os mercados nesta sexta-feira, enquanto debates sobre segurança cibernética e acordos comerciais movimentam o cenário global.",
+  "lead": "O aval do presidente Lula à PEC de ajuste fiscal a ser apresentada na próxima segunda-feira, a definição dos primeiros ministérios do novo mandato e o acordo trabalhista da Mercedes na Alemanha concentram as atenções desta noite.",
   "epigraph": {
     "text": "Não há vento favorável para quem não sabe para onde vai.",
     "author": "Sêneca"
   },
   "sections": [
     {
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Lula dá aval a PEC de ajuste fiscal e define ministros",
+      "body": "O presidente Luiz Inácio Lula da Silva deu aval final à PEC de ajuste fiscal que será apresentada na próxima segunda-feira (7), com o objetivo de reduzir o ritmo de crescimento dos gastos públicos até o final do ano. Paralelamente, o governo começou a desenhar a estrutura do quarto mandato ao confirmar os primeiros nomes para a esplanada ministerial, incluindo Geraldo Alckmin e Luiz Carlos Trabuco. No âmbito judiciário, o ministro Alexandre de Moraes pediu vista no julgamento do STF que discute a legalidade das escolas cívico-militares em São Paulo.",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/brasil/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar-em-sao-paulo"
+        }
+      ]
+    },
+    {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Ibovespa amarga forte queda semanal e o bitcoin despenca rumo aos US$ 40 mil",
-      "body": "O Ibovespa registrou queda de 6% em dólar na semana, acumulando o pior desempenho entre pares globais devido a incertezas sobre o ajuste fiscal e dados econômicos negativos. No mercado cripto, o bitcoin derreteu e se aproximou da faixa dos US$ 40 mil, pressionado por novas demandas regulatórias por criptografia avançada. A volatilidade reflete um ambiente de cautela generalizada dos investidores frente aos riscos macroeconômicos e tecnológicos recentes.",
+      "headline": "Mercedes fecha acordo trabalhista e small caps fecham novembro em alta",
+      "body": "A montadora Mercedes-Benz firmou um acordo trabalhista na Alemanha para evitar o fechamento de fábricas locais, estruturado em novos investimentos corporativos em troca de maior carga horária sem remuneração adicional. No mercado financeiro brasileiro, as small caps registraram em novembro a segunda maior alta mensal de sua história, subindo 20,45%, embora ainda acumulem leve retração de 2,17% no acumulado de 2026. Enquanto isso, a Irlanda apresentou novas propostas na União Europeia para destravar o impasse regulatório sobre as metas de emissão de CO2 por automóveis no bloco.",
       "sources": [
         {
           "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cai-6-em-dolar-na-semana-natura-tomba-17-e-lidera-perdas-mlim"
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/segunda-maior-alta-mensal-da-historia-nao-foi-suficiente-para-apagar-as-perdas-das-small-caps-em-2026-mlim"
         },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/bitcoin-derrete-e-se-aproxima-dos-us-40-mil-com-procupacoes-na-seguranca"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & SEGURANÇA",
-      "headline": "Binance reforça cibersegurança contra riscos quânticos e leilões de baterias avançam",
-      "body": "Diante dos riscos futuros da computação quântica, a exchange Binance anunciou ajustes preventivos em suas carteiras frias de armazenamento de ativos digitais. Paralelamente, o setor de energia brasileiro concluiu seus primeiros leilões de baterias selecionando vinte grupos vencedores, com destaque para a liderança da potência contratada pela Bessin. Essas movimentações evidenciam a corrida corporativa para atualizar infraestruturas críticas frente a novas fronteiras tecnológicas.",
-      "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/binance-anuncia-medidas-de-ciberseguranca-diante-de-riscos-da-computacao-quantica"
-        },
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/quem-sao-as-maiores-vencedoras-dos-primeiros-leiloes-de-baterias-no-brasil"
+          "url": "https://www.infomoney.com.br/business/irlanda-apresenta-novas-propostas-sobre-emissao-de-co%e2%82%82-por-automoveis-na-ue"
         }
       ]
     },
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "Cúpula do Mercosul debate reformas estruturais e parlamento indiano articula ampliação feminina",
-      "body": "A reunião de cúpula do Mercosul em Montevidéu colocou o bloco sul-americano em uma encruzilhada decisiva entre reformas profundas e a perda de relevância regional. Na Índia, o Senado aprovou uma legislação apoiada pelo primeiro-ministro Narendra Modi para reservar um terço das cadeiras do parlamento para mulheres. Os movimentos geopolíticos ilustram esforços institucionais para redefinir representatividade e pactos multilaterais em diferentes regiões.",
+      "kicker": "NEGÓCIOS & INOVAÇÃO",
+      "headline": "Feira conecta varejistas a produtos asiáticos e Brasil exporta tecnologia agrícola",
+      "body": "O setor de comércio e tecnologia agropecuária registra movimentações expressivas com a realização da Marketplace Trade Show em São Paulo, evento voltado a aproximar varejistas locais de fornecedores de produtos asiáticos. No campo da inovação produtiva, o centro de pesquisa da Syngenta em Holambra consolidou a exportação de tecnologia genética adaptada a climas tropicais para diversos mercados internacionais. Completando o panorama corporativo, a plataforma Vtex CX anunciou mudanças em sua liderança executiva com a nomeação de uma nova presidente.",
       "sources": [
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/premie-da-india-quer-aumentar-cadeiras-femininas-no-parlamento-entenda"
+          "url": "https://www.cnnbrasil.com.br/agro/brasil-exporta-tecnologia-para-producao-de-hortifrutis-para-varios-paises"
         },
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/economia/mercosul-chega-a-encruzilhada-entre-a-reforma-e-a-irrelevancia"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/05/12/2026/noticias/feira-em-sao-paulo-conecta-sellers-a-fornecedores-de-produtos-asiaticos"
         }
       ]
     }
