@@ -1,51 +1,58 @@
 {
-  "edition_id": "2026-12-05-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-05-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-05",
-  "updated_at": "2026-12-05T05:30:28-03:00",
+  "updated_at": "2026-12-05T11:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação do novo pacote fiscal de R$ 80 bilhões pelo governo, os leilões pioneiros de baterias que movimentaram R$ 20,4 bilhões e os debates estratégicos na cúpula do Mercosul definem os rumos econômicos e institucionais desta sexta-feira.",
+  "lead": "A queda acentuada do Ibovespa e a derrocada do bitcoin pressionam os mercados nesta sexta-feira, enquanto debates sobre segurança cibernética e acordos comerciais movimentam o cenário global.",
   "epigraph": {
     "text": "Não há vento favorável para quem não sabe para onde vai.",
     "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & ECONOMIA",
-      "headline": "Governo articula pacote fiscal e leilões de baterias movimentam bilhões",
-      "body": "O governo federal preparou um novo pacote fiscal com foco em isenções e teto em precatórios, projetando um impacto de R$ 80 bilhões aos cofres públicos. Paralelamente, o setor de energia registrou um marco com a conclusão dos primeiros leilões de baterias do país, que contrataram quase 3 mil megawatts distribuídos em 93 projetos. Esses certames atraíram investimentos de R$ 20,4 bilhões e contaram com deságio médio expressivo, evidenciando o apetite do mercado por infraestrutura verde.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Ibovespa amarga forte queda semanal e o bitcoin despenca rumo aos US$ 40 mil",
+      "body": "O Ibovespa registrou queda de 6% em dólar na semana, acumulando o pior desempenho entre pares globais devido a incertezas sobre o ajuste fiscal e dados econômicos negativos. No mercado cripto, o bitcoin derreteu e se aproximou da faixa dos US$ 40 mil, pressionado por novas demandas regulatórias por criptografia avançada. A volatilidade reflete um ambiente de cautela generalizada dos investidores frente aos riscos macroeconômicos e tecnológicos recentes.",
       "sources": [
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/poder/com-gatilho-para-isencoes-teto-em-precatorios-e-sem-previdencia-novo-pacote-fiscal-mira-r-80-bilhoes"
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cai-6-em-dolar-na-semana-natura-tomba-17-e-lidera-perdas-mlim"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/infra/leiloes-de-baterias-contratam-quase-3-mil-mw-e-movimentam-r-204-bilhoes"
+          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/bitcoin-derrete-e-se-aproxima-dos-us-40-mil-com-procupacoes-na-seguranca"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & INTERNACIONAL",
-      "headline": "Tensão no Mercosul e expansão de marcas movimentam o cenário global",
-      "body": "A reunião de cúpula do Mercosul em Montevidéu colocou o bloco em uma encruzilhada crítica entre reformas estruturais e o risco de irrelevância institucional, repercutindo declarações recentes sobre a diplomacia comercial brasileira. No setor corporativo, a marca suíça On acelera sua presença no Brasil com o apoio de Roger Federer e planos de novas lojas físicas. Enquanto isso, conflitos geopolíticos no Mar Negro continuam ameaçando cadeias globais de suprimentos, com milhões de toneladas de trigo retidas em portos.",
+      "kicker": "TECNOLOGIA & SEGURANÇA",
+      "headline": "Binance reforça cibersegurança contra riscos quânticos e leilões de baterias avançam",
+      "body": "Diante dos riscos futuros da computação quântica, a exchange Binance anunciou ajustes preventivos em suas carteiras frias de armazenamento de ativos digitais. Paralelamente, o setor de energia brasileiro concluiu seus primeiros leilões de baterias selecionando vinte grupos vencedores, com destaque para a liderança da potência contratada pela Bessin. Essas movimentações evidenciam a corrida corporativa para atualizar infraestruturas críticas frente a novas fronteiras tecnológicas.",
       "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/binance-anuncia-medidas-de-ciberseguranca-diante-de-riscos-da-computacao-quantica"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/quem-sao-as-maiores-vencedoras-dos-primeiros-leiloes-de-baterias-no-brasil"
+        }
+      ]
+    },
+    {
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "Cúpula do Mercosul debate reformas estruturais e parlamento indiano articula ampliação feminina",
+      "body": "A reunião de cúpula do Mercosul em Montevidéu colocou o bloco sul-americano em uma encruzilhada decisiva entre reformas profundas e a perda de relevância regional. Na Índia, o Senado aprovou uma legislação apoiada pelo primeiro-ministro Narendra Modi para reservar um terço das cadeiras do parlamento para mulheres. Os movimentos geopolíticos ilustram esforços institucionais para redefinir representatividade e pactos multilaterais em diferentes regiões.",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/premie-da-india-quer-aumentar-cadeiras-femininas-no-parlamento-entenda"
+        },
         {
           "name": "NeoFeed",
           "url": "https://neofeed.com.br/economia/mercosul-chega-a-encruzilhada-entre-a-reforma-e-a-irrelevancia"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/declaracao-de-lula-pode-ser-mudanca-de-visao-sobre-mercosul-diz-professora"
-        },
-        {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/marketing/on-acelera-no-brasil-com-roger-federer-e-promete-mais-lojas"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/global/ataques-contra-navios-e-portos-no-mar-negro-ameacam-a-cadeia-global-de-alimentos"
         }
       ]
     }
