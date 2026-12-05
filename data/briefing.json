@@ -1,59 +1,60 @@
 {
-  "edition_id": "2026-12-04-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-04-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-04",
-  "updated_at": "2026-12-04T11:32:09-03:00",
-  "ai_generated": false,
-  "lead": "Zanin vota para rejeitar ação do PSD que pede 2º turno no Rio e kremlin questiona negociações com europa após suposta conversa entre macron e burnham puxam os destaques desta Edição do Meio-Dia.",
+  "updated_at": "2026-12-04T22:50:33-03:00",
+  "ai_generated": true,
+  "ai_model": "gemini-3.5-flash-lite",
+  "lead": "O avanço do julgamento sobre a lei da dosimetria no STF, a proposta do novo pacote fiscal mirado em R$ 80 bilhões e a transição para o funcionamento de 23 horas diárias nas bolsas de Nova York concentram as atitudes e expectativas desta noite.",
   "epigraph": {
-    "text": "O tempo é um tecido invisível em que se pode bordar tudo.",
-    "author": "Machado de Assis"
+    "text": "Não há vento favorável para quem não sabe para onde vai.",
+    "author": "Sêneca"
   },
   "sections": [
     {
       "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Zanin vota para rejeitar ação do PSD que pede 2º turno no Rio",
-      "body": "Partido de Eduardo Paes pede suspensão de decisão do TSE que levou à vitória de Ruas no 1º turno. Plenário virtual do Supremo julga validade das regras que podem beneficiar Jair Bolsonaro, condenado por tentativa de golpe.",
+      "headline": "STF avança em votação sobre dosimetria e governo articula pacote fiscal",
+      "body": "O Supremo Tribunal Federal registrou cinco votos favoráveis para manter a lei da dosimetria, decisão que pode reduzir a pena do ex-presidente Jair Bolsonaro e de centenas de outros condenados pelos atos de janeiro de 2023. Paralelamente, o governo federal articula um novo pacote fiscal de R$ 80 bilhões que aposta em gatilhos para isenções e em um novo teto para precatórios, buscando equilibrar as contas públicas sem mexer na Previdência. As medidas refletem a tentativa do Executivo e do Judiciário de destravar pautas cruciais antes das mudanças na composição do Congresso.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/zanin-vota-para-rejeitar-acao-do-psd-que-pede-2o-turno-no-rio"
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/poder/com-gatilho-para-isencoes-teto-em-precatorios-e-sem-previdencia-novo-pacote-fiscal-mira-r-80-bilhoes"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Kremlin questiona negociações com Europa após suposta conversa entre Macron e Burnham",
-      "body": "O Reino Unido e a França denunciaram a transcrição como uma falsificação grosseira, mas Moscou afirmou que era autêntica e convocou os embaixadores de ambos os países para apresentar protestos diplomáticos. Ministro considera constitucional mudança aprovada pelo Congresso; julgamento no STF segue até 15 de dezembro e pode alterar cálculo das condenações.",
+      "headline": "Bolsas de NY preparam pregão estendido e empresas anunciam proventos",
+      "body": "Os mercados globais se preparam para uma mudança histórica com o início do funcionamento das bolsas de Nova York por 23 horas diárias a partir do próximo domingo, ampliando as janelas de negociação para investidores internacionais. No cenário corporativo brasileiro, a RD Saúde aprovou a distribuição de R$ 165,8 milhões em proventos aos acionistas, enquanto as Casas Bahia adiaram novamente a divulgação de seus resultados trimestrais para o final de dezembro. Em Wall Street e no Ibovespa, o nervosismo recente com dados macroeconômicos continuou a testar o apetite ao risco dos investidores.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/kremlin-questiona-negociacoes-com-europa-apos-suposta-conversa-entre-macron-e-burnham"
+          "url": "https://www.infomoney.com.br/mercados/rd-saude-radl3-aprova-r-1658-mi-em-proventos"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/wall-street-4-12-26-lils"
         }
       ]
     },
     {
-      "kicker": "EMPRESAS & NEGÓCIOS",
-      "headline": "BIYS nomeia Terence Gargantini como co-CEO",
-      "body": "A Biys anuncia a chegada de Terence Gargantini como co-CEO. O executivo assume a função ao lado do co-CEO e Eduardo Musa, sócio e cofundador da empresa lançada em setembro em parceria com a sócia e conselheira Marcia Esteves. Com mais de uma década de experiência na Nike Inc., incluindo liderança em iniciativas de marketing esportivo no Brasil e na sede europeia, o executivo ainda acumula passagens por empresas como ElevenSports.com (parte do grupo DAZN),...",
+      "kicker": "NEGÓCIOS & SOCIEDADE",
+      "headline": "Leilão de baterias atrai grupos diversos e Anvisa entra na mira regulatória",
+      "body": "O setor de infraestrutura verde brasileiro registrou um marco importante com a definição dos vinte grupos vencedores nos primeiros leilões de baterias do país, sinalizando novos investimentos em armazenamento de energia. Enquanto isso, uma brecha regulatória identificada na Anvisa abriu espaço para a proliferação de um mercado paralelo bilionário em torno das chamadas canetas emagrecedoras, exigindo maior fiscalização das autoridades sanitárias. Na pauta internacional, a cúpula do Mercosul em Montevidéu evidenciou os impasses e a urgência de reformas estruturais para evitar a irrelevância comercial do bloco.",
       "sources": [
         {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/gente/acontece-no-meio/biys-nomeia-terence-gargantini-como-co-ceo"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
-      "body": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida.",
-      "sources": [
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/quem-sao-as-maiores-vencedoras-dos-primeiros-leiloes-de-baterias-no-brasil"
+        },
         {
-          "name": "Canaltech",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjVLY0dsbGlwbWVBaTJtckctMWREOTllTC1EdHVySy12R0VaUXBwdXdXWjRjZnhMOWFJUjdlUWpDQ1llQjFDelhMSmRTYmpjTDBmdzM3ZEdJVFlyalZrcm15Rkgtd3RDd0JHWGhoeER6LWRrcG1oVUJ0NjdVdVNoYlhKWjBXT3FpSjQ5TlY5UXgxa2NHSEQ4ZUxrUXZGNWpFTG5XUmJZbUZLeVZHM1dlOUtzNFhuOVNiVElFM2w5WXJFaGM"
+          "name": "Brazil Journal",
+          "url": "https://braziljournal.com/a-brecha-na-anvisa-que-criou-um-mercado-ilegal-de-bilhoes"
         }
       ]
     }
-  ],
-  "ai_error": "RuntimeError: gemini-3.5-flash-lite: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-flash-latest: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand"
+  ]
 }

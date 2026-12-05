@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-04T22:31:36-03:00",
+    "generated_at": "2026-12-04T22:50:33-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 155
@@ -13,6 +13,74 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "d9f5a75bc05d54c1",
+          "url": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o",
+          "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+          "title_pt": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+          "summary_raw": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro.",
+          "summary_pt": "O STF tem cinco votos para manter a lei da dosimetria. A medida pode reduzir penas de condenados pelo 8 de janeiro.",
+          "source": "BBC News Brasil",
+          "source_domain": "bbc.com",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T22:49:33-03:00",
+          "fetched_at": "2026-12-04T22:50:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "86455a131cb44e4e",
+          "url": "https://www.cnnbrasil.com.br/ciencia/cientistas-defendem-a-revisao-dos-criterios-que-orientam-as-politicas-publicas-de-alimentacao",
+          "title": "Cientistas defendem a revisão dos critérios que orientam as políticas públicas de alimentação",
+          "title_pt": "Cientistas defendem a revisão dos critérios que orientam as políticas públicas de alimentação",
+          "summary_raw": "Declaração de Roma pede inclusão de químicos e toxicologistas em grupos de saúde pública para monitorar o impacto das diretrizes",
+          "summary_pt": "Cientistas pedem a inclusão de químicos e toxicologistas em políticas públicas de alimentação. A Declaração de Roma busca monitorar impactos.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T22:47:26-03:00",
+          "fetched_at": "2026-12-04T22:50:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "ee604f95e79cb006",
+          "url": "https://www.cnnbrasil.com.br/internacional/cuba-mobiliza-caca-apos-aviao-lancar-panfletos-sobre-havana-veja-video",
+          "title": "Cuba mobiliza caça após avião lançar panfletos sobre Havana; veja vídeo",
+          "title_pt": "Cuba mobiliza caça após avião lançar panfletos sobre Havana; veja vídeo",
+          "summary_raw": "Episódio provocou indignação de autoridades cubanas, que denunciaram “clara provocação contrarrevolucionária”; vídeo publicado nas redes sociais registra voo",
+          "summary_pt": "Cuba mobilizou um caça após avião lançar panfletos sobre Havana. Autoridades locais classificaram o episódio como provocação.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T22:41:36-03:00",
+          "fetched_at": "2026-12-04T22:50:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "3845a21705282cc5",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/atletico-mg-vence-palmeiras-nos-penaltis-e-conquista-copa-do-brasil-sub-20",
+          "title": "Atlético-MG vence Palmeiras nos pênaltis e conquista Copa do Brasil Sub-20",
+          "title_pt": "Atlético-MG vence Palmeiras nos pênaltis e conquista Copa do Brasil Sub-20",
+          "summary_raw": "Galo abriu o placar, viu o Verdão virar, mas buscou empate heroico nos acréscimos para levar a decisão às penalidades",
+          "summary_pt": "O Atlético-MG venceu o Palmeiras nos pênaltis e conquistou a Copa do Brasil Sub-20. O empate heroico veio nos acréscimos.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-04T22:25:12-03:00",
+          "fetched_at": "2026-12-04T22:50:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "d4e2f4edfe7a8bcf",
           "url": "https://www.cnnbrasil.com.br/branded-content/nacional/itau-empresas-ilumina-ponte-estaiada-em-homenagem-a-empreendedores",
@@ -146,14 +214,8 @@
           "subtopic": null,
           "published_at": "2026-12-04T21:05:17-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/abin-ve-disputa-por-ia-e-terras-raras-como-desafio-para-o-brasil"
-            }
-          ]
+          "boosted": false,
+          "ai_processed": true
         },
         {
           "id": "2cee1d14a5a0b465",
@@ -331,7 +393,7 @@
           "title": "Caça dos EUA cai perto do Estreito de Ormuz; Trump diz que piloto está bem",
           "title_pt": "Caça dos EUA cai perto do Estreito de Ormuz; Trump diz que piloto está bem",
           "summary_raw": "Embarcação não tripulada e força tarefa de busca e salvamento atuaram para o resgate; ainda não está claro o motivo da queda da aeronave",
-          "summary_pt": "Embarcação não tripulada e força tarefa de busca e salvamento atuaram para o resgate; ainda não está claro o motivo da queda da aeronave",
+          "summary_pt": "Um caça dos EUA caiu perto do Estreito de Ormuz. O piloto passa bem e equipes atuaram no resgate.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -340,7 +402,7 @@
           "published_at": "2026-12-04T20:25:29-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "d478b219fd0d213c",
@@ -348,7 +410,7 @@
           "title": "Huang deve fazer novo depoimento ao Congresso dos EUA na quinta-feira (10)",
           "title_pt": "Huang deve fazer novo depoimento ao Congresso dos EUA na quinta-feira (10)",
           "summary_raw": "CEO da Nvidia presta esclarecimentos ao Comitê de Inteligência da Câmara dos Representantes dos Estados Unidos; essa será a terceira vez que ele fala ao Capitólio",
-          "summary_pt": "CEO da Nvidia presta esclarecimentos ao Comitê de Inteligência da Câmara dos Representantes dos Estados Unidos; essa será a terceira vez que ele fala ao Capitólio",
+          "summary_pt": "O CEO da Nvidia, Huang, prestará novo depoimento ao Congresso dos EUA nesta quinta-feira. Será sua terceira fala no Capitólio.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -357,7 +419,7 @@
           "published_at": "2026-12-04T20:20:54-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "4796bbd8c39ea9cd",
@@ -365,7 +427,7 @@
           "title": "Presidente do FGC é afastado após mensagens com Vorcaro",
           "title_pt": "Presidente do FGC é afastado após mensagens com Vorcaro",
           "summary_raw": "Daniel Lima ocupava cargo desde 2019; decisão foi tomada após mensagens com ex-banqueiro serem divulgadas",
-          "summary_pt": "Daniel Lima ocupava cargo desde 2019; decisão foi tomada após mensagens com ex-banqueiro serem divulgadas",
+          "summary_pt": "O presidente do FGC, Daniel Lima, foi afastado do cargo. A decisão ocorreu após a divulgação de mensagens com o ex-banqueiro Vorcaro.",
           "source": "Poder360",
           "source_domain": "poder360.com.br",
           "lang": "pt",
@@ -374,75 +436,7 @@
           "published_at": "2026-12-04T20:18:29-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "b9a75ab810072e71",
-          "url": "https://www.poder360.com.br/poder-congresso/nikolas-deixa-de-seguir-eduardo-carlos-e-jair-renan-em-rede-social",
-          "title": "Nikolas deixa de seguir Eduardo, Carlos e Jair Renan em rede social",
-          "title_pt": "Nikolas deixa de seguir Eduardo, Carlos e Jair Renan em rede social",
-          "summary_raw": "Deputado manteve só Jair, Michelle e Flávio Bolsonaro no Instagram após críticas por desejar sucesso a Trabuco",
-          "summary_pt": "Deputado manteve só Jair, Michelle e Flávio Bolsonaro no Instagram após críticas por desejar sucesso a Trabuco",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:18:11-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "72c8b6435615abec",
-          "url": "https://www.bbc.com/portuguese/articles/c6vg2plxwnzzo",
-          "title": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-          "title_pt": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-          "summary_raw": "Uma importante instalação de pesquisa na cidade fechada de Sarov informou a ocorrência de uma situação de emergência, mas autoridades locais afirmam que não há motivo para preocupação.",
-          "summary_pt": "Uma importante instalação de pesquisa na cidade fechada de Sarov informou a ocorrência de uma situação de emergência, mas autoridades locais afirmam que não há motivo para…",
-          "source": "BBC News Brasil",
-          "source_domain": "bbc.com",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:13:51-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "ae9f5641d0b9dd7c",
-          "url": "https://www.poder360.com.br/poder-infra/goias-cria-secretaria-para-centralizar-politica-de-terras-raras",
-          "title": "Goiás cria secretaria para centralizar política de terras raras",
-          "title_pt": "Goiás cria secretaria para centralizar política de terras raras",
-          "summary_raw": "Estado concentra as únicas 4 áreas com lavra ativa dos minérios e se inspira em modelo chinês para se tornar hub de refino",
-          "summary_pt": "Estado concentra as únicas 4 áreas com lavra ativa dos minérios e se inspira em modelo chinês para se tornar hub de refino",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:10:38-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "ae7242a58899eb8b",
-          "url": "https://www.cnnbrasil.com.br/nacional/norte/ro/operacao-em-rondonia-que-mira-secretario-por-grilagem-usa-dados-de-satelite",
-          "title": "Operação em Rondônia que mira secretário por grilagem usa dados de satélite",
-          "title_pt": "Operação em Rondônia que mira secretário por grilagem usa dados de satélite",
-          "summary_raw": "Investigação do MP corre sob sigilo para evitar destruição de provas, segundo documento obtido pela CNN Brasil; esposa de secretário seria dona de metade de propriedade acusada de uso indevido dentro de reserva extrativista",
-          "summary_pt": "Investigação do MP corre sob sigilo para evitar destruição de provas, segundo documento obtido pela CNN Brasil; esposa de secretário seria dona de metade de propriedade acusada…",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-04T20:08:06-03:00",
-          "fetched_at": "2026-12-04T22:31:36-03:00",
-          "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         }
       ]
     },
@@ -458,7 +452,7 @@
           "title": "Quem são as maiores vencedoras dos primeiros leilões de baterias no Brasil",
           "title_pt": "Quem são as maiores vencedoras dos primeiros leilões de baterias no Brasil",
           "summary_raw": "Os primeiros leilões de baterias do País tiveram 20 grupos vencedores de diferentes perfis. A Bessin, ligada à goiana Enerwatt, liderou em potência contratada, com 540 megawatts (MW) em 18 projetos, segundo levantamento da Associação Brasileira de Soluções de Armazenamento de Energia (Absae). A Bessin, junto com a EDF e a Engie, respondeu por 41% dos […]",
-          "summary_pt": "Os primeiros leilões de baterias do País tiveram 20 grupos vencedores de diferentes perfis. A Bessin, ligada à goiana Enerwatt, liderou em potência contratada, com 540 megawatts…",
+          "summary_pt": "Os primeiros leilões de baterias do país selecionaram 20 grupos vencedores. A Bessin liderou a potência contratada.",
           "source": "NeoFeed",
           "source_domain": "neofeed.com.br",
           "lang": "pt",
@@ -467,7 +461,7 @@
           "published_at": "2026-12-04T19:25:34-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "309acabe598c20ac",
@@ -475,7 +469,7 @@
           "title": "Mercosul chega à encruzilhada entre a reforma e a irrelevância",
           "title_pt": "Mercosul chega à encruzilhada entre a reforma e a irrelevância",
           "summary_raw": "A reunião de cúpula do Mercosul realizada na sexta-feira, 4 de dezembro, em Montevidéu, no Uruguai, entrou para a história recente do bloco como uma das mais tensas desde sua criação, em 1991. O encontro, marcado pelo confronto aberto entre o presidente brasileiro, Luiz Inácio Lula da Silva, e o argentino, Javier Milei, explicitou uma […]",
-          "summary_pt": "A reunião de cúpula do Mercosul realizada na sexta-feira, 4 de dezembro, em Montevidéu, no Uruguai, entrou para a história recente do bloco como uma das mais tensas desde sua…",
+          "summary_pt": "A reunião de cúpula do Mercosul em Montevidéu foi marcada por forte tensão e debates sobre o futuro do bloco.",
           "source": "NeoFeed",
           "source_domain": "neofeed.com.br",
           "lang": "pt",
@@ -484,7 +478,7 @@
           "published_at": "2026-12-04T19:03:50-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "ed7b0fba02ed2169",
@@ -908,7 +902,7 @@
           "title": "Casas Bahia (BHIA3) adia novamente divulgação de resultados do 3º trimestre",
           "title_pt": "Casas Bahia (BHIA3) adia novamente divulgação de resultados do 3º trimestre",
           "summary_raw": "Companhia, que anteriormente previa publicar o balanço em 10 de dezembro, informou que a apresentação ocorrerá em 18 de dezembro de 2026",
-          "summary_pt": "Companhia, que anteriormente previa publicar o balanço em 10 de dezembro, informou que a apresentação ocorrerá em 18 de dezembro de 2026",
+          "summary_pt": "A Casas Bahia adiou novamente a divulgação dos resultados do terceiro trimestre. O balanço agora deve sair em 18 de dezembro de 2026.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -917,7 +911,7 @@
           "published_at": "2026-12-04T19:38:06-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "6f7a6dad8b78f932",
@@ -925,7 +919,7 @@
           "title": "Nem payroll, nem Fed: o vilão que derrubou Wall Street foi outro — e também pressionou o Ibovespa",
           "title_pt": "Nem payroll, nem Fed: o vilão que derrubou Wall Street foi outro — e também pressionou o Ibovespa",
           "summary_raw": "O payroll era o dado mais aguardado da semana, mas acabou ofuscado por outros fatores que reacenderam novos temores em Wall Street",
-          "summary_pt": "O payroll era o dado mais aguardado da semana, mas acabou ofuscado por outros fatores que reacenderam novos temores em Wall Street",
+          "summary_pt": "Fatores externos superaram a expectativa pelo payroll e pressionaram as bolsas de Wall Street e o Ibovespa.",
           "source": "Seu Dinheiro",
           "source_domain": "seudinheiro.com",
           "lang": "pt",
@@ -934,7 +928,7 @@
           "published_at": "2026-12-04T19:33:50-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "5439ca54aba4b5af",
@@ -942,7 +936,7 @@
           "title": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
           "title_pt": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
           "summary_raw": "A Nvidia divulgou os resultados de seu terceiro trimestre fiscal no dia 17 de novembro, mas ainda não apresentou o formulário 10-Q referente ao período, documento que contém detalhes adicionais",
-          "summary_pt": "A Nvidia divulgou os resultados de seu terceiro trimestre fiscal no dia 17 de novembro, mas ainda não apresentou o formulário 10-Q referente ao período, documento que contém…",
+          "summary_pt": "A empresa Nvidia informou que a entrega do relatório financeiro detalhado 10-Q será adiada.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -951,7 +945,7 @@
           "published_at": "2026-12-04T19:25:27-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "a6fba03ef2d27ae8",
@@ -959,7 +953,7 @@
           "title": "Bolsas de NY funcionarão 23 horas por dia a partir de domingo; entenda",
           "title_pt": "Bolsas de NY funcionarão 23 horas por dia a partir de domingo; entenda",
           "summary_raw": "As novas sessões ampliam um mercado existente mais do que criam um novo",
-          "summary_pt": "As novas sessões ampliam um mercado existente mais do que criam um novo",
+          "summary_pt": "A partir de domingo, as bolsas de Nova York passam a operar 23 horas por dia com novas sessões ampliadas.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -968,7 +962,7 @@
           "published_at": "2026-12-04T19:17:02-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "895fa4a5b32edd0c",
@@ -976,7 +970,7 @@
           "title": "Saúde: Santander rebaixa Fleury e Dasa e coloca Rede D’Or como principal recomendação",
           "title_pt": "Saúde: Santander rebaixa Fleury e Dasa e coloca Rede D’Or como principal recomendação",
           "summary_raw": "Rede D'Or é a principal recomendação entre companhias do setor",
-          "summary_pt": "Rede D'Or é a principal recomendação entre companhias do setor",
+          "summary_pt": "O Santander rebaixou as ações de Fleury e Dasa, elegendo a Rede D’Or como a principal escolha no setor de saúde.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -985,7 +979,7 @@
           "published_at": "2026-12-04T19:12:36-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "f69f03db6e5e6dd2",
@@ -993,7 +987,7 @@
           "title": "Brasil pode virar a ‘Arábia Saudita do carbono’? B3, Fazenda e CVM se unem para tirar mercado do papel",
           "title_pt": "Brasil pode virar a ‘Arábia Saudita do carbono’? B3, Fazenda e CVM se unem para tirar mercado do papel",
           "summary_raw": "Acordo prevê estrutura para negociação de créditos de carbono no país; primeiros certificados podem começar a circular em 2027",
-          "summary_pt": "Acordo prevê estrutura para negociação de créditos de carbono no país; primeiros certificados podem começar a circular em 2027",
+          "summary_pt": "Governo e órgãos financeiros firmaram acordo para criar uma estrutura de negociação de créditos de carbono no Brasil.",
           "source": "Seu Dinheiro",
           "source_domain": "seudinheiro.com",
           "lang": "pt",
@@ -1002,7 +996,7 @@
           "published_at": "2026-12-04T19:01:00-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "8586dc7b3c4115a7",
@@ -1010,7 +1004,7 @@
           "title": "Brava Energia (BRAV3): ações caem mais de 4% com queda da produção e do petróleo",
           "title_pt": "Brava Energia (BRAV3): ações caem mais de 4% com queda da produção e do petróleo",
           "summary_raw": "Retração foi provocada principalmente pela parada para manutenção no campo de Atlanta",
-          "summary_pt": "Retração foi provocada principalmente pela parada para manutenção no campo de Atlanta",
+          "summary_pt": "As ações da Brava Energia recuaram mais de 4% devido à redução na produção e à queda do petróleo.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -1019,7 +1013,7 @@
           "published_at": "2026-12-04T18:55:39-03:00",
           "fetched_at": "2026-12-04T22:31:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "e06e6b8ad72102da",
@@ -1752,6 +1746,23 @@
       "retention_hours": 168,
       "items": [
         {
+          "id": "f59d456af64453fb",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2MlRCcGpocS1fNnJCZjRvdzNGaXBBQlFnMktmc1NRMzEwbnpKV1BEb2VOdHZud3BZRDFySXdJbFJQU1h3WlRYaHRLeE5PRGlSYm5oOFZVYw",
+          "title": "Port Vale x Leyton Orient: horário, canal de TV, forma, confronto e lesões | Copa da Inglaterra | All Football",
+          "title_pt": "Port Vale x Leyton Orient: horário, canal de TV, forma, confronto e lesões | Copa da Inglaterra | All Football",
+          "summary_raw": "",
+          "summary_pt": "Port Vale x Leyton Orient: horário, canal de TV, forma, confronto e lesões | Copa da Inglaterra | All Football",
+          "source": "懂球帝",
+          "source_domain": "m.dongqiudi.com",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Relojoaria",
+          "published_at": "2026-12-04T18:35:53-03:00",
+          "fetched_at": "2026-12-04T22:50:33-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
           "id": "8704acc25d09960b",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObnFEOEN2ZTlQcHdjT1RqbVVHRmtxRE5hRTd4Z3V5RmNRYzZWM2oxT0tTOUZoX1kySU5faFNUTnBYQy1Tc3RLeDVNenpYd0tjU3IydjBicG1INmoyN3hMdHZSYU5TVlZBSnluSXp1RXkweGMxdldiYjdzYVRBaGhVWHRVNms4Zkl4a29Xa19XVlZFMEJ4Rkc2djRiVTdLWG5GN3V3a1p1aWJzRV9DSU9Rd3c2aF91dUozbnpqVkw4Rk1zTXFvN292cVJCSWVkWmJKdy1GVUJkeVlGbHdnSW9EX3RvZVl3YjRQUDJxdUFvTEhtLWhjWDNMM0dHd1M",
           "title": "Avatim estreia na alta perfumaria com coleção Terroir de R$ 395",
@@ -1773,6 +1784,40 @@
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lycmpuV25DcHljQ2pmT0dVSmgtd2N1VzJKblJuODFaUWczYTdpbHJubDJfbW5WYXhJN0xFSjlXRENnQUJraVBTWm9iMmpfRk1BZTU4WGdpNjkzUDNKNVpzZGpIOGtMc0RvakstR204cDdwWnk4WFlHM3ZKM1ZST214QVM4VWxCQmEzaE55U1BSd09TYXprYUtyWWgtWUlUR0RKdVBuRUJyWXhRbjV6Nlp0UDE"
             }
           ]
+        },
+        {
+          "id": "67c56d9515b89893",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2pJVENiNmE5bERObnBkWGdpdFg0TmE3NkpFT3pwNmVzMUVmVlk5MTBTYXQzc0tSaXZ1VmlWcm1YZVZMdmpaZ2p0YzJUR0VoT04yVmVaVWV2UFlkYXAxZUI1bzZlekk3ZVNVeDlhRVJqcy1ybVBXcWNzNXdsZGIwN3Y0SG1BeGxhWkkzYmhGQTlDX1FrRmgtd2RWeVRZeUVyeHBOQzg1alAyaDhlUnM0NTFXMXZSck9LTnRYVzVsbERHRE9PbGRfOGRZYlB0QW9qbDhnci05NzFqN3RXWnp2UQ",
+          "title": "Taylor Swift aparece em jogo do Chiefs ao lado de marido Travis Kelce com look descontraído e joias de luxo",
+          "title_pt": "Taylor Swift aparece em jogo do Chiefs ao lado de marido Travis Kelce com look descontraído e joias de luxo",
+          "summary_raw": "",
+          "summary_pt": "Taylor Swift aparece em jogo do Chiefs ao lado de marido Travis Kelce com look descontraído e joias de luxo",
+          "source": "www.bra1.com.br",
+          "source_domain": "bra1.com.br",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Relojoaria",
+          "published_at": "2026-12-04T17:42:00-03:00",
+          "fetched_at": "2026-12-04T22:50:33-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "b2f15f3961cbe0b4",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbUdDVmtZbVd2aE1GdktmNTEycTZmX25qTUFLM0FMQ0hONkZqeW1BSWtDd3pUelFfQ3NCbjBESWJja2kzZElwSnZBczEyU2drRlhMeHMweHV0a00zMUpKVGItSjNWNXNIVUJKb0g2Nlc5U2dubmlxWnlfaDAwQmo5Z3VFN3FLXzBOaFo0UTBwLThHNlBIT1h0SXpVSWpoQTRiVkVMZ1NQX253RUpkbjRSWGd5bG0yZkpxM0NFTUJwdDAtRzc0Q0dNNHZDbkpUR0RMU1E2YUxTVmFPeVJPeU5QdUlsMDVjZjMzVGlXTFVDaURrdHNSSDdCNU9POGxIa0JTM1hQUDgxa1BvTUVyMmdENjJIdU1YQ1QzNWc",
+          "title": "Seiko celebra 145.º aniversário com seis edições limitadas «Edo purple» enquanto polo relojoeiro ultrapassa fasquia de mil milhões de euros",
+          "title_pt": "Seiko celebra 145.º aniversário com seis edições limitadas «Edo purple» enquanto polo relojoeiro ultrapassa fasquia de mil milhões de euros",
+          "summary_raw": "",
+          "summary_pt": "Seiko celebra 145.º aniversário com seis edições limitadas «Edo purple» enquanto polo relojoeiro ultrapassa fasquia de mil milhões de euros",
+          "source": "FashionNetwork Portugal",
+          "source_domain": "pt.fashionnetwork.com",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Relojoaria",
+          "published_at": "2026-12-04T16:21:09-03:00",
+          "fetched_at": "2026-12-04T22:50:33-03:00",
+          "boosted": true,
+          "ai_processed": false
         },
         {
           "id": "6d73df55aac99ef5",
@@ -1934,6 +1979,23 @@
           "ai_processed": false
         },
         {
+          "id": "07f7e6be3141f61e",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXRTZXFPTUpIeWRHZkNDV0FpX2FEOVJoMkRMR1JGdi1pd2dxSWNiQW0wSTdFU25mMnJuNmJ6dEpDQlc3MFkwRjZrUm5vckx1TzYzYmtlN3BpM190ejJUZS03NkpUeXdsVmM3b0N4YVpVWHkyRm1feENfSjhRNXpDRlAyaWlhdG45V2ViUEtwMGZxQXlZWnI4RnR1U3RjRllqZHIyNlFmNkVZc09y",
+          "title": "Assistir Port Vale x Leyton Orient, na Copa da Inglaterra (05/12)",
+          "title_pt": "Assistir Port Vale x Leyton Orient, na Copa da Inglaterra (05/12)",
+          "summary_raw": "",
+          "summary_pt": "Assistir Port Vale x Leyton Orient, na Copa da Inglaterra (05/12)",
+          "source": "APWin",
+          "source_domain": "apwin.com",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Relojoaria",
+          "published_at": "2026-12-04T00:13:08-03:00",
+          "fetched_at": "2026-12-04T22:50:33-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
           "id": "8dc82dadd08edf5e",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2RVajJYaGRSY3M1bXZRREVVRElDeDFnOWo1aVZhcG9PQVZBMVQ3UjBPS3AwMlVodFdqV0QzaDZHYjBDUGlBWmtodXZrRUdibVJTUXBUc01SXzVkRG5aQ1RSeWxXZUJWNEZ4MjBMUlVPb2UyR2E2LXBVYXJxcUZOWHo4ZDJmaHgwaW5kS0FBNlR4bkZhYW14QnQ3LWZ0STFBUzFpN3MtVUVrSGlOZDlDWm55Y3dINHR3a0VvVEY5Mm5pYkdXTHM4V1RhQjFsRUNJSmVpSmc2RWNXbXM",
           "title": "Seiko lança um relógio de mergulho Prospex de edição limitada inspirado no rinoceronte-de-sumatra",
@@ -1968,23 +2030,6 @@
           "ai_processed": false
         },
         {
-          "id": "4a1ac24347e8b568",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNlZmWERhY3gyMEtkcUQ0WGZIUzdsV2p5M1diZGQtX3NZZFNlLXBUZnNNTzh3OWVDOVJHeDZSZ085LXVfcmxkZXZ2Y29iVEJLa2szajhCNkZmNnN0aWJDc3pERXhuaTVwTEFRQm55blVaOFdEVldWSzVEVkdxZXR2V3puR1JVN3FvMUlzdXlUMm40eG5Tajlud3FJdWtIalVQeS0yR3k3TWdmSjdSelBDX1FJWmlxMkNnRFpkV1pTanUzMEHSAcMBQVVfeXFMTzZWZlhEYWN4MjBLZHFENFhmSFM3bFdqeTNXYmRkLV9zWWRTZS1wVGZzTU84dzllQzlSR3g2UmdPOS11X3JsZGV2dmNvYlRCS2trM2o4QjZGZjZzdGliQ3N6REV4bmk1cExBUUJueW5VWjhXRFZXVks1RFZHcWV0dld6bkdSVTdxbzFJc3V5VDJuNHhuU2o5bndxSXVrSGpVUHktMkd5N01nZko3UnpQQ19RSVppcTJDZ0RaZFdaU2p1MzBB",
-          "title": "Vini Jr. ostenta relógio de luxo avaliado em R$ 2,3 milhões",
-          "title_pt": "Vini Jr. ostenta relógio de luxo avaliado em R$ 2,3 milhões",
-          "summary_raw": "",
-          "summary_pt": "Vini Jr. ostenta relógio de luxo avaliado em R$ 2,3 milhões",
-          "source": "Gshow",
-          "source_domain": "gshow.globo.com",
-          "lang": "pt",
-          "section_id": "nichos",
-          "subtopic": "Relojoaria",
-          "published_at": "2026-12-03T14:50:03-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
           "id": "5cd51a27a3371ee9",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTG1CQmxBb1RPWXNUNFJkV2trT3JMVldMRk5kcHFnUWsyb1V4emZKalhJZV9xQjA4RDBhZnZMWXUyZUdpaWZUNGg1dEY0ai1UYU5pcGVEa0JGaEdMa2t3eFFsSEV5Sy0xUWo1LXQwUkcxTnlPQUNQN3BuanVQWEk2eWpHY0hpYms",
           "title": "Immortelle vs. Oud Immortelle ~ Avaliação de Fragrâncias",
@@ -1999,57 +2044,6 @@
           "published_at": "2026-12-03T13:57:56-03:00",
           "fetched_at": "2026-12-03T19:38:04-03:00",
           "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "7960aa4dcf5332c3",
-          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWGJKbHlCZURxUHpZQlh4MWsxVE1JdVp0UUQ2cHZGMVI4WlFWbkNHc0FlU0pjRnp0OC13a0FzRGw0YW9zcmdHbTNYWTloSFlkS292RlNfdXVmQjFTMTJNejNNXzlyUjU5UUdSRTJpNEFkQ0xLMG5NVHFrMWtPUHU1d1B6aGxOVkhwMjZiZ2JOUy1PeFdTOGJxUnlTNkdOU2QwZGE0aTNUd0hXN2k5dllRWElhS2NoTVNZeXlCd1p2OFFBQ1BtT0NndjdLRXhZNk9KcnpKdTVaYWtvQjRQcm8xdWhZRHJ2QzF0a3hjakUtUjlCakJJbkpJc3pWTFlfRldZc2tWZ2g5enNFUGs0c09GbUJSMEs2UmVYZVZucVlKMWFfOERHMTI5WXA1VW56QdIBswJBVV95cUxQUjM4STBVajNwYUxNS1lZb0ZUQjYwNDBtODBaRVhnaGx6SDk1cll3cmdVcXVVZURnQ3JVaGs2MUtjdjNzODNvSS1PVU9pSnROMmlmZm1iMWpUeWJ1TWFway16Z2Y5ZGN0dzJBdnowYTcxbnBDRDFBVURid3pHWEVzTzVoZUVITGVkejhSM3ZYSHV2NVh1SDBTVktmT0RUNWZZOHRlZVByUGZyVlFnUy03X0ktbi1xaHN3N0gxSE1HMjlER283c24xYjROWXVvTFA0Qkk3QV9lUldpTWNaRjhYVmFnaTBUVXlVOV85SHRMdXBnY3JscXlxZ25Cd2Zjb1ZGZVczYWcxaWNBODdLUlhSem9sWGJvMXdva3VRYUljaUE1elltYlh1ZjRlOUp5UjlQclRn",
-          "title": "Lamine Yamal aparece nos Prêmios MARCA com Rolex de cerca de R$ 40 mil, mas um detalhe no mostrador faz o luxuoso relógio fugir do óbvio e chamar a atenção",
-          "title_pt": "Lamine Yamal aparece nos Prêmios MARCA com Rolex de cerca de R$ 40 mil, mas um detalhe no mostrador faz o luxuoso relógio fugir do óbvio e chamar a atenção",
-          "summary_raw": "",
-          "summary_pt": "Lamine Yamal aparece nos Prêmios MARCA com Rolex de cerca de R$ 40 mil, mas um detalhe no mostrador faz o luxuoso relógio fugir do óbvio e chamar a atenção",
-          "source": "Estado de Minas",
-          "source_domain": "em.com.br",
-          "lang": "pt",
-          "section_id": "nichos",
-          "subtopic": "Relojoaria",
-          "published_at": "2026-12-03T12:35:00-03:00",
-          "fetched_at": "2026-12-03T20:53:54-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "a49aa21b48f20577",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3hvbWs2NVZhOVFtaUFKOW9tVlZUZ0dJR3d4bWhQd0NKTC1ielpCeE5fdEFJUkh1M1hLTkl4QXF2MjZ0anViQXludlVuYUdMV05kVkhCdlR5THk4U0xFcEVOVndTLXNlNHBHR1FWS09VUThVYXE3UURHWmxITVhZOXFuUjEteG5FMGpKTFNpTWJCVWM",
-          "title": "Cláudia Vieira mostra o seu lado mais ousado sem sutiã e de camisa preta aberta: \"Cada dia mais bonita\"",
-          "title_pt": "Cláudia Vieira mostra o seu lado mais ousado sem sutiã e de camisa preta aberta: \"Cada dia mais bonita\"",
-          "summary_raw": "",
-          "summary_pt": "Cláudia Vieira mostra o seu lado mais ousado sem sutiã e de camisa preta aberta: \"Cada dia mais bonita\"",
-          "source": "Para Eles",
-          "source_domain": "paraeles.pt",
-          "lang": "pt",
-          "section_id": "nichos",
-          "subtopic": "Relojoaria",
-          "published_at": "2026-12-03T12:03:53-03:00",
-          "fetched_at": "2026-12-03T21:56:03-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "ea06aeee51e425d1",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPV09GQURmaGduZHdWdEdKb2oyMTJjZHJxSFNvOFVuRHJ6dG5xN1duYUx0S3U1SlFSZ3ZPMWpKbXRUTkhaVnEtZ185eXdyOUJaUE9Va1VBMEt6cEN1bjl4MmdjQWZDZGJjQ2lMRVJiN01za3FLTHcwUWpJMHFVbzNBZU9ubVpib2Q4N29PbGlqUS1lV1dTQ2pEbWZYcld2NU1Ub3RVMi1ZM2xvWURvNjA3UHltZ2NJQ0JMWnVmS3RVNnRxQmVxcTQ3aUltZ05hWTV4ejJlenduS01Sd3RYc2tzeWdDS1BvQ09IdzI5ei1BUVVoSlhYMEt6OVdiZFpNcnBv",
-          "title": "Faxineira suspeita de furtar e joias e relógio de 5 mil dólares em residência em Araçatuba é presa pela Polícia Civil",
-          "title_pt": "Faxineira suspeita de furtar e joias e relógio de 5 mil dólares em residência em Araçatuba é presa pela Polícia Civil",
-          "summary_raw": "",
-          "summary_pt": "Faxineira suspeita de furtar e joias e relógio de 5 mil dólares em residência em Araçatuba é presa pela Polícia Civil",
-          "source": "Hojemais.com.br",
-          "source_domain": "hojemais.com.br",
-          "lang": "pt",
-          "section_id": "nichos",
-          "subtopic": "Relojoaria",
-          "published_at": "2026-12-03T11:02:00-03:00",
-          "fetched_at": "2026-12-03T21:56:03-03:00",
-          "boosted": true,
           "ai_processed": false
         },
         {
@@ -2217,7 +2211,7 @@
         "title": "JPB2 | Festival Funetec 2026 destaca ciência, inovação e cultura em João Pessoa",
         "title_pt": "JPB2 | Festival Funetec 2026 destaca ciência, inovação e cultura em João Pessoa",
         "summary_raw": "",
-        "summary_pt": "JPB2 | Festival Funetec 2026 destaca ciência, inovação e cultura em João Pessoa",
+        "summary_pt": "O Festival Funetec 2026 destaca ciência, inovação e cultura em João Pessoa.",
         "source": "Globoplay",
         "source_domain": "globoplay.globo.com",
         "lang": "pt",
@@ -2226,7 +2220,7 @@
         "published_at": "2026-12-04T20:00:23-03:00",
         "fetched_at": "2026-12-04T22:31:36-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "59dbcd98346c5d3b",
@@ -2234,7 +2228,7 @@
         "title": "Governo publica regras da escala 5x2 para categorias especiais; confira",
         "title_pt": "Governo publica regras da escala 5x2 para categorias especiais; confira",
         "summary_raw": "",
-        "summary_pt": "Governo publica regras da escala 5x2 para categorias especiais; confira",
+        "summary_pt": "O governo federal publicou as novas regras referentes à escala 5x2 voltadas para categorias especiais.",
         "source": "Band",
         "source_domain": "band.com.br",
         "lang": "pt",
@@ -2243,7 +2237,7 @@
         "published_at": "2026-12-04T19:54:52-03:00",
         "fetched_at": "2026-12-04T22:31:36-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "3b95d9eb349c0478",
@@ -2251,7 +2245,7 @@
         "title": "Jornal Liberal 2ª Edição | Pará Negócios 2026: feira reúne inovação e empreendedorismo no Hangar em Belém",
         "title_pt": "Jornal Liberal 2ª Edição | Pará Negócios 2026: feira reúne inovação e empreendedorismo no Hangar em Belém",
         "summary_raw": "",
-        "summary_pt": "Jornal Liberal 2ª Edição | Pará Negócios 2026: feira reúne inovação e empreendedorismo no Hangar em Belém",
+        "summary_pt": "A feira Pará Negócios 2026 reúne iniciativas de inovação e empreendedorismo no Hangar, em Belém.",
         "source": "Globoplay",
         "source_domain": "globoplay.globo.com",
         "lang": "pt",
@@ -2260,7 +2254,7 @@
         "published_at": "2026-12-04T19:35:41-03:00",
         "fetched_at": "2026-12-04T22:31:36-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "2c0e264c7d438b26",
@@ -2268,7 +2262,7 @@
         "title": "Pesquisa em Nova Petrópolis aproxima ciência de moradores que vivem sob risco de deslizamentos",
         "title_pt": "Pesquisa em Nova Petrópolis aproxima ciência de moradores que vivem sob risco de deslizamentos",
         "summary_raw": "",
-        "summary_pt": "Pesquisa em Nova Petrópolis aproxima ciência de moradores que vivem sob risco de deslizamentos",
+        "summary_pt": "Iniciativa científica em Nova Petrópolis aproxima moradores locais de estudos sobre áreas com risco de deslizamentos.",
         "source": "GZH",
         "source_domain": "gauchazh.clicrbs.com.br",
         "lang": "pt",
@@ -2277,7 +2271,7 @@
         "published_at": "2026-12-04T19:24:32-03:00",
         "fetched_at": "2026-12-04T11:32:09-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "1945522cb1067f94",
@@ -2620,6 +2614,23 @@
         "ai_processed": false
       },
       {
+        "id": "84854b0a5cf9a780",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDN0Tjc2WEZ3d2NmQUVsTkNBTlRCaUZ1VUEyT0dfVUU5OWg2Tmk0dFQ3ZjNHTlctajlQdGdOM01wekJzYlZqZDE3bFdWb050Zm45Qm9GZEZobmZWaDJxc3AyaEZiU3ZCN0VnR1kzOC1SZFpTUklONTZLR29KZ3BfSmVSbDZmOHprQ3FoSW5RQWFIUmRGeEZ2dGNKUElMN3BjM3FsZ3Z1NzhvNDY3ZzUydUgtN1JvWEo0NlpJczBqbDRzck5X",
+        "title": "A tecnologia sem fio PlayStation Link será expandida para mais acessórios de jogos",
+        "title_pt": "A tecnologia sem fio PlayStation Link será expandida para mais acessórios de jogos",
+        "summary_raw": "",
+        "summary_pt": "A tecnologia sem fio PlayStation Link será expandida para mais acessórios de jogos",
+        "source": "PlayStation.Blog BR",
+        "source_domain": "blog.br.playstation.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-04T10:34:42-03:00",
+        "fetched_at": "2026-12-04T22:50:33-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
         "id": "6e89cbc1d07e3f01",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVZPSFNaaTNKT1RoVTRINzY1dHdfZFozOHVtTFNuTy1kanFxa3R0OUVxcWZVNWhZU1hhNzlHZmpEYWpja1ZYUTUxX3dIdlRaSWZxSDk1MURMS2Rmdk9EeFd1NHh6TUxYZksyTTBmMGdKc0JOMUt6MnJOMzUtRWdJdjJFMznSAZMBQVVfeXFMTjh3WEdfV0dEeUxBam1XNGhWekkxRWIwX1YxR3lWUHRpY2pQWG5SZTR2U1AwZGFaTVRBTi1OYnhGazNZZEU4di03VllsVEM3Vy1FT2dKeDF4U2kzRUJhdHY3MmsyWHhkQVlNOXVEb0xqQzI0ZDFvSUJ4RTU3NnBQOGdMOTBLUzZuRXdRZC11UDVnMVNJ",
         "title": "Brasileiros esperam viver até os 100 anos, mas temem desastre climático e efeitos nocivos da tecnologia",
@@ -2686,29 +2697,6 @@
         "fetched_at": "2026-12-04T16:02:25-03:00",
         "boosted": true,
         "ai_processed": false
-      },
-      {
-        "id": "e91107f96f7d60b5",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcUpWQTk0bXpsWG5XeXlfeXhjZ1FudmlxcVl1dzk4QmFNbVZubkg3UHNnTW9FcUhhVF90UDhEMERuQXVvN0lNTW5CODcySS1vZWgyLXM2cHVrdUNKNHBzSFNFVVpWdm9LNGtfOTEzcWoxckZ3RElEcHNuYjVMTElhcEJvaWlTbHJBdGUyeWVPb0dOUWwzVU5qLVBqWXptZw",
-        "title": "PCdoB pede a Lula para manter Ministério da Ciência e Tecnologia",
-        "title_pt": "PCdoB pede a Lula para manter Ministério da Ciência e Tecnologia",
-        "summary_raw": "",
-        "summary_pt": "PCdoB pede a Lula para manter Ministério da Ciência e Tecnologia",
-        "source": "Brasil 247",
-        "source_domain": "brasil247.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-04T06:32:57-03:00",
-        "fetched_at": "2026-12-04T11:32:09-03:00",
-        "boosted": false,
-        "ai_processed": false,
-        "related_sources": [
-          {
-            "name": "Folha de S.Paulo",
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlY5MVdTQS1UVVpzQTROU1c1QlFNQ3hwclFSWk1mUHlLc3FTRklXeXRvRFhJVVZPdFhfMGxTb2FfNVJYQVRnQUlBcjJ2bWZPeXFpdEw5SGY0d0JxYkZwOEVFV3NFeldzd1BrdGs3OHphQjNrcllSOHE5TVhNOUt6ZTVZVWtxbnZFdVFNcnJlUWlpb01DM1lSdUdJMEV0X3huQllFZEJITWphUFhVSHVlcHNDVk5Sc2czay1ndFRIZko1SU1ENWlYaGlJR0laSW1wdTlhN3U0SkVLZw"
-          }
-        ]
       }
     ]
   }
