@@ -1,39 +1,70 @@
 {
-  "edition_id": "2026-12-06-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-06-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-06",
-  "updated_at": "2026-12-06T11:30:28-03:00",
+  "updated_at": "2026-12-06T17:30:32-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A validação da Lei da Dosimetria pelo STF e o retorno de Jair Bolsonaro à prisão domiciliar após alta hospitalar concentram as atenções desta edição. Paralelamente, o alerta máximo do Inmet para tempestades severas em São Paulo e os desdobramentos econômicos do debate sobre a escala 6x1 movimentam o cenário nacional.",
+  "lead": "A transição de controle na gestora KKR, o lançamento da inteligência artificial da Meta voltada ao comércio eletrônico e a expectativa em torno da agenda de juros no Brasil e nos Estados Unidos concentram as atenções desta edição.",
   "epigraph": {
-    "text": "A nossa vida é feita do que pensamos o dia todo.",
-    "author": "Marco Aurélio"
+    "text": "Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.",
+    "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & JUSTIÇA",
-      "headline": "STF forma maioria sobre dosimetria enquanto Bolsonaro recebe alta médica",
-      "body": "O Supremo Tribunal Federal formou maioria no plenário virtual para validar a Lei da Dosimetria, decisão que pode impactar diretamente a pena do ex-presidente Jair Bolsonaro. A movimentação jurídica coincide com a alta hospitalar de Bolsonaro, que retornou à prisão domiciliar após passar duas semanas internado para tratar uma obstrução intestinal e uma broncopneumonia. As defesas e os ministérios acompanham os desdobramentos legais com foco nos próximos passos processuais da corte.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "A semana econômica e a proteção nos fundos de inteligência artificial",
+      "body": "Os investidores voltam as atenções para a agenda macroeconômica com a proximidade das decisões de juros no Brasil e nos EUA. Enquanto o cenário de taxas molda as estratégias de alocação, a volatilidade nas ações ligadas à inteligência artificial levou gestores a buscarem proteção de longo prazo por meio de opções. No setor de private equity, a KKR encerrou formalmente o controle histórico de seus fundadores, marcando a transição de comando para a nova geração de executivos.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro"
+          "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/finde/o-fim-da-era-dos-barbaros-kkr-encerra-controle-dos-fundadores-e-sucessores-levam-premio-de-us-14-bi"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & SOCIEDADE",
-      "headline": "Prefeito de São Paulo aponta impactos da escala 6x1 enquanto Inmet emite alerta de tempestade",
-      "body": "O prefeito de São Paulo, Ricardo Nunes, avaliou que o fim da escala de trabalho 6x1 poderá elevar os custos operacionais do transporte público municipal a partir de 2027. Enquanto o debate econômico ganha tração, a capital e municípios paulistas enfrentam um alerta severo do Inmet para tempestades e ventos de até 100 km/h neste domingo. A Defesa Civil monitora riscos de alagamentos e interrupções no fornecimento de energia elétrica em várias regiões do estado.",
+      "kicker": "EMPRESAS & TECNOLOGIA",
+      "headline": "Meta entra no varejo digital e Anatel prepara velocímetro oficial",
+      "body": "A Meta apresentou o assistente de compras Muse integrado ao WhatsApp, acirrando a concorrência direta com as principais plataformas de comércio eletrônico. No setor de telecomunicações, a Anatel anunciou que disponibilizará uma ferramenta oficial para medição de velocidade, oferecendo aos consumidores um instrumento regulatório para contestar conexões de banda larga lentas. Paralelamente, o avanço da inteligência artificial continua a redesenhar o mercado de trabalho global, com projeções de forte criação e substituição de vagas até a próxima década.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/fim-escala-6x1-passagem-onibus-sp-ricardo-nunes"
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/mercado-livre-meli34-e-amazon-na-mira-meta-lanca-ia-que-promete-mudar-o-jeito-de-comprar-on-line-e-ja-ameaca-gigantes-do-varejo-bdap"
+        },
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/inmet-emite-alerta-para-tempestade-e-ventos-de-ate-100-km-h-em-sp"
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/wef-ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032"
+        }
+      ]
+    },
+    {
+      "kicker": "POLÍTICA & SOCIEDADE",
+      "headline": "Movimentações eleitorais na Espanha e debates sobre sucessão em São Paulo",
+      "body": "A vitória da direita nas eleições da Espanha recolocou o debate migratório no centro das discussões políticas europeias, com perspectivas de mudanças nas regras para imigrantes em parceria com novas legendas no parlamento. No cenário nacional, o prefeito Ricardo Nunes comentou sobre sua trajetória política e a sucessão estadual. O noticiário também registra o impacto econômico e social de tendências globais de consumo, como a expansão do mercado de bebidas premium e o avanço dos microdramas verticais.",
+      "sources": [
+        {
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/ricardo-nunes-diz-que-seria-uma-honra-ser-governador-de-sao-paulo"
+        },
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/06/12/2026/industria/mercado-de-bebidas-premium-deve-movimentar-quase-us-1-trilhao-ate-2031"
+        },
+        {
+          "name": "Bloomberg Línea Brasil",
+          "url": "https://www.bloomberglinea.com.br/negocios/microdramas-devem-faturar-us-20-bi-com-publico-mundial-viciado-em-doses-rapidas"
         }
       ]
     }
