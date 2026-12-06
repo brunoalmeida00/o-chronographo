@@ -1,62 +1,39 @@
 {
-  "edition_id": "2026-12-06-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-06-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-06",
-  "updated_at": "2026-12-06T05:30:37-03:00",
+  "updated_at": "2026-12-06T11:30:28-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A priorização de pautas econômicas no Congresso para viabilizar o Orçamento de 2027, as eleições suplementares em sete municípios e o alerta sobre os impactos de um eventual embargo europeu ao agronegócio nacional concentram as atenções desta manhã.",
+  "lead": "A validação da Lei da Dosimetria pelo STF e o retorno de Jair Bolsonaro à prisão domiciliar após alta hospitalar concentram as atenções desta edição. Paralelamente, o alerta máximo do Inmet para tempestades severas em São Paulo e os desdobramentos econômicos do debate sobre a escala 6x1 movimentam o cenário nacional.",
   "epigraph": {
-    "text": "Não há vento favorável para quem não sabe para onde vai.",
-    "author": "Sêneca"
+    "text": "A nossa vida é feita do que pensamos o dia todo.",
+    "author": "Marco Aurélio"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & ECONOMIA",
-      "headline": "Congresso acelera pautas econômicas e cidades realizam eleições suplementares",
-      "body": "O Congresso Nacional intensificou os esforços para aprovar o Orçamento de 2027 e consolidar as regras da reforma tributária antes do recesso parlamentar, enquanto a Fiesp articula medidas para tentar adiar a vigência das novas alíquotas. Em paralelo, eleitores de sete municípios em quatro estados retornam às urnas neste domingo para escolher novos prefeitos em eleições suplementares determinadas por decisões judiciais. No âmbito executivo, o presidente Luiz Inácio Lula da Silva passou por procedimentos médicos de pequeno porte em São Paulo e retomará a agenda regular na segunda-feira.",
+      "kicker": "BRASÍLIA & JUSTIÇA",
+      "headline": "STF forma maioria sobre dosimetria enquanto Bolsonaro recebe alta médica",
+      "body": "O Supremo Tribunal Federal formou maioria no plenário virtual para validar a Lei da Dosimetria, decisão que pode impactar diretamente a pena do ex-presidente Jair Bolsonaro. A movimentação jurídica coincide com a alta hospitalar de Bolsonaro, que retornou à prisão domiciliar após passar duas semanas internado para tratar uma obstrução intestinal e uma broncopneumonia. As defesas e os ministérios acompanham os desdobramentos legais com foco nos próximos passos processuais da corte.",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/congresso-prioriza-pauta-economica-e-reducao-da-maioridade-antes-de-recesso"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/05/12/2026/economia/fiesp-promete-recorrer-para-adiar-em-um-ano-entrada-em-vigor-da-reforma-tributaria"
-        },
-        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/eleicoes-suplementares-2026-sete-cidades"
+          "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro"
         }
       ]
     },
     {
-      "kicker": "COMÉRCIO EXTERIOR & INFRAESTRUTURA",
-      "headline": "Embargo europeu ameaça exportações e governo amplia prazos para combate a incêndios",
-      "body": "As discussões na União Europeia sobre a retomada das importações de carne de frango e mel mantêm o setor produtivo em alerta devido ao risco de impacto bilionário na balança comercial brasileira. Para mitigar crises ambientais, o governo federal publicou medida provisória que permite estender de seis meses para até dois anos a duração de contratos temporários voltados ao combate a incêndios, condicionados à disponibilidade orçamentária. As medidas buscam blindar tanto a estabilidade das cadeias de suprimentos agrícolas quanto a capacidade operacional de resposta a emergências ecológicas.",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/agro/embargo-da-ue-ameaca-mercado-de-us-18-bilhao-para-carnes-brasileiras"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/mp-permite-prorrogar-contratos-temporarios-contra-incendios"
-        }
-      ]
-    },
-    {
-      "kicker": "MERCADOS GLOBAIS",
-      "headline": "Bilionários alteram alocações globais e inflação de alimentos pressiona consumo nos EUA",
-      "body": "Investidores de alta renda continuam direcionando fatias expressivas de capital para ações em países desenvolvidos, enquanto a Europa perde atratividade nas carteiras globais pelo terceiro ano consecutivo. Nos Estados Unidos, empresas alertam que novos repasses de custos nos preços dos alimentos deverão ocorrer em 2027, forçando os consumidores a migrarem para marcas mais econômicas. O cenário reflete ajustes contínuos na inflação internacional e nas estratégias de proteção patrimonial diante de taxas de juros resilientes.",
+      "kicker": "ECONOMIA & SOCIEDADE",
+      "headline": "Prefeito de São Paulo aponta impactos da escala 6x1 enquanto Inmet emite alerta de tempestade",
+      "body": "O prefeito de São Paulo, Ricardo Nunes, avaliou que o fim da escala de trabalho 6x1 poderá elevar os custos operacionais do transporte público municipal a partir de 2027. Enquanto o debate econômico ganha tração, a capital e municípios paulistas enfrentam um alerta severo do Inmet para tempestades e ventos de até 100 km/h neste domingo. A Defesa Civil monitora riscos de alagamentos e interrupções no fornecimento de energia elétrica em várias regiões do estado.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/para-onde-vai-o-dinheiro-dos-bilionarios-veja-regioes-e-investimentos-preferidos"
+          "url": "https://www.infomoney.com.br/politica/fim-escala-6x1-passagem-onibus-sp-ricardo-nunes"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresas-alertam-para-novos-aumentos-no-preco-dos-alimentos-nos-eua-em-2027"
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/inmet-emite-alerta-para-tempestade-e-ventos-de-ate-100-km-h-em-sp"
         }
       ]
     }
