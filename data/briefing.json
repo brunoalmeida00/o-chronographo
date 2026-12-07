@@ -1,72 +1,63 @@
 {
-  "edition_id": "2026-12-07-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-07-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-07",
-  "updated_at": "2026-12-07T05:30:33-03:00",
-  "ai_generated": true,
-  "ai_model": "gemini-3.5-flash-lite",
-  "lead": "As últimas decisões sobre juros no Brasil e nos Estados Unidos, o envio da PEC de ajuste fiscal ao Congresso e o ataque hacker global que interrompeu a produção da LG concentram as atenções desta segunda-feira.",
+  "updated_at": "2026-12-07T11:30:32-03:00",
+  "ai_generated": false,
+  "lead": "'Um limoncello envenenado matou minha filha. Dois anos depois, sigo lutando por justiça' e muito além da carteira de clientes: o que pesa na contratação de assessores puxam os destaques desta Edição do Meio-Dia.",
   "epigraph": {
-    "text": "Não é que tenhamos pouco tempo, mas que perdemos muito.",
-    "author": "Sêneca"
+    "text": "O essencial raramente faz ruído; é preciso serenidade para ouvi-lo.",
+    "author": "Arthur Schopenhauer"
   },
   "sections": [
     {
-      "kicker": "MACROECONOMIA & GOVERNO",
-      "headline": "Brasil e EUA definem juros em semana decisiva para a política fiscal",
-      "body": "O Brasil e os Estados Unidos realizam suas últimas decisões sobre taxas de juros do ano em um cenário macroeconômico adverso. Paralelamente, o governo brasileiro se prepara para enviar ao Congresso a PEC de ajuste fiscal voltada à contenção de despesas públicas. No Legislativo, o Congresso formalizou o encerramento da Medida Provisória que alterava regras dos programas Desenrola e Minha Casa, Minha Vida, liberando créditos bilionários. A semana também é marcada pelo debate econômico no evento Onde Investir 2027, que analisa os rumos do novo mandato presidencial.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "'Um limoncello envenenado matou minha filha. Dois anos depois, sigo lutando por justiça'",
+      "body": "O pai de Greta Otteson ainda busca respostas, dois anos após a morte da filha e do noivo dela por intoxicação por metanol presente em uma bebida alcoólica. Anvisa identificou alterações em comprimidos, partículas em injetáveis e irregularidades em produtos da marca Bacwater.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-economia-selic-inflacao"
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cqn708el1r0yo"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/mp-que-alterava-desenrola-e-minha-casa-minha-vida-perde-validade"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano"
+          "url": "https://www.poder360.com.br/poder-saude/anvisa-recolhe-antibioticos-e-proibe-diluentes-sem-registro"
         }
       ]
     },
     {
-      "kicker": "MERCADOS & GLOBAL",
-      "headline": "Ataque cibernético à LG e pressões na tecnologia redefinem prioridades corporativas",
-      "body": "Um ataque hacker de grandes proporções interrompeu linhas de produção da LG em fábricas na Ásia e em outras regiões do mundo, elevando o alerta global sobre segurança digital corporativa. O incidente coincide com a desistência de uma oferta pública inicial (IPO) por uma empresa japonesa devido ao ambiente instável. Em Wall Street, as ações ligadas à inteligência artificial voltaram a registrar volatilidade e assustar investidores, impulsionando a migração de recursos para carteiras mais defensivas com empresas tradicionais. No setor de criptoativos, temores associados ao avanço da computação quântica derrubaram o valor do bitcoin em mais de um terço no último mês.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Muito além da carteira de clientes: o que pesa na contratação de assessores",
+      "body": "Conhecimento técnico e experiência continuam relevantes, mas representantes do setor também destacam habilidades de relacionamento e capacidade de desenvolvimento profissional. A referência de minério de ⁠ferro para janeiro na Bolsa de Cingapura perdia 0,96%, a US$ 90,15 por tonelada.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/ia-volta-a-assustar-wall-street-as-acoes-internacionais-mais-indicadas-para-dezembro"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ataque-hacker-interrompe-producao-da-lg-em-fabricas-na-asia-e-no-mundo"
-        },
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/criptomoedas/temor-de-que-computacao-quantica-ponha-bitcoin-btc-em-risco-derruba-criptomoeda-em-35-em-um-mes"
+          "url": "https://www.infomoney.com.br/advisor/muito-alem-da-carteira-de-clientes-o-que-pesa-na-contratacao-de-assessores"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & SOCIEDADE",
-      "headline": "Reestruturação no varejo global, disputas jurídicas e comércio exterior no radar",
-      "body": "A gestora KKR anunciou o encerramento do controle tradicional de seus fundadores, marcando uma transição histórica de governança para os sucessores. Na esfera comercial externa, o comitê europeu SCoPAFF se reúne para discutir a possível retomada das importações de carne de aves e mel do Brasil. Enquanto isso, o varejo interno registra novos investimentos com a inauguração de espaços culturais e comerciais em São Paulo e a expansão de marcas tradicionais para novas categorias de produtos voltadas ao consumo cotidiano.",
+      "kicker": "EMPRESAS & NEGÓCIOS",
+      "headline": "Com CloudWalk, Palmeiras recupera patrocínio máster na camisa",
+      "body": "Enquanto levantava pela quinta vez na sua história a taça de campeão da Copa do Brasil no último domingo, 6, o Palmeiras também estreava seu novo patrocinador máster. A Pierre, empresa que faz parte do CloudWalk, firmou um acordo com o alviverde paulista para os próximos três anos e passa a ocupar o principal espaço da camisa das equipes profissionais, masculina e feminina, e de base. A marca também estará presente nos uniformes de aquecimento...",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/07/12/2026/noticias-varejo/por-dentro-da-nova-livraria-da-travessa-na-praca-igarape-projeto-da-familia-setubal-em-sao-paulo"
-        },
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/marketing/com-cloudwalk-palmeiras-recupera-patrocinio-master-na-camisa"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Gran Turismo 7 ganha supercarro elétrico da BYD",
+      "body": "Yangwang U9X bateu recorde mundial de velocidade ao atingir 503,17 km/h. Veículo chega ao jogo em atualização gratuita. Gran Turismo 7 ganha supercarro elétrico da BYD.",
+      "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/agro/scopaff-como-atua-o-comite-europeu-que-pode-liberar-o-frango-brasileiro"
-        },
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/finde/o-fim-da-era-dos-barbaros-kkr-encerra-controle-dos-fundadores-e-sucessores-levam-premio-de-us-14-bi"
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/gran-turismo-7-ganha-supercarro-eletrico-da-byd"
         }
       ]
     }
-  ]
+  ],
+  "ai_error": "RuntimeError: gemini-3.5-flash-lite (t1): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite (t2): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spik"
 }
