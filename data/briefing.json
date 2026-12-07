@@ -1,54 +1,66 @@
 {
-  "edition_id": "2026-12-07-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-07-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-07",
-  "updated_at": "2026-12-07T15:30:34-03:00",
+  "updated_at": "2026-12-07T17:30:37-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O anúncio do novo pacote fiscal projetando trilhões em economia, a compra do Letterboxd pelo New York Times por quase R$ 2 bilhões e o avanço das exportações de carne bovina puxadas pela China concentram as atenções desta edição.",
+  "lead": "A apresentação do novo pacote de ajuste fiscal pelo governo e a proposta de taxação das big techs concentram as atenções desta noite.",
   "epigraph": {
-    "text": "Não é que tenhamos pouco tempo, mas sim que perdemos muito.",
+    "text": "Não há vento favorável para quem não sabe para onde vai.",
     "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & CONTAS PÚBLICAS",
-      "headline": "Novo pacote fiscal projeta impacto bilionário e reestruturação corporativa ganha tração",
-      "body": "O governo federal apresentou um novo pacote fiscal que estima um impacto de R$ 161 bilhões em 2027 e R$ 646 bilhões até 2030, combinando cortes de gastos, ajustes tributários e limites para despesas. Em paralelo no setor privado, a Azzas marcou assembleia para o dia 23 com o avanço de sua cisão parcial, movimento que busca reduzir incertezas e reestruturar as companhias envolvidas. Essas medidas ocorrem em um ambiente de reajustes tarifários e corporativos amplos que mexem com as expectativas de mercado para os próximos anos.",
+      "kicker": "ECONOMIA & FISCAL",
+      "headline": "Governo detalha pacote de ajuste e corte de gastos",
+      "body": "O governo federal apresentou nesta segunda-feira uma nova proposta fiscal que prevê economia de até R$ 300 bilhões até 2030, combinando contenção de despesas e alterações tributárias. O plano inclui uma PEC relatada por Camilo Santana para cortar em até 30% o valor das emendas parlamentares. Lideranças do setor financeiro repercutiram as medidas, avaliando a dívida pública como um desafio central, enquanto o dólar operou próximo da estabilidade à espera dos desdobramentos.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/novo-pacote-fiscal-estima-r-161-bilhoes-em-2027-e-r-646-bilhoes-ate-2030"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/azzas-azza3-cisao-parcial-avanca-e-assembleia-e-marcada-para-dia-23-o-que-olhar"
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/economia/o-mercado-precisou-de-20-minutos-para-reagir-a-salto-trabuco-levou-10-para-dar-seu-recado-ccgg"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & TECNOLOGIA",
-      "headline": "New York Times adquire Letterboxd e Thomson Reuters reforça braço fiscal no Brasil",
-      "body": "O jornal The New York Times concretizou a compra da rede social de cinema Letterboxd por cerca de R$ 1,9 bilhão, mantendo a plataforma gratuita enquanto planeja expansões em anúncios e assinaturas. No mercado corporativo brasileiro, a Thomson Reuters adquiriu a Qive de olho nas oportunidades trazidas pela reforma tributária para fortalecer suas soluções de notas fiscais eletrônicas. As transações refletem a busca global por ativos digitais estratégicos e a adaptação de gigantes corporativas às novas regras econômicas e tecnológicas.",
+      "kicker": "TECNOLOGIA & MERCADOS",
+      "headline": "Planos de taxação das big techs e novos serviços financeiros",
+      "body": "O Executivo brasileiro enviou planos para taxar as grandes empresas de tecnologia, com a expectativa de arrecadar cerca de R$ 7 bilhões para reforçar o caixa fiscal. Paralelamente, o mercado de meios de pagamento avança com inovações como a liberação de dólar digital sem IOF para cartões globais e novas soluções de infraestrutura financeira. No setor de criptoactivos, o Bitcoin registrou alta impulsionado por alívios regulatórios e novos esclarecimentos sobre segurança cibernética.",
       "sources": [
         {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/bitcoin-sobe-apos-cair-a-minima-desde-2024-com-alivio-sobre-seguranca-cibernetica"
+        },
+        {
           "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/new-york-times-compra-o-letterboxd-por-r-19-bilhao"
+          "url": "https://tecnoblog.net/noticias/mercado-pago-libera-dolar-digital-sem-iof-para-usar-no-cartao"
         },
         {
           "name": "Startups",
-          "url": "https://startups.com.br/negocios/ma/de-olho-na-reforma-tributaria-thomson-reuters-compra-brasileira-qive"
+          "url": "https://startups.com.br/branded-content/zoop-lanca-banking-as-a-service-para-marketplaces-em-linha-com-o-novo-cenario-regulatorio"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/lula-quer-taxar-big-techs-e-espera-arrecadar-r-7-bilhoes"
         }
       ]
     },
     {
-      "kicker": "COMÉRCIO EXTERIOR & INFRAESTRUTURA",
-      "headline": "Exportações de carne bovina avançam com demanda chinesa e setor de energia registra transações",
-      "body": "As exportações de carne bovina brasileira registraram alta de 26,6% impulsionadas pela retomada e pelo apetite das compras da China, com crescimento também consolidado em outros mercados internacionais. Enquanto isso, o setor de infraestrutura avança com a Verene fechando a compra de ativos de transmissão de energia da Brookfield na Bahia, no Piauí e no Rio Grande do Sul. Esses movimentos demonstram a resiliência de setores exportadores tradicionais e a contínua reconfiguração de grandes ativos logísticos e energéticos no país.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "Tensão internacional e tráfego aéreo afetado na China",
+      "body": "Autoridades bolivianas declararam estado de emergência nos órgãos de segurança após um ataque a um hospital para tentar resgatar um líder criminoso ligado ao PCC. Do outro lado do mundo, uma forte nevasca em Pequim provocou o cancelamento de quase 600 voos em dois dias, gerando longas filas para o processo de degelo de aeronaves. No cenário corporativo global, a atuação de executivos de tecnologia continuou gerando debates e repercussão na mídia internacional.",
       "sources": [
         {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-china/nevasca-em-pequim-cancela-quase-600-voos-em-2-dias"
+        },
+        {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/agro/exportacoes-de-carne-bovina-brasileira-avancam-266-com-compras-da-china"
+          "url": "https://www.cnnbrasil.com.br/internacional/grupo-ataca-hospital-na-bolivia-para-resgatar-pablo-escobar-de-goias"
         }
       ]
     }
