@@ -1,70 +1,70 @@
 {
-  "edition_id": "2026-12-06-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-06",
-  "updated_at": "2026-12-06T17:30:32-03:00",
+  "edition_id": "2026-12-07-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-07",
+  "updated_at": "2026-12-07T05:30:33-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A transição de controle na gestora KKR, o lançamento da inteligência artificial da Meta voltada ao comércio eletrônico e a expectativa em torno da agenda de juros no Brasil e nos Estados Unidos concentram as atenções desta edição.",
+  "lead": "As últimas decisões sobre juros no Brasil e nos Estados Unidos, o envio da PEC de ajuste fiscal ao Congresso e o ataque hacker global que interrompeu a produção da LG concentram as atenções desta segunda-feira.",
   "epigraph": {
-    "text": "Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.",
+    "text": "Não é que tenhamos pouco tempo, mas que perdemos muito.",
     "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "A semana econômica e a proteção nos fundos de inteligência artificial",
-      "body": "Os investidores voltam as atenções para a agenda macroeconômica com a proximidade das decisões de juros no Brasil e nos EUA. Enquanto o cenário de taxas molda as estratégias de alocação, a volatilidade nas ações ligadas à inteligência artificial levou gestores a buscarem proteção de longo prazo por meio de opções. No setor de private equity, a KKR encerrou formalmente o controle histórico de seus fundadores, marcando a transição de comando para a nova geração de executivos.",
+      "kicker": "MACROECONOMIA & GOVERNO",
+      "headline": "Brasil e EUA definem juros em semana decisiva para a política fiscal",
+      "body": "O Brasil e os Estados Unidos realizam suas últimas decisões sobre taxas de juros do ano em um cenário macroeconômico adverso. Paralelamente, o governo brasileiro se prepara para enviar ao Congresso a PEC de ajuste fiscal voltada à contenção de despesas públicas. No Legislativo, o Congresso formalizou o encerramento da Medida Provisória que alterava regras dos programas Desenrola e Minha Casa, Minha Vida, liberando créditos bilionários. A semana também é marcada pelo debate econômico no evento Onde Investir 2027, que analisa os rumos do novo mandato presidencial.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana"
+          "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-economia-selic-inflacao"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/mp-que-alterava-desenrola-e-minha-casa-minha-vida-perde-validade"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano"
+        }
+      ]
+    },
+    {
+      "kicker": "MERCADOS & GLOBAL",
+      "headline": "Ataque cibernético à LG e pressões na tecnologia redefinem prioridades corporativas",
+      "body": "Um ataque hacker de grandes proporções interrompeu linhas de produção da LG em fábricas na Ásia e em outras regiões do mundo, elevando o alerta global sobre segurança digital corporativa. O incidente coincide com a desistência de uma oferta pública inicial (IPO) por uma empresa japonesa devido ao ambiente instável. Em Wall Street, as ações ligadas à inteligência artificial voltaram a registrar volatilidade e assustar investidores, impulsionando a migração de recursos para carteiras mais defensivas com empresas tradicionais. No setor de criptoativos, temores associados ao avanço da computação quântica derrubaram o valor do bitcoin em mais de um terço no último mês.",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/ia-volta-a-assustar-wall-street-as-acoes-internacionais-mais-indicadas-para-dezembro"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ataque-hacker-interrompe-producao-da-lg-em-fabricas-na-asia-e-no-mundo"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/criptomoedas/temor-de-que-computacao-quantica-ponha-bitcoin-btc-em-risco-derruba-criptomoeda-em-35-em-um-mes"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & SOCIEDADE",
+      "headline": "Reestruturação no varejo global, disputas jurídicas e comércio exterior no radar",
+      "body": "A gestora KKR anunciou o encerramento do controle tradicional de seus fundadores, marcando uma transição histórica de governança para os sucessores. Na esfera comercial externa, o comitê europeu SCoPAFF se reúne para discutir a possível retomada das importações de carne de aves e mel do Brasil. Enquanto isso, o varejo interno registra novos investimentos com a inauguração de espaços culturais e comerciais em São Paulo e a expansão de marcas tradicionais para novas categorias de produtos voltadas ao consumo cotidiano.",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/07/12/2026/noticias-varejo/por-dentro-da-nova-livraria-da-travessa-na-praca-igarape-projeto-da-familia-setubal-em-sao-paulo"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/scopaff-como-atua-o-comite-europeu-que-pode-liberar-o-frango-brasileiro"
         },
         {
           "name": "NeoFeed",
           "url": "https://neofeed.com.br/finde/o-fim-da-era-dos-barbaros-kkr-encerra-controle-dos-fundadores-e-sucessores-levam-premio-de-us-14-bi"
-        }
-      ]
-    },
-    {
-      "kicker": "EMPRESAS & TECNOLOGIA",
-      "headline": "Meta entra no varejo digital e Anatel prepara velocímetro oficial",
-      "body": "A Meta apresentou o assistente de compras Muse integrado ao WhatsApp, acirrando a concorrência direta com as principais plataformas de comércio eletrônico. No setor de telecomunicações, a Anatel anunciou que disponibilizará uma ferramenta oficial para medição de velocidade, oferecendo aos consumidores um instrumento regulatório para contestar conexões de banda larga lentas. Paralelamente, o avanço da inteligência artificial continua a redesenhar o mercado de trabalho global, com projeções de forte criação e substituição de vagas até a próxima década.",
-      "sources": [
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/mercado-livre-meli34-e-amazon-na-mira-meta-lanca-ia-que-promete-mudar-o-jeito-de-comprar-on-line-e-ja-ameaca-gigantes-do-varejo-bdap"
-        },
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/wef-ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032"
-        }
-      ]
-    },
-    {
-      "kicker": "POLÍTICA & SOCIEDADE",
-      "headline": "Movimentações eleitorais na Espanha e debates sobre sucessão em São Paulo",
-      "body": "A vitória da direita nas eleições da Espanha recolocou o debate migratório no centro das discussões políticas europeias, com perspectivas de mudanças nas regras para imigrantes em parceria com novas legendas no parlamento. No cenário nacional, o prefeito Ricardo Nunes comentou sobre sua trajetória política e a sucessão estadual. O noticiário também registra o impacto econômico e social de tendências globais de consumo, como a expansão do mercado de bebidas premium e o avanço dos microdramas verticais.",
-      "sources": [
-        {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/ricardo-nunes-diz-que-seria-uma-honra-ser-governador-de-sao-paulo"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/06/12/2026/industria/mercado-de-bebidas-premium-deve-movimentar-quase-us-1-trilhao-ate-2031"
-        },
-        {
-          "name": "Bloomberg Línea Brasil",
-          "url": "https://www.bloomberglinea.com.br/negocios/microdramas-devem-faturar-us-20-bi-com-publico-mundial-viciado-em-doses-rapidas"
         }
       ]
     }
