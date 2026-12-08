@@ -1,72 +1,59 @@
 {
-  "edition_id": "2026-12-08-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-08-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-08",
-  "updated_at": "2026-12-08T05:30:32-03:00",
-  "ai_generated": true,
-  "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A sanção da renegociação de dívidas rurais por Lula e o anúncio do novo pacote de ajuste fiscal do governo concentram as atenções desta manhã.",
+  "updated_at": "2026-12-08T11:30:36-03:00",
+  "ai_generated": false,
+  "lead": "Endividamento das famílias de SP atinge maior nível em 4 anos e venda de veículos usados supera 17,3 mi até novembro e se aproxima de novo recorde puxam os destaques desta Edição do Meio-Dia.",
   "epigraph": {
-    "text": "Não há vento favorável para quem não sabe para onde vai.",
-    "author": "Sêneca"
+    "text": "A clareza é a boa-fé dos filósofos.",
+    "author": "Vauvenargues"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & FISCAL",
-      "headline": "Pacote fiscal e renegociação de dívidas rurais movimentam o cenário econômico",
-      "body": "O governo federal anunciou a segunda etapa do ajuste fiscal com um plano que prevê um ajuste de R$ 390 bilhões em quatro anos, gerando debates e ceticismo entre analistas de mercado sobre sua real execução. Em paralelo, o presidente Lula sancionou a lei de renegociação de dívidas rurais com três vetos pontuais, limitando a aplicação de regras de fundos constitucionais. No cenário monetário, investidores e especialistas aguardam os desdobramentos da Super Quarta e avaliam estratégias para a renda fixa e a Bolsa diante de juros ainda elevados.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Endividamento das famílias de SP atinge maior nível em 4 anos",
+      "body": "Percentual de lares com dívidas chega a 75,6% em novembro; cerca de 3,4 milhões de famílias estão endividadas na capital paulista.",
       "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/o-que-o-mercado-aprovou-e-o-que-rejeitou-no-novo-pacote-de-ajuste-fiscal-do-governo"
-        },
-        {
-          "name": "Brazil Journal",
-          "url": "https://braziljournal.com/pacote-fiscal-um-tiro-de-festim"
-        },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/lula-sanciona-com-3-vetos-renegociacao-de-dividas-rurais"
-        },
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/economia/nova-regra-preve-ajuste-de-r-390-bilhoes-em-quatro-anos-mas-tem-freio-curto-para-divida-longa"
+          "url": "https://www.poder360.com.br/poder-economia/endividamento-das-familias-de-sp-atinge-maior-nivel-em-4-anos"
         }
       ]
     },
     {
-      "kicker": "MERCADOS & EMPRESAS",
-      "headline": "Grandes investimentos no varejo e reestruturações corporativas globais",
-      "body": "O setor de varejo e consumo registra importantes movimentações com a inauguração da flagship da Dell Anno em São Paulo, que recebeu investimentos de R$ 45 milhões. No exterior, a desistência da fusão multibilionária entre Tesla e SpaceX e a consolidação do controle acionário por Mark Zuckerberg na Meta destacam os desafios de governança corporativa. Enquanto isso, o mercado interno acompanha a expansão de marcas internacionais e novas parcerias estratégicas no setor imobiliário.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Venda de veículos usados supera 17,3 mi até novembro e se aproxima de novo recorde",
+      "body": "Fenauto destaca que o setor está a apenas 1,135 milhão de unidades de superar o recorde histórico de 18,5 milhões de vendas alcançado em todo o ano de 2025. Banco revisou suas projeções para Cogna e Yduqs após os resultados do terceiro trimestre de 2026 (3T26).",
       "sources": [
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/08/12/2026/noticias-varejo/como-e-a-primeira-boutique-da-ysl-beauty-na-america-do-sul-inaugurada-em-sao-paulo"
-        },
-        {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo"
-        },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/global/zuckerberg-nao-acredita-em-delegar-e-continua-barrando-direito-a-voto-de-acionistas"
-        },
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/direcional-mira-alianca-estrategica-e-negocia-fatia-de-30-na-pacaembu"
+          "url": "https://www.infomoney.com.br/consumo/venda-de-veiculos-usados-supera-173-mi-ate-novembro-e-se-aproxima-de-novo-recorde"
         }
       ]
     },
     {
-      "kicker": "POLÍTICA & SOCIEDADE",
-      "headline": "Crise partidária, gargalos do Judiciário e alertas de saúde pública",
-      "body": "A crise interna no Partido Liberal intensifica os debates sobre os rumos e a identidade do bolsonarismo no cenário político nacional. No âmbito institucional, dados do Conselho Nacional de Justiça apontam que processos pendentes acumulam anos de tramitação, evidenciando a lentidão crônica do Judiciário brasileiro. Paralelamente, autoridades de saúde reforçam os cuidados preventivos contra a exaustão térmica e a insolação diante das altas temperaturas registradas no país.",
+      "kicker": "EMPRESAS & NEGÓCIOS",
+      "headline": "Letterboxd: o novo negócio do New York Times",
+      "body": "Pelo valor de US$ 330 milhões (o equivalente a mais de R$ 1,9 bilhão), o New York Times anunciou nessa segunda-feira, 7, um acordo para comprar a rede social Letterboxd, voltada a usuários fãs de cinema. Criada em 2011 na Nova Zelândia, a rede social se popularizou por permitir que as pessoas registrem, avaliem e compartilhem análises sobre os filmes que assistem, gerando uma comunidade de interessados no assunto. Com a aquisição, o New York... Há um ponto que raramente aparece nas discussões sobre transformação digital. Ele se chama competência digital. Falamos sobre inteligência artificial, agentes autônomos, super aplicativos, live commerce, e-commerce, omnicanalidade, autoatendimento e experiências digitais cada vez mais sofisticadas. E devemos continuar falando. Mas existe uma pergunta anterior a todas essas discussões: as pessoas estão preparadas para viver nesse novo ambiente digital Segundo estudos recentes do Banco Mundial sobre competências digitais, apenas uma pequena parcela da população brasileira...",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/saude/calor-como-reconhecer-exaustao-e-insolacao-e-quem-corre-mais-risco"
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/letterboxd-o-novo-negocio-do-new-york-times"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Gigante chinesa nega interesse em comprar divisão de TVs da LG",
+      "body": "Gigante chinesa nega interesse em comprar divisão de TVs da LG.",
+      "sources": [
+        {
+          "name": "Canaltech",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0I0amV6RnFkU2NDc1BFOGpYYnN6WjZPUVU0NTFnQ29VWmF0UWJweWppZXdpR0RtQ20yQWt3aUZlVjZudW1BekJSNU40UHZJRGNrbnhxVFdRWl9PQ2N0OFhEa0M0bVUyM2VVYjdkYnMzNlVHX3p4Ml83Sko5MXdWSl9idFNlbnhlZXp2WXV2VG11dWVMZGc"
         }
       ]
     }
-  ]
+  ],
+  "ai_error": "RuntimeError: gemini-3.5-flash-lite (t1): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite (t2): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spik"
 }
