@@ -1,62 +1,43 @@
 {
-  "edition_id": "2026-12-08-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-08-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-08",
-  "updated_at": "2026-12-08T13:30:33-03:00",
+  "updated_at": "2026-12-08T17:30:29-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O anúncio do pacote fiscal do governo com novas regras tributárias para bancos e o avanço da discussão regulatória sobre inteligência artificial liderada por executivos da tecnologia marcam as principais discussões econômicas e corporativas desta terça-feira.",
+  "lead": "A reação cética do mercado financeiro ao pacote fiscal do governo de Lula, com a queda da bolsa e a alta do dólar a R$ 5,72, e a designação de relatores na Câmara para as propostas de ajuste concentram as atenções desta noite.",
   "epigraph": {
-    "text": "Não é que tenhamos pouco tempo, mas que perdemos muito.",
+    "text": "Não há vento favorável para quem não sabe para onde vai.",
     "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Pacote fiscal altera tributação de bancos e afeta o mercado financeiro",
-      "body": "O governo encaminhou ao Congresso um pacote fiscal que propõe uma tributação alternativa para perdas de bancos com inadimplência e eleva a alíquota da CSLL para 25%, pressionando os resultados de grandes instituições financeiras como Itaú, Bradesco e Santander. A medida causou repercussão imediata nos ativos de risco, com forte queda em ações do varejo digital após a introdução de novos debates tributários associados ao projeto. Enquanto isso, investidores reavaliam a atratividade de investimentos em renda fixa diante das discussões sobre a cobrança de IOF em ativos incentivados.",
+      "kicker": "ECONOMIA & POLÍTICA FISCAL",
+      "headline": "Mercado reage ao pacote de ajuste fiscal enquanto Câmara define relatores",
+      "body": "Os investidores demonstraram ceticismo em relação às estimativas do pacote fiscal apresentado pelo governo federal, levando a Bolsa a fechar em queda e o dólar a subir para R$ 5,72. Em paralelo, o presidente da Câmara anunciou os parlamentares que relatarão o projeto de lei fiscal e a PEC na Casa, com expectativa de aprimoramento do texto pelos deputados. O cenário reflete a cautela do mercado diante das negociações em Brasília e da proximidade das decisões de política monetária no Brasil e nos Estados Unidos.",
       "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/pacote-fiscal-propoe-tributacao-alternativa-para-perdas-de-bancos-com-inadimplencia"
-        },
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/governo-aperta-bancos-com-alta-da-imposto-veja-quem-pode-perder-mais"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & IA",
-      "headline": "Executivos de tecnologia alertam para riscos de controle da inteligência artificial",
-      "body": "O presidente da Microsoft, Brad Smith, defendeu que governos tenham autoridade para suspender modelos avançados de inteligência artificial antes de sua chegada ao público, reforçando o coro regulatório iniciado recentemente por Bill Gates. No campo da segurança do usuário, o WhatsApp começou a implementar alertas automáticos para identificar mensagens suspeitas de golpes em conversas com desconhecidos. Paralelamente, o governo do Reino Unido prepara uma nova legislação para coibir conteúdos ilegais em chatbots corporativos e de consumo.",
-      "sources": [
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/whatsapp-comeca-a-mostrar-alerta-de-mensagens-com-sinais-de-golpe"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/reino-unido-quer-lei-para-impedir-conteudos-ilegais-em-chatbots-de-ia"
-        },
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/inovacao/presidente-da-microsoft-engrossa-o-coro-de-bill-gates-em-pedido-de-regulacao-da-inteligencia-artificial"
-        }
-      ]
-    },
-    {
-      "kicker": "MÍDIA & NEGÓCIOS",
-      "headline": "Grupo Globo encerra operações do jornal Extra e reestrutura redação",
-      "body": "O Grupo Globo confirmou o encerramento definitivo das operações do jornal Extra, tanto em sua versão impressa quanto no ambiente digital, colocando fim a uma trajetória de quase três décadas desde o seu lançamento em 1998. A decisão gerou demissões na redação e ocorre em um momento de profunda reestruturação no setor de mídia e comunicação nacional. No mesmo período, o mercado publicitário e de plataformas de áudio busca novas sinergias, destacando campanhas com criadores de conteúdo de destaque no cenário de podcasts.",
-      "sources": [
-        {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/grupo-globo-encerra-jornal-extra-no-impresso-e-digital"
-        },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-midia/grupo-globo-demite-jornalistas-do-extra"
+          "url": "https://www.poder360.com.br/poder-economia/mercado-reage-mal-a-pacote-de-lula-bolsa-cai-e-dolar-vai-a-r-572"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & TECNOLOGIA",
+      "headline": "Mottu atinge status de unicórnio com aporte e Motorola avança no mercado premium",
+      "body": "A startup Mottu alcançou o patamar de unicórnio após garantir uma rodada de financiamento de US$ 125 milhões liderada pela Uber. No setor de hardware, a Motorola apresentou o smartphone Signature 27 com foco em competir diretamente no segmento ultrapremium. Enquanto isso, o ecossistema de inteligência artificial gera novos desafios operacionais, com analistas apontando maior pressão e estresse entre profissionais de TI devido ao ritmo acelerado de adoção tecnológica.",
+      "sources": [
+        {
+          "name": "Startups",
+          "url": "https://startups.com.br/negocios/rodada-de-investimento/mottu-vira-unicornio-com-rodada-de-us-125m-liderada-pela-uber"
+        },
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/publieditoriais/motorola-signature-27-conheca-os-diferenciais-do-smartphone-mais-avancado-da-motorola"
         }
       ]
     }
