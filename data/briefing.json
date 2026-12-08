@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-07-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-07",
-  "updated_at": "2026-12-07T17:30:37-03:00",
+  "edition_id": "2026-12-08-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-08",
+  "updated_at": "2026-12-08T05:30:32-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A apresentação do novo pacote de ajuste fiscal pelo governo e a proposta de taxação das big techs concentram as atenções desta noite.",
+  "lead": "A sanção da renegociação de dívidas rurais por Lula e o anúncio do novo pacote de ajuste fiscal do governo concentram as atenções desta manhã.",
   "epigraph": {
     "text": "Não há vento favorável para quem não sabe para onde vai.",
     "author": "Sêneca"
@@ -13,54 +13,58 @@
   "sections": [
     {
       "kicker": "ECONOMIA & FISCAL",
-      "headline": "Governo detalha pacote de ajuste e corte de gastos",
-      "body": "O governo federal apresentou nesta segunda-feira uma nova proposta fiscal que prevê economia de até R$ 300 bilhões até 2030, combinando contenção de despesas e alterações tributárias. O plano inclui uma PEC relatada por Camilo Santana para cortar em até 30% o valor das emendas parlamentares. Lideranças do setor financeiro repercutiram as medidas, avaliando a dívida pública como um desafio central, enquanto o dólar operou próximo da estabilidade à espera dos desdobramentos.",
+      "headline": "Pacote fiscal e renegociação de dívidas rurais movimentam o cenário econômico",
+      "body": "O governo federal anunciou a segunda etapa do ajuste fiscal com um plano que prevê um ajuste de R$ 390 bilhões em quatro anos, gerando debates e ceticismo entre analistas de mercado sobre sua real execução. Em paralelo, o presidente Lula sancionou a lei de renegociação de dívidas rurais com três vetos pontuais, limitando a aplicação de regras de fundos constitucionais. No cenário monetário, investidores e especialistas aguardam os desdobramentos da Super Quarta e avaliam estratégias para a renda fixa e a Bolsa diante de juros ainda elevados.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026"
+          "url": "https://www.infomoney.com.br/mercados/o-que-o-mercado-aprovou-e-o-que-rejeitou-no-novo-pacote-de-ajuste-fiscal-do-governo"
         },
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/economia/o-mercado-precisou-de-20-minutos-para-reagir-a-salto-trabuco-levou-10-para-dar-seu-recado-ccgg"
+          "name": "Brazil Journal",
+          "url": "https://braziljournal.com/pacote-fiscal-um-tiro-de-festim"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/lula-sanciona-com-3-vetos-renegociacao-de-dividas-rurais"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/economia/nova-regra-preve-ajuste-de-r-390-bilhoes-em-quatro-anos-mas-tem-freio-curto-para-divida-longa"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & MERCADOS",
-      "headline": "Planos de taxação das big techs e novos serviços financeiros",
-      "body": "O Executivo brasileiro enviou planos para taxar as grandes empresas de tecnologia, com a expectativa de arrecadar cerca de R$ 7 bilhões para reforçar o caixa fiscal. Paralelamente, o mercado de meios de pagamento avança com inovações como a liberação de dólar digital sem IOF para cartões globais e novas soluções de infraestrutura financeira. No setor de criptoactivos, o Bitcoin registrou alta impulsionado por alívios regulatórios e novos esclarecimentos sobre segurança cibernética.",
+      "kicker": "MERCADOS & EMPRESAS",
+      "headline": "Grandes investimentos no varejo e reestruturações corporativas globais",
+      "body": "O setor de varejo e consumo registra importantes movimentações com a inauguração da flagship da Dell Anno em São Paulo, que recebeu investimentos de R$ 45 milhões. No exterior, a desistência da fusão multibilionária entre Tesla e SpaceX e a consolidação do controle acionário por Mark Zuckerberg na Meta destacam os desafios de governança corporativa. Enquanto isso, o mercado interno acompanha a expansão de marcas internacionais e novas parcerias estratégicas no setor imobiliário.",
       "sources": [
         {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/08/12/2026/noticias-varejo/como-e-a-primeira-boutique-da-ysl-beauty-na-america-do-sul-inaugurada-em-sao-paulo"
+        },
+        {
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo"
+        },
+        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/bitcoin-sobe-apos-cair-a-minima-desde-2024-com-alivio-sobre-seguranca-cibernetica"
+          "url": "https://www.infomoney.com.br/business/global/zuckerberg-nao-acredita-em-delegar-e-continua-barrando-direito-a-voto-de-acionistas"
         },
         {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/mercado-pago-libera-dolar-digital-sem-iof-para-usar-no-cartao"
-        },
-        {
-          "name": "Startups",
-          "url": "https://startups.com.br/branded-content/zoop-lanca-banking-as-a-service-para-marketplaces-em-linha-com-o-novo-cenario-regulatorio"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/lula-quer-taxar-big-techs-e-espera-arrecadar-r-7-bilhoes"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/direcional-mira-alianca-estrategica-e-negocia-fatia-de-30-na-pacaembu"
         }
       ]
     },
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "Tensão internacional e tráfego aéreo afetado na China",
-      "body": "Autoridades bolivianas declararam estado de emergência nos órgãos de segurança após um ataque a um hospital para tentar resgatar um líder criminoso ligado ao PCC. Do outro lado do mundo, uma forte nevasca em Pequim provocou o cancelamento de quase 600 voos em dois dias, gerando longas filas para o processo de degelo de aeronaves. No cenário corporativo global, a atuação de executivos de tecnologia continuou gerando debates e repercussão na mídia internacional.",
+      "kicker": "POLÍTICA & SOCIEDADE",
+      "headline": "Crise partidária, gargalos do Judiciário e alertas de saúde pública",
+      "body": "A crise interna no Partido Liberal intensifica os debates sobre os rumos e a identidade do bolsonarismo no cenário político nacional. No âmbito institucional, dados do Conselho Nacional de Justiça apontam que processos pendentes acumulam anos de tramitação, evidenciando a lentidão crônica do Judiciário brasileiro. Paralelamente, autoridades de saúde reforçam os cuidados preventivos contra a exaustão térmica e a insolação diante das altas temperaturas registradas no país.",
       "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-china/nevasca-em-pequim-cancela-quase-600-voos-em-2-dias"
-        },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/grupo-ataca-hospital-na-bolivia-para-resgatar-pablo-escobar-de-goias"
+          "url": "https://www.cnnbrasil.com.br/saude/calor-como-reconhecer-exaustao-e-insolacao-e-quem-corre-mais-risco"
         }
       ]
     }
