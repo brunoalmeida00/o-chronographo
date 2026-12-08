@@ -2,58 +2,63 @@
   "edition_id": "2026-12-08-meio-dia",
   "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-08",
-  "updated_at": "2026-12-08T11:30:36-03:00",
-  "ai_generated": false,
-  "lead": "Endividamento das famílias de SP atinge maior nível em 4 anos e venda de veículos usados supera 17,3 mi até novembro e se aproxima de novo recorde puxam os destaques desta Edição do Meio-Dia.",
+  "updated_at": "2026-12-08T13:30:33-03:00",
+  "ai_generated": true,
+  "ai_model": "gemini-3.5-flash-lite",
+  "lead": "O anúncio do pacote fiscal do governo com novas regras tributárias para bancos e o avanço da discussão regulatória sobre inteligência artificial liderada por executivos da tecnologia marcam as principais discussões econômicas e corporativas desta terça-feira.",
   "epigraph": {
-    "text": "A clareza é a boa-fé dos filósofos.",
-    "author": "Vauvenargues"
+    "text": "Não é que tenhamos pouco tempo, mas que perdemos muito.",
+    "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Endividamento das famílias de SP atinge maior nível em 4 anos",
-      "body": "Percentual de lares com dívidas chega a 75,6% em novembro; cerca de 3,4 milhões de famílias estão endividadas na capital paulista.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/endividamento-das-familias-de-sp-atinge-maior-nivel-em-4-anos"
-        }
-      ]
-    },
-    {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Venda de veículos usados supera 17,3 mi até novembro e se aproxima de novo recorde",
-      "body": "Fenauto destaca que o setor está a apenas 1,135 milhão de unidades de superar o recorde histórico de 18,5 milhões de vendas alcançado em todo o ano de 2025. Banco revisou suas projeções para Cogna e Yduqs após os resultados do terceiro trimestre de 2026 (3T26).",
+      "headline": "Pacote fiscal altera tributação de bancos e afeta o mercado financeiro",
+      "body": "O governo encaminhou ao Congresso um pacote fiscal que propõe uma tributação alternativa para perdas de bancos com inadimplência e eleva a alíquota da CSLL para 25%, pressionando os resultados de grandes instituições financeiras como Itaú, Bradesco e Santander. A medida causou repercussão imediata nos ativos de risco, com forte queda em ações do varejo digital após a introdução de novos debates tributários associados ao projeto. Enquanto isso, investidores reavaliam a atratividade de investimentos em renda fixa diante das discussões sobre a cobrança de IOF em ativos incentivados.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/consumo/venda-de-veiculos-usados-supera-173-mi-ate-novembro-e-se-aproxima-de-novo-recorde"
+          "url": "https://www.infomoney.com.br/politica/pacote-fiscal-propoe-tributacao-alternativa-para-perdas-de-bancos-com-inadimplencia"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/governo-aperta-bancos-com-alta-da-imposto-veja-quem-pode-perder-mais"
         }
       ]
     },
     {
-      "kicker": "EMPRESAS & NEGÓCIOS",
-      "headline": "Letterboxd: o novo negócio do New York Times",
-      "body": "Pelo valor de US$ 330 milhões (o equivalente a mais de R$ 1,9 bilhão), o New York Times anunciou nessa segunda-feira, 7, um acordo para comprar a rede social Letterboxd, voltada a usuários fãs de cinema. Criada em 2011 na Nova Zelândia, a rede social se popularizou por permitir que as pessoas registrem, avaliem e compartilhem análises sobre os filmes que assistem, gerando uma comunidade de interessados no assunto. Com a aquisição, o New York... Há um ponto que raramente aparece nas discussões sobre transformação digital. Ele se chama competência digital. Falamos sobre inteligência artificial, agentes autônomos, super aplicativos, live commerce, e-commerce, omnicanalidade, autoatendimento e experiências digitais cada vez mais sofisticadas. E devemos continuar falando. Mas existe uma pergunta anterior a todas essas discussões: as pessoas estão preparadas para viver nesse novo ambiente digital Segundo estudos recentes do Banco Mundial sobre competências digitais, apenas uma pequena parcela da população brasileira...",
+      "kicker": "TECNOLOGIA & IA",
+      "headline": "Executivos de tecnologia alertam para riscos de controle da inteligência artificial",
+      "body": "O presidente da Microsoft, Brad Smith, defendeu que governos tenham autoridade para suspender modelos avançados de inteligência artificial antes de sua chegada ao público, reforçando o coro regulatório iniciado recentemente por Bill Gates. No campo da segurança do usuário, o WhatsApp começou a implementar alertas automáticos para identificar mensagens suspeitas de golpes em conversas com desconhecidos. Paralelamente, o governo do Reino Unido prepara uma nova legislação para coibir conteúdos ilegais em chatbots corporativos e de consumo.",
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/whatsapp-comeca-a-mostrar-alerta-de-mensagens-com-sinais-de-golpe"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/reino-unido-quer-lei-para-impedir-conteudos-ilegais-em-chatbots-de-ia"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/inovacao/presidente-da-microsoft-engrossa-o-coro-de-bill-gates-em-pedido-de-regulacao-da-inteligencia-artificial"
+        }
+      ]
+    },
+    {
+      "kicker": "MÍDIA & NEGÓCIOS",
+      "headline": "Grupo Globo encerra operações do jornal Extra e reestrutura redação",
+      "body": "O Grupo Globo confirmou o encerramento definitivo das operações do jornal Extra, tanto em sua versão impressa quanto no ambiente digital, colocando fim a uma trajetória de quase três décadas desde o seu lançamento em 1998. A decisão gerou demissões na redação e ocorre em um momento de profunda reestruturação no setor de mídia e comunicação nacional. No mesmo período, o mercado publicitário e de plataformas de áudio busca novas sinergias, destacando campanhas com criadores de conteúdo de destaque no cenário de podcasts.",
       "sources": [
         {
           "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/letterboxd-o-novo-negocio-do-new-york-times"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Gigante chinesa nega interesse em comprar divisão de TVs da LG",
-      "body": "Gigante chinesa nega interesse em comprar divisão de TVs da LG.",
-      "sources": [
+          "url": "https://www.meioemensagem.com.br/midia/grupo-globo-encerra-jornal-extra-no-impresso-e-digital"
+        },
         {
-          "name": "Canaltech",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0I0amV6RnFkU2NDc1BFOGpYYnN6WjZPUVU0NTFnQ29VWmF0UWJweWppZXdpR0RtQ20yQWt3aUZlVjZudW1BekJSNU40UHZJRGNrbnhxVFdRWl9PQ2N0OFhEa0M0bVUyM2VVYjdkYnMzNlVHX3p4Ml83Sko5MXdWSl9idFNlbnhlZXp2WXV2VG11dWVMZGc"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-midia/grupo-globo-demite-jornalistas-do-extra"
         }
       ]
     }
-  ],
-  "ai_error": "RuntimeError: gemini-3.5-flash-lite (t1): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite (t2): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spik"
+  ]
 }
