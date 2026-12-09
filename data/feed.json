@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-08T22:46:49-03:00",
+    "generated_at": "2026-12-08T23:30:29-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 169
@@ -14,19 +14,80 @@
       "retention_hours": 36,
       "items": [
         {
-          "id": "2f17387e4d3d5614",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQm1IT3RrWWxONkNsXzkwNnAwazlIbm1NQkVWTmlnOHMySjM3dHFMbVdPS3NhSGdvbThCZFlOa2o3Ty1UQlRod2k2TWhhVXRCUEJRQm0taFZUZWIzaHVnVnFyTUhVSGsyZDR6LTFhRWp1Rmw0dWN1YzJVWk9QaHBQSXJZa05VanliNmdrSUVfajVHRHJuNVJ5eXYteldyc1VUckxrLUctbUQya2t4b05F",
-          "title": "Congresso tenta reduzir corte de emendas parlamentares em ajuste fiscal",
-          "title_pt": "Congresso tenta reduzir corte de emendas parlamentares em ajuste fiscal",
-          "summary_raw": "",
-          "summary_pt": "O Congresso busca diminuir o corte de emendas parlamentares proposto no pacote de ajuste fiscal do governo.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
+          "id": "bcc98323b6e6794b",
+          "url": "https://www.poder360.com.br/poder-congresso/governo-estuda-cortar-so-emendas-de-bancada-na-pec-do-ajuste-fiscal",
+          "title": "Governo estuda cortar só emendas de bancada na PEC do ajuste fiscal",
+          "title_pt": "Governo estuda cortar só emendas de bancada na PEC do ajuste fiscal",
+          "summary_raw": "Proposta original reduzia todos os tipos em 30%, mas encontrou resistência; Jaques Wagner afirma que senadores avaliam zerar repasses de bancada",
+          "summary_pt": "Governo avalia focar cortes da PEC do ajuste fiscal apenas nas emendas de bancada, após resistência à proposta original.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
           "lang": "pt",
           "section_id": "politica-mundo",
           "subtopic": null,
-          "published_at": "2026-12-08T22:40:48-03:00",
-          "fetched_at": "2026-12-08T22:46:49-03:00",
+          "published_at": "2026-12-08T23:25:12-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQm1IT3RrWWxONkNsXzkwNnAwazlIbm1NQkVWTmlnOHMySjM3dHFMbVdPS3NhSGdvbThCZFlOa2o3Ty1UQlRod2k2TWhhVXRCUEJRQm0taFZUZWIzaHVnVnFyTUhVSGsyZDR6LTFhRWp1Rmw0dWN1YzJVWk9QaHBQSXJZa05VanliNmdrSUVfajVHRHJuNVJ5eXYteldyc1VUckxrLUctbUQya2t4b05F"
+            },
+            {
+              "name": "BBC News Brasil",
+              "url": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o"
+            }
+          ]
+        },
+        {
+          "id": "843ab70d112cd804",
+          "url": "https://www.poder360.com.br/poder-governo/ministerio-da-defesa-reforca-combate-a-incendios-no-para",
+          "title": "Ministério da Defesa reforça combate a incêndios no Pará",
+          "title_pt": "Ministério da Defesa reforça combate a incêndios no Pará",
+          "summary_raw": "Reforço inclui 120 militares; aviões da FAB já lançaram 996 mil litros de água na região de Santarém",
+          "summary_pt": "Ministério da Defesa envia 120 militares e aeronaves da FAB para combater incêndios na região de Santarém.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-08T23:11:29-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "aaf1153a1b7ba584",
+          "url": "https://www.poder360.com.br/poder-congresso/congressistas-celebram-lancamento-de-livro-sobre-carreira-de-romario",
+          "title": "Congressistas celebram lançamento de livro sobre carreira de Romário",
+          "title_pt": "Congressistas celebram lançamento de livro sobre carreira de Romário",
+          "summary_raw": "Evento reuniu Valdemar Costa Neto, Tereza Cristina e Paulo Paim, entre outros; obra revisita a trajetória polítca do ex-jogador",
+          "summary_pt": "Parlamentares participam de evento de lançamento de livro que aborda a trajetória política do ex-jogador Romário.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-08T22:54:00-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "f7c46d25381e4b2c",
+          "url": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-na-urgencia-do-pl-do-ajuste-fiscal",
+          "title": "Saiba como cada deputado votou na urgência do PL do ajuste fiscal",
+          "title_pt": "Saiba como cada deputado votou na urgência do PL do ajuste fiscal",
+          "summary_raw": "Placar foi de 318 votos a 153; texto que tributa em 5% grandes empresas digitais será votado na 4ª feira (9.dez)",
+          "summary_pt": "Câmara aprova por 318 votos a 153 a urgência de projeto que taxa grandes empresas digitais.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-08T22:52:21-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
           "boosted": false,
           "ai_processed": true
         },
@@ -79,11 +140,32 @@
           "published_at": "2026-12-08T22:10:52-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "3bc19f616f0abbb6",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+          "title": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+          "title_pt": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+          "summary_raw": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do novo pacote fiscal do governo federal , apresentado um dia antes. Foram 318 votos favoráveis e 153 contrários. O pedido de urgência foi apresentado pelo líder do governo na Casa, deputado Paulo Pimenta (PT-RS). O regime de urgência dispensa prazos de análise e a necessidade de a medida tramitar em comissões da Câmara e, com isso, ela já pode ser votada em plenário, o que deve ocorrer nesta quarta-feira (9). Notícias relacionadas: Dólar sobe a R$ 5,72 com reação ao pacote fiscal. Pacote fiscal prevê fundo para investimentos com economia de recursos. Pacote fiscal prevê aperto em limite de gastos e tributos a bancos. O pacote fiscal prevê a tributação das grandes plataformas digitais, as chamadas big techs, aumento da contribuição sobre o lucro dos bancos e mudanças na tributação de pessoas físicas com rendimentos acima de R$ 600 mil por ano provenientes da atividade rural. No caso das empresas de tecnologia, a proposta do governo cria a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital), com alíquota de 5% sobre a receita bruta obtida no Brasil em determinadas atividades digitais. Se aprovada, a contribuição alcançaria receitas provenientes de publicidade digital, exploração econômica de dados de usuários e intermediação digital de bens, serviços e conteúdos. A taxação incidiria sobre aquelas empresas com faturamento global acima de R$ bilhões por ano. \"Estamos falando de empresas que faturam mais de R$ 3 bilhões. Estamos falando das grandes plataformas, que detêm um percentual enorme do comércio e dos serviços no Brasil, e que não pagam. E que tem esse debate no mundo inteiro\", argumentou Pimenta. No caso dos bancos, o texto prevê aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) de 20% para 25%. No agronegócio, o texto institui uma cobrança de Imposto de Renda mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil. Ao todo, de acordo com projeções do governo, as medidas devem ter impacto fiscal de R$ 18 bilhões com novas receitas em 2027. \"Esse projeto não pode ter polêmica na sociedade, porque ele, de fato, taxa o andar de cima, que hoje não paga. Vai tributar banco, vai tributar pessoa física do agro que ganha mais de R$ 600 mil por ano e vai tributar quem ganha e não paga, que são as big techs\", defendeu Jandira Feghali (PCdoB-RJ). Do lado da oposição, a proposta foi bastante criticada por Pedro Lupion (Republicanos-PR), que não concorda com as novas tributações. \"Não estamos falando aqui de ajuste fiscal, porque não há nenhum tipo de ajuste. Isso é mais um tarifaço no bolso daquele que produz, daquele que gera emprego e renda\", reclamou. \"O mesmo governo que diz que precisa incentivar investimento quer tributar investimento\", acrescentou, ao comentar. De acordo com o presidente da Câmara, Hugo Motta (Republicanos-PB), o objetivo de aprovar as medidas de ajuste ainda este ano é garantir o início de 2027 com perspectiva de queda dos juros, controle da cotação do dólar e aumento dos investimentos . \"Entendemos que as medidas, em que parte inicia a tramitação pelo Senado e outra parte pela Câmara, terão total prioridade na pauta, para que o trabalho do Congresso possa se dar de maneira responsável, comprometida e compromissada com o futuro do Brasil, e para que a sinalização a ser dada neste momento seja a melhor possível, para termos um ambiente de tranquilidade do ponto de vista econômico\", afirmou. O relator do PL 6155/2026 na Casa é o deputado Claudio Cajado (PP-BA) Diferentes medidas A nova etapa do pacote de ajuste fiscal anunciada pelo governo federal também envolve medidas para conter despesas e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan. O futuro ministro da Fazenda, Luiz Carlos Trabuco, acompanhou o anúncio. Com economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, o plano inclui o corte de 30% nas emendas parlamentares e nos fundos Partidário e Eleitoral, a criação de um limite para o crescimento dos gastos públicos quando a dívida estiver em alta. Além do projeto de lei que tramita na Câmara, uma Proposta de Emenda Constitucional (PEC) também começou a tramitar no Senado nesta terça, onde deverá ser votada rapidamente. Uma terceira medida consistirá na edição de um decreto presidencial para instituir a cobrança de Imposto sobre Operações Financeiras (IOF) sobre aplicações em Letras do Crédito Imobiliário (LCI) e Letras de Crédito do Agronegócio (LCA) e outros títulos de crédito incentivados .",
+          "summary_pt": "Plenário da Câmara aprova regime de urgência para projeto de lei que integra novo pacote fiscal do governo.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-08T22:09:00-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
+          "boosted": true,
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027"
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-congresso/pimenta-defende-cobrar-ir-de-produtores-do-agro-em-ajuste-fiscal"
+            },
+            {
+              "name": "BBC News Brasil",
+              "url": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o"
             }
           ]
         },
@@ -175,18 +257,8 @@
           "subtopic": null,
           "published_at": "2026-12-08T21:17:13-03:00",
           "fetched_at": "2026-12-08T21:30:45-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDRDOENCNDBjdXdDWVlYWG85ZGNtSXY0NnFRbml4UTRrdjdQMkxGa2h0X3BwX2xweWR0em1wME5ON1VLbGRrVV9qNnQ4UTFvVERVQ3kzR0V5RHFrZ3Q4eFc1NjhCckhvUmZkWFNMOUtaVnBibVNGdkVkc2xBRXNsWUFtVGxuY0huVjA0bTlmNWlUdlk5VE1LdlI0ZjFYb0l4bWZnS05uZ195QQ"
-            },
-            {
-              "name": "BBC News Brasil",
-              "url": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o"
-            }
-          ]
+          "boosted": false,
+          "ai_processed": true
         },
         {
           "id": "b866abcc68ed8ca1",
@@ -221,29 +293,6 @@
           "fetched_at": "2026-12-08T21:30:45-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "097da47224337a2b",
-          "url": "https://www.poder360.com.br/poder-congresso/pimenta-defende-cobrar-ir-de-produtores-do-agro-em-ajuste-fiscal",
-          "title": "Pimenta defende cobrar IR de produtores do agro em ajuste fiscal",
-          "title_pt": "Pimenta defende cobrar IR de produtores do agro em ajuste fiscal",
-          "summary_raw": "Líder do Governo, responsável por apresentar o PL do ajuste na Câmara, diz ser “constrangedor” setor rural rejeitar IRPF e chama vencimentos de R$ 1 milhão de “deboche”",
-          "summary_pt": "Líder do Governo defende a cobrança de Imposto de Renda de produtores do agronegócio no pacote fiscal.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-08T21:00:08-03:00",
-          "fetched_at": "2026-12-08T21:30:45-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "BBC News Brasil",
-              "url": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o"
-            }
-          ]
         },
         {
           "id": "8dbebc62448434a7",
@@ -424,57 +473,6 @@
           "fetched_at": "2026-12-08T21:30:45-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "873b2984327e597b",
-          "url": "https://www.cnnbrasil.com.br/politica/nova-lei-determina-monitoramento-em-tempo-real-de-estoques-do-sus",
-          "title": "Nova lei determina monitoramento em tempo real de estoques do SUS",
-          "title_pt": "Nova lei determina monitoramento em tempo real de estoques do SUS",
-          "summary_raw": "Legislação sancionada pelo presidente Lula (PT) na semana passada estabelece que o sistema deverá reunir dados por estado e Distrito Federal",
-          "summary_pt": "Uma nova legislação determina o monitoramento em tempo real dos estoques do SUS. O sistema integrará dados estaduais e do Distrito Federal.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-08T20:28:36-03:00",
-          "fetched_at": "2026-12-08T21:30:45-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "3f7ace803fa4ae41",
-          "url": "https://www.cnnbrasil.com.br/infra/infraestrutura-critica-taxacao-de-debentures-e-ve-contradicao-em-pec",
-          "title": "Infraestrutura critica taxação de debêntures e vê contradição em PEC",
-          "title_pt": "Infraestrutura critica taxação de debêntures e vê contradição em PEC",
-          "summary_raw": "Aliança pela Infraestrutura afirma que cobrança de IOF sobre títulos pode encarecer crédito, reduzir investimentos e comprometer projetos de longo prazo",
-          "summary_pt": "O setor de infraestrutura criticou a taxação de debêntures, apontando riscos de encarecimento de crédito e retração nos investimentos de longo prazo.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-08T20:26:11-03:00",
-          "fetched_at": "2026-12-08T21:30:45-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "8aca48a4acc8a13f",
-          "url": "https://www.poder360.com.br/poder-economia/alta-do-dolar-fecha-rotas-de-aviacao-no-brasil-diz-associacao",
-          "title": "Alta do dólar fecha rotas de aviação no Brasil, diz associação",
-          "title_pt": "Alta do dólar fecha rotas de aviação no Brasil, diz associação",
-          "summary_raw": "Aéreas têm 62% de seus custos dolarizados; voos regionais são os mais afetados pela subida da moeda",
-          "summary_pt": "Aéreas têm 62% de seus custos dolarizados; voos regionais são os mais afetados pela subida da moeda",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-08T20:19:17-03:00",
-          "fetched_at": "2026-12-08T21:30:45-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -980,7 +978,7 @@
           "title": "Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset",
           "title_pt": "Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset",
           "summary_raw": "Para estrategista da gestora, 2027 será o ano da monetização da inteligência artificial; XP mantém renda fixa como protagonista e corta multimercados",
-          "summary_pt": "Para estrategista da gestora, 2027 será o ano da monetização da inteligência artificial; XP mantém renda fixa como protagonista e corta multimercados",
+          "summary_pt": "Queda nos preços torna ações de inteligência artificial mais acessíveis, com retorno financeiro esperado para 2027.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -989,7 +987,7 @@
           "published_at": "2026-12-08T20:09:25-03:00",
           "fetched_at": "2026-12-08T21:30:45-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "62ee57089d0f058a",
@@ -1357,6 +1355,29 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "d55635e8a3e0437b",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUVtRVJvMjhqTURfZ3NnS3Y4MkkzTTRFekhjMTJpbW1BeUdyVEJWM3pIVXZsanh3bjZ4Ny1vSUtZSFd4UUFEbFozZnV0MXdrU19NRURERFhHalh5c3ZIREN5ZnM3NElzUDJUeXFYcHgyekdsLWNqUWxWNmF2RHNPY0liX21iaHQtMHZuRGlZVlc5dDN0cTEwOFVtcDJ4UDQwY0REaVFUWFpaWExnTlFtcEtkMGtxdXNDSEsw",
+          "title": "Religiões assinam carta contra personalidade jurídica para inteligência artificial",
+          "title_pt": "Religiões assinam carta contra personalidade jurídica para inteligência artificial",
+          "summary_raw": "",
+          "summary_pt": "Lideranças religiosas assinam documento manifesto contrário à concessão de personalidade jurídica para sistemas de IA.",
+          "source": "Gazeta do Povo",
+          "source_domain": "gazetadopovo.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-08T23:08:00-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Times Brasil | CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0FMd1hFc1ZEeUNNVDg2aFFQMm1wTlBEaWk2Zkh4TVRMTko0N1dkZC1WWlVubTdZQUZsR19QUnIyVVlsVm1Na2h3a0NWRmRZNG1rLVdsQ05lNG9qSWZlVlc4cjZvLWg0STNxTUJsQksyRTFtb1JsT05LWm5iNWdZX0NTWHRvNXEzUGdMZk85Qlo0aHVoQVJiVU1BZFRrbjcxZnZvczlhTW12enpfZDRYTk1UUmNfbGRrVGRCOTNNZU9kdw"
+            }
+          ]
+        },
+        {
           "id": "523d074df0f9ebb8",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0IwMkdJSHI4ZmFzdFl2QUwxYWM1OGc2MjdfUTI4MWRfcWJRQk1JUmdJLWhpNW96WGkxQ2RfWEZRVjBaSk5tdy1lQlFETTJtQVBWSFo3a1dNLUhEcUkyZUZYNGxieUtyWnFtVGhzdnkwY0MzNUdMemRDUzdCZGlRNmtINVVoTUNTVWZZRWo5a0ozVWhMNXBpREhUMGd6dGtNUWs1ZEg2T2tmdC1ORDdVSTlBamlGcS1pTkJlcUhkMWZmUkpPZlBJLXpR",
           "title": "Inteligência artificial resolve hipótese de Riemann, diz matemático",
@@ -1374,12 +1395,12 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "A Crítica de Campo Grande",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVTVwQnlBSG1rTkNlWUpLVzA1WU10dzB3Y2ZLS2lxckFCY0JKMXdvbDRWWnV1YnMweVpEMjlSeHRwUC16R3g5aFYzY25hNG1aazFWaTc4Vm1EYUNlcDdoOEowVGdna0VMcnFIWDA2M0d4UTJ6aTdQUHp2Y0NETEtSaVppQ28xNHptdV9JWXIyVUdfQmMwbFN3THdYRmt6YlZrUXpvbjRtYVNNU0hxbm5QWVltZi1RN1RX"
-            },
-            {
               "name": "Gente Seguradora",
               "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmNCZjY5ZnlyY2N2TDRDaE9WQURCeTlRSlNhU3dRSGpobGNYLXgwNWlScjl0NmxRWVQ2eGRudUIzV01MX2YtSHhfV2F5MjVuaUgweHJSNjdzV21nUlp4MmZ2M3JuVVM3YWMxTzRTdDJIMGdVc0ozRnNqSGVsLXlqcGo0ajlPazlzdnFKNmVJb1ZCZjhnVnhxV3FnSF9RMXVuU3ExU1NnNA"
+            },
+            {
+              "name": "A Crítica de Campo Grande",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVTVwQnlBSG1rTkNlWUpLVzA1WU10dzB3Y2ZLS2lxckFCY0JKMXdvbDRWWnV1YnMweVpEMjlSeHRwUC16R3g5aFYzY25hNG1aazFWaTc4Vm1EYUNlcDdoOEowVGdna0VMcnFIWDA2M0d4UTJ6aTdQUHp2Y0NETEtSaVppQ28xNHptdV9JWXIyVUdfQmMwbFN3THdYRmt6YlZrUXpvbjRtYVNNU0hxbm5QWVltZi1RN1RX"
             },
             {
               "name": "sescap-pr",
@@ -1420,6 +1441,33 @@
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
           "ai_processed": true
+        },
+        {
+          "id": "9bb77749615071ac",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbHFzWHVxQVJKeUZ6U0RuX0FwbWlDZW41MDZqRDY2VzlNZXRXMEUzZjNDdFZHczd1RTRITFJoVkNxZzhQa0ZVbEN1Z1lVbjRhUWc5ZlJINkdQbmxCMVVpQXMxNHVKNUNNMXhOa21rNlZxeWh3TWVJTTFrUW5heFpKYWI0Rm85OXZIdjRPbjBfX0I2ZVI5aW1yR2haX1djR2lFQkstRnNUS3NQaVFtYXRXTVBCbDFlN2VUMW16U3lrcUhGUDNfOHhRN0g2WjJ3MHJwZDdZY2JFOA",
+          "title": "Vídeo: Presidente da Microsoft pede 'medidas urgentes' para regular a inteligência artificial | Vídeos Curtos",
+          "title_pt": "Vídeo: Presidente da Microsoft pede 'medidas urgentes' para regular a inteligência artificial | Vídeos Curtos",
+          "summary_raw": "",
+          "summary_pt": "Executivo da Microsoft defende a adoção imediata de regulamentações para o setor de inteligência artificial.",
+          "source": "G1",
+          "source_domain": "g1.globo.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-08T21:23:54-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Revista Soberana",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzNkVFN2TUxyMngwRXU1TjluUDdLS3hNNGs5RlNXTVpHa181NDNWV3czM2tHbTNHdkp2Qnlrb2I3Z1RUVG8xQTZaNWRmYlI3M1BJQk9mdG02cEdaN0FrWEMzVTVlMEFXcHF3c1FkTkl3NENrQTJ3RTBGdmExZ2Y2czBDbGc2M3Y3ZlRwQTVZWl9ERGVZdkNXejVOMURhTXY5QmVvNTNULUpHRHNBQy1MUy03ZWE0V2RCNmU3R095QlFxQjdYWVpCZjZJRjg3aFVZZ1ZVRw"
+            },
+            {
+              "name": "Times Brasil | CNBC",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHRpallEZ2ZYVVN4eG02ZVVvb1FZUU8zRFBwZGozSnFJUlhRd1NQWEVHRG5ZZ2ZIa3JkUFRnTmQ0X3Z0N1hpRmpFUFA4QWhNRHN4eWZPOUJwVHJ1LWVJbEZNSHBETHZxSDJDRUxaWEE5bDdmeEhCa2lnMFhpa05USVh1aXhtWkpJNW1jRzE3bEdoc0w5ejhiZFhKTnVaUGxISjFRbTBLN096NVNEY3BWR2U3SmxOeXFQTDF6UjRocWl3dFRhMGwzZEJtOGRHM2s"
+            }
+          ]
         },
         {
           "id": "5779d1e20b681597",
@@ -1492,7 +1540,7 @@
           "title": "Melhor mouse ergonômico em 2026: 10 modelos para produtividade prolongada",
           "title_pt": "Melhor mouse ergonômico em 2026: 10 modelos para produtividade prolongada",
           "summary_raw": "De mouses verticais e trackballs a modelos anatômicos de alta produtividade; lista reúne mouses que unem conforto e bom desempenho Melhor mouse ergonômico em 2026: 10 modelos para produtividade prolongada",
-          "summary_pt": "De mouses verticais e trackballs a modelos anatômicos de alta produtividade; lista reúne mouses que unem conforto e bom desempenho Melhor mouse ergonômico em 2026: 10 modelos…",
+          "summary_pt": "Lista com dez opções de mouses ergonômicos destaca modelos verticais e anatômicos voltados para produtividade.",
           "source": "Tecnoblog",
           "source_domain": "tecnoblog.net",
           "lang": "pt",
@@ -1501,7 +1549,7 @@
           "published_at": "2026-12-08T20:14:44-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "8450475d7becaa65",
@@ -1509,7 +1557,7 @@
           "title": "Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset",
           "title_pt": "Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset",
           "summary_raw": "",
-          "summary_pt": "Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset",
+          "summary_pt": "Queda nos preços barateou papéis de inteligência artificial. Monetização deve ganhar força apenas em 2027.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -1518,7 +1566,7 @@
           "published_at": "2026-12-08T20:09:25-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "39f5ff2f5262b60a",
@@ -1526,7 +1574,7 @@
           "title": "Bolsas de Nova York sobem com recuperação de empresas de tecnologia",
           "title_pt": "Bolsas de Nova York sobem com recuperação de empresas de tecnologia",
           "summary_raw": "",
-          "summary_pt": "Bolsas de Nova York sobem com recuperação de empresas de tecnologia",
+          "summary_pt": "Mercados acionários em Nova York registraram ganhos nesta sessão. O movimento foi impulsionado pelo setor tecnológico.",
           "source": "Tribuna do Paraná",
           "source_domain": "tribunapr.com.br",
           "lang": "pt",
@@ -1535,34 +1583,7 @@
           "published_at": "2026-12-08T20:07:00-03:00",
           "fetched_at": "2026-12-08T22:46:49-03:00",
           "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "05dac3dae793d930",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzNkVFN2TUxyMngwRXU1TjluUDdLS3hNNGs5RlNXTVpHa181NDNWV3czM2tHbTNHdkp2Qnlrb2I3Z1RUVG8xQTZaNWRmYlI3M1BJQk9mdG02cEdaN0FrWEMzVTVlMEFXcHF3c1FkTkl3NENrQTJ3RTBGdmExZ2Y2czBDbGc2M3Y3ZlRwQTVZWl9ERGVZdkNXejVOMURhTXY5QmVvNTNULUpHRHNBQy1MUy03ZWE0V2RCNmU3R095QlFxQjdYWVpCZjZJRjg3aFVZZ1ZVRw",
-          "title": "Estados Unidos acusam três empresários de desviar chips de inteligência artificial para a China",
-          "title_pt": "Estados Unidos acusam três empresários de desviar chips de inteligência artificial para a China",
-          "summary_raw": "",
-          "summary_pt": "Estados Unidos acusam três empresários de desviar chips de inteligência artificial para a China",
-          "source": "Revista Soberana",
-          "source_domain": "revistasoberana.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-08T20:06:23-03:00",
-          "fetched_at": "2026-12-08T22:23:59-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Times Brasil | CNBC",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHRpallEZ2ZYVVN4eG02ZVVvb1FZUU8zRFBwZGozSnFJUlhRd1NQWEVHRG5ZZ2ZIa3JkUFRnTmQ0X3Z0N1hpRmpFUFA4QWhNRHN4eWZPOUJwVHJ1LWVJbEZNSHBETHZxSDJDRUxaWEE5bDdmeEhCa2lnMFhpa05USVh1aXhtWkpJNW1jRzE3bEdoc0w5ejhiZFhKTnVaUGxISjFRbTBLN096NVNEY3BWR2U3SmxOeXFQTDF6UjRocWl3dFRhMGwzZEJtOGRHM2s"
-            },
-            {
-              "name": "NeoFeed",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbU1RaXI4RC1QRHRieTZKZnhQazhaZDZKRkVaTlpTeE9TOHBtSGcyVDVGb3RMa3IwMzRJazR1WDdrNzZvbU11QjBzM3hTTDQ3U196ZzQ5cy1yTE5vekRuY0syWXBYQ3k2OHVBY21jQm9xb0piX0RyQ1plc1phNVhCVUlSU2RsYm1rLVZkSDI3bzJPdmlwZjYwTFFSNzNEWC11WnpnNS04ajQweWtGV3c0LW1RbGRNdnVPallFdXRyaGNzeTltM0NKa216bGxBRElZbGc"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "35eef0021503f0d3",
@@ -1570,7 +1591,7 @@
           "title": "WhatsApp testa ferramenta com IA para apagar prints e liberar espaço no celular",
           "title_pt": "WhatsApp testa ferramenta com IA para apagar prints e liberar espaço no celular",
           "summary_raw": "",
-          "summary_pt": "WhatsApp testa ferramenta com IA para apagar prints e liberar espaço no celular",
+          "summary_pt": "Aplicativo de mensagens avalia recurso automatizado. A função visa eliminar capturas de tela e economizar memória.",
           "source": "Canaltech",
           "source_domain": "canaltech.com.br",
           "lang": "pt",
@@ -1579,7 +1600,7 @@
           "published_at": "2026-12-08T20:01:00-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "d0900d023b06f5a6",
@@ -1587,7 +1608,7 @@
           "title": "Brasil e Emirados Árabes Unidos assinam memorando de cooperação em cibersegurança",
           "title_pt": "Brasil e Emirados Árabes Unidos assinam memorando de cooperação em cibersegurança",
           "summary_raw": "",
-          "summary_pt": "Brasil e Emirados Árabes Unidos assinam memorando de cooperação em cibersegurança",
+          "summary_pt": "Governos firmam acordo estratégico voltado à proteção digital. Parceria envolve cooperação técnica entre as nações.",
           "source": "Estadão",
           "source_domain": "estadao.com.br",
           "lang": "pt",
@@ -1596,7 +1617,7 @@
           "published_at": "2026-12-08T19:49:32-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "f86f08fda989c03d",
@@ -1647,17 +1668,7 @@
           "published_at": "2026-12-08T18:56:44-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Times Brasil | CNBC",
-              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTG1zbzlWSGsxLWQtU0JrS3pwdjJsLTB0RUpiN0phSVNxeXktVjJzTXlxMGNvVzRvOEVoSW9JR3ZCejFZc3RBc3dTU19MMGd0dEtlVGt2MU5Fc1VzM3M3dEt3UjdIVk1WbXVDS05heWpDc1JxNkN4WWwwc0dhOVBLV3ZnUllKZVFKcWw1bTU0eVJTRTZWRkVQYVVnWWFGMkR3WDJwMGdBTkI3c3JWOWROYmdSU2dEV2lCZ25uOWNBeEIzQTREMUQzVU9Ha3daMGtlV0FETGFpVWJHaHY3NzlZc24wQ09kRzlmUmZETGtKVTh1STE1SU0zeHVCS0ZmaXJyZmc"
-            },
-            {
-              "name": "Âncora 1",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYm9rYmVsd3UwMFkyU0pENjFBWUdDRnp1T1N2aHQ4UDFuYk5QMDJtRnJNNmNqRnM5Z3otd0pKYjhFT2xLcHlRUnVqU3cyZEoyX0xicGxST0l4bERFa3VLQjk0QUp2VXFicW1HMENxVnlCeXRlbVVhM0FUbFZxaEY3dDZYV3VKY0VJSVhCZkxPN1NlMG80SWhlOUsxQlRnaDFHYzNGQndyZXNMNXRTNTR1bWdFeGhMYkMtdHZvb2N3"
-            }
-          ]
+          "ai_processed": false
         },
         {
           "id": "239115dbd745f2dd",
@@ -1776,6 +1787,23 @@
           "ai_processed": false
         },
         {
+          "id": "eaa3199199a8d620",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU0ZZRGFGUjdIQ2hLTUFXdE5GT2xwTTdkOW5LUjF4SzAtS0pQMUtlNjV3aE55d1pvTERNZkZNY2tlOXQtb0hCZVViaHk0SDgwSmpIN1pRQmxZOEF1Mk9mb09XSXhaTkNmeW0wVFJCcW9ZbTRPVnZWN2NpbWJJMjFXOWxXc0pwb1hfaGc2ZWtpMWtiSW5Ga0NZSHhnYlY2UGhuZEF5T0xJRENIVEJ3Rm14VE5GU0pMclBNclJvdzhyN3cxTzJS0gHKAUFVX3lxTFBqRWJvYTJqZU94SVh1amlmcDNrTTB3Y1RkSXRMRTc3SzJGazRvb1kwNFBXR1RtZV9SS2FoT21zOTNpV3JPZUxUS1N0U3JLUTRyb1BzcExTVkp4T2N5VlhzNG1QVnN3TVByWVc5OEY2eHZ3MkZCaFMwcVhqb1pTclRabzRpUTBGTXlvV3R6VVNqeDZHeW8xclJGZE5EM0ozZFUxMkFlSzlUam53R2VWdzJOWmtRVGZtM0JnZ2NXZk16dXZXOEZidTFIbUE",
+          "title": "Seminário sobre Integração de Informação Geoespacial com IA acontece no MundoGEO Connect 2027",
+          "title_pt": "Seminário sobre Integração de Informação Geoespacial com IA acontece no MundoGEO Connect 2027",
+          "summary_raw": "",
+          "summary_pt": "Seminário sobre Integração de Informação Geoespacial com IA acontece no MundoGEO Connect 2027",
+          "source": "MundoGEO",
+          "source_domain": "mundogeo.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-08T17:46:00-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
           "id": "cbfb34c8243c6f15",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHNsU0dFRkdWUThNTUZsZUNic1lOSGJIMkRUbjFwMUFqeEY4THdiSXR5WXhsaU0wWnhpQUc2dG9kN3NSRHBrNkxhcjljMXRCWTJVNms2VlpqcGZVdktELWt0U20xUVZBbnJObWRVY3gyQ2xjU2lBME43Q3FKMkZBSmx3UlVUa2pIc0p0T01PbWgzZkJEckpYQndTclJ6alROQ2ZUOXAtYjY2cFdvMFJSbEFBUQ",
           "title": "Black November coloca à prova a capacidade de resistir aos ataques cibernéticos",
@@ -1808,40 +1836,6 @@
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "f6cd6f738a7026a3",
-          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPcmNDUkcyU3pzeDhGZzFiWDZIZXVCU3RMNXBPdTNOd1dsdHBLSGxGTHQ4RHlBeTI3QjU4bEx2eUc3RUg0U2xrbmFfR2lzcjgzbXphTG1uOUduOC1HOTM1UTIxa3BHcHFHLTNrS1RvRVhHeENxWUNqNFljMklwS3AzWWtkMUR6NzlvSE92Ym5kQXBkVUpzaXR0aEpBSkYxbmdOQlpaRHVDY2pmR3VWdHNDYUdzcm1rbnFSbURxWlpENUVqdDU2azV2Y0tmRUxnZlFWcXVaa1hqS3cxbEtjdzEyVmZ1dXVXd0N5bFlXamZLNnF6TXRLTXdNeFEwXzBfN2d1UVQ1YjVZa21fN2lYd25fdEhNc0oxWExoTXJ6UlBpQm1iVUdNU2NmckxsQkxYd9IBvAJBVV95cUxNdjlsclUzT2dqeERoQzFseXllNnMtQlFVUEV4cldvT0lSZ2hVRXNHbHdZcEVUSW9QWS0xWDlsMldESmo5a29RMGxwaVFNVWNkWDEyYU5pQXZYMC16a3Z4N2tXem1NVlU5SE9ncFB1dm84NkNldlJJek9IMjlWZ25SM3BLV3pNaWdqTXo4d01ubHRjbGlNN3VFSlZnZGZ5ZXdRdzJySC1ZNlEzcUlTSnYwMkkyUUVEUjVQbTNkSW83bENzWnJPQXlTc3REVXRIalNoUUNPdXpwVE16NlBFOEVieklDWXppLWNPT0doSHZSWDI4TDlmQkRyWVFyRUU1bDd3bXEyZENQQXlXMTZMUVJrTUU0ZU1TeDdDUkRFWkNGUHJ5MXdLeXQzaElQLUJ1MzBlaG1sR0c2MThUaDN6",
-          "title": "Cientista da computação brasileiro cria agentes de IA que executam em uma semana testes integrados no SAP previstos para três meses",
-          "title_pt": "Cientista da computação brasileiro cria agentes de IA que executam em uma semana testes integrados no SAP previstos para três meses",
-          "summary_raw": "",
-          "summary_pt": "Cientista da computação brasileiro cria agentes de IA que executam em uma semana testes integrados no SAP previstos para três meses",
-          "source": "Valor Econômico",
-          "source_domain": "valor.globo.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-08T17:24:45-03:00",
-          "fetched_at": "2026-12-08T22:20:58-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "0ccb5f4fac8d81e8",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTk4UzR2eDZHZUpucml1UTEtSHgyYnVOVC1hZ3NjcVU5Y1dDdHVjY1owZEFHMG5rb1FFa2hKSDB3UWxMQ2dVTV82QTNHWXBzaThVRmhtQXdUWlUtYUdwck9VbmNUc0lST1pfemwwRC1GY0pMWmtoQV9ucTFIc3hISEpraFA5bHFEYUpvaTBlX3FSbFczUHdQbmx3Y0xBa3dIdl9ObmxlMmMxbDA",
-          "title": "A inteligência artificial pode ajudar a reerguer o canteiro de obras",
-          "title_pt": "A inteligência artificial pode ajudar a reerguer o canteiro de obras",
-          "summary_raw": "",
-          "summary_pt": "A inteligência artificial pode ajudar a reerguer o canteiro de obras",
-          "source": "ABC Repórter",
-          "source_domain": "abcreporter.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-08T17:15:00-03:00",
-          "fetched_at": "2026-12-08T22:20:58-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -1869,16 +1863,16 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "Diário do Poder",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmlyVmowWVdIa3kybHFNTkQ2c192NEM0bWlvZ2hZWmZHTUtrQ3FQc2lDX0dJMkFoSXF5ejY4QXc4NVBxdGFEbFItTFNqNnZ1NUpiNHNLLTJHNU83dGRZaXlBMm5lTUZxaW8yVUE3WjcybHNFZWlIUXZfRjJRTV8zZWRXT3ZHN0MxTWhvSXF3WVNoelU3Zy1JY3dCV0dqODJBdFFHT0tzTzJuQWtZWW5yMVlRWkJaOEFXSmxYYVpWWDZNMjBZNnNGUGVPdHdtZ9IB0wFBVV95cUxPZ3g3OXhnNFlaNHZjaVVNM1AzOUJoY2JQLUp1RlNWekkweGl0TzN1OEJUTkVUcEwxRHpQU3N6YktrV0N5YWJSQWdndDdIQVFLdjRhSkdOQlJFcFZ2Mnl3aGFLbTZIeGp3RHV4eDl6ZS1ySFFBTU1Sd2VEZEE5MXE3TGtSNkw3Nm5vNGYzdHc4emFma0pYUjZQX2Jla0puTVZ5UEE2bGtDSXZwY3RmNURuVnZvZnVQdG9RbXM1SnJJX0hEaDl5Z09mRnFjSm5SUGU2Y0pv"
-            },
-            {
               "name": "Propmark",
               "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdkVoRm4wYnFZTlpNSF9wWUFzTVIwa01kOHVyWjViU0RvMHFiZDQ5QmI5MlFETkMzRGE3bXNIalUtLUxJSTBKblR6SjNVT0tBd09NN2RpMWl2ZDd3M1JSVzFjSkkyUGFzSW42dDBrZmhwQVpVSVY0eEZ0RWdUc19nOUFtcw"
             },
             {
               "name": "Gazeta do Povo",
               "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHRtSGFUaHktN1F1VjRzTGVHSmRDcU5GdkRocTA0Mm5yM1hYYlc2OUdlV2lqRXBGNXZOQURNNmg0dlhGdnJPN1N4c1NsbEFpNnp2Tmc0TTR5TFZFMHE0TkZtTjZiaTlnam9LVmxNZy1lQjRDWTE4b3FBNWExSFQ4R2E1MmxUU3E3RXZhMFh6WWEyTHBkdnU2VE10bE1Xd3Nwc1lZRVJrQ2xHcXBmVmxJWE1lclBLWnpVVVJDTjV5WQ"
+            },
+            {
+              "name": "BBC",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GU3dsUEFMNlE1a3VqZ0ZuNkZLa2lRMU1JT0t1ZU1KMmp3clBjZDlpQmI4ZzV4UnVFdXdkNTV3Y0JNWEZYZGprNENEcUNrd3pSUXdrV1BPY0RrSlpFdnBrMHhKZ9IBaEFVX3lxTE9Dd3Noc2VDOEZjZVZsNTVKUWhSaUZ1ZFJzR3BUMTBRV0IyOFBQU1BTcFNRQUxuZ1hLYl9PUVdXTE9pV0ZjdUM2am44SVVHMkZwTHg0UWxuUFBKZmdDc0ZOVWNObkhrV0h1"
             }
           ]
         },
@@ -1953,7 +1947,7 @@
           "title": "Semana de Astronomia da Unesp Bauru tem concerto gratuito com trilhas de Star Wars",
           "title_pt": "Semana de Astronomia da Unesp Bauru tem concerto gratuito com trilhas de Star Wars",
           "summary_raw": "",
-          "summary_pt": "Semana de Astronomia da Unesp Bauru tem concerto gratuito com trilhas de Star Wars",
+          "summary_pt": "Evento da Unesp Bauru inclui programação cultural gratuita com apresentação de trilhas sonoras da franquia espacial.",
           "source": "G1",
           "source_domain": "g1.globo.com",
           "lang": "pt",
@@ -1962,7 +1956,7 @@
           "published_at": "2026-12-08T20:18:19-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "1a60174c07975725",
@@ -1970,7 +1964,7 @@
           "title": "Filamento da heliosfera: o que a IMAP revelou à NASA",
           "title_pt": "Filamento da heliosfera: o que a IMAP revelou à NASA",
           "summary_raw": "",
-          "summary_pt": "Filamento da heliosfera: o que a IMAP revelou à NASA",
+          "summary_pt": "Missão espacial traz novos dados sobre estrutura ao redor do Sol. Observações foram coletadas por equipamento da agência.",
           "source": "NeoTeo",
           "source_domain": "neoteo.com",
           "lang": "pt",
@@ -1979,7 +1973,7 @@
           "published_at": "2026-12-08T19:51:35-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "86210c03d5eff660",
@@ -2018,6 +2012,23 @@
           "subtopic": null,
           "published_at": "2026-12-08T18:19:00-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "107ccc7f40ed2cd2",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UelM2YjlPUWoyQVpYdlBrRUIwRTNDR0x0WUdqeEJuNHl4N2RvVmxXdnROakw3WTZTc01oUm5VdjBWOW1yZ2VSc2VKU0cxOWptR0tVNFRmdXlpM0ZqYXZra05lYUJxbzRPcWpSY05wcw",
+          "title": "Conversas para unir Tesla e SpaceX terminam sem acordo, informa a montadora",
+          "title_pt": "Conversas para unir Tesla e SpaceX terminam sem acordo, informa a montadora",
+          "summary_raw": "",
+          "summary_pt": "Conversas para unir Tesla e SpaceX terminam sem acordo, informa a montadora",
+          "source": "Agora RN",
+          "source_domain": "agorarn.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-08T18:02:00-03:00",
+          "fetched_at": "2026-12-08T23:30:29-03:00",
           "boosted": true,
           "ai_processed": false
         },
@@ -2089,10 +2100,6 @@
           "boosted": true,
           "ai_processed": false,
           "related_sources": [
-            {
-              "name": "Vero Notícias",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUVZqc2FfU2pTcEg1WlRPTElfVXVQWEdlRXRka0RpR1lYSFkzN3hVaTMzVXRZal9Sdm9kcFF5REcySUxSRHlwUFp3dzh4WkdmVUctSHo3bFZYaGFSNEdFdUFnLS0xMDZzMnJYV3J3Zncxc1dpLWkzeVliRDJST3B2SldEYW4zQ01pVnFyQ0ZRbXlUekZnQV9tUW1pWGZpMlhLSjZDWVgweXRYUmhuSlpwdk5WZG5kbXJzTWF0YlI2Zw"
-            },
             {
               "name": "Correio do Povo Penedo",
               "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEZ5c0RJTGktajlBdUI0NmhDc1lRUmVGckpzbmhZUFk3YS1OYmRUYl9TR3k5UUY4QWVuY2ZjM0E4SVJEUXNQM00yRUhVSEtuaXNydWFwVGRzUjlVVktlc2JzZFp1TVV0QzIzeDYyeUduZ3VRSnItNVhXampGX0tBeWVNaHByWGx3eGRnZHVaUFVhbnZ2MHFaNXY1RXdHRTJkUmQ0"
@@ -2301,23 +2308,6 @@
           "published_at": "2026-12-08T13:12:54-03:00",
           "fetched_at": "2026-12-08T22:23:59-03:00",
           "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "bc3528a35e0473cb",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRExBX090b3RnRWlNdW5hbEhQNWRNRE0tN05xYmFVRWhHYlFYeFh0cnd4VVJsbDRTT1IxQjdCeHZzLVgteVh1b2FmSGFRN05UdElHOFRXb3pYcWprRW10RnNJYTdSN0puVjNTSXNBVW5NenNEanVaakRxRjZDVkNNbnpvTVA1dVVWenNDcnBNNUlFbDBETXRjUkhpNU96R29NN2pwZm1XRXdGSWdobmZEeEppcHNBS0JSY2lhak9URmRSSXR5N3BvSXg2b3g",
-          "title": "Imagens da Nasa revelam deserto mais seco do mundo coberto de flores após fenômeno climático",
-          "title_pt": "Imagens da Nasa revelam deserto mais seco do mundo coberto de flores após fenômeno climático",
-          "summary_raw": "",
-          "summary_pt": "Imagens da Nasa revelam deserto mais seco do mundo coberto de flores após fenômeno climático",
-          "source": "Diário do Comércio",
-          "source_domain": "diariodocomercio.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-08T13:00:00-03:00",
-          "fetched_at": "2026-12-08T22:23:59-03:00",
-          "boosted": true,
           "ai_processed": false
         }
       ]
@@ -2617,7 +2607,7 @@
         "title": "EUA alegam que CEO chinês colaborou com Megaspeed para desviar tecnologia da Nvidia para China",
         "title_pt": "EUA alegam que CEO chinês colaborou com Megaspeed para desviar tecnologia da Nvidia para China",
         "summary_raw": "",
-        "summary_pt": "EUA alegam que CEO chinês colaborou com Megaspeed para desviar tecnologia da Nvidia para China",
+        "summary_pt": "Governo norte-americano acusa executivo chinês de desvio tecnológico. A operação envolveria a empresa Megaspeed.",
         "source": "Antena 1",
         "source_domain": "antena1.com.br",
         "lang": "pt",
@@ -2626,7 +2616,7 @@
         "published_at": "2026-12-08T20:07:32-03:00",
         "fetched_at": "2026-12-08T21:30:45-03:00",
         "boosted": true,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "1e9fc5019dcd6929",
@@ -2634,7 +2624,7 @@
         "title": "IA vai criar milhões de empregos, mas 15 profissões devem perder vagas; veja quais",
         "title_pt": "IA vai criar milhões de empregos, mas 15 profissões devem perder vagas; veja quais",
         "summary_raw": "",
-        "summary_pt": "IA vai criar milhões de empregos, mas 15 profissões devem perder vagas; veja quais",
+        "summary_pt": "Avanço da tecnologia trará novos postos de trabalho. Cerca de quinze ocupações correm risco de extinção.",
         "source": "O GLOBO",
         "source_domain": "oglobo.globo.com",
         "lang": "pt",
@@ -2643,7 +2633,7 @@
         "published_at": "2026-12-08T20:04:31-03:00",
         "fetched_at": "2026-12-08T21:30:45-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "9f882fb430ea75ef",
@@ -2651,7 +2641,7 @@
         "title": "Líder do governo sinaliza acordo para reduzir o tamanho do corte das emendas parlamentares",
         "title_pt": "Líder do governo sinaliza acordo para reduzir o tamanho do corte das emendas parlamentares",
         "summary_raw": "",
-        "summary_pt": "Líder do governo sinaliza acordo para reduzir o tamanho do corte das emendas parlamentares",
+        "summary_pt": "Articulação política busca consenso sobre valores de verbas. Proposta prevê abrandamento nos cortes planejados.",
         "source": "G1",
         "source_domain": "g1.globo.com",
         "lang": "pt",
@@ -2660,7 +2650,7 @@
         "published_at": "2026-12-08T19:56:22-03:00",
         "fetched_at": "2026-12-08T21:30:45-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "c25409919a9ce57c",
@@ -2668,7 +2658,7 @@
         "title": "Editora Globo encerra jornal Extra após quase 30 anos de publicação",
         "title_pt": "Editora Globo encerra jornal Extra após quase 30 anos de publicação",
         "summary_raw": "",
-        "summary_pt": "Editora Globo encerra jornal Extra após quase 30 anos de publicação",
+        "summary_pt": "Veículo impresso encerra circulação após quase três décadas no mercado. Decisão foi anunciada pela empresa responsável.",
         "source": "c-level.folha.uol.com.br",
         "source_domain": "c-level.folha.uol.com.br",
         "lang": "pt",
@@ -2677,7 +2667,7 @@
         "published_at": "2026-12-08T19:54:00-03:00",
         "fetched_at": "2026-12-08T22:20:58-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "7275b829f2b293a8",
@@ -2685,7 +2675,7 @@
         "title": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
         "title_pt": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
         "summary_raw": "",
-        "summary_pt": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
+        "summary_pt": "Plenário aceita tramitação acelerada para medidas de equilíbrio fiscal. Votação do pacote está prevista para os próximos dias.",
         "source": "G1",
         "source_domain": "g1.globo.com",
         "lang": "pt",
@@ -2694,7 +2684,7 @@
         "published_at": "2026-12-08T19:42:36-03:00",
         "fetched_at": "2026-12-08T22:20:58-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "8a17fbe25243735e",
