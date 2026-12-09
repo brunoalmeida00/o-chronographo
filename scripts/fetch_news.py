@@ -61,6 +61,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_CONFIG_PATH = ROOT_DIR / "config.json"
 FEED_OUTPUT_PATH = ROOT_DIR / "data" / "feed.json"
 BRIEFING_OUTPUT_PATH = ROOT_DIR / "data" / "briefing.json"
+EPIGRAPHS_PATH = ROOT_DIR / "data" / "epigraphs.json"
 
 DEFAULT_AI_MODELS = [
     "gemini-3.5-flash-lite",
@@ -142,7 +143,23 @@ HARD_BLOCKED_URL_PATTERNS = (
     "/loterias/",
     "/policial/",
     "/crime/",
+    "/entretenimento/",
+    "/pop/",
+    "/esportes/",
+    "/lifestyle/",
+    "/viagemegastronomia/",
+    "/auto/",
+    "/cultura-pop/",
+    "/cinema/",
+    "/tv/",
+    "/jogos/",
+    "/games/",
 )
+
+LEGACY_ORPHAN_SECTIONS = {
+    "tech-ciencia",
+    "tecnologia-ciencia",
+}
 
 CJK_REGEX = re.compile(r"[\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]")
 OPINION_TITLE_REGEX = re.compile(
@@ -154,7 +171,8 @@ PRIORITY_BRIEFING_SECTIONS = [
     "politica-mundo",
     "economia-investimentos",
     "negocios-carreira",
-    "tech-ciencia",
+    "tecnologia-inovacao",
+    "ciencia-espaco",
 ]
 
 MAX_SUMMARY_CHARS = 180
@@ -174,11 +192,20 @@ PT_STOPWORDS = {
     "toda", "todos", "todas", "ainda", "onde", "quando", "quem", "qual",
 }
 
+GENERIC_LONG_TOKENS = {
+    "governo", "mercado", "empresa", "empresas", "pessoas", "milhoes", "bilhoes",
+    "maior", "menor", "primeira", "primeiro", "brasileiro", "brasileira",
+    "brasileiros", "nacional", "mundial", "global", "anuncia", "anunciou",
+    "mostra", "apresenta", "lancamento", "projeto", "entenda", "saiba",
+    "conheca", "veja", "confira", "atual", "novas", "novos", "meses", "semana",
+}
+
 BRIEFING_SECTION_KICKERS = {
     "politica-mundo": "BRASÍLIA & POLÍTICA",
     "economia-investimentos": "ECONOMIA & MERCADOS",
     "negocios-carreira": "EMPRESAS & NEGÓCIOS",
-    "tech-ciencia": "TECNOLOGIA & CIÊNCIA",
+    "tecnologia-inovacao": "TECNOLOGIA & INOVAÇÃO",
+    "ciencia-espaco": "CIÊNCIA & ESPAÇO",
 }
 
 FALLBACK_EPIGRAPHS: list[dict[str, str]] = [
@@ -535,9 +562,12 @@ def should_discard_item(
     summary_raw: str,
     blocked_url_patterns: list[str],
     blocked_kw_patterns: list[re.Pattern[str]],
+    source_domain: str = "",
 ) -> bool:
     """Aplica todos os critérios de segurança e qualidade editorial sobre uma matéria."""
     if is_blocked_url(raw_url, normalized_url, blocked_url_patterns):
+        return True
+    if source_domain and is_blocked_url(source_domain, source_domain, blocked_url_patterns):
         return True
     if is_opinion_title(title):
         return True
@@ -839,11 +869,39 @@ def apply_fallback_to_items(items: list[dict[str, Any]]) -> None:
         item["ai_processed"] = bool(item.get("ai_processed", False))
 
 
-def pick_fallback_epigraph(edition_id: str) -> dict[str, str]:
-    """Seleciona deterministicamente uma epígrafe clássica variando conforme a edição."""
-    digest = hashlib.sha256(edition_id.encode("utf-8")).hexdigest()
-    idx = int(digest[:8], 16) % len(FALLBACK_EPIGRAPHS)
-    return dict(FALLBACK_EPIGRAPHS[idx])
+def load_epigraphs() -> list[dict[str, str]]:
+    """Carrega o acervo curado de epígrafes em `data/epigraphs.json` com fallback seguro."""
+    if EPIGRAPHS_PATH.exists():
+        try:
+            with EPIGRAPHS_PATH.open("r", encoding="utf-8") as fp:
+                raw = json.load(fp)
+            if isinstance(raw, list):
+                valid = [
+                    {
+                        "text": str(item["text"]).strip().strip("“”\"'"),
+                        "author": str(item["author"]).strip(),
+                    }
+                    for item in raw
+                    if isinstance(item, dict)
+                    and str(item.get("text") or "").strip()
+                    and str(item.get("author") or "").strip()
+                ]
+                if valid:
+                    return valid
+        except Exception as exc:
+            logger.warning("Falha ao ler %s (%s). Usando epígrafes de fallback.", EPIGRAPHS_PATH, exc)
+    return [dict(item) for item in FALLBACK_EPIGRAPHS]
+
+
+def select_daily_epigraph(now: datetime) -> dict[str, str]:
+    """
+    Seleciona exatamente 1 epígrafe por dia do calendário em `America/Sao_Paulo`,
+    garantindo a mesma Frase do Dia nas edições da Manhã, Meio-Dia e Noite e
+    passando mais de 2 meses sem repetições sequenciais.
+    """
+    epigraphs = load_epigraphs()
+    day_index = now.year * 366 + now.timetuple().tm_yday
+    return dict(epigraphs[day_index % len(epigraphs)])
 
 
 # ---------------------------------------------------------------------------
@@ -1020,7 +1078,7 @@ def build_fallback_briefing(
         "updated_at": now.isoformat(timespec="seconds"),
         "ai_generated": False,
         "lead": concrete_lead,
-        "epigraph": pick_fallback_epigraph(edition_id),
+        "epigraph": select_daily_epigraph(now),
         "sections": sections_payload,
     }
     if ai_error:
@@ -1084,9 +1142,7 @@ def maybe_generate_briefing(
         logger.warning("Briefing: nenhuma matéria encontrada nas últimas %dh.", lookback_hours)
         return False
 
-    prev_epigraph_author = ""
-    if isinstance(existing.get("epigraph"), dict):
-        prev_epigraph_author = str(existing["epigraph"].get("author") or "").strip()
+    daily_epigraph = select_daily_epigraph(now)
 
     briefing_payload: dict[str, Any] | None = None
     ai_error_summary: str | None = init_error
@@ -1120,39 +1176,33 @@ def maybe_generate_briefing(
             for item in candidates
         ]
 
-        avoid_author_clause = (
-            f" Evite repetir o autor da edição anterior ({prev_epigraph_author})."
-            if prev_epigraph_author
-            else ""
-        )
-
         prompt = (
             f"Você é o correspondente sênior do jornal digital 'O Chronographo', redigindo a {edition_label} ({edition_date}) "
             "para um leitor inteligente que tem apenas 2 minutos (estilo The Economist Espresso / Nexo).\n"
             f"A partir das {len(prompt_items)} notícias das últimas {lookback_hours} horas abaixo, escreva um Despacho de Correspondente.\n\n"
             "Regras editoriais inegociáveis:\n"
             "1. SEGURANÇA EDITORIAL: JAMAIS inclua notícias de conteúdo adulto (+18), golpes/phishing, violência gráfica/gore, "
-            "sensacionalismo policial, loterias ou fofocas.\n"
+            "sensacionalismo policial, entretenimento/cultura pop, esportes, loterias ou fofocas.\n"
             "2. TOM: linguagem concreta, clara, analítica, direta, zero jargão burocrático e ZERO viés político.\n"
             "3. `lead` (abertura): 1 a 2 frases CONCRETAS citando nominalmente os 2 ou 3 fatos reais que puxam esta edição "
             "(ex.: 'O avanço do PL das Big Techs na Câmara, o acordo de rastreamento de emendas no STF e a mudança na estrutura "
             "da Polícia Federal concentram as atenções desta noite.'). "
             "ESTRITAMENTE PROIBIDO usar abstrações genéricas como 'marcam o cenário institucional', 'movimentações estruturais', "
             "'cenário dinâmico', 'confira os destaques' ou 'mergulhe em'.\n"
-            "4. `epigraph`: objeto {\"text\": \"...\", \"author\": \"...\"} com uma Frase do Dia real, concisa e inspiradora "
-            "em português de grandes pensadores/escritores (Sêneca, Marco Aurélio, Montaigne, Machado de Assis, Fernando Pessoa, "
-            f"Epicteto, Aristóteles, Schopenhauer, Blaise Pascal, Baltasar Gracián).{avoid_author_clause}\n"
-            "5. `sections`: agrupe os fatos mais importantes em 3 a 4 blocos temáticos coerentes "
-            "(ex.: 'BRASÍLIA & POLÍTICA', 'ECONOMIA & MERCADOS', 'EMPRESAS & TECNOLOGIA', 'NO RADAR').\n"
+            "4. `sections`: produza de 3 a 4 blocos temáticos coerentes "
+            "(ex.: 'BRASÍLIA & POLÍTICA', 'ECONOMIA & MERCADOS', 'TECNOLOGIA & CIÊNCIA', 'NEGÓCIOS & RADAR').\n"
             "   Cada bloco deve conter:\n"
             "   - `kicker`: rótulo temático curto em CAIXA-ALTA.\n"
-            "   - `headline`: título curto e jornalístico de 1 linha resumindo o bloco.\n"
-            "   - `body`: UM único parágrafo fluido e denso de 3 a 5 frases em texto corrido conectando os acontecimentos "
-            "daquele tema, explicando o que aconteceu e seu impacto prático (sem tópicos soltos nem listas).\n"
-            "   - `source_ids`: array com os IDs exatos das notícias de entrada usadas naquele bloco.\n"
+            "   - `headline`: título curto e jornalístico de 1 linha resumindo o fato principal do bloco.\n"
+            "   - `body`: parágrafo CONCISO de 3 a 4 frases objetivas (entre 55 e 80 palavras NO MÁXIMO).\n"
+            "   - SEPARAÇÃO CLARA DE FATOS (CRÍTICO): É PROIBIDO fundir dois assuntos distintos na mesma frase como se tivessem "
+            "relação de causa e efeito. Se um bloco cobrir 2 notícias do mesmo tema, dedique as 2 primeiras frases ao fato principal "
+            "e introduza o segundo fato com uma quebra de transição clara ('Em outra frente, ...', 'No exterior, ...', 'Paralelamente, ...'), "
+            "OU foque o bloco apenas no fato principal mais denso.\n"
+            "   - `source_ids`: array com os IDs exatos das notícias de entrada efetivamente usadas naquele bloco.\n"
+            "5. NÃO gere epígrafe nem frase do dia (ela é inserida automaticamente pelo sistema).\n"
             "6. Retorne APENAS JSON válido no formato:\n"
-            '{"lead": "...", "epigraph": {"text": "...", "author": "..."}, '
-            '"sections": [{"kicker": "...", "headline": "...", "body": "...", "source_ids": ["..."]}]}\n\n'
+            '{"lead": "...", "sections": [{"kicker": "...", "headline": "...", "body": "...", "source_ids": ["..."]}]}\n\n'
             f"Notícias candidatas:\n{json.dumps(prompt_items, ensure_ascii=False)}"
         )
 
@@ -1161,7 +1211,7 @@ def maybe_generate_briefing(
                 client=client,
                 models=models,
                 prompt=prompt,
-                temperature=0.3,
+                temperature=0.25,
                 context_label="Briefing Correspondente",
             )
             raw_sections = parsed.get("sections") if isinstance(parsed, dict) else None
@@ -1172,7 +1222,7 @@ def maybe_generate_briefing(
             for entry in raw_sections[:4]:
                 if not isinstance(entry, dict):
                     continue
-                kicker = str(entry.get("kicker") or "NO RADAR").strip().upper()
+                kicker = str(entry.get("kicker") or "NEGÓCIOS & RADAR").strip().upper()
                 headline = str(entry.get("headline") or "").strip()
                 body = str(entry.get("body") or "").strip()
 
@@ -1216,19 +1266,6 @@ def maybe_generate_briefing(
                         }
                     )
 
-            epigraph_raw = parsed.get("epigraph") if isinstance(parsed, dict) else None
-            if (
-                isinstance(epigraph_raw, dict)
-                and str(epigraph_raw.get("text") or "").strip()
-                and str(epigraph_raw.get("author") or "").strip()
-            ):
-                epigraph = {
-                    "text": str(epigraph_raw["text"]).strip().strip("“”\"'"),
-                    "author": str(epigraph_raw["author"]).strip(),
-                }
-            else:
-                epigraph = pick_fallback_epigraph(edition_id)
-
             if validated_sections:
                 briefing_payload = {
                     "edition_id": edition_id,
@@ -1238,7 +1275,7 @@ def maybe_generate_briefing(
                     "ai_generated": True,
                     "ai_model": used_model,
                     "lead": str(parsed.get("lead") or "").strip(),
-                    "epigraph": epigraph,
+                    "epigraph": daily_epigraph,
                     "sections": validated_sections,
                 }
             else:
@@ -1253,7 +1290,7 @@ def maybe_generate_briefing(
             edition_label=edition_label,
             now=now,
             candidates=candidates,
-            max_items=6,
+            max_items=7,
             ai_error=ai_error_summary,
         )
 
@@ -1434,27 +1471,57 @@ def extract_relevant_tokens(normalized_title: str) -> set[str]:
     }
 
 
+def extract_significant_tokens(raw_title: str, normalized_title: str) -> set[str]:
+    """
+    Extrai tokens significativos para detectar reescritas sobre o mesmo fato:
+    palavras longas (>= 5 caracteres) e nomes próprios/siglas capitalizados no título,
+    excluindo stopwords e termos jornalísticos genéricos.
+    """
+    sig: set[str] = {
+        tok
+        for tok in normalized_title.split()
+        if len(tok) >= 5 and tok not in PT_STOPWORDS and tok not in GENERIC_LONG_TOKENS
+    }
+
+    # Adiciona nomes próprios ou siglas capitalizados (ex.: STF, Lula, Trump, BC, NASA, SpaceX)
+    raw_words = re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9]+", raw_title or "")
+    for idx, word in enumerate(raw_words):
+        is_acronym = word.isupper() and len(word) >= 2
+        is_proper = idx > 0 and word[:1].isupper() and len(word) >= 3
+        if is_acronym or is_proper:
+            norm_w = strip_accents(word.lower())
+            if norm_w not in PT_STOPWORDS and norm_w not in GENERIC_LONG_TOKENS:
+                sig.add(norm_w)
+
+    return sig
+
+
 def titles_represent_same_event(
     norm_a: str,
     tokens_a: set[str],
+    sig_a: set[str],
     norm_b: str,
     tokens_b: set[str],
+    sig_b: set[str],
 ) -> bool:
     """
-    Compara dois títulos usando similaridade combinada:
-    - SequenceMatcher >= 0.68 OU
-    - Sobreposição de Jaccard das palavras relevantes >= 0.55.
+    Compara dois títulos usando critérios rigorosos de anti-repetição:
+    - SequenceMatcher >= 0.58 OU
+    - Sobreposição de Jaccard das palavras relevantes >= 0.45 OU
+    - 3 ou mais tokens significativos (palavras >= 5 chars / nomes próprios) em comum.
     """
     if not norm_a or not norm_b:
         return False
     if norm_a == norm_b:
         return True
-    if SequenceMatcher(None, norm_a, norm_b).ratio() >= 0.68:
+    if SequenceMatcher(None, norm_a, norm_b).ratio() >= 0.58:
         return True
     if len(tokens_a) >= 2 and len(tokens_b) >= 2:
         union = tokens_a | tokens_b
-        if union and (len(tokens_a & tokens_b) / len(union)) >= 0.55:
+        if union and (len(tokens_a & tokens_b) / len(union)) >= 0.45:
             return True
+    if len(sig_a & sig_b) >= 3:
+        return True
     return False
 
 
@@ -1491,17 +1558,17 @@ def deduplicate_and_cluster(items: list[dict[str, Any]]) -> list[dict[str, Any]]
         title = it.get("title_pt") or it.get("title") or ""
         norm = normalize_title_for_similarity(title)
         tokens = extract_relevant_tokens(norm)
-        prepared.append((it, norm, tokens))
+        sig_tokens = extract_significant_tokens(title, norm)
+        prepared.append((it, norm, tokens, sig_tokens))
 
-    clusters: list[list[tuple[dict[str, Any], str, set[str]]]] = []
+    clusters: list[list[tuple[dict[str, Any], str, set[str], set[str]]]] = []
     for entry in prepared:
-        _item, norm, tokens = entry
+        _item, norm, tokens, sig_tokens = entry
         matched_cluster = None
         for cluster in clusters:
-            # Compara com os representantes do cluster
             if any(
-                titles_represent_same_event(norm, tokens, c_norm, c_tokens)
-                for _c_item, c_norm, c_tokens in cluster
+                titles_represent_same_event(norm, tokens, sig_tokens, c_norm, c_tokens, c_sig)
+                for _c_item, c_norm, c_tokens, c_sig in cluster
             ):
                 matched_cluster = cluster
                 break
@@ -1562,7 +1629,7 @@ def deduplicate_and_cluster(items: list[dict[str, Any]]) -> list[dict[str, Any]]
                 primary["boosted"] = True
 
         if related:
-            primary["related_sources"] = related
+            primary["related_sources"] = related[:3]
         elif "related_sources" in primary:
             primary.pop("related_sources", None)
 
@@ -1627,15 +1694,20 @@ def build_existing_indexes(
         sid = section.get("id")
         if not sid:
             continue
+        is_orphan = sid in LEGACY_ORPHAN_SECTIONS
+        if is_orphan:
+            logger.info("Descartando caderno legado órfão '%s' do histórico anterior.", sid)
         bucket: dict[str, dict[str, Any]] = {}
         for item in section.get("items", []):
             norm_url = normalize_url(item.get("url", ""))
             if not norm_url:
                 continue
-            bucket[norm_url] = item
+            if not is_orphan:
+                bucket[norm_url] = item
             if item.get("summary_pt") and item.get("ai_processed", False):
                 ai_cache[norm_url] = item
-        existing_by_section[sid] = bucket
+        if not is_orphan:
+            existing_by_section[sid] = bucket
 
     for item in existing_feed.get("banca", {}).get("items", []):
         norm_url = normalize_url(item.get("url", ""))
@@ -1748,6 +1820,7 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
                 old_summary,
                 blocked_url_patterns,
                 blocked_kw_patterns,
+                source_domain=old_item.get("source_domain", ""),
             ):
                 continue
             refreshed = dict(old_item)
@@ -1791,6 +1864,7 @@ def run_pipeline(config_path: Path, force_briefing: bool = False, dry_run: bool 
                     summary_raw,
                     blocked_url_patterns,
                     blocked_kw_patterns,
+                    source_domain=resolved_domain or src_domain,
                 ):
                     continue
 

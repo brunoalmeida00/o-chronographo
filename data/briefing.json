@@ -2,44 +2,70 @@
   "edition_id": "2026-12-08-noite",
   "edition_label": "Edição da Noite",
   "edition_date": "2026-12-08",
-  "updated_at": "2026-12-08T17:30:29-03:00",
-  "ai_generated": true,
-  "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A reação cética do mercado financeiro ao pacote fiscal do governo de Lula, com a queda da bolsa e a alta do dólar a R$ 5,72, e a designação de relatores na Câmara para as propostas de ajuste concentram as atenções desta noite.",
+  "updated_at": "2026-12-08T22:25:57-03:00",
+  "ai_generated": false,
+  "lead": "INSS divulga calendário de pagamentos de benefícios para 2027 e oposição diz que vai propor mudanças no pacote fiscal de lula por meio de emendas puxam os destaques desta Edição da Noite.",
   "epigraph": {
-    "text": "Não há vento favorável para quem não sabe para onde vai.",
-    "author": "Sêneca"
+    "text": "Não se pode entrar duas vezes no mesmo rio, pois outras águas sempre correm sobre nós.",
+    "author": "Heráclito"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & POLÍTICA FISCAL",
-      "headline": "Mercado reage ao pacote de ajuste fiscal enquanto Câmara define relatores",
-      "body": "Os investidores demonstraram ceticismo em relação às estimativas do pacote fiscal apresentado pelo governo federal, levando a Bolsa a fechar em queda e o dólar a subir para R$ 5,72. Em paralelo, o presidente da Câmara anunciou os parlamentares que relatarão o projeto de lei fiscal e a PEC na Casa, com expectativa de aprimoramento do texto pelos deputados. O cenário reflete a cautela do mercado diante das negociações em Brasília e da proximidade das decisões de política monetária no Brasil e nos Estados Unidos.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "INSS divulga calendário de pagamentos de benefícios para 2027",
+      "body": "Pagamentos serão divididos em 2 calendários, conforme o valor do benefício; depósitos começam em 25 de janeiro para quem recebe um salário mínimo. Waack: O Senado na contramão do combate ao crime organizado.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/mercado-reage-mal-a-pacote-de-lula-bolsa-cai-e-dolar-vai-a-r-572"
+          "url": "https://www.poder360.com.br/poder-economia/inss-divulga-calendario-de-pagamentos-de-beneficios-para-2027"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT1pTQ0JZOUo1UW1sOWtQdHQ4Y1ZCdmY1SFhrZGx3cnNJZ0ZhZ0ZXU3R5UERhQ19UNzhYdHlEak9Pd0Q5M3ZRQWNxOVpIcC16LVIxWHBoOXlzNXZ6V2JsOHduV216MzdsdzFURUYtdWNNY3JvX1ZxM3dScXVBbGZwUXkwVG42MVdDRnFlZk84Y0Q4NDNsZEJxSk4wNS1lUQ"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & TECNOLOGIA",
-      "headline": "Mottu atinge status de unicórnio com aporte e Motorola avança no mercado premium",
-      "body": "A startup Mottu alcançou o patamar de unicórnio após garantir uma rodada de financiamento de US$ 125 milhões liderada pela Uber. No setor de hardware, a Motorola apresentou o smartphone Signature 27 com foco em competir diretamente no segmento ultrapremium. Enquanto isso, o ecossistema de inteligência artificial gera novos desafios operacionais, com analistas apontando maior pressão e estresse entre profissionais de TI devido ao ritmo acelerado de adoção tecnológica.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas",
+      "body": "A oposição anunciou que apresentará emendas para modificar o pacote fiscal enviado pelo governo.",
       "sources": [
         {
-          "name": "Startups",
-          "url": "https://startups.com.br/negocios/rodada-de-investimento/mottu-vira-unicornio-com-rodada-de-us-125m-liderada-pela-uber"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "Bradesco e USP criam tecnologia para proteger dados contra ameaças da computação quântica",
+      "body": "Bradesco e USP criam tecnologia para proteger dados contra ameaças da computação quântica. Getnet e Mastercard integram Mastercard Agent Pay para compras com inteligência artificial.",
+      "sources": [
+        {
+          "name": "Times Brasil | CNBC",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2FOMEdrV1RYQmJxS1gtYTVhYWUwbUVhN2ZRYVgxa2hzQlRIUWU3eUhod1QwdGtaWFFoelJUYjR5QzI1eHR3amw0bUhuMDZxZ2NWRzRsUWJ5VHBRUmhETUJSXzBMMzE3dDRQM0pSMmlOVnFzeUw4OS02MlFpcFpSYXdPMW1WQVFLdmY1R2ZfdkVLR3o3NzVRQ0FhczJvLUJCMlM3WVRZUEp6VkVmV0JTYUhkbndDMU85cHdINkI3TQ"
         },
         {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/publieditoriais/motorola-signature-27-conheca-os-diferenciais-do-smartphone-mais-avancado-da-motorola"
+          "name": "Brasil Inovador",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0oxaHBVZDhEYTlWaEJ1dzdrV2FGUm9MSERvaTI0ZnJTNURPZF9XZnU4UnZrSjN0TGZaV1ZwdUlNYjk0b3I2eTEwMW5adFZGRmp5ckh4Y3VTeFBreTdtZ1V2ay1weHNvbFFNeUNZZ214MjE1dXJZUHBqaUQwSnFTWW1JdEhRQTE0eHNkOHh6eVNSbEEzNTlnV01RcGFUcEJPVVk5VmZWamFicS1jVDBTR25neTliRi1QT09JZFR3"
+        }
+      ]
+    },
+    {
+      "kicker": "CIÊNCIA & ESPAÇO",
+      "headline": "Ações da Tesla caem mais de 10% após fim das conversas de fusão com a SpaceX",
+      "body": "Ações da Tesla caem mais de 10% após fim das conversas de fusão com a SpaceX. NASA divulga primeiras imagens do novo telescópio espacial.",
+      "sources": [
+        {
+          "name": "Diário do Poder",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmlyVmowWVdIa3kybHFNTkQ2c192NEM0bWlvZ2hZWmZHTUtrQ3FQc2lDX0dJMkFoSXF5ejY4QXc4NVBxdGFEbFItTFNqNnZ1NUpiNHNLLTJHNU83dGRZaXlBMm5lTUZxaW8yVUE3WjcybHNFZWlIUXZfRjJRTV8zZWRXT3ZHN0MxTWhvSXF3WVNoelU3Zy1JY3dCV0dqODJBdFFHT0tzTzJuQWtZWW5yMVlRWkJaOEFXSmxYYVpWWDZNMjBZNnNGUGVPdHdtZ9IB0wFBVV95cUxPZ3g3OXhnNFlaNHZjaVVNM1AzOUJoY2JQLUp1RlNWekkweGl0TzN1OEJUTkVUcEwxRHpQU3N6YktrV0N5YWJSQWdndDdIQVFLdjRhSkdOQlJFcFZ2Mnl3aGFLbTZIeGp3RHV4eDl6ZS1ySFFBTU1Sd2VEZEE5MXE3TGtSNkw3Nm5vNGYzdHc4emFma0pYUjZQX2Jla0puTVZ5UEE2bGtDSXZwY3RmNURuVnZvZnVQdG9RbXM1SnJJX0hEaDl5Z09mRnFjSm5SUGU2Y0pv"
+        },
+        {
+          "name": "G1",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckJMV21vV2RiNWp1emczYzV2V2IyQU1IMkVHN1lZVDBObEVIeC1XQnNTcnBNTzNoWVczWW5rdHZSNFlYODg2ZnZLT1F2UmUwZkpyVmxWX29RXzJEdjdNdzZzZnJpdGNVNjhrclRRMlRfNGtpWXFkSkRORkdGYmRIOEk5WUtwWnJzR1pLdTVWeXhJSTZqQzFydjh2NkpZcF9yOUpyQ280bkpzQ0RmNTFiX2RMMmVKRUXSAcYBQVVfeXFMTklHZl9wdG0yQm14YWpoakhRTnZ4MDR6blZIdGw1V0E4M0I0TE5FalVNUzNlUWJLX1ZIVGJQQlNHT0ZDLUNtUFhkSWI5T2ItT3dWTDJIMWJBdXBiSFVieEg3LWVEM2w0cVYtUUdNaGJrdXYwWDM3OWl4aTFRTzk3bXl6WUtZTnFYTktleURkSlJyNUxqZXh2bTByR2p1WnE2SzdfQVIwVEVzUm5JVFVQb2hTQ2owR004cDJaOHhCTXlWbGZiT2JB"
         }
       ]
     }
-  ]
+  ],
+  "ai_error": "GEMINI_API_KEY não configurada ou vazia."
 }

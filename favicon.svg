@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="O Chronographo">
+  <defs>
+    <linearGradient id="brassStroke" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#D4AE65"/>
+      <stop offset="50%" stop-color="#C49A52"/>
+      <stop offset="100%" stop-color="#A67C37"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#152238"/>
+  <path
+    d="M 366.0 355.0 A 148 148 0 1 1 366.0 157.0"
+    fill="none"
+    stroke="url(#brassStroke)"
+    stroke-width="34"
+    stroke-linecap="butt"
+  />
+  <g stroke="#C49A52" stroke-width="11" stroke-linecap="round">
+    <line x1="256" y1="142" x2="256" y2="168"/>
+    <line x1="256" y1="344" x2="256" y2="370"/>
+    <line x1="142" y1="256" x2="168" y2="256"/>
+  </g>
+  <line x1="256" y1="256" x2="372" y2="189" stroke="#F9F8F6" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="22" fill="#F9F8F6"/>
+  <circle cx="256" cy="256" r="8" fill="#152238"/>
+</svg>

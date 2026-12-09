@@ -1,18 +1,23 @@
 /**
- * O Chronographo — Aplicação Editorial Estática (Fase 5 · ES Modules)
- * Briefing estilo Correspondente, anti-repetição (related_sources), marcação de lidas e UX mobile.
+ * O Chronographo — Aplicação Editorial Estática (Fase 6 · V1.1 · ES Modules)
+ * Briefing estilo Correspondente + Clima Open-Meteo, 6 cadernos com contador dinâmico
+ * de não lidas, anti-repetição (related_sources), marcação de lidas e UX mobile.
  */
 
 const STORAGE_KEYS = {
   THEME: 'chronographo_theme',
   SAVED: 'chronographo_saved_v1',
   READ_URLS: 'chronographo_read_urls',
+  WEATHER: 'chronographo_weather_cache',
 };
 
 const DATA_URLS = {
   BRIEFING: './data/briefing.json',
   FEED: './data/feed.json',
 };
+
+const WEATHER_TTL_MS = 30 * 60 * 1000; // 30 minutos para previsão
+const CITY_TTL_MS = 24 * 60 * 60 * 1000; // 24 horas para cidade/coordenadas
 
 const PAGE_SIZE = 5;
 const MAX_READ_URLS = 300;
@@ -23,7 +28,8 @@ const SECTION_DISPLAY_TITLES = {
   'politica-mundo': 'Política & Mundo',
   'negocios-carreira': 'Negócios & Carreira',
   'economia-investimentos': 'Economia & Investimentos',
-  'tech-ciencia': 'Tecnologia & Ciência',
+  'tecnologia-inovacao': 'Tecnologia & Inovação',
+  'ciencia-espaco': 'Ciência & Espaço',
   nichos: 'Nichos',
 };
 
@@ -59,6 +65,8 @@ const state = {
   briefingError: false,
   feed: null,
   feedError: false,
+  weather: null,
+  weatherLoadingGps: false,
   openSectionId: null, // Accordion exclusivo: no máximo 1 caderno aberto por vez
   visibleCounts: new Map(),
   nichosSubtopic: 'Todos',
@@ -200,8 +208,6 @@ function normalizeBriefingSections(data) {
     return data.sections;
   }
 
-  // Compatibilidade limpa para JSON legado (`items`) antes da próxima rodada do Actions:
-  // agrupa em blocos narrativos contínuos (sem lista numerada 01..06).
   const legacyItems = Array.isArray(data?.items) ? data.items : [];
   if (legacyItems.length === 0) return [];
 
@@ -212,8 +218,8 @@ function normalizeBriefingSections(data) {
     'Economia e Investimentos': 'ECONOMIA & MERCADOS',
     'Negócios & Carreira': 'EMPRESAS & NEGÓCIOS',
     'Negócios e Carreira': 'EMPRESAS & NEGÓCIOS',
-    'Tecnologia & Ciência': 'TECNOLOGIA & CIÊNCIA',
-    'Tecnologia e Ciência': 'TECNOLOGIA & CIÊNCIA',
+    'Tecnologia & Inovação': 'TECNOLOGIA & INOVAÇÃO',
+    'Ciência & Espaço': 'CIÊNCIA & ESPAÇO',
   };
 
   const grouped = new Map();
@@ -259,7 +265,7 @@ function normalizeBriefingSections(data) {
 }
 
 // ---------------------------------------------------------------------------
-// Ícones SVG finos (stroke 1.5px)
+// Ícones SVG finos (stroke 1.5px, estilo Lucide)
 // ---------------------------------------------------------------------------
 
 function bookmarkIconSvg() {
@@ -278,9 +284,9 @@ function chevronDownSvg() {
   `;
 }
 
-function checkIconSvg() {
+function checkIconSvg(className = 'briefing-completion__icon') {
   return `
-    <svg class="briefing-completion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <svg class="${className}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <polyline points="20 6 9 17 4 12"/>
     </svg>
   `;
@@ -295,6 +301,325 @@ function trashIconSvg() {
       <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/>
     </svg>
   `;
+}
+
+function mapWmoWeather(code, isDay) {
+  const day = isDay !== 0;
+  const c = Number(code);
+
+  if (c === 0) {
+    return {
+      label: day ? 'Céu limpo' : 'Noite limpa',
+      icon: day ? 'sun' : 'moon',
+    };
+  }
+  if (c === 1) {
+    return {
+      label: day ? 'Predomínio de sol' : 'Poucas nuvens',
+      icon: day ? 'sun' : 'moon',
+    };
+  }
+  if (c === 2) {
+    return {
+      label: 'Parcialmente nublado',
+      icon: day ? 'cloud-sun' : 'cloud-moon',
+    };
+  }
+  if (c === 3) {
+    return { label: 'Nublado', icon: 'cloud' };
+  }
+  if (c === 45 || c === 48) {
+    return { label: 'Neblina', icon: 'fog' };
+  }
+  if (c >= 51 && c <= 57) {
+    return { label: 'Garoa', icon: 'drizzle' };
+  }
+  if ((c >= 61 && c <= 67) || (c >= 80 && c <= 82)) {
+    return { label: c >= 65 || c === 82 ? 'Chuva forte' : 'Chuva', icon: 'rain' };
+  }
+  if ((c >= 71 && c <= 77) || c === 85 || c === 86) {
+    return { label: 'Neve', icon: 'snow' };
+  }
+  if (c >= 95) {
+    return { label: 'Tempestade', icon: 'storm' };
+  }
+  return { label: 'Tempo estável', icon: day ? 'cloud-sun' : 'cloud-moon' };
+}
+
+function weatherIconSvg(kind) {
+  const attrs = 'class="weather-line__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+  switch (kind) {
+    case 'sun':
+      return `<svg ${attrs}><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
+    case 'moon':
+      return `<svg ${attrs}><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
+    case 'cloud-sun':
+      return `<svg ${attrs}><path d="M12 2v2M4.93 4.93l1.41 1.41M20 12h2M19.07 4.93l-1.41 1.41M15.95 12.65a4 4 0 0 0-5.92-4.6"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg>`;
+    case 'cloud-moon':
+      return `<svg ${attrs}><path d="M13 16a3 3 0 1 1 0 6H7a5 5 0 1 1 4.9-6Z"/><path d="M18.38 14.37A4 4 0 0 0 16.5 7.2a4.5 4.5 0 0 1-5.17-5.17 5 5 0 0 0-2.9 6.6"/></svg>`;
+    case 'fog':
+      return `<svg ${attrs}><path d="M4 14.9A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.24"/><path d="M5 19h14M7 22h10"/></svg>`;
+    case 'drizzle':
+      return `<svg ${attrs}><path d="M4 14.9A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.24"/><path d="M8 19v2M12 17v2M16 19v2"/></svg>`;
+    case 'rain':
+      return `<svg ${attrs}><path d="M4 14.9A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.24"/><path d="M8 15v5M12 17v5M16 15v5"/></svg>`;
+    case 'storm':
+      return `<svg ${attrs}><path d="M4 14.9A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.24"/><path d="m13 12-3 5h4l-3 5"/></svg>`;
+    case 'snow':
+      return `<svg ${attrs}><path d="M4 14.9A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.24"/><path d="M8 19h.01M12 18h.01M16 19h.01M10 21h.01M14 21h.01"/></svg>`;
+    default:
+      return `<svg ${attrs}><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Previsão do Tempo Editorial (Open-Meteo + IP silencioso + GPS opcional)
+// ---------------------------------------------------------------------------
+
+function readWeatherCache() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.WEATHER);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeWeatherCache(data) {
+  try {
+    localStorage.setItem(STORAGE_KEYS.WEATHER, JSON.stringify(data));
+  } catch {
+    // Ignora restrição de armazenamento
+  }
+}
+
+async function fetchJsonWithTimeout(url, timeoutMs = 6000) {
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, { signal: controller.signal });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function detectLocationByIp() {
+  // 1. GeoJS (gratuito, rápido, CORS-friendly)
+  try {
+    const geo = await fetchJsonWithTimeout('https://get.geojs.io/v1/ip/geo.json', 5500);
+    const lat = Number(geo.latitude);
+    const lon = Number(geo.longitude);
+    if (Number.isFinite(lat) && Number.isFinite(lon)) {
+      return {
+        lat,
+        lon,
+        city: String(geo.city || geo.region || '').trim(),
+        source: 'ip',
+      };
+    }
+  } catch {
+    // Segue para fallback ipwho.is
+  }
+
+  // 2. Fallback ipwho.is
+  const ipwho = await fetchJsonWithTimeout('https://ipwho.is/', 5500);
+  if (ipwho && ipwho.success !== false) {
+    const lat = Number(ipwho.latitude);
+    const lon = Number(ipwho.longitude);
+    if (Number.isFinite(lat) && Number.isFinite(lon)) {
+      return {
+        lat,
+        lon,
+        city: String(ipwho.city || ipwho.region || '').trim(),
+        source: 'ip',
+      };
+    }
+  }
+  throw new Error('Falha na geolocalização por IP');
+}
+
+function getGpsCoords() {
+  return new Promise((resolve, reject) => {
+    if (!navigator.geolocation) {
+      reject(new Error('Geolocalização indisponível'));
+      return;
+    }
+    navigator.geolocation.getCurrentPosition(
+      (pos) => resolve({ lat: pos.coords.latitude, lon: pos.coords.longitude }),
+      (err) => reject(err),
+      { enableHighAccuracy: false, timeout: 9000, maximumAge: 15 * 60 * 1000 }
+    );
+  });
+}
+
+async function reverseGeocodeCity(lat, lon) {
+  try {
+    const url = `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${encodeURIComponent(lat)}&longitude=${encodeURIComponent(lon)}&localityLanguage=pt`;
+    const data = await fetchJsonWithTimeout(url, 5500);
+    return String(data.city || data.locality || data.principalSubdivision || '').trim();
+  } catch {
+    return '';
+  }
+}
+
+async function fetchOpenMeteo(lat, lon) {
+  const url =
+    `https://api.open-meteo.com/v1/forecast?latitude=${encodeURIComponent(lat)}` +
+    `&longitude=${encodeURIComponent(lon)}` +
+    '&current=temperature_2m,weather_code,is_day' +
+    '&daily=temperature_2m_max,temperature_2m_min' +
+    '&timezone=auto&forecast_days=1';
+  const data = await fetchJsonWithTimeout(url, 6500);
+  const current = data?.current;
+  const daily = data?.daily;
+  if (!current || typeof current.temperature_2m !== 'number') {
+    throw new Error('Resposta Open-Meteo incompleta');
+  }
+  return {
+    temp: Math.round(current.temperature_2m),
+    weatherCode: current.weather_code,
+    isDay: current.is_day,
+    min: Array.isArray(daily?.temperature_2m_min) ? Math.round(daily.temperature_2m_min[0]) : null,
+    max: Array.isArray(daily?.temperature_2m_max) ? Math.round(daily.temperature_2m_max[0]) : null,
+  };
+}
+
+function renderWeatherBlock() {
+  const container = document.getElementById('briefing-weather');
+  if (!container) return;
+
+  const w = state.weather;
+  if (!w || typeof w.temp !== 'number') {
+    container.hidden = true;
+    container.innerHTML = '';
+    return;
+  }
+
+  const info = mapWmoWeather(w.weatherCode, w.isDay);
+  const hasRange = typeof w.min === 'number' && typeof w.max === 'number';
+  const cityLabel = w.city || '';
+
+  container.hidden = false;
+  container.innerHTML = `
+    <button
+      type="button"
+      class="weather-line"
+      data-action="refresh-weather-gps"
+      title="Toque para atualizar o clima usando a localização do dispositivo"
+      aria-label="Previsão do tempo: ${w.temp} graus, ${escapeHtml(info.label)}${cityLabel ? ` em ${escapeHtml(cityLabel)}` : ''}. Toque para atualizar com GPS."
+    >
+      ${weatherIconSvg(info.icon)}
+      <span class="weather-line__temp">${w.temp}°C</span>
+      <span class="weather-line__sep" aria-hidden="true">·</span>
+      <span class="weather-line__desc">${escapeHtml(info.label)}</span>
+      ${
+        hasRange
+          ? `<span class="weather-line__sep" aria-hidden="true">·</span><span class="weather-line__range">${w.min}° / ${w.max}°</span>`
+          : ''
+      }
+      ${
+        cityLabel
+          ? `<span class="weather-line__sep" aria-hidden="true">·</span><span class="weather-line__city">${escapeHtml(cityLabel)}</span>`
+          : ''
+      }
+    </button>
+  `;
+}
+
+async function initWeather({ forceGps = false } = {}) {
+  const now = Date.now();
+  const cached = readWeatherCache();
+
+  // Exibe cache imediatamente se ainda válido
+  if (!forceGps && cached && typeof cached.temp === 'number') {
+    state.weather = cached;
+    renderWeatherBlock();
+    if (now - Number(cached.weatherUpdatedAt || 0) < WEATHER_TTL_MS) {
+      return;
+    }
+  }
+
+  try {
+    let loc = null;
+
+    if (forceGps) {
+      if (state.weatherLoadingGps) return;
+      state.weatherLoadingGps = true;
+      try {
+        const coords = await getGpsCoords();
+        const city = await reverseGeocodeCity(coords.lat, coords.lon);
+        loc = { lat: coords.lat, lon: coords.lon, city: city || cached?.city || '', source: 'gps' };
+      } finally {
+        state.weatherLoadingGps = false;
+      }
+    } else if (
+      cached &&
+      Number.isFinite(Number(cached.lat)) &&
+      Number.isFinite(Number(cached.lon)) &&
+      now - Number(cached.cityUpdatedAt || 0) < CITY_TTL_MS
+    ) {
+      loc = {
+        lat: Number(cached.lat),
+        lon: Number(cached.lon),
+        city: cached.city || '',
+        source: cached.source || 'ip',
+      };
+    } else {
+      // Verifica se permissão GPS já foi concedida antes (sem disparar popup)
+      let gpsGranted = false;
+      try {
+        if (navigator.permissions && navigator.permissions.query) {
+          const perm = await navigator.permissions.query({ name: 'geolocation' });
+          gpsGranted = perm.state === 'granted';
+        }
+      } catch {
+        gpsGranted = false;
+      }
+
+      if (gpsGranted) {
+        try {
+          const coords = await getGpsCoords();
+          const city = await reverseGeocodeCity(coords.lat, coords.lon);
+          loc = { lat: coords.lat, lon: coords.lon, city, source: 'gps' };
+        } catch {
+          loc = await detectLocationByIp();
+        }
+      } else {
+        loc = await detectLocationByIp();
+      }
+    }
+
+    const forecast = await fetchOpenMeteo(loc.lat, loc.lon);
+    const updated = {
+      lat: loc.lat,
+      lon: loc.lon,
+      city: loc.city,
+      source: loc.source,
+      cityUpdatedAt:
+        !forceGps && cached?.cityUpdatedAt && now - cached.cityUpdatedAt < CITY_TTL_MS
+          ? cached.cityUpdatedAt
+          : now,
+      ...forecast,
+      weatherUpdatedAt: now,
+    };
+
+    state.weather = updated;
+    writeWeatherCache(updated);
+    renderWeatherBlock();
+
+    if (forceGps) {
+      showToast(updated.city ? `Clima atualizado para ${updated.city}` : 'Clima atualizado');
+    }
+  } catch {
+    // Falha silenciosa: não renderiza erro nem polui o Briefing
+    if (forceGps) {
+      showToast('Não foi possível obter a localização');
+    }
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -367,6 +692,15 @@ function isUrlRead(url) {
   return Boolean(norm && state.readUrlSet.has(norm));
 }
 
+function isItemRead(item) {
+  if (!item) return false;
+  if (isUrlRead(item.url)) return true;
+  if (Array.isArray(item.related_sources)) {
+    return item.related_sources.some((src) => isUrlRead(src?.url));
+  }
+  return false;
+}
+
 function markUrlAsRead(url) {
   const norm = normalizeUrlForRead(url);
   if (!norm) return;
@@ -393,6 +727,8 @@ function markUrlAsRead(url) {
     }
   });
 
+  // Atualiza em tempo real os contadores de não lidas de TODOS os cadernos na Edição
+  updateSectionUnreadCounters();
   renderSavedDrawerBody();
 }
 
@@ -585,9 +921,7 @@ function renderStory(item, { isLead = false, showTopic = false } = {}) {
   const safeUrl = sanitizeUrl(item.url);
   const normReadUrl = normalizeUrlForRead(safeUrl);
   const relatedSources = Array.isArray(item.related_sources) ? item.related_sources : [];
-  const read =
-    Boolean(normReadUrl && state.readUrlSet.has(normReadUrl)) ||
-    relatedSources.some((r) => isUrlRead(r.url));
+  const read = isItemRead(item);
 
   const headline = (item.title_pt || item.title || '').trim();
   const rawSummary = (item.summary_pt || item.summary_raw || '').trim();
@@ -677,7 +1011,7 @@ function renderStory(item, { isLead = false, showTopic = false } = {}) {
 }
 
 // ---------------------------------------------------------------------------
-// Aba 1 — Briefing (Formato Despacho de Correspondente — Leitura Contínua)
+// Aba 1 — Briefing (Formato Despacho de Correspondente + Clima + Epígrafe)
 // ---------------------------------------------------------------------------
 
 function renderBriefing() {
@@ -763,6 +1097,8 @@ function renderBriefing() {
       <span id="briefing-progress-label" class="briefing-progress-label" aria-live="off">0% lido</span>
     </div>
 
+    <div id="briefing-weather" class="briefing-weather" hidden></div>
+
     <blockquote class="epigraph">
       <p class="epigraph__quote">“${escapeHtml(epigraph.text)}”</p>
       <cite class="epigraph__author">${escapeHtml(epigraph.author)}</cite>
@@ -782,28 +1118,66 @@ function renderBriefing() {
     <p class="briefing-colophon">${escapeHtml(colophonText)}</p>
   `;
 
+  renderWeatherBlock();
   updateScrollIndicators();
 }
 
 // ---------------------------------------------------------------------------
-// Aba 2 — Edição (Accordion Exclusivo + Hierarquia + Nichos)
+// Aba 2 — Edição (6 Cadernos · Accordion Exclusivo · Contador Dinâmico)
 // ---------------------------------------------------------------------------
 
 function getNichosTopics() {
   return ['Todos', ...NICHOS_TOPICS];
 }
 
-function getFilteredSectionItems(section) {
+function getEligibleSectionItems(section) {
   const items = Array.isArray(section.items) ? section.items : [];
   if (section.id === 'nichos') {
     const allowedSet = new Set(NICHOS_TOPICS);
-    const cleaned = items.filter((it) => !it.subtopic || allowedSet.has(it.subtopic));
-    if (state.nichosSubtopic !== 'Todos') {
-      return cleaned.filter((it) => it.subtopic === state.nichosSubtopic);
-    }
-    return cleaned;
+    return items.filter((it) => !it.subtopic || allowedSet.has(it.subtopic));
   }
   return items;
+}
+
+function getFilteredSectionItems(section) {
+  const eligible = getEligibleSectionItems(section);
+  if (section.id === 'nichos' && state.nichosSubtopic !== 'Todos') {
+    return eligible.filter((it) => it.subtopic === state.nichosSubtopic);
+  }
+  return eligible;
+}
+
+function formatSectionUnreadMarkup(section) {
+  const eligible = getEligibleSectionItems(section);
+  const total = eligible.length;
+  const unread = eligible.filter((it) => !isItemRead(it)).length;
+
+  if (total > 0 && unread === 0) {
+    return {
+      isDone: true,
+      html: `${checkIconSvg('section-block__check')}<span>Concluído</span>`,
+    };
+  }
+  const label = unread === 1 ? '1 não lida' : `${unread} não lidas`;
+  return {
+    isDone: false,
+    html: escapeHtml(label),
+  };
+}
+
+function updateSectionUnreadCounters() {
+  const sections = state.feed?.sections;
+  if (!Array.isArray(sections)) return;
+
+  for (const section of sections) {
+    const countEl = document.querySelector(
+      `.section-block[data-section-id="${CSS.escape(section.id)}"] .section-block__count`
+    );
+    if (!countEl) continue;
+    const { isDone, html } = formatSectionUnreadMarkup(section);
+    countEl.classList.toggle('is-done', isDone);
+    countEl.innerHTML = html;
+  }
 }
 
 function renderSectionStoriesMarkup(section) {
@@ -910,15 +1284,7 @@ function renderEdicao() {
     .map((section) => {
       const isOpen = state.openSectionId === section.id;
       const displayTitle = SECTION_DISPLAY_TITLES[section.id] || section.title || section.id;
-      const totalCount =
-        section.id === 'nichos'
-          ? (section.items || []).filter(
-              (it) => !it.subtopic || NICHOS_TOPICS.includes(it.subtopic)
-            ).length
-          : Array.isArray(section.items)
-            ? section.items.length
-            : 0;
-      const countText = totalCount === 1 ? '1 nota' : `${totalCount} notas`;
+      const { isDone, html: countMarkup } = formatSectionUnreadMarkup(section);
       const bodyId = `section-body-${section.id}`;
 
       return `
@@ -933,7 +1299,7 @@ function renderEdicao() {
           >
             <h2 class="section-block__title">${escapeHtml(displayTitle)}</h2>
             <span class="section-block__right">
-              <span class="section-block__count">${countText}</span>
+              <span class="section-block__count${isDone ? ' is-done' : ''}">${countMarkup}</span>
               ${chevronDownSvg()}
             </span>
           </button>
@@ -1364,6 +1730,7 @@ async function loadEditionData() {
   renderEdicao();
   renderBanca();
   updateScrollIndicators();
+  initWeather();
 }
 
 // ---------------------------------------------------------------------------
@@ -1405,7 +1772,7 @@ function bindEvents() {
   window.addEventListener('scroll', scheduleScrollUpdate, { passive: true });
   window.addEventListener('resize', scheduleScrollUpdate, { passive: true });
 
-  // Rastreamento instantâneo de matérias abertas ("Lidas") em clique esquerdo ou clique do meio
+  // Rastreamento instantâneo de matérias abertas ("Lidas") em clique esquerdo ou do meio
   const handleReadLinkActivation = (event) => {
     const link = event.target.closest('a[data-read-url]');
     if (!link) return;
@@ -1428,6 +1795,11 @@ function bindEvents() {
     if (!target) return;
 
     const action = target.dataset.action;
+
+    if (action === 'refresh-weather-gps') {
+      initWeather({ forceGps: true });
+      return;
+    }
 
     if (action === 'toggle-save') {
       toggleSavedItem({

@@ -13,8 +13,7 @@
     "ai_model": "gemini-3.5-flash-lite",
     "ai_models": [
       "gemini-3.5-flash-lite",
-      "gemini-flash-latest",
-      "gemini-2.5-flash-lite"
+      "gemini-flash-latest"
     ],
     "ai_max_items_per_run": 20,
     "ai_batch_size": 10,
@@ -28,19 +27,19 @@
         "slug": "manha",
         "label": "Edição da Manhã",
         "start_hour": 5,
-        "end_hour": 8
+        "end_hour": 10
       },
       {
         "slug": "meio-dia",
         "label": "Edição do Meio-Dia",
         "start_hour": 11,
-        "end_hour": 14
+        "end_hour": 16
       },
       {
         "slug": "noite",
         "label": "Edição da Noite",
         "start_hour": 17,
-        "end_hour": 20
+        "end_hour": 23
       }
     ]
   },
@@ -61,7 +60,13 @@
           "name": "CNN Brasil",
           "domain": "cnnbrasil.com.br",
           "lang": "pt",
-          "url": "https://www.cnnbrasil.com.br/feed/"
+          "url": "https://news.google.com/rss/search?q=site:cnnbrasil.com.br/politica+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        },
+        {
+          "name": "CNN Brasil",
+          "domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "url": "https://news.google.com/rss/search?q=site:cnnbrasil.com.br/internacional+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
           "name": "BBC News Brasil",
@@ -142,8 +147,8 @@
       ]
     },
     {
-      "id": "tech-ciencia",
-      "title": "Tecnologia & Ciência",
+      "id": "tecnologia-inovacao",
+      "title": "Tecnologia & Inovação",
       "default_open": false,
       "retention_hours": 36,
       "sources": [
@@ -153,6 +158,27 @@
           "lang": "pt",
           "url": "https://tecnoblog.net/feed/"
         },
+        {
+          "name": "Canaltech",
+          "domain": "canaltech.com.br",
+          "lang": "pt",
+          "url": "https://news.google.com/rss/search?q=site:canaltech.com.br+(inteligencia-artificial+OR+mercado+OR+empresas+OR+ciberseguranca)+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        },
+        {
+          "name": "Curadoria Tecnologia",
+          "domain": "",
+          "use_feed_source_name": true,
+          "lang": "pt",
+          "url": "https://news.google.com/rss/search?q=(%22intelig%C3%AAncia+artificial%22+OR+%22big+tech%22+OR+%22semicondutores%22+OR+%22computa%C3%A7%C3%A3o%22+OR+%22inova%C3%A7%C3%A3o+tecnol%C3%B3gica%22+OR+%22ciberseguran%C3%A7a%22)+-gamer+-jogo+-console+-review+-oferta+-cupom+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        }
+      ]
+    },
+    {
+      "id": "ciencia-espaco",
+      "title": "Ciência & Espaço",
+      "default_open": false,
+      "retention_hours": 72,
+      "sources": [
         {
           "name": "Jornal da USP",
           "domain": "jornal.usp.br",
@@ -166,10 +192,11 @@
           "url": "https://revistapesquisa.fapesp.br/feed/"
         },
         {
-          "name": "Canaltech",
-          "domain": "canaltech.com.br",
+          "name": "Curadoria Ciência & Espaço",
+          "domain": "",
+          "use_feed_source_name": true,
           "lang": "pt",
-          "url": "https://news.google.com/rss/search?q=site:canaltech.com.br+(inteligencia-artificial+OR+ciencia+OR+mercado+OR+empresas)&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "url": "https://news.google.com/rss/search?q=(%22explora%C3%A7%C3%A3o+espacial%22+OR+%22NASA%22+OR+%22SpaceX%22+OR+%22telesc%C3%B3pio%22+OR+%22astronomia%22+OR+%22foguete+espacial%22+OR+%22exoplaneta%22+OR+%22descoberta+cient%C3%ADfica%22)+-hor%C3%B3scopo+-astrologia+-signos+-show+-praia+-ibovespa+-site:youtube.com+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ]
     },
@@ -185,7 +212,7 @@
           "use_feed_source_name": true,
           "lang": "pt",
           "subtopic": "Relojoaria",
-          "url": "https://news.google.com/rss/search?q=(%22alta+relojoaria%22+OR+%22rel%C3%B3gio+mec%C3%A2nico%22+OR+%22cron%C3%B3grafo%22+OR+Rolex+OR+Omega+OR+Seiko+OR+Tissot+OR+Patek+OR+Cartier+OR+Orient)+rel%C3%B3gio+-smartwatch+-apple+-samsung+-promo%C3%A7%C3%A3o+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "url": "https://news.google.com/rss/search?q=(%22alta+relojoaria%22+OR+%22rel%C3%B3gio+mec%C3%A2nico%22+OR+%22cron%C3%B3grafo%22+OR+Rolex+OR+Omega+OR+Seiko+OR+Tissot+OR+Patek+OR+Cartier)+rel%C3%B3gio+-smartwatch+-apple+-samsung+-promo%C3%A7%C3%A3o+-site:youtube.com+-site:vietnam.vn+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
           "name": "Curadoria Perfumaria",
@@ -193,7 +220,7 @@
           "use_feed_source_name": true,
           "lang": "pt",
           "subtopic": "Perfumaria",
-          "url": "https://news.google.com/rss/search?q=(%22perfume+masculino%22+OR+%22perfumaria+masculina%22+OR+%22eau+de+parfum%22+OR+%22alta+perfumaria%22)+(lan%C3%A7amento+OR+fragr%C3%A2ncia+OR+notas+OR+%22Giorgio+Armani%22+OR+Dior+OR+Chanel+OR+Creed+OR+%22Acqua+di+Parma%22)+-promo%C3%A7%C3%A3o+-cupom+-oferta+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "url": "https://news.google.com/rss/search?q=(%22perfume+masculino%22+OR+%22perfumaria+masculina%22+OR+%22eau+de+parfum%22+OR+%22alta+perfumaria%22)+(lan%C3%A7amento+OR+fragr%C3%A2ncia+OR+notas+OR+%22Giorgio+Armani%22+OR+Dior+OR+Chanel+OR+Creed+OR+%22Acqua+di+Parma%22)+-promo%C3%A7%C3%A3o+-cupom+-oferta+-site:youtube.com+-site:vietnam.vn+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
           "name": "Curadoria Moda Masculina",
@@ -254,7 +281,28 @@
       "/apostas/",
       "/loterias/",
       "/policial/",
-      "/crime/"
+      "/crime/",
+      "/entretenimento/",
+      "/pop/",
+      "/esportes/",
+      "/lifestyle/",
+      "/viagemegastronomia/",
+      "/auto/",
+      "/cultura-pop/",
+      "/cinema/",
+      "/tv/",
+      "/jogos/",
+      "/games/",
+      "youtube.com",
+      "youtu.be",
+      "vietnam.vn",
+      "olx.com.br",
+      "mercadolivre.com.br",
+      "instagram.com",
+      "tiktok.com",
+      "facebook.com",
+      "pinterest.com",
+      "purepeople.com.br"
     ],
     "blocked_keywords": [
       "lotomania",
@@ -291,6 +339,8 @@
       "bbb",
       "famosos",
       "horóscopo",
+      "signos",
+      "astrologia",
       "novela",
       "influenciador",
       "web reage",
@@ -376,7 +426,47 @@
       "tortura",
       "estupro",
       "pedofilia",
-      "abuso sexual"
+      "abuso sexual",
+      "ccxp",
+      "bilheteria",
+      "spin-off",
+      "temporada",
+      "trailer",
+      "estreia nos cinemas",
+      "netflix",
+      "disney+",
+      "hbo max",
+      "prime video",
+      "ovacionado por fãs",
+      "leva fãs",
+      "show no brasil",
+      "turnê",
+      "álbum",
+      "futebol",
+      "brasileirão",
+      "libertadores",
+      "campeonato brasileiro",
+      "copa do brasil",
+      "flamengo",
+      "corinthians",
+      "palmeiras",
+      "são paulo fc",
+      "seleção brasileira",
+      "playstation",
+      "xbox",
+      "nintendo",
+      "steam",
+      "gta ",
+      "fortnite",
+      "league of legends",
+      "gameplay",
+      "placa de vídeo",
+      "monitor gamer",
+      "cadeira gamer",
+      "léo foguete",
+      "open bar",
+      "feijoada",
+      "antes de ver esse vídeo"
     ],
     "boost_keywords": [
       "reforma tributária",
@@ -465,6 +555,9 @@
       "biotecnologia",
       "pesquisa científica",
       "exploração espacial",
+      "NASA",
+      "SpaceX",
+      "James Webb",
       "alta relojoaria",
       "relógio mecânico",
       "relógio automático",
