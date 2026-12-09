@@ -1,58 +1,54 @@
 {
-  "edition_id": "2026-12-09-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-09-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-09",
-  "updated_at": "2026-12-09T11:30:39-03:00",
+  "updated_at": "2026-12-09T17:30:35-03:00",
   "ai_generated": true,
-  "ai_model": "gemini-flash-latest",
-  "lead": "A aprovação da tramitação urgente para a taxação de big techs na Câmara dos Deputados, o saque de R$ 14,7 bilhões na poupança e o acordo da NASA com a Itália para uma base lunar definem a pauta deste início de tarde.",
+  "ai_model": "gemini-3.5-flash-lite",
+  "lead": "A sinalização do Federal Reserve sobre a trajetória dos juros americanos e o avanço de propostas de ajuste fiscal no cenário doméstico concentram as atenções desta noite. Paralelamente, a reconfiguração nas regras de crédito e os desdobramentos de cúpulas internacionais movimentam os mercados.",
   "epigraph": {
     "text": "A prudência é o olhar atento que distingue o urgente do verdadeiramente importante.",
     "author": "Baltasar Gracián"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & TRIBUTAÇÃO",
-      "headline": "Câmara acelera análise de imposto sobre big techs",
-      "body": "A Câmara dos Deputados aprovou o regime de urgência para o Projeto de Lei 6155/2026, que institui a taxação de grandes empresas de tecnologia no Brasil. A proposta integra o pacote fiscal do governo federal e prevê a cobrança da Cide-Digital para reforçar as receitas da União. Com a aprovação do requerimento, o texto segue diretamente ao plenário sem necessidade de tramitação prévia pelas comissões temáticas.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Fed sinaliza altas de juros e Banco Central brasileiro mira crédito",
+      "body": "O Federal Reserve surpreendeu Wall Street ao sinalizar até três altas de juros em 2027, gerando quedas nas bolsas internacionais e alta do dólar. No Brasil, o Banco Central anunciou que exigirá a redução de limites no rotativo do cartão para quem financiar a fatura repetidamente a partir de julho de 2027. Em outra frente, o ministro da Secretaria de Relações Institucionais defendeu a alteração da meta de inflação.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/09/12/2026/economia/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/fed-surpreende-wall-street-com-sinalizacao-de-ate-tres-altas-de-juros-em-2027"
         },
         {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/cide-digital-preve-taxacao-sobre-big-techs-no-brasil"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/insiders/o-bc-mirou-o-rotativo-do-cartao-vai-acertar-tambem-o-parcelado-sem-juros"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Poupança sofre retirada recorde e juros futuros recuam",
-      "body": "A caderneta de poupança registrou saída líquida de R$ 14,7 bilhões em novembro, atingindo o décimo mês seguido de sangria e elevando os resgates a R$ 90 bilhões no ano. Em outra frente, as taxas dos títulos no Tesouro Direto recuaram após dois dias de alta. O mercado financeiro ajustou posições em compasso de espera pelas novas decisões de juros do Copom e do Federal Reserve.",
+      "kicker": "POLÍTICA & GOVERNO",
+      "headline": "Cúpula do G20 trava acordos e governo define convites diplomáticos",
+      "body": "O Brasil encontrou dificuldades para consolidar uma declaração conjunta na reunião do G20, com divergências entre países travando acordos sobre comércio, energia e clima. O presidente Lula convidou líderes globais como Donald Trump, Vladimir Putin e Volodymyr Zelensky para sua posse, mantendo restrições diplomáticas a Argentina e Israel. Paralelamente, a Polícia Federal informou ao STF que não encontrou indícios contra um ministro em relatório recente.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/poupanca-tem-saques-liquidos-recordes-de-r-147-bi-em-novembro"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-09122026"
+          "url": "https://www.poder360.com.br/poder-governo/brasil-nao-ve-declaracao-conjunta-no-g20-e-lula-levara-criticas"
         }
       ]
     },
     {
-      "kicker": "CIÊNCIA & ESPAÇO",
-      "headline": "Acordo entre Itália e NASA prevê base habitacional na Lua",
-      "body": "A NASA e o governo da Itália selaram um acordo bilateral para desenvolver o primeiro módulo habitacional lunar, cuja fabricação ficará sediada em Turim. A estrutura servirá de base fixa para futuras missões tripuladas na superfície lunar. Paralelamente, a agência norte-americana contratou as empresas Rocket Lab e Impulse Space para a construção de uma constelação inédita de satélites voltada ao monitoramento do clima espacial.",
+      "kicker": "NEGÓCIOS & EMPRESAS",
+      "headline": "Nubank projeta alta rentabilidade e infraestrutura debate taxações",
+      "body": "As ações do Nubank dispararam após a instituição projetar, em seu primeiro Investor Day, um Retorno sobre o Patrimônio de mais de 40% até o final da década. No setor de infraestrutura, investidores demonstraram preocupação com propostas do governo federal que preveem a cobrança de IOF sobre títulos incentivados. Paralelamente, o mercado avalia os impactos operacionais e regulatórios dessas mudanças nas companhias de capital aberto.",
       "sources": [
         {
-          "name": "Comunità Italiana",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVHBuY0xnUk82Ym1ndmZSSXFxUk1MUEItLWVENmVqb3o1XzRLdzgxalFSUFN4VGpfZjBhTl84N3V6RHhMbl96TjJhSWNCVnJuVkZGOWRDZFdxdFI0dDJtS25CWElRUGg4OE5MMjh3T3ZsdGlQUlM1MFNrX2hFdjdxTGVjMGNLVW1oNDF2VXRsS1RXeFJQZHcwaEZRRllXc19aZnh3RWZaWHJVMUVrc2lQRXp4MVdmRjRVcVRRQmtZX3kyaWNIU3dnQVdEYmJxazMtTDZBTERaSWFjc1RneTBlTlBLOWlGM2JhWlpsYkh3"
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/nubank-roxo34-promete-lucrar-como-nunca-ate-2031-mas-analistas-querem-ver-2027-primeiro-mazv"
         },
         {
-          "name": "Engenharia é",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWNlUm5DaTJSRTFXbzFqRXU0VDlaLWsyMDNuVlRCSGRFWnBYQndNWG1XdXFHWTAxVjVack5lbF9uOUdDLTV0Q0s1d1FVb2hLQ3piVjVqNWpET08wMFYwcHJOUlpSbnFIOUtWQ21VemdyVjFqS05fRGdteUNMY3JXdHFYWWxfZk5pSDFSS3lFQ3VsVmFyRkNOaVlDaTJKVHdjNmxXM1gwYmFVLUNKT1M1QQ"
+          "name": "Brazil Journal",
+          "url": "https://braziljournal.com/nubank-projeta-roe-acima-de-40-acao-dispara"
         }
       ]
     }
