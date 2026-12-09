@@ -1,54 +1,54 @@
 {
-  "edition_id": "2026-12-08-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-08",
-  "updated_at": "2026-12-08T22:46:49-03:00",
+  "edition_id": "2026-12-09-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-09",
+  "updated_at": "2026-12-09T05:30:31-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação da urgência para o projeto de ajuste fiscal na Câmara e a discussão em torno de mudanças nas emendas parlamentares concentram as atenções desta noite.",
+  "lead": "O ataque com míssil contra uma torre em Riad, a renovação da concessão da Enel Rio e as expectativas em torno das decisões do Fed e do Copom concentram as atenções desta edição.",
   "epigraph": {
-    "text": "Não se pode entrar duas vezes no mesmo rio, pois outras águas sempre correm sobre nós.",
-    "author": "Heráclito"
+    "text": "A prudência é o olhar atento que distingue o urgente do verdadeiramente importante.",
+    "author": "Baltasar Gracián"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & ECONOMIA",
-      "headline": "Câmara aprova urgência do ajuste fiscal enquanto oposição articula emendas",
-      "body": "A Câmara dos Deputados aprovou por 318 votos a 153 a urgência para a votação do projeto de lei do ajuste fiscal, permitindo que a proposta siga diretamente para o plenário. Em outra frente, a oposição anunciou que apresentará emendas para modificar o pacote enviado pelo governo, enquanto o Congresso tenta negociar a redução nos cortes de emendas parlamentares previstos na mesma medida.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "Míssil atinge torre em Riad e governo renova concessão da Enel Rio",
+      "body": "Um míssil atribuído a rebeldes houthis atingiu a Kingdom Centre Tower, na capital da Arábia Saudita, deixando pelo menos 13 feridos. Paralelamente, o governo brasileiro renovou a concessão da distribuidora Enel Rio por mais 30 anos, impondo metas de investimentos de quase R$ 6 bilhões até 2030 para mitigar falhas após eventos climáticos.",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQm1IT3RrWWxONkNsXzkwNnAwazlIbm1NQkVWTmlnOHMySjM3dHFMbVdPS3NhSGdvbThCZFlOa2o3Ty1UQlRod2k2TWhhVXRCUEJRQm0taFZUZWIzaHVnVnFyTUhVSGsyZDR6LTFhRWp1Rmw0dWN1YzJVWk9QaHBQSXJZa05VanliNmdrSUVfajVHRHJuNVJ5eXYteldyc1VUckxrLUctbUQya2t4b05F"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/missil-atinge-torre-na-capital-da-arabia-saudita"
         }
       ]
     },
     {
-      "kicker": "MERCADOS & INVESTIMENTOS",
-      "headline": "Especialistas apontam perspectivas na Bolsa e cenário para a inteligência artificial",
-      "body": "Estratégistas do mercado financeiro discutem a alocação de investimentos e oportunidades na Bolsa em meio a um cenário prolongado de juros altos. Paralelamente, análises de grandes gestoras indicam que 2027 deve consolidar a monetização corporativa de ferramentas de inteligência artificial, após correções recentes nos preços das ações do setor.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Mercado financeiro monitora última Super Quarta de 2026",
+      "body": "Investidores ajustam posições na reta final de 2026 aguardando as decisões de juros do Federal Reserve e do Copom. Especialistas indicam ativos pós-fixados como base para carteiras de renda fixa diante do cenário fiscal. Em outra frente, empresas nos Estados Unidos ampliam contratações de especialistas voltados a compliance e segurança em inteligência artificial.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos"
+          "url": "https://www.infomoney.com.br/mercados/ultima-super-quarta-de-2026-como-as-decisoes-do-fed-e-do-copom-podem-afetar-mercado"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Parceria tecnológica foca em segurança quântica de dados no Brasil",
-      "body": "O setor tecnológico avança na proteção de dados contra ameaças futuras decorrentes da computação quântica por meio de iniciativas conjuntas entre instituições financeiras e centros de pesquisa acadêmica. No segmento de meios de pagamento, novas integrações de inteligência artificial buscam otimizar transações digitais para os usuários.",
+      "kicker": "NEGÓCIOS & VAREJO",
+      "headline": "Renner avança para formato de outlets e avanço da IA no setor imobiliário",
+      "body": "A rede Renner estreia no segmento de outlets e planeja a abertura de 20 novas lojas ao longo de dezembro. No setor tecnológico, a busca por imóveis utilizando inteligência artificial cresceu expressivamente no Grupo OLX, acirrando a disputa por clientes. Enquanto isso, o mercado publicitário nacional projeta faturamento de R$ 113 bilhões para o encerramento deste ano.",
       "sources": [
         {
-          "name": "Times Brasil | CNBC",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2FOMEdrV1RYQmJxS1gtYTVhYWUwbUVhN2ZRYVgxa2hzQlRIUWU3eUhod1QwdGtaWFFoelJUYjR5QzI1eHR3amw0bUhuMDZxZ2NWRzRsUWJ5VHBRUmhETUJSXzBMMzE3dDRQM0pSMmlOVnFzeUw4OS02MlFpcFpSYXdPMW1WQVFLdmY1R2ZfdkVLR3o3NzVRQ0FhczJvLUJCMlM3WVRZUEp6VkVmV0JTYUhkbndDMU85cHdINkI3TQ"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/09/12/2026/noticias-varejo/renner-estreia-em-outlets-e-prepara-abertura-de-20-lojas-em-dezembro"
         },
         {
-          "name": "Brasil Inovador",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0oxaHBVZDhEYTlWaEJ1dzdrV2FGUm9MSERvaTI0ZnJTNURPZF9XZnU4UnZrSjN0TGZaV1ZwdUlNYjk0b3I2eTEwMW5adFZGRmp5ckh4Y3VTeFBreTdtZ1V2ay1weHNvbFFNeUNZZ214MjE1dXJZUHBqaUQwSnFTWW1JdEhRQTE0eHNkOHh6eVNSbEEzNTlnV01RcGFUcEJPVVk5VmZWamFicS1jVDBTR25neTliRi1QT09JZFR3"
+          "name": "InfoMoney",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT1hvYWxINVdZdjNFNHdtdVRYRkZsOTBZdnNLdHYyQTdkYVFOUHlVYmpkSlpkMHozc1dsRDdPbDlzSi0yTExBSkpYamtMRG1ydGt5ek1nR1ZBVVYxWkZILTdfRjNJeWdtUnNjZmc1ZjAyWnd6S1diU19ocTJGLUNWdkJGUUdCTmh5R3JFMGREcnZXaTluZ0hpaDRSYkw2cE9sTnR5T09SUWNYZGg4WElNTW5CWV9DVHp1VmQyNEpFVm5DT0tNd3VV0gHMAUFVX3lxTFBYUUhKM01RdXpfeW1Nbkk0TE1idlhnNlJfT2NWMkwwVjBiSU5WbmhvSmNqZTl5OUxrOV9vbHBxSnExOXRUckZuZE9OR2UzamIxSmk2b0d4WmloMUw1ckpIOTV1Z3F1SkEyMVhDTDVkWjFPNVpmX0hwNlQ2aTMzckhuNFc2akZrWnBVR0V2WVdqQ25CZGc1d0JKR3hXejQ2Q1djdnhUZkNEdUk2VlBQTnY5akE5bXJCVmk2RVpQN20wOGc1MEZTY0xUX1d0Qg"
+        },
+        {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/receita-publicitaria-atingira-r-113-bi"
         }
       ]
     }
