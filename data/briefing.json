@@ -1,54 +1,58 @@
 {
-  "edition_id": "2026-12-09-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-09-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-09",
-  "updated_at": "2026-12-09T05:30:31-03:00",
+  "updated_at": "2026-12-09T11:30:39-03:00",
   "ai_generated": true,
-  "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O ataque com míssil contra uma torre em Riad, a renovação da concessão da Enel Rio e as expectativas em torno das decisões do Fed e do Copom concentram as atenções desta edição.",
+  "ai_model": "gemini-flash-latest",
+  "lead": "A aprovação da tramitação urgente para a taxação de big techs na Câmara dos Deputados, o saque de R$ 14,7 bilhões na poupança e o acordo da NASA com a Itália para uma base lunar definem a pauta deste início de tarde.",
   "epigraph": {
     "text": "A prudência é o olhar atento que distingue o urgente do verdadeiramente importante.",
     "author": "Baltasar Gracián"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "Míssil atinge torre em Riad e governo renova concessão da Enel Rio",
-      "body": "Um míssil atribuído a rebeldes houthis atingiu a Kingdom Centre Tower, na capital da Arábia Saudita, deixando pelo menos 13 feridos. Paralelamente, o governo brasileiro renovou a concessão da distribuidora Enel Rio por mais 30 anos, impondo metas de investimentos de quase R$ 6 bilhões até 2030 para mitigar falhas após eventos climáticos.",
+      "kicker": "POLÍTICA & TRIBUTAÇÃO",
+      "headline": "Câmara acelera análise de imposto sobre big techs",
+      "body": "A Câmara dos Deputados aprovou o regime de urgência para o Projeto de Lei 6155/2026, que institui a taxação de grandes empresas de tecnologia no Brasil. A proposta integra o pacote fiscal do governo federal e prevê a cobrança da Cide-Digital para reforçar as receitas da União. Com a aprovação do requerimento, o texto segue diretamente ao plenário sem necessidade de tramitação prévia pelas comissões temáticas.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/missil-atinge-torre-na-capital-da-arabia-saudita"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/09/12/2026/economia/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
+        },
+        {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/cide-digital-preve-taxacao-sobre-big-techs-no-brasil"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Mercado financeiro monitora última Super Quarta de 2026",
-      "body": "Investidores ajustam posições na reta final de 2026 aguardando as decisões de juros do Federal Reserve e do Copom. Especialistas indicam ativos pós-fixados como base para carteiras de renda fixa diante do cenário fiscal. Em outra frente, empresas nos Estados Unidos ampliam contratações de especialistas voltados a compliance e segurança em inteligência artificial.",
+      "headline": "Poupança sofre retirada recorde e juros futuros recuam",
+      "body": "A caderneta de poupança registrou saída líquida de R$ 14,7 bilhões em novembro, atingindo o décimo mês seguido de sangria e elevando os resgates a R$ 90 bilhões no ano. Em outra frente, as taxas dos títulos no Tesouro Direto recuaram após dois dias de alta. O mercado financeiro ajustou posições em compasso de espera pelas novas decisões de juros do Copom e do Federal Reserve.",
       "sources": [
         {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/poupanca-tem-saques-liquidos-recordes-de-r-147-bi-em-novembro"
+        },
+        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/ultima-super-quarta-de-2026-como-as-decisoes-do-fed-e-do-copom-podem-afetar-mercado"
+          "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-09122026"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & VAREJO",
-      "headline": "Renner avança para formato de outlets e avanço da IA no setor imobiliário",
-      "body": "A rede Renner estreia no segmento de outlets e planeja a abertura de 20 novas lojas ao longo de dezembro. No setor tecnológico, a busca por imóveis utilizando inteligência artificial cresceu expressivamente no Grupo OLX, acirrando a disputa por clientes. Enquanto isso, o mercado publicitário nacional projeta faturamento de R$ 113 bilhões para o encerramento deste ano.",
+      "kicker": "CIÊNCIA & ESPAÇO",
+      "headline": "Acordo entre Itália e NASA prevê base habitacional na Lua",
+      "body": "A NASA e o governo da Itália selaram um acordo bilateral para desenvolver o primeiro módulo habitacional lunar, cuja fabricação ficará sediada em Turim. A estrutura servirá de base fixa para futuras missões tripuladas na superfície lunar. Paralelamente, a agência norte-americana contratou as empresas Rocket Lab e Impulse Space para a construção de uma constelação inédita de satélites voltada ao monitoramento do clima espacial.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/09/12/2026/noticias-varejo/renner-estreia-em-outlets-e-prepara-abertura-de-20-lojas-em-dezembro"
+          "name": "Comunità Italiana",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVHBuY0xnUk82Ym1ndmZSSXFxUk1MUEItLWVENmVqb3o1XzRLdzgxalFSUFN4VGpfZjBhTl84N3V6RHhMbl96TjJhSWNCVnJuVkZGOWRDZFdxdFI0dDJtS25CWElRUGg4OE5MMjh3T3ZsdGlQUlM1MFNrX2hFdjdxTGVjMGNLVW1oNDF2VXRsS1RXeFJQZHcwaEZRRllXc19aZnh3RWZaWHJVMUVrc2lQRXp4MVdmRjRVcVRRQmtZX3kyaWNIU3dnQVdEYmJxazMtTDZBTERaSWFjc1RneTBlTlBLOWlGM2JhWlpsYkh3"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT1hvYWxINVdZdjNFNHdtdVRYRkZsOTBZdnNLdHYyQTdkYVFOUHlVYmpkSlpkMHozc1dsRDdPbDlzSi0yTExBSkpYamtMRG1ydGt5ek1nR1ZBVVYxWkZILTdfRjNJeWdtUnNjZmc1ZjAyWnd6S1diU19ocTJGLUNWdkJGUUdCTmh5R3JFMGREcnZXaTluZ0hpaDRSYkw2cE9sTnR5T09SUWNYZGg4WElNTW5CWV9DVHp1VmQyNEpFVm5DT0tNd3VV0gHMAUFVX3lxTFBYUUhKM01RdXpfeW1Nbkk0TE1idlhnNlJfT2NWMkwwVjBiSU5WbmhvSmNqZTl5OUxrOV9vbHBxSnExOXRUckZuZE9OR2UzamIxSmk2b0d4WmloMUw1ckpIOTV1Z3F1SkEyMVhDTDVkWjFPNVpmX0hwNlQ2aTMzckhuNFc2akZrWnBVR0V2WVdqQ25CZGc1d0JKR3hXejQ2Q1djdnhUZkNEdUk2VlBQTnY5akE5bXJCVmk2RVpQN20wOGc1MEZTY0xUX1d0Qg"
-        },
-        {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/receita-publicitaria-atingira-r-113-bi"
+          "name": "Engenharia é",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWNlUm5DaTJSRTFXbzFqRXU0VDlaLWsyMDNuVlRCSGRFWnBYQndNWG1XdXFHWTAxVjVack5lbF9uOUdDLTV0Q0s1d1FVb2hLQ3piVjVqNWpET08wMFYwcHJOUlpSbnFIOUtWQ21VemdyVjFqS05fRGdteUNMY3JXdHFYWWxfZk5pSDFSS3lFQ3VsVmFyRkNOaVlDaTJKVHdjNmxXM1gwYmFVLUNKT1M1QQ"
         }
       ]
     }
