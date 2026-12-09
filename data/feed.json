@@ -1,9 +1,9 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-08T22:25:57-03:00",
+    "generated_at": "2026-12-08T22:46:49-03:00",
     "timezone": "America/Sao_Paulo",
-    "ai_enabled": false,
+    "ai_enabled": true,
     "total_items": 169
   },
   "sections": [
@@ -14,12 +14,63 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "2f17387e4d3d5614",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQm1IT3RrWWxONkNsXzkwNnAwazlIbm1NQkVWTmlnOHMySjM3dHFMbVdPS3NhSGdvbThCZFlOa2o3Ty1UQlRod2k2TWhhVXRCUEJRQm0taFZUZWIzaHVnVnFyTUhVSGsyZDR6LTFhRWp1Rmw0dWN1YzJVWk9QaHBQSXJZa05VanliNmdrSUVfajVHRHJuNVJ5eXYteldyc1VUckxrLUctbUQya2t4b05F",
+          "title": "Congresso tenta reduzir corte de emendas parlamentares em ajuste fiscal",
+          "title_pt": "Congresso tenta reduzir corte de emendas parlamentares em ajuste fiscal",
+          "summary_raw": "",
+          "summary_pt": "O Congresso busca diminuir o corte de emendas parlamentares proposto no pacote de ajuste fiscal do governo.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-08T22:40:48-03:00",
+          "fetched_at": "2026-12-08T22:46:49-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "9afefcc899d16c6e",
+          "url": "https://www.poder360.com.br/poder-congresso/soraya-santos-assumira-frente-parlamentar-de-ambiente-de-negocios",
+          "title": "Soraya Santos assumirá Frente Parlamentar de Ambiente de Negócios",
+          "title_pt": "Soraya Santos assumirá Frente Parlamentar de Ambiente de Negócios",
+          "summary_raw": "Grupo reúne 293 congressistas e busca aproximar o Congresso do setor privado para estimular investimentos e competitividade",
+          "summary_pt": "Soraya Santos comandará grupo com 293 congressistas focado em aproximar o Legislativo do setor privado.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-08T22:28:05-03:00",
+          "fetched_at": "2026-12-08T22:46:49-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "fd770ecfda30b546",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUTJwNWpWQmdodnNGWkNwdHktYlR4bHRmT3NTVlplTE1hMlhkQ1plSWVkZWFTbC1lWk11dFJVak5wWUN6RG5zX0paMEZhSGdXbTlqQUVYXzFQSThybjJta3A4LTBLeV8tMEttT1NiSU01TWxaMTh5V3Utd2U4S2FRWGhWRGFheDJRVmJlRGhmQVJsY3M3MnJJT1BXWWpSZ3ItY1BzRGFEUGhuMURBd2dr",
+          "title": "Alexandria Ocasio-Cortez anuncia candidatura ao Senado dos EUA em 2028",
+          "title_pt": "Alexandria Ocasio-Cortez anuncia candidatura ao Senado dos EUA em 2028",
+          "summary_raw": "",
+          "summary_pt": "A deputada estadunidense Alexandria Ocasio-Cortez confirmou que concorrerá ao Senado dos EUA em 2028.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-08T22:27:00-03:00",
+          "fetched_at": "2026-12-08T22:46:49-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
           "id": "da241f94b62a774b",
           "url": "https://www.poder360.com.br/poder-economia/inss-divulga-calendario-de-pagamentos-de-beneficios-para-2027",
           "title": "INSS divulga calendário de pagamentos de benefícios para 2027",
           "title_pt": "INSS divulga calendário de pagamentos de benefícios para 2027",
           "summary_raw": "Pagamentos serão divididos em 2 calendários, conforme o valor do benefício; depósitos começam em 25 de janeiro para quem recebe um salário mínimo",
-          "summary_pt": "Pagamentos serão divididos em 2 calendários, conforme o valor do benefício; depósitos começam em 25 de janeiro para quem recebe um salário mínimo",
+          "summary_pt": "O INSS divulgou o cronograma de repasses para 2027, com depósitos a partir de 25 de janeiro.",
           "source": "Poder360",
           "source_domain": "poder360.com.br",
           "lang": "pt",
@@ -28,7 +79,7 @@
           "published_at": "2026-12-08T22:10:52-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "Agência Brasil",
@@ -42,7 +93,7 @@
           "title": "Waack: O Senado na contramão do combate ao crime organizado",
           "title_pt": "Waack: O Senado na contramão do combate ao crime organizado",
           "summary_raw": "",
-          "summary_pt": "Waack: O Senado na contramão do combate ao crime organizado",
+          "summary_pt": "Comentarista analisa a atuação do Senado e aponta divergências em relação ao combate ao crime organizado.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -51,7 +102,7 @@
           "published_at": "2026-12-08T22:04:59-03:00",
           "fetched_at": "2026-12-08T22:23:59-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "5170b875b30bf28d",
@@ -59,7 +110,7 @@
           "title": "Oposição aponta impacto do ajuste em municípios, mas se vê de \"mãos atadas\"",
           "title_pt": "Oposição aponta impacto do ajuste em municípios, mas se vê de \"mãos atadas\"",
           "summary_raw": "",
-          "summary_pt": "Oposição aponta impacto do ajuste em municípios, mas se vê de \"mãos atadas\"",
+          "summary_pt": "Parlamentares da oposição criticam reflexos do ajuste fiscal nas prefeituras, mas admitem limitações.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -68,7 +119,7 @@
           "published_at": "2026-12-08T21:58:38-03:00",
           "fetched_at": "2026-12-08T22:23:59-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "df0e401ae791a5ec",
@@ -76,7 +127,7 @@
           "title": "Ao lançar livro, Romário diz que Lei de Inclusão foi seu “maior gol”",
           "title_pt": "Ao lançar livro, Romário diz que Lei de Inclusão foi seu “maior gol”",
           "summary_raw": "Senador reúne bastidores de seus 11 anos de mandato e destaca atuação na defesa dos direitos das pessoas com deficiência",
-          "summary_pt": "Senador reúne bastidores de seus 11 anos de mandato e destaca atuação na defesa dos direitos das pessoas com deficiência",
+          "summary_pt": "Em lançamento de livro sobre seus 11 anos de mandato, Romário destacou a Lei de Inclusão como seu principal legado.",
           "source": "Poder360",
           "source_domain": "poder360.com.br",
           "lang": "pt",
@@ -85,7 +136,7 @@
           "published_at": "2026-12-08T21:50:07-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "d64a35132f5dc95a",
@@ -143,7 +194,7 @@
           "title": "Senado dos EUA barra tentativa de impedir acordo nuclear com Arábia Saudita",
           "title_pt": "Senado dos EUA barra tentativa de impedir acordo nuclear com Arábia Saudita",
           "summary_raw": "",
-          "summary_pt": "Senado dos EUA barra tentativa de impedir acordo nuclear com Arábia Saudita",
+          "summary_pt": "O Senado norte-americano rejeitou uma iniciativa legislativa que buscava bloquear o avanço de um pacto nuclear com a Arábia Saudita.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -152,7 +203,7 @@
           "published_at": "2026-12-08T21:08:25-03:00",
           "fetched_at": "2026-12-08T22:23:59-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "3aa1f99868787c6c",
@@ -217,7 +268,7 @@
           "title": "Entenda o que muda com a PEC que reduz a maioridade penal",
           "title_pt": "Entenda o que muda com a PEC que reduz a maioridade penal",
           "summary_raw": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que pode ocorre ainda essa semana. Após quase quatro horas de debates, ao final da sessão o deputado Mendonça Filho (União-PE), relator do texto, disse que a votação já pode ocorrer nesta quarta-feira (9). A inclusão na pauta do plenário, no entanto, depende do presidente da Casa, Hugo Motta (Republicanos-PB). Notícias relacionadas: Comissão aprova redução da maioridade penal para 16 anos. Boulos defende orçamento participativo nacional a partir de 2027. Governo do DF propõe federalização ou privatização do BRB . A PEC da maioridade penal aprovada na comissão é um projeto substitutivo (alternativo) de Mendonça Filho, que consolida ao menos três propostas similares que já tramitavam há anos na Câmara dos Deputados. O texto propõe alterar o Artigo 228 da Constituição Federal, reduzindo a idade penal para todos os tipos de crimes, mas em condições diferenciadas para jovens de 16 e 17 anos. Pela proposta, esse grupo etário deverá cumprir pena em estabelecimentos prisionais separados daqueles destinados aos adultos, com tratamento menos gravoso na aplicação e execução da pena. Caso a PEC seja aprovada, esses parâmetros deverão ser definidos em uma lei própria a ser votada pelo Congresso Nacional em até 180 dias (seis meses). Enquanto a lei não for aprovada, continuam valendo as regras atuais da maioridade penal a partir dos 18 anos, e as medidas socioeducativas previstas no Estatuto da Criança e do Adolescente (ECA) para jovens de 16 e 17 anos. Apesar da pena poder ser inferior para adolescentes com menos de 18 anos, os critérios de reincidência e de prescrição penal serão os mesmos aplicados para os adultos. Segundo Mendonça, esses parâmetros de tratamento menos gravoso, inscritos na emenda constitucional, poderão ser um redutor de pena para adolescentes entre 16 e 17 anos ou mesmo um teto no tempo de condenação para essa faixa etária, com um máximo de 15 anos em regime fechado, em alusão a experiência de outros países. \"O relatório é consistente e vai na direção correta. Sintoniza com as melhores práticas do mundo\", defendeu o relator. Segundo ele, das 20 nações mais desenvolvidas do mundo, 19 praticam direito penal juvenil abaixo dos 18 anos, como Japão, França, Alemanha e Estados Unidos (EUA). Os estabelecimentos prisionais especiais para adolescentes de 16 e 17 anos poderão ser disponibilizados a partir de adaptações de unidades já existentes do sistema socioeducativo, de acordo com o relator. A União, os estados e o Distrito Federal também poderão aproveitar órgãos, pessoal e infraestrutura hoje destinados ao atendimento socioeducativo, mediante alteração de competências, reafetação de bens e cessão de servidores. Tramitação Por ser uma mudança constitucional, o quórum de aprovação exigido é de três quintos dos membros de cada Casa, em dois turnos de votação, o que equivale a pelo menos 308 votos favoráveis na Câmara dos Deputados (do total de 513 deputados). Se passar na Câmara, o texto será analisado pelos senadores. Um acordo com o presidente do Senado, Davi Alcolumbre (União-AP), retirou de pauta [https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alcolumbre-retira-maioridade-penal-da-pauta-e-vai-aguardar-camara] uma outra PEC que tramitava na Casa, sobre o mesmo assunto, para aguardar a decisão da Câmara. Bandeira histórica de partidos de oposição e setores conservadores, a redução da maioridade penal enfrenta resistência em partidos de esquerda e em entidades de defesa de direitos de crianças e adolescentes. Debate Durante a sessão desta terça, parlamentares da federação PT-PCdoB-PV e da federação PSOL-Rede tentaram obstruir os trabalhos, com requerimentos pelo adiamento da votação. Todos foram negados pelos integrantes do colegiado, formado, em sua maioria, por parlamentares de centro e de direita, incluindo os mais conservadores. \"O Estatuto da Criança e do Adolescente foi uma conquista civilizacional brasileira. Dar um passo atrás nesse estatuto é muito grave. Eu sei que nós vivemos um drama no que se refere à segurança pública. A gente deveria controlar armas e munições, perseguir o dinheiro que sustenta o crime organizado, avançar em perícia independente para a elucidação de homicídios\", afirmou a deputada Talíria Petrone (PSOL-RJ). Já o deputado Alencar Santana (PT-SP) criticou o que chamou de \"debate hipócrita\" em torno do tema. \"Os mesmos que querem o rigor contra os adolescentes e as crianças são os que querem passar a mão na cabeça dos golpistas de 8 de janeiro. Para eles, querem anistia; para o adolescente, querem encarceramento\", disse. Santana também rebateu o fato de os defensores da redução usarem a aprovação popular ao tema como pretexto para aprovar a medida. \"Vamos então acabar com as emendas parlamentares, a sociedade também é favorável\", ironizou. O deputado Da Vitória argumentou que a proposta é necessária para criar mais um fator de segurança. \"É uma decisão [sua] se você vai ser bandido ou não vai. O que não podemos é deixar de criar uma regra, um fator inibitório, para as pessoas não cometerem crime\", disse.",
-          "summary_pt": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país…",
+          "summary_pt": "Uma comissão especial da Câmara aprovou a PEC que reduz a maioridade penal para 16 anos, encaminhando o texto para votação em plenário.",
           "source": "Agência Brasil",
           "source_domain": "agenciabrasil.ebc.com.br",
           "lang": "pt",
@@ -226,7 +277,7 @@
           "published_at": "2026-12-08T20:57:00-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "CNN Brasil",
@@ -244,7 +295,7 @@
           "title": "Governo conclui Portal Único para simplificar comércio exterior",
           "title_pt": "Governo conclui Portal Único para simplificar comércio exterior",
           "summary_raw": "Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada para simplificar os procedimentos de importação e exportação no Brasil. A ferramenta integra sistemas e informações de 18 órgãos públicos, com o objetivo de reduzir a burocracia, diminuir custos e agilizar operações comerciais. Notícias relacionadas: Brasil simplifica exportação de cosméticos para América Latina. Durigan defende que Brasil deve ampliar comércio exterior. Coordenada pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (Mdic) e pela Receita Federal, a iniciativa é resultado de uma parceria com a Confederação Nacional da Indústria (CNI) e o setor privado. Segundo o governo, a modernização deve proporcionar uma economia estimada em R$ 40 bilhões por ano. A cerimônia contou com a participação do vice-presidente da República, Geraldo Alckmin, do ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, e do ministro da Agricultura, André de Paula, além de representantes de instituições parceiras. Menos burocracia O Portal Único reúne, em um ambiente digital , procedimentos antes realizados em diferentes sistemas e órgãos públicos. A proposta é evitar a repetição de informações, reduzir documentos e tornar mais rápido o processo de liberação de mercadorias. Entre os resultados alcançados, o governo destaca: Queda no prazo médio de importação de 17 para 6,8 dias; Queda no prazo médio de exportação de 13 para 4,5 dias; Redução de 75% no volume mensal de licenças e autorizações; Diminuição de 70% dos documentos exigidos; Redução de 60% dos campos de preenchimento; Queda de 80% no tempo de liberação do Controle de Carga e Trânsito (CCT) Aéreo. No Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro), a aprovação de licenças caiu de 11 para quatro dias. No transporte aéreo, a liberação de cargas passou de quatro dias para um. Na Agência Nacional de Vigilância Sanitária (Anvisa), acabou o prazo de 48 horas de espera entre o pagamento da taxa e o início da análise. Ambiente de negócios Durante a cerimônia, Alckmin ressaltou a importância de eliminar exigências desnecessárias para melhorar o ambiente de negócios. “É fácil criar exigência, mas tirar exigência sem tirar o mérito, é persistência e política pública, é extremamente necessário. Temos que ter um esforço permanente de desburocratizar e reduzir custos”, afirmou o vice-presidente. Expectativas Segundo o Mdic, a expectativa é reduzir para cinco dias o prazo médio das importações ao longo de 2027. Cada dia a menos tem peso na economia. O Mdic estima que um dia a mais de espera custa cerca de R$ 28,7 bilhões por ano ao comércio exterior brasileiro. Dados do ministério mostram que, em 2025, o país tinha 60.115 empresas importadoras e 29.818 exportadoras. Implementação gradual O programa foi lançado em abril de 2014 e passou por diferentes etapas de implementação. As operações de exportação começaram a migrar para a plataforma em 2017, com conclusão em 2018. A integração dos procedimentos de importação iniciou-se em 2018 e foi concluída em 2026, após uma revisão mais ampla dos processos e sistemas. Para o ministro Márcio Elias Rosa, a entrega representa um avanço na modernização econômica do país. “O Brasil se moderniza. A plataforma facilita o comércio. Demoramos para chegar neste momento, mas o mais valioso é que nós chegamos”, declarou. O ministro também destacou os resultados do comércio exterior brasileiro em 2026, com recordes na corrente de comércio, no superávit e nas exportações. Mais competitividade Márcio Elias Rosa relacionou os avanços à ampliação dos acordos comerciais firmados pelo Brasil. Segundo ele, o acordo entre Mercosul e União Europeia já representa crescimento de 28,7% nas exportações brasileiras, enquanto o acordo com Singapura, em vigor desde agosto, contribuiu para uma alta de 10,4%. O ministro destacou ainda que a parcela do comércio brasileiro coberta por preferências tarifárias passou de aproximadamente 12% para 31%. Alckmin também ressaltou a importância de ampliar o acesso da indústria nacional aos mercados internacionais. Segundo ele, a exportação é fundamental para setores como o aeronáutico, que depende da presença em mercados estrangeiros para sustentar sua produção. A expectativa do governo é que a integração dos sistemas, a redução de exigências administrativas e a maior previsibilidade das operações tornem o Brasil mais competitivo no comércio internacional, facilitando a atuação de empresas exportadoras e importadoras.",
-          "summary_pt": "Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada…",
+          "summary_pt": "O governo federal concluiu a entrega do Portal Único de Comércio Exterior, ferramenta digital voltada a desburocratizar importações e exportações.",
           "source": "Agência Brasil",
           "source_domain": "agenciabrasil.ebc.com.br",
           "lang": "pt",
@@ -253,7 +304,7 @@
           "published_at": "2026-12-08T20:56:00-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "80867c02e8b09dd9",
@@ -397,7 +448,7 @@
           "title": "Infraestrutura critica taxação de debêntures e vê contradição em PEC",
           "title_pt": "Infraestrutura critica taxação de debêntures e vê contradição em PEC",
           "summary_raw": "Aliança pela Infraestrutura afirma que cobrança de IOF sobre títulos pode encarecer crédito, reduzir investimentos e comprometer projetos de longo prazo",
-          "summary_pt": "Aliança pela Infraestrutura afirma que cobrança de IOF sobre títulos pode encarecer crédito, reduzir investimentos e comprometer projetos de longo prazo",
+          "summary_pt": "O setor de infraestrutura criticou a taxação de debêntures, apontando riscos de encarecimento de crédito e retração nos investimentos de longo prazo.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -406,7 +457,7 @@
           "published_at": "2026-12-08T20:26:11-03:00",
           "fetched_at": "2026-12-08T21:30:45-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "8aca48a4acc8a13f",
@@ -423,57 +474,6 @@
           "published_at": "2026-12-08T20:19:17-03:00",
           "fetched_at": "2026-12-08T21:30:45-03:00",
           "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "06e8aa7c94460dad",
-          "url": "https://www.cnnbrasil.com.br/internacional/praticante-de-bodyboard-leva-susto-nos-eua-apos-tubarao-morder-prancha",
-          "title": "Praticante de bodyboard leva susto nos EUA após tubarão morder prancha",
-          "title_pt": "Praticante de bodyboard leva susto nos EUA após tubarão morder prancha",
-          "summary_raw": "Testemunhas afirmaram que animal era um tubarão-branco possivelmente com cerca de 4,5 metros de comprimento; placas foram instaladas orientando que a população não entre na água",
-          "summary_pt": "Testemunhas afirmaram que animal era um tubarão-branco possivelmente com cerca de 4,5 metros de comprimento; placas foram instaladas orientando que a população não entre na água",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-08T20:17:22-03:00",
-          "fetched_at": "2026-12-08T21:30:45-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "5ee54da39ddbd075",
-          "url": "https://www.cnnbrasil.com.br/infra/nova-frente-parlamentar-de-energia-e-mineracao-sera-lancada-no-congresso",
-          "title": "Nova frente parlamentar de energia e mineração será lançada no Congresso",
-          "title_pt": "Nova frente parlamentar de energia e mineração será lançada no Congresso",
-          "summary_raw": "Deputado Fábio Garcia (União-MT) vai presidir a iniciativa; por sua vez, o Instituto que servirá como braço técnico da Frente, será comandado por Arnaldo Jardim",
-          "summary_pt": "Deputado Fábio Garcia (União-MT) vai presidir a iniciativa; por sua vez, o Instituto que servirá como braço técnico da Frente, será comandado por Arnaldo Jardim",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-08T20:17:09-03:00",
-          "fetched_at": "2026-12-08T21:30:45-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "cb9e5be737d5baf1",
-          "url": "https://www.cnnbrasil.com.br/internacional/encalhe-em-massa-deixa-21-baleias-piloto-mortas-nos-estados-unidos",
-          "title": "“Encalhe em massa” deixa 21 baleias-piloto mortas nos Estados Unidos",
-          "title_pt": "“Encalhe em massa” deixa 21 baleias-piloto mortas nos Estados Unidos",
-          "summary_raw": "Ao todo, 34 animais encalharam em praias do estado de Massachussetts; \"praias de declive suave\", águas rasas e variações das marés podem ter contribuído para o caso",
-          "summary_pt": "Ao todo, 34 animais encalharam em praias do estado de Massachussetts; \"praias de declive suave\", águas rasas e variações das marés podem ter contribuído para o caso",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-08T20:06:51-03:00",
-          "fetched_at": "2026-12-08T21:30:45-03:00",
-          "boosted": false,
           "ai_processed": false
         }
       ]
@@ -1357,12 +1357,43 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "523d074df0f9ebb8",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0IwMkdJSHI4ZmFzdFl2QUwxYWM1OGc2MjdfUTI4MWRfcWJRQk1JUmdJLWhpNW96WGkxQ2RfWEZRVjBaSk5tdy1lQlFETTJtQVBWSFo3a1dNLUhEcUkyZUZYNGxieUtyWnFtVGhzdnkwY0MzNUdMemRDUzdCZGlRNmtINVVoTUNTVWZZRWo5a0ozVWhMNXBpREhUMGd6dGtNUWs1ZEg2T2tmdC1ORDdVSTlBamlGcS1pTkJlcUhkMWZmUkpPZlBJLXpR",
+          "title": "Inteligência artificial resolve hipótese de Riemann, diz matemático",
+          "title_pt": "Inteligência artificial resolve hipótese de Riemann, diz matemático",
+          "summary_raw": "",
+          "summary_pt": "Matemático afirma que inteligência artificial conseguiu solucionar a tradicional hipótese de Riemann.",
+          "source": "Jornal de Brasília",
+          "source_domain": "jornaldebrasilia.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-08T22:30:48-03:00",
+          "fetched_at": "2026-12-08T22:46:49-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "A Crítica de Campo Grande",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVTVwQnlBSG1rTkNlWUpLVzA1WU10dzB3Y2ZLS2lxckFCY0JKMXdvbDRWWnV1YnMweVpEMjlSeHRwUC16R3g5aFYzY25hNG1aazFWaTc4Vm1EYUNlcDdoOEowVGdna0VMcnFIWDA2M0d4UTJ6aTdQUHp2Y0NETEtSaVppQ28xNHptdV9JWXIyVUdfQmMwbFN3THdYRmt6YlZrUXpvbjRtYVNNU0hxbm5QWVltZi1RN1RX"
+            },
+            {
+              "name": "Gente Seguradora",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmNCZjY5ZnlyY2N2TDRDaE9WQURCeTlRSlNhU3dRSGpobGNYLXgwNWlScjl0NmxRWVQ2eGRudUIzV01MX2YtSHhfV2F5MjVuaUgweHJSNjdzV21nUlp4MmZ2M3JuVVM3YWMxTzRTdDJIMGdVc0ozRnNqSGVsLXlqcGo0ajlPazlzdnFKNmVJb1ZCZjhnVnhxV3FnSF9RMXVuU3ExU1NnNA"
+            },
+            {
+              "name": "sescap-pr",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTNaSjlYUHFscC1qdENLamtMVmk5OG9QdXUwdVNnc2s2RW9CZmh5N1ppWlNOMTRvVGhmaVAyb3NUSVNwalNnbnlzdzZGdWF6cHpLZlFGSXRrZW1BMUpCaENST25nLURsYWZGU0NzS3NBdmhST3ZvLTM0MG9reFNnWWNJMzgzc0hkcVdnY0FKVGx4aF9tMGg3TTQtZmlFTkU"
+            }
+          ]
+        },
+        {
           "id": "fb1055ac0178f7f9",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2FOMEdrV1RYQmJxS1gtYTVhYWUwbUVhN2ZRYVgxa2hzQlRIUWU3eUhod1QwdGtaWFFoelJUYjR5QzI1eHR3amw0bUhuMDZxZ2NWRzRsUWJ5VHBRUmhETUJSXzBMMzE3dDRQM0pSMmlOVnFzeUw4OS02MlFpcFpSYXdPMW1WQVFLdmY1R2ZfdkVLR3o3NzVRQ0FhczJvLUJCMlM3WVRZUEp6VkVmV0JTYUhkbndDMU85cHdINkI3TQ",
           "title": "Bradesco e USP criam tecnologia para proteger dados contra ameaças da computação quântica",
           "title_pt": "Bradesco e USP criam tecnologia para proteger dados contra ameaças da computação quântica",
           "summary_raw": "",
-          "summary_pt": "Bradesco e USP criam tecnologia para proteger dados contra ameaças da computação quântica",
+          "summary_pt": "Bradesco e USP desenvolvem em conjunto uma solução voltada à segurança de dados contra a computação quântica.",
           "source": "Times Brasil | CNBC",
           "source_domain": "timesbrasil.com.br",
           "lang": "pt",
@@ -1371,7 +1402,7 @@
           "published_at": "2026-12-08T21:37:00-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "8170bd5a04dbacd3",
@@ -1379,7 +1410,7 @@
           "title": "Getnet e Mastercard integram Mastercard Agent Pay para compras com inteligência artificial",
           "title_pt": "Getnet e Mastercard integram Mastercard Agent Pay para compras com inteligência artificial",
           "summary_raw": "",
-          "summary_pt": "Getnet e Mastercard integram Mastercard Agent Pay para compras com inteligência artificial",
+          "summary_pt": "A Getnet e a Mastercard uniram-se para integrar a tecnologia Mastercard Agent Pay, viabilizando compras mediadas por inteligência artificial.",
           "source": "Brasil Inovador",
           "source_domain": "brasilinovador.com.br",
           "lang": "pt",
@@ -1388,38 +1419,7 @@
           "published_at": "2026-12-08T21:30:10-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "d5a0954162dd49ae",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVTVwQnlBSG1rTkNlWUpLVzA1WU10dzB3Y2ZLS2lxckFCY0JKMXdvbDRWWnV1YnMweVpEMjlSeHRwUC16R3g5aFYzY25hNG1aazFWaTc4Vm1EYUNlcDdoOEowVGdna0VMcnFIWDA2M0d4UTJ6aTdQUHp2Y0NETEtSaVppQ28xNHptdV9JWXIyVUdfQmMwbFN3THdYRmt6YlZrUXpvbjRtYVNNU0hxbm5QWVltZi1RN1RX",
-          "title": "Ferramenta brasileira com inteligência artificial auxilia no tratamento do câncer de mama",
-          "title_pt": "Ferramenta brasileira com inteligência artificial auxilia no tratamento do câncer de mama",
-          "summary_raw": "",
-          "summary_pt": "Ferramenta brasileira com inteligência artificial auxilia no tratamento do câncer de mama",
-          "source": "A Crítica de Campo Grande",
-          "source_domain": "acritica.net",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-08T21:15:00-03:00",
-          "fetched_at": "2026-12-08T22:20:58-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Gente Seguradora",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmNCZjY5ZnlyY2N2TDRDaE9WQURCeTlRSlNhU3dRSGpobGNYLXgwNWlScjl0NmxRWVQ2eGRudUIzV01MX2YtSHhfV2F5MjVuaUgweHJSNjdzV21nUlp4MmZ2M3JuVVM3YWMxTzRTdDJIMGdVc0ozRnNqSGVsLXlqcGo0ajlPazlzdnFKNmVJb1ZCZjhnVnhxV3FnSF9RMXVuU3ExU1NnNA"
-            },
-            {
-              "name": "sescap-pr",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTNaSjlYUHFscC1qdENLamtMVmk5OG9QdXUwdVNnc2s2RW9CZmh5N1ppWlNOMTRvVGhmaVAyb3NUSVNwalNnbnlzdzZGdWF6cHpLZlFGSXRrZW1BMUpCaENST25nLURsYWZGU0NzS3NBdmhST3ZvLTM0MG9reFNnWWNJMzgzc0hkcVdnY0FKVGx4aF9tMGg3TTQtZmlFTkU"
-            },
-            {
-              "name": "Fenati",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVTd2eVM3YVA4UHlENmVaVHVMVGhjUlE1YmNKc0RTY0laaUhWZDZEN1FPUS0zR1BWTmIxc0NaNTdkUGdxbVRWWVUzSTkwWUQzS3lDM2xLaTdvODBNeHJnUDBmbTF1clBXaF93TmxuMkFqV2x5YW5IaUxzZ3A"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "5779d1e20b681597",
@@ -1427,7 +1427,7 @@
           "title": "Governança de dados e Inteligência Artificial",
           "title_pt": "Governança de dados e Inteligência Artificial",
           "summary_raw": "",
-          "summary_pt": "Governança de dados e Inteligência Artificial",
+          "summary_pt": "O debate atual discute a importância da governança estruturada de dados atrelada ao desenvolvimento e aplicação da inteligência artificial.",
           "source": "Monitor Mercantil",
           "source_domain": "monitormercantil.com.br",
           "lang": "pt",
@@ -1436,7 +1436,7 @@
           "published_at": "2026-12-08T20:50:07-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "Fundação Perseu Abramo",
@@ -1475,7 +1475,7 @@
           "title": "Jorn Lande alerta para riscos da inteligência artificial na música: “É algo perigoso e assustador”",
           "title_pt": "Jorn Lande alerta para riscos da inteligência artificial na música: “É algo perigoso e assustador”",
           "summary_raw": "",
-          "summary_pt": "Jorn Lande alerta para riscos da inteligência artificial na música: “É algo perigoso e assustador”",
+          "summary_pt": "O músico Jorn Lande expressou preocupação com o uso de ferramentas de inteligência artificial na indústria fonográfica.",
           "source": "Mundo Metal",
           "source_domain": "mundometalbr.com",
           "lang": "pt",
@@ -1484,7 +1484,7 @@
           "published_at": "2026-12-08T20:30:51-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "4a81d689ce92f5cc",
@@ -1517,6 +1517,23 @@
           "subtopic": null,
           "published_at": "2026-12-08T20:09:25-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "39f5ff2f5262b60a",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFRFMXBuN01jY0dUMTExRWNwcGVpR3owUmVDUVVNakxCN2xlaGt5OE0xVmlmY2lQN0xfZmdGTmpuR052a3p2SV9xUUJqWmk1N1VvX0paTkNudnIybVg0RjdpS2oyWHB2YmdqVmtoRHZ1WVZGbmRYTkRteDlHV2J2ZGUzTDdjZ2d4OGlrd1l5dXNwRklqNG9jYXZtd1JabGZ2WlNQa18tN1pKY2dwdUpFa0tpelRsUdIBuwFBVV95cUxNOXZFaDJjWm1yR05JWl9ZcDlRSEJJd3dTa21sMkllbkZtUlJpOExyNWw3YWpiM2ZYVlhjMmJVd0tFaFN6YmVKSjdxeHROTlFVOEZrdlZnaDB5bm40d3lUODRLcy1YdW51TUlUZWtXVFA1dDdOaW5SWDhrbW9iYmJSYWxMMEc4dF83UVVOYmZoaW1FYmgzeEc5ZThoS0hTUVlQLWZQUi10amttQWFSXzMtRGpjd1pUbWNTcVQw",
+          "title": "Bolsas de Nova York sobem com recuperação de empresas de tecnologia",
+          "title_pt": "Bolsas de Nova York sobem com recuperação de empresas de tecnologia",
+          "summary_raw": "",
+          "summary_pt": "Bolsas de Nova York sobem com recuperação de empresas de tecnologia",
+          "source": "Tribuna do Paraná",
+          "source_domain": "tribunapr.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-08T20:07:00-03:00",
+          "fetched_at": "2026-12-08T22:46:49-03:00",
           "boosted": false,
           "ai_processed": false
         },
@@ -1825,23 +1842,6 @@
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "7d52ee2964248fa9",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcko4eTZsRUgyRVItV2gycVNuN2g4WHZhcmJSTV93MXlCZWYzQ1FUT1RGVm5PN01KM2owR3pzLVNfWU1XMlQxR0JsdFZGcFBJY1NhS0pKQklFMnU5UVoxdlBMMFVoek5uazI4a1ZVWl9wS1BiUmJNWlN4YWRkWXdlYjlqbWJWc2F6U08wTm1wWkFIUERzSnhOWVJubVhvQQ",
-          "title": "SUV híbrido de rival da BYD fica com os preços no chão em agosto",
-          "title_pt": "SUV híbrido de rival da BYD fica com os preços no chão em agosto",
-          "summary_raw": "",
-          "summary_pt": "SUV híbrido de rival da BYD fica com os preços no chão em agosto",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-08T17:06:00-03:00",
-          "fetched_at": "2026-12-08T22:25:57-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -1852,22 +1852,26 @@
       "retention_hours": 72,
       "items": [
         {
-          "id": "4ce2fa36976e878a",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmlyVmowWVdIa3kybHFNTkQ2c192NEM0bWlvZ2hZWmZHTUtrQ3FQc2lDX0dJMkFoSXF5ejY4QXc4NVBxdGFEbFItTFNqNnZ1NUpiNHNLLTJHNU83dGRZaXlBMm5lTUZxaW8yVUE3WjcybHNFZWlIUXZfRjJRTV8zZWRXT3ZHN0MxTWhvSXF3WVNoelU3Zy1JY3dCV0dqODJBdFFHT0tzTzJuQWtZWW5yMVlRWkJaOEFXSmxYYVpWWDZNMjBZNnNGUGVPdHdtZ9IB0wFBVV95cUxPZ3g3OXhnNFlaNHZjaVVNM1AzOUJoY2JQLUp1RlNWekkweGl0TzN1OEJUTkVUcEwxRHpQU3N6YktrV0N5YWJSQWdndDdIQVFLdjRhSkdOQlJFcFZ2Mnl3aGFLbTZIeGp3RHV4eDl6ZS1ySFFBTU1Sd2VEZEE5MXE3TGtSNkw3Nm5vNGYzdHc4emFma0pYUjZQX2Jla0puTVZ5UEE2bGtDSXZwY3RmNURuVnZvZnVQdG9RbXM1SnJJX0hEaDl5Z09mRnFjSm5SUGU2Y0pv",
-          "title": "Ações da Tesla caem mais de 10% após fim das conversas de fusão com a SpaceX",
-          "title_pt": "Ações da Tesla caem mais de 10% após fim das conversas de fusão com a SpaceX",
+          "id": "ca8baf60c8d1b1da",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlZIWVJBaDAwY3E1bk53X1BVY05wUjBTNTFuUHNIc2l2OE81YXJtQlNKS2JZNC0zMnJXQkN6NmxkLWpSdWd6WXh2czFfOFlxeFBPNHR5dHczd19EOUM5cU5fUEVJY2FSM2ZoLWJSNHdpTUlOWU9MMVFaOVhSZ1JqQkxrRnZGOVc5ZzFGUG1YZnlzSElrZjlqcEUyLWZjRTFfa29wa1ZDcFkxMG8",
+          "title": "Fracasso da fusão Tesla e SpaceX: o que explica o fim",
+          "title_pt": "Fracasso da fusão Tesla e SpaceX: o que explica o fim",
           "summary_raw": "",
-          "summary_pt": "Ações da Tesla caem mais de 10% após fim das conversas de fusão com a SpaceX",
-          "source": "Diário do Poder",
-          "source_domain": "diariodopoder.com.br",
+          "summary_pt": "Análise aborda os fatores e motivos que resultaram no fracasso da planejada fusão entre Tesla e SpaceX.",
+          "source": "NeoTeo",
+          "source_domain": "neoteo.com",
           "lang": "pt",
           "section_id": "ciencia-espaco",
           "subtopic": null,
-          "published_at": "2026-12-08T21:30:00-03:00",
-          "fetched_at": "2026-12-08T22:20:58-03:00",
+          "published_at": "2026-12-08T22:26:27-03:00",
+          "fetched_at": "2026-12-08T22:46:49-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
+            {
+              "name": "Diário do Poder",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmlyVmowWVdIa3kybHFNTkQ2c192NEM0bWlvZ2hZWmZHTUtrQ3FQc2lDX0dJMkFoSXF5ejY4QXc4NVBxdGFEbFItTFNqNnZ1NUpiNHNLLTJHNU83dGRZaXlBMm5lTUZxaW8yVUE3WjcybHNFZWlIUXZfRjJRTV8zZWRXT3ZHN0MxTWhvSXF3WVNoelU3Zy1JY3dCV0dqODJBdFFHT0tzTzJuQWtZWW5yMVlRWkJaOEFXSmxYYVpWWDZNMjBZNnNGUGVPdHdtZ9IB0wFBVV95cUxPZ3g3OXhnNFlaNHZjaVVNM1AzOUJoY2JQLUp1RlNWekkweGl0TzN1OEJUTkVUcEwxRHpQU3N6YktrV0N5YWJSQWdndDdIQVFLdjRhSkdOQlJFcFZ2Mnl3aGFLbTZIeGp3RHV4eDl6ZS1ySFFBTU1Sd2VEZEE5MXE3TGtSNkw3Nm5vNGYzdHc4emFma0pYUjZQX2Jla0puTVZ5UEE2bGtDSXZwY3RmNURuVnZvZnVQdG9RbXM1SnJJX0hEaDl5Z09mRnFjSm5SUGU2Y0pv"
+            },
             {
               "name": "Propmark",
               "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdkVoRm4wYnFZTlpNSF9wWUFzTVIwa01kOHVyWjViU0RvMHFiZDQ5QmI5MlFETkMzRGE3bXNIalUtLUxJSTBKblR6SjNVT0tBd09NN2RpMWl2ZDd3M1JSVzFjSkkyUGFzSW42dDBrZmhwQVpVSVY0eEZ0RWdUc19nOUFtcw"
@@ -1875,10 +1879,6 @@
             {
               "name": "Gazeta do Povo",
               "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHRtSGFUaHktN1F1VjRzTGVHSmRDcU5GdkRocTA0Mm5yM1hYYlc2OUdlV2lqRXBGNXZOQURNNmg0dlhGdnJPN1N4c1NsbEFpNnp2Tmc0TTR5TFZFMHE0TkZtTjZiaTlnam9LVmxNZy1lQjRDWTE4b3FBNWExSFQ4R2E1MmxUU3E3RXZhMFh6WWEyTHBkdnU2VE10bE1Xd3Nwc1lZRVJrQ2xHcXBmVmxJWE1lclBLWnpVVVJDTjV5WQ"
-            },
-            {
-              "name": "BBC",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GU3dsUEFMNlE1a3VqZ0ZuNkZLa2lRMU1JT0t1ZU1KMmp3clBjZDlpQmI4ZzV4UnVFdXdkNTV3Y0JNWEZYZGprNENEcUNrd3pSUXdrV1BPY0RrSlpFdnBrMHhKZ9IBaEFVX3lxTE9Dd3Noc2VDOEZjZVZsNTVKUWhSaUZ1ZFJzR3BUMTBRV0IyOFBQU1BTcFNRQUxuZ1hLYl9PUVdXTE9pV0ZjdUM2am44SVVHMkZwTHg0UWxuUFBKZmdDc0ZOVWNObkhrV0h1"
             }
           ]
         },
@@ -1888,7 +1888,7 @@
           "title": "NASA divulga primeiras imagens do novo telescópio espacial",
           "title_pt": "NASA divulga primeiras imagens do novo telescópio espacial",
           "summary_raw": "",
-          "summary_pt": "NASA divulga primeiras imagens do novo telescópio espacial",
+          "summary_pt": "A agência espacial norte-americana tornou públicos os primeiros registros visuais capturados por seu mais recente observatório orbital.",
           "source": "G1",
           "source_domain": "g1.globo.com",
           "lang": "pt",
@@ -1897,7 +1897,7 @@
           "published_at": "2026-12-08T21:25:51-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "BBC",
@@ -1919,7 +1919,7 @@
           "title": "Com 12 metros, foguete brasileiro que poderá colocar satélites em órbita deve ter testes no primeiro semestre de 2027",
           "title_pt": "Com 12 metros, foguete brasileiro que poderá colocar satélites em órbita deve ter testes no primeiro semestre de 2027",
           "summary_raw": "",
-          "summary_pt": "Com 12 metros, foguete brasileiro que poderá colocar satélites em órbita deve ter testes no primeiro semestre de 2027",
+          "summary_pt": "Um veículo lançador nacional de 12 metros, projetado para inserir satélites em órbita, planeja realizar seus testes iniciais em 2027.",
           "source": "Jornal O Sul",
           "source_domain": "osul.com.br",
           "lang": "pt",
@@ -1928,7 +1928,7 @@
           "published_at": "2026-12-08T20:45:10-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "739b71c901bf4958",
@@ -1936,7 +1936,7 @@
           "title": "Do espaço, astronauta fotografa pirâmides do Egito, ilhas de Dubai e Himalaia",
           "title_pt": "Do espaço, astronauta fotografa pirâmides do Egito, ilhas de Dubai e Himalaia",
           "summary_raw": "",
-          "summary_pt": "Do espaço, astronauta fotografa pirâmides do Egito, ilhas de Dubai e Himalaia",
+          "summary_pt": "Registros fotográficos feitos da órbita terrestre capturaram formações famosas como as pirâmides egípcias, as ilhas de Dubai e a cordilheira do Himalaia.",
           "source": "Jornal O Sul",
           "source_domain": "osul.com.br",
           "lang": "pt",
@@ -1945,7 +1945,7 @@
           "published_at": "2026-12-08T20:39:30-03:00",
           "fetched_at": "2026-12-08T22:20:58-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "15452a9b1a2bee3d",
@@ -2073,21 +2073,31 @@
           "ai_processed": false
         },
         {
-          "id": "46b3c38dc2c3c5b6",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUVZqc2FfU2pTcEg1WlRPTElfVXVQWEdlRXRka0RpR1lYSFkzN3hVaTMzVXRZal9Sdm9kcFF5REcySUxSRHlwUFp3dzh4WkdmVUctSHo3bFZYaGFSNEdFdUFnLS0xMDZzMnJYV3J3Zncxc1dpLWkzeVliRDJST3B2SldEYW4zQ01pVnFyQ0ZRbXlUekZnQV9tUW1pWGZpMlhLSjZDWVgweXRYUmhuSlpwdk5WZG5kbXJzTWF0YlI2Zw",
+          "id": "f7a488d53d43e8ed",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYVVDeHU3YjZ1WHQ4QzVHMUZ0UWdzV21FblZDS2ZpWjRvalFTTEZMN21mejIzekd5VlBqR1lnSUc0bzVYSUlFbUVRb2xNb2NIMTNYUHhDb19UblNsU0NMRXhnLUp2bHJsNHlMS3BPd3hjaGZEZWw3ZVk1RjVfZjljYUJBQXlYWHh3UDJNTjR0OVBaVFF2ZFBFSWZTc1Zuc3oyOEJLMm9JaTBvcmVyZF9wX0JlczZ0OVh2aXlnMDdIVWNacUM4cFdNNWFpQjJ4ckxKZU1Bbg",
           "title": "New York Times processa SpaceX por violação de direitos autorais no treinamento do Grok",
           "title_pt": "New York Times processa SpaceX por violação de direitos autorais no treinamento do Grok",
           "summary_raw": "",
           "summary_pt": "New York Times processa SpaceX por violação de direitos autorais no treinamento do Grok",
-          "source": "Vero Notícias",
-          "source_domain": "veronoticias.com",
+          "source": "Blog do Alberes Xavier",
+          "source_domain": "blogdoalberesxavier.com",
           "lang": "pt",
           "section_id": "ciencia-espaco",
           "subtopic": null,
-          "published_at": "2026-12-08T16:28:08-03:00",
-          "fetched_at": "2026-12-08T22:20:58-03:00",
+          "published_at": "2026-12-08T16:30:04-03:00",
+          "fetched_at": "2026-12-08T22:46:49-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Vero Notícias",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUVZqc2FfU2pTcEg1WlRPTElfVXVQWEdlRXRka0RpR1lYSFkzN3hVaTMzVXRZal9Sdm9kcFF5REcySUxSRHlwUFp3dzh4WkdmVUctSHo3bFZYaGFSNEdFdUFnLS0xMDZzMnJYV3J3Zncxc1dpLWkzeVliRDJST3B2SldEYW4zQ01pVnFyQ0ZRbXlUekZnQV9tUW1pWGZpMlhLSjZDWVgweXRYUmhuSlpwdk5WZG5kbXJzTWF0YlI2Zw"
+            },
+            {
+              "name": "Correio do Povo Penedo",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEZ5c0RJTGktajlBdUI0NmhDc1lRUmVGckpzbmhZUFk3YS1OYmRUYl9TR3k5UUY4QWVuY2ZjM0E4SVJEUXNQM00yRUhVSEtuaXNydWFwVGRzUjlVVktlc2JzZFp1TVV0QzIzeDYyeUduZ3VRSnItNVhXampGX0tBeWVNaHByWGx3eGRnZHVaUFVhbnZ2MHFaNXY1RXdHRTJkUmQ0"
+            }
+          ]
         },
         {
           "id": "9c5dd989e82d9794",
