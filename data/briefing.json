@@ -1,66 +1,58 @@
 {
-  "edition_id": "2026-12-10-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-10-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-10",
-  "updated_at": "2026-12-10T11:30:36-03:00",
+  "updated_at": "2026-12-10T17:30:48-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação do projeto fiscal com a Cide-Digital na Câmara e a deflação registrada nos Estados Unidos em novembro concentram as atenções desta edição.",
+  "lead": "A aprovação da PEC fiscal no Senado, a alta do dólar frente ao pacote de despesas e a mudança na liderança política em Israel concentram as atenções desta noite.",
   "epigraph": {
     "text": "O melhor modo de prever o futuro é criá-lo.",
     "author": "Peter Drucker"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & ECONOMIA",
-      "headline": "Câmara aprova pacote fiscal com Cide-Digital e mercado avalia impactos",
-      "body": "A Câmara dos Deputados aprovou o projeto de lei que institui a Cide-Digital, criando nova contribuição sobre receitas de grandes empresas de tecnologia no país. Paralelamente, dados do setor de serviços indicam desaceleração da atividade econômica doméstica, influenciando as projeções para o crescimento e as taxas de juros. No cenário internacional, os Estados Unidos registraram deflação de 0,1% em novembro, puxada pela queda nos preços dos combustíveis.",
+      "kicker": "POLÍTICA & ECONOMIA",
+      "headline": "Senado aprova PEC fiscal do governo e dólar sobe para R$ 5,78",
+      "body": "O Senado aprovou em dois turnos a Proposta de Emenda à Constituição que reúne as medidas de contenção de despesas apresentadas pelo governo para 2027. O texto agora segue para análise na Câmara dos Deputados. Paralelamente, o mercado financeiro reagiu à medida e o dólar fechou em alta de 1,69%, cotado a R$ 5,782, impulsionado também pelo cenário monetário pós-Copom e Federal Reserve.",
       "sources": [
         {
-          "name": "Startups",
-          "url": "https://startups.com.br/negocios/big-techs/big-techs-pagarao-mais-impostos-no-brasil-entenda"
-        },
-        {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/camara-aprova-pl-que-contem-o-cide-digital"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-quedas-leves-com-decisoes-sobre-juros-e-pacote-fiscal-no-foco"
-        },
-        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/eua-registram-deflacao-de-01-em-novembro-taxa-anual-e-de-37"
+          "url": "https://www.poder360.com.br/poder-economia/dolar-sobe-169-e-fecha-aos-r-5782-com-pec-fiscal-e-pos-copom"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & SEGURANÇA",
-      "headline": "Operação policial mira lavagem de dinheiro e Nestlé entra na mira de hackers",
-      "body": "A Polícia Civil de São Paulo deflagrou operação para desarticular esquema de lavagem de dinheiro ligado a facções criminosas no Brasil e na Europa, com bloqueio judicial de milhões em bens. Em outra frente, a gigante de alimentos Nestlé tornou-se o mais recente alvo de ataques cibernéticos potencializados por inteligência artificial. A investigação policial busca desmantelar a rede financeira ilícita operada por suspeitos em território nacional e internacional.",
+      "kicker": "INTERNACIONAL",
+      "headline": "Gadi Eisenkot assume governo de Israel e Irã decreta feriado energético",
+      "body": "O ex-chefe das Forças Armadas Gadi Eisenkot derrotou Benjamin Netanyahu e será o novo primeiro-ministro de Israel, após formar um governo de coalizão com apoio heterogêneo. Em outra frente no Oriente Médio, o governo do Irã decretou feriado nacional para economizar gás e conter um surto de gripe. A medida ocorre em meio a um cenário de escassez agravado por bloqueios e ataques à infraestrutura local.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/operacao-falso-hulk-mira-lavagem-de-dinheiro-do-pcc-no-brasil-e-na-europa"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/gadi-eisenkot-derrota-netanyahu-e-sera-o-novo-primeiro-ministro-de-israel"
         },
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/nestle-vira-o-mais-novo-alvo-do-apetite-crescente-dos-hackers-alimentado-pela-ia"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/ira-decreta-feriado-para-economizar-gas-e-conter-gripe"
         }
       ]
     },
     {
-      "kicker": "POLÍTICA INTERNACIONAL",
-      "headline": "Diretor do FBI viaja a Moscou e Israel vota futuro governo",
-      "body": "O diretor do FBI, Kash Patel, realizou viagem a Moscou para reuniões com autoridades russas voltadas a debates sobre cibersegurança e antiterrorismo. Trata-se da primeira visita oficial de um chefe da agência norte-americana à Rússia desde 2013. Paralelamente, o parlamento de Israel vota a formação de um novo governo que pode encerrar o ciclo político do atual primeiro-ministro.",
+      "kicker": "TECNOLOGIA & MERCADOS",
+      "headline": "Aportes em computação quântica sobem 60% e agentes de IA avançam",
+      "body": "As startups voltadas à computação quântica captaram US$ 6,5 bilhões em 2026, registrando um crescimento recorde de 60% nos aportes do setor. No segmento de inteligência artificial, o mercado debate a proliferação de agentes autônomos capazes de cumprir metas complexas em aplicativos conectados, distanciando-se dos chatbots tradicionais. Em outra frente tecnológica, o ChatGPT anunciou bloqueios temporários para contas que insistirem em comportamentos violentos.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/israel-vota-nesta-quinta-feira-governo-que-pode-tirar-netanyahu-do-poder"
+          "url": "https://www.infomoney.com.br/business/startups-aportes-em-computacao-quantica-crescem-60-em-2026"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/moscou-recebe-visita-de-diretor-do-fbi-pela-1a-vez-desde-2013"
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal"
+        },
+        {
+          "name": "Canaltech",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd2hVZmpQYUFON2RxbUF1eEt6dmpWOE53dUFDX0s5Vmp5VS1xSndITHZNLTVYNEVkNmt4SUUxVDJjODJrNzZ2TXFzeFoxamUtdGlhRVBPZkJPLW15UjlmQTBuYjRneF9zOFRaak9lMEVDeTBfRldVRkdNT0U3b004LUItOFhPQU5aV2ZEekhQMVBabnNWY05xVmVlUDlLMW52cUVSYTh2ZTJET21NYXZzUkxqUl9oY1lFNUZHbVZhQzBXRC0tRGJPY1p3"
         }
       ]
     }
