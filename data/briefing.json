@@ -1,46 +1,66 @@
 {
-  "edition_id": "2026-12-10-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-10-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-10",
-  "updated_at": "2026-12-10T05:30:34-03:00",
+  "updated_at": "2026-12-10T11:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A discussão sobre o ajuste fiscal no Congresso e o pedido de prorrogação das incorporadoras para adaptação à CBS concentram as atenções desta manhã.",
+  "lead": "A aprovação do projeto fiscal com a Cide-Digital na Câmara e a deflação registrada nos Estados Unidos em novembro concentram as atenções desta edição.",
   "epigraph": {
     "text": "O melhor modo de prever o futuro é criá-lo.",
     "author": "Peter Drucker"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Câmara debate ajuste fiscal em meio a embates entre deputados",
-      "body": "A votação do pacote fiscal na Câmara foi marcada por discussões acaloradas entre parlamentares na tribuna. Paralelamente, o senador Camilo recuou e retirou trecho da PEC fiscal que alterava a regra da jornada 5 por 2. A medida buscava dar segurança jurídica a setores específicos, mas gerou resistências.",
+      "kicker": "BRASÍLIA & ECONOMIA",
+      "headline": "Câmara aprova pacote fiscal com Cide-Digital e mercado avalia impactos",
+      "body": "A Câmara dos Deputados aprovou o projeto de lei que institui a Cide-Digital, criando nova contribuição sobre receitas de grandes empresas de tecnologia no país. Paralelamente, dados do setor de serviços indicam desaceleração da atividade econômica doméstica, influenciando as projeções para o crescimento e as taxas de juros. No cenário internacional, os Estados Unidos registraram deflação de 0,1% em novembro, puxada pela queda nos preços dos combustíveis.",
+      "sources": [
+        {
+          "name": "Startups",
+          "url": "https://startups.com.br/negocios/big-techs/big-techs-pagarao-mais-impostos-no-brasil-entenda"
+        },
+        {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/camara-aprova-pl-que-contem-o-cide-digital"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-quedas-leves-com-decisoes-sobre-juros-e-pacote-fiscal-no-foco"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/eua-registram-deflacao-de-01-em-novembro-taxa-anual-e-de-37"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & SEGURANÇA",
+      "headline": "Operação policial mira lavagem de dinheiro e Nestlé entra na mira de hackers",
+      "body": "A Polícia Civil de São Paulo deflagrou operação para desarticular esquema de lavagem de dinheiro ligado a facções criminosas no Brasil e na Europa, com bloqueio judicial de milhões em bens. Em outra frente, a gigante de alimentos Nestlé tornou-se o mais recente alvo de ataques cibernéticos potencializados por inteligência artificial. A investigação policial busca desmantelar a rede financeira ilícita operada por suspeitos em território nacional e internacional.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/camilo-recua-e-retira-trecho-da-pec-fiscal-que-alterava-regra-da-5-x-2"
+          "url": "https://www.poder360.com.br/poder-internacional/operacao-falso-hulk-mira-lavagem-de-dinheiro-do-pcc-no-brasil-e-na-europa"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/nestle-vira-o-mais-novo-alvo-do-apetite-crescente-dos-hackers-alimentado-pela-ia"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Incorporadoras pedem mais prazo para adaptação tributária",
-      "body": "Representantes do setor imobiliário solicitam mais noventa dias para adaptação aos novos cálculos da CBS devido à complexidade dos sistemas atuais. Em outra frente, analistas avaliam que a combinação de juros elevados no cenário doméstico e internacional pode limitar o apetite por risco e a recuperação dos ativos.",
+      "kicker": "POLÍTICA INTERNACIONAL",
+      "headline": "Diretor do FBI viaja a Moscou e Israel vota futuro governo",
+      "body": "O diretor do FBI, Kash Patel, realizou viagem a Moscou para reuniões com autoridades russas voltadas a debates sobre cibersegurança e antiterrorismo. Trata-se da primeira visita oficial de um chefe da agência norte-americana à Rússia desde 2013. Paralelamente, o parlamento de Israel vota a formação de um novo governo que pode encerrar o ciclo político do atual primeiro-ministro.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & CARREIRA",
-      "headline": "Especialistas apontam controle de gastos como foco central",
-      "body": "Analistas do mercado financeiro avaliam que eventuais cortes adicionais promovidos pelo Congresso podem esvaziar o alcance do pacote fiscal em discussão. Paralelamente, executivos reforçam que a disciplina orçamentária continuará sendo o principal determinante para a trajetória da inflação e dos juros nos próximos anos.",
-      "sources": [
+          "url": "https://www.infomoney.com.br/mundo/israel-vota-nesta-quinta-feira-governo-que-pode-tirar-netanyahu-do-poder"
+        },
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/poder/o-pacote-fiscal-ja-era-visto-como-vento-com-a-tesoura-do-congresso-pode-virar-fumaca"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/moscou-recebe-visita-de-diretor-do-fbi-pela-1a-vez-desde-2013"
         }
       ]
     }
