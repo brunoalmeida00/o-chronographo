@@ -1,54 +1,54 @@
 {
-  "edition_id": "2026-12-11-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-11-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-11",
-  "updated_at": "2026-12-11T05:30:33-03:00",
+  "updated_at": "2026-12-11T11:30:35-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O decreto do governo federal que restringe o uso de nuvens externas para dados públicos e a aprovação, pela Câmara dos Deputados, do projeto que torna crime hediondo os maus-tratos a animais que resultem em morte concentram as atenções desta edição.",
+  "lead": "A alta da inflação oficial puxada pelos alimentos e a suspensão do leilão de rodovia pelo governo federal concentram as atenções desta edição.",
   "epigraph": {
     "text": "A sabedoria começa na admiração.",
     "author": "Sócrates"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & GOVERNO",
-      "headline": "Governo restringe nuvem externa para dados públicos e Câmara endurece pena para maus-tratos a animais",
-      "body": "O governo federal publicou decreto no Diário Oficial da União que estabelece novas restrições ao uso de serviços de computação em nuvem externa para o armazenamento de dados governamentais sensíveis. Paralelamente, a Câmara dos Deputados aprovou projeto de lei que classifica como crime hediondo os casos de maus-tratos contra animais que venham a causar a morte do espécime, aumentando o rigor das punições penais.",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUJfVXA3YWUxQUhjRTBNM2N1WmVIQmc5dWVTbGtEejg0VkpwamJSRzdfWHh2RnFyYVQ2Ykw3dEZnN3lBclM3YnV3cHRuZC01VXFWSzVhYkpNeVJpTTNSNlN4Z21STUZlbm53bkVfNE95UGZ5ZjV2eFA3SlFNYVlYdkMzT2E4TmxPNHllRjZ0em5faGZNOGg2MDI3UXFTdmt2ejJyTEZ4UWtyMlU"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/leia-decreto-que-restringe-nuvem-externa-para-dados-do-governo"
-        }
-      ]
-    },
-    {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Setor de tecnologia aponta falhas em entregas do Fisco enquanto economistas debatem eficácia dos juros altos",
-      "body": "Representantes do setor de tecnologia alertam que cerca de 95 por cento das entregas e obrigações voltadas ao Fisco continuam incompletas, motivando pedidos de ampliação dos prazos de testes para o próximo ano. Em outra frente, analistas discutem a eficácia dos mecanismos de transmissão da política monetária, apontando que taxas de juros elevadas podem apresentar menor impacto imediato sobre a contenção de preços.",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/minhas-financas/cerca-de-95-das-entregas-do-fisco-estao-incompletas-alerta-setor-de-tecnologia"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & CONSUMO",
-      "headline": "Heineken reorganiza gôndolas para cervejas leves e Inframerica segue sozinha no leilão de Brasília",
-      "body": "A fabricante Heineken iniciou a reorganização de gôndolas no varejo para acompanhar o crescimento na demanda por cervejas com menor teor alcoólico e calórico. No setor de infraestrutura, a Inframerica confirmou que será a única licitante a apresentar proposta para a repactuação da gestão do Aeroporto de Brasília.",
+      "headline": "Inflação atinge 4,82% com forte alta nos preços dos alimentos",
+      "body": "Os preços dos alimentos registraram a maior alta em mais de quatro anos, elevando a inflação oficial de novembro para 4,82% no acumulado. Em outra frente, as ações de petroleiras recuaram na Bolsa após uma forte queda nos preços internacionais do petróleo e um movimento global de aversão ao risco.",
       "sources": [
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/11/12/2026/noticias-varejo/heineken-reorganiza-gondolas-para-acompanhar-avanco-das-cervejas-com-menos-alcool-e-calorias"
+          "url": "https://mercadoeconsumo.com.br/11/12/2026/economia/inflacao-dos-alimentos-e-a-maior-em-quatro-anos-e-leva-ipca-a-482"
         },
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/por-que-a-inframerica-vai-fazer-voo-solo-no-leilao-do-aeroporto-de-brasilia"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/petroleiras-petroleo-queda-11122026"
+        }
+      ]
+    },
+    {
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Governo suspende leilão de rodovia para reavaliar impactos",
+      "body": "O Ministério dos Transportes suspendeu o leilão de uma importante rodovia federal para revisar impactos socioambientais e exigências de licenciamento. A decisão ocorre após questionamentos de parlamentares sobre o modelo tarifário e os valores dos pedágios previstos no edital.",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-infra/governo-suspende-leilao-de-rodovia-para-revisar-impactos-socioambientais"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "INSS implementa inteligência artificial no atendimento via celular",
+      "body": "O INSS iniciou o uso de ferramentas de inteligência artificial para otimizar o atendimento aos segurados por meio de dispositivos móveis. Paralelamente, estudos recentes indicam que a adoção corporativa da IA generativa ainda permanece limitada, mesmo com alta penetração entre adultos na OCDE.",
+      "sources": [
+        {
+          "name": "bra1.com.br",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0NZeWUtQ3ZzM2lmZVBzUFdxLWRjaW5peTlYYUJKU0ZFQzV1a3NETkk3cTF0MGZ3Mm1WX192TnJqclFtbGRBX29ObkhUWHFLajFvS0UyV2pXeGZWTVlKbXRoVGxMZ3FmWUN5X000R21jUmMwNUowYVNyMnM1YTZrNVRILXdnSl9TWlhFQ0J5SWlYQmdGY3RFYTlaY25Wal9mdzlwWHlVMmNVbXNOT1dNMmE2NXRFMHprSU11bWpR"
+        },
+        {
+          "name": "ADVFN",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcm1KU0RnVWZTaXlKdk1lT21pZjdCRkt2eEEyWDU1V0R0akVxcVE3UllCQnJVOTBJNnRJVWFsVFpPVHBacGtNekRSWEpoRGo0RGV2XzFwSGx2T1lNblNpTWppMHJ5NUttV004dVBXbXN1dGRkaHpoZVVSWlRneENMX3FjU3BCTEtCcm05Z3FRNEZLYll5TmtKV3JQSFk2VnE2aTI3RnpxUmZPalNzd3pXOU9nTEs1bWNYdzlrSHI4a01oMy1NNkF1M3NXS2ktWkdhM0R0bDlZZkJUejN4"
         }
       ]
     }
