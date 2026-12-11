@@ -1,58 +1,54 @@
 {
-  "edition_id": "2026-12-10-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-10",
-  "updated_at": "2026-12-10T17:30:48-03:00",
+  "edition_id": "2026-12-11-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-11",
+  "updated_at": "2026-12-11T05:30:33-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação da PEC fiscal no Senado, a alta do dólar frente ao pacote de despesas e a mudança na liderança política em Israel concentram as atenções desta noite.",
+  "lead": "O decreto do governo federal que restringe o uso de nuvens externas para dados públicos e a aprovação, pela Câmara dos Deputados, do projeto que torna crime hediondo os maus-tratos a animais que resultem em morte concentram as atenções desta edição.",
   "epigraph": {
-    "text": "O melhor modo de prever o futuro é criá-lo.",
-    "author": "Peter Drucker"
+    "text": "A sabedoria começa na admiração.",
+    "author": "Sócrates"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & ECONOMIA",
-      "headline": "Senado aprova PEC fiscal do governo e dólar sobe para R$ 5,78",
-      "body": "O Senado aprovou em dois turnos a Proposta de Emenda à Constituição que reúne as medidas de contenção de despesas apresentadas pelo governo para 2027. O texto agora segue para análise na Câmara dos Deputados. Paralelamente, o mercado financeiro reagiu à medida e o dólar fechou em alta de 1,69%, cotado a R$ 5,782, impulsionado também pelo cenário monetário pós-Copom e Federal Reserve.",
+      "kicker": "BRASÍLIA & GOVERNO",
+      "headline": "Governo restringe nuvem externa para dados públicos e Câmara endurece pena para maus-tratos a animais",
+      "body": "O governo federal publicou decreto no Diário Oficial da União que estabelece novas restrições ao uso de serviços de computação em nuvem externa para o armazenamento de dados governamentais sensíveis. Paralelamente, a Câmara dos Deputados aprovou projeto de lei que classifica como crime hediondo os casos de maus-tratos contra animais que venham a causar a morte do espécime, aumentando o rigor das punições penais.",
       "sources": [
         {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUJfVXA3YWUxQUhjRTBNM2N1WmVIQmc5dWVTbGtEejg0VkpwamJSRzdfWHh2RnFyYVQ2Ykw3dEZnN3lBclM3YnV3cHRuZC01VXFWSzVhYkpNeVJpTTNSNlN4Z21STUZlbm53bkVfNE95UGZ5ZjV2eFA3SlFNYVlYdkMzT2E4TmxPNHllRjZ0em5faGZNOGg2MDI3UXFTdmt2ejJyTEZ4UWtyMlU"
+        },
+        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/dolar-sobe-169-e-fecha-aos-r-5782-com-pec-fiscal-e-pos-copom"
+          "url": "https://www.poder360.com.br/poder-governo/leia-decreto-que-restringe-nuvem-externa-para-dados-do-governo"
         }
       ]
     },
     {
-      "kicker": "INTERNACIONAL",
-      "headline": "Gadi Eisenkot assume governo de Israel e Irã decreta feriado energético",
-      "body": "O ex-chefe das Forças Armadas Gadi Eisenkot derrotou Benjamin Netanyahu e será o novo primeiro-ministro de Israel, após formar um governo de coalizão com apoio heterogêneo. Em outra frente no Oriente Médio, o governo do Irã decretou feriado nacional para economizar gás e conter um surto de gripe. A medida ocorre em meio a um cenário de escassez agravado por bloqueios e ataques à infraestrutura local.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Setor de tecnologia aponta falhas em entregas do Fisco enquanto economistas debatem eficácia dos juros altos",
+      "body": "Representantes do setor de tecnologia alertam que cerca de 95 por cento das entregas e obrigações voltadas ao Fisco continuam incompletas, motivando pedidos de ampliação dos prazos de testes para o próximo ano. Em outra frente, analistas discutem a eficácia dos mecanismos de transmissão da política monetária, apontando que taxas de juros elevadas podem apresentar menor impacto imediato sobre a contenção de preços.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/gadi-eisenkot-derrota-netanyahu-e-sera-o-novo-primeiro-ministro-de-israel"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/ira-decreta-feriado-para-economizar-gas-e-conter-gripe"
+          "url": "https://www.infomoney.com.br/minhas-financas/cerca-de-95-das-entregas-do-fisco-estao-incompletas-alerta-setor-de-tecnologia"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & MERCADOS",
-      "headline": "Aportes em computação quântica sobem 60% e agentes de IA avançam",
-      "body": "As startups voltadas à computação quântica captaram US$ 6,5 bilhões em 2026, registrando um crescimento recorde de 60% nos aportes do setor. No segmento de inteligência artificial, o mercado debate a proliferação de agentes autônomos capazes de cumprir metas complexas em aplicativos conectados, distanciando-se dos chatbots tradicionais. Em outra frente tecnológica, o ChatGPT anunciou bloqueios temporários para contas que insistirem em comportamentos violentos.",
+      "kicker": "NEGÓCIOS & CONSUMO",
+      "headline": "Heineken reorganiza gôndolas para cervejas leves e Inframerica segue sozinha no leilão de Brasília",
+      "body": "A fabricante Heineken iniciou a reorganização de gôndolas no varejo para acompanhar o crescimento na demanda por cervejas com menor teor alcoólico e calórico. No setor de infraestrutura, a Inframerica confirmou que será a única licitante a apresentar proposta para a repactuação da gestão do Aeroporto de Brasília.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/startups-aportes-em-computacao-quantica-crescem-60-em-2026"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/11/12/2026/noticias-varejo/heineken-reorganiza-gondolas-para-acompanhar-avanco-das-cervejas-com-menos-alcool-e-calorias"
         },
         {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal"
-        },
-        {
-          "name": "Canaltech",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd2hVZmpQYUFON2RxbUF1eEt6dmpWOE53dUFDX0s5Vmp5VS1xSndITHZNLTVYNEVkNmt4SUUxVDJjODJrNzZ2TXFzeFoxamUtdGlhRVBPZkJPLW15UjlmQTBuYjRneF9zOFRaak9lMEVDeTBfRldVRkdNT0U3b004LUItOFhPQU5aV2ZEekhQMVBabnNWY05xVmVlUDlLMW52cUVSYTh2ZTJET21NYXZzUkxqUl9oY1lFNUZHbVZhQzBXRC0tRGJPY1p3"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/por-que-a-inframerica-vai-fazer-voo-solo-no-leilao-do-aeroporto-de-brasilia"
         }
       ]
     }
