@@ -1,66 +1,58 @@
 {
-  "edition_id": "2026-12-11-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-11",
-  "updated_at": "2026-12-11T17:30:39-03:00",
+  "edition_id": "2026-12-12-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-12",
+  "updated_at": "2026-12-12T05:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação do pacote fiscal pelo Congresso, com alterações em tributos e repasses, e a queda do dólar influenciada pelo cenário externo concentram as atenções desta noite.",
+  "lead": "O pedido da PGR para que o STF adie a redução da jornada de trabalho e a avaliação de nomes para vagas no Supremo Tribunal Federal concentram as atenções desta manhã.",
   "epigraph": {
-    "text": "A sabedoria começa na admiração.",
-    "author": "Sócrates"
+    "text": "O obstáculo à ação impulsiona a ação. O que está no caminho torna-se o caminho.",
+    "author": "Marco Aurélio"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Congresso aprova pacote fiscal com mudanças em isenções e repasses",
-      "body": "O Congresso Nacional aprovou o pacote fiscal do governo, barrando impostos adicionais para produtores rurais e vetando cortes em emendas parlamentares. O texto também retirou o limite de repasses a estados e municípios. Paralelamente, a Câmara dos Deputados aprovou um projeto que classifica os maus-tratos a animais que resultem em morte como crime hediondo.",
+      "kicker": "POLÍTICA & ECONOMIA",
+      "headline": "PGR pede adiamento da redução de jornada e Executivo avalia indicações ao STF",
+      "body": "A Procuradoria-Geral da República solicitou ao Supremo Tribunal Federal a suspensão da primeira etapa de redução da jornada de trabalho, prevista para dezembro. Paralelamente, o governo federal avalia perfis femininos para futuras indicações de vagas na mais alta corte do Judiciário brasileiro. Em outra frente, o Congresso Nacional aprovou uma exceção orçamentária destinada à realização da Copa Feminina de Futebol em 2027.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/camara-retira-limite-de-repasses-a-estados-e-municipios-do-pacote-fiscal"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUJfVXA3YWUxQUhjRTBNM2N1WmVIQmc5dWVTbGtEejg0VkpwamJSRzdfWHh2RnFyYVQ2Ykw3dEZnN3lBclM3YnV3cHRuZC01VXFWSzVhYkpNeVJpTTNSNlN4Z21STUZlbm53bkVfNE95UGZ5ZjV2eFA3SlFNYVlYdkMzT2E4TmxPNHllRjZ0em5faGZNOGg2MDI3UXFTdmt2ejJyTEZ4UWtyMlU"
-        },
-        {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ckqx51xllq2po"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHhmTTBURVMteFlmOERYb25PWXlEZC02a0IzLXdjMHRZM1h5WXJtbmprLUFOVEZYRUpKVWR2MjNxa0l6MzdMVGk2ZkEwQmQ2ZnVLel85blo4Mzk1SkVIMHZxSGpmZGxCRHA1RlN2a0RLcXFQcmc0QTBzMDlYdnNyTlAxdjdqZEtDNjlRaDUzajFiVV95WVlDX0pDZ2xOLTA5bTduaFkybw"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Dólar e taxas dos DIs recuam no Brasil em dia de ajustes fiscais",
-      "body": "O dólar fechou em queda a R$ 5,75, acompanhando o movimento de baixa verificado no exterior após sessões consecutivas de estresse fiscal. As taxas dos contratos de depósito interfinanceiro também caíram em sintonia com a retração dos rendimentos dos Treasuries globais. Em outra frente, a agência S&P rebaixou a avaliação de crédito do Banco do Brasil.",
+      "kicker": "MERCADOS & GLOBAL",
+      "headline": "Diretora do Fed aponta juros e impactos do bloqueio norte-americano a Cuba",
+      "body": "A dirigente do banco central norte-americano Lisa Cook afirmou que a instituição ainda precisa elevar as taxas de juros para conter a inflação persistente acima da meta. No exterior, o governo dos Estados Unidos mantém restrições rigorosas sobre importações de petróleo para Cuba, agravando o cenário humanitário na ilha carبenha. Analistas econômicos também apontam os limites das tarifas comerciais na repatriação de fábricas para solo norte-americano.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-sob-influencia-do-exterior-em-dia-de-ipca-e-ibc-br"
-        },
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-leva-mais-um-corte-no-credito-mas-tem-um-trunfo-na-manga-para-se-recuperar"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-apos-sessoes-com-estresse-fiscal"
+          "url": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook"
         }
       ]
     },
     {
       "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "INSS testa inteligência artificial e setor de telecomunicações registra variações",
-      "body": "O INSS iniciou os testes com inteligência artificial generativa na assistente virtual da plataforma Meu INSS. No setor de telecomunicações, dados recentes apontam que a operadora TIM perdeu 1,7 milhão de clientes em doze meses, enquanto concorrentes como Claro e Vivo apresentaram crescimento em suas bases móveis.",
+      "headline": "Aconselhamento sobre cibersegurança e novas aplicações de inteligência artificial",
+      "body": "O governo dos Estados Unidos ordenou inspeção federal de cibersegurança enquanto empresas do setor tecnológico alertam para riscos de ataques automatizados de IA. Paralelamente, instituições financeiras ampliam o uso de inteligência artificial em processos de renegociação de dívidas com clientes. Em outra frente, a infraestrutura nacional de recarga para veículos eletrificados atingiu dezenas de milhares de pontos de abastecimento.",
       "sources": [
         {
-          "name": "Canaltech",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdkItWThWQ0NvYzNsLUxGWGpGSWY0bnAzUXVGQ3RrbE5wVkpPeDdfLUhVUXkxc01TdTVOTmxjTjNpeEJLTjc2Z3BsdWJsUWZXT0NseThISmRxLXJ2eEIwZkxuSXdNNzIxZHdOQmtFOHA3ZmprQVZiUnI2WjlPdlQ5YjVWTVNNSHc0SkQ5RDJPSlRZcTJFSU85LWEyX0gyOXRX"
+          "name": "O GLOBO",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSkIzMDFENXpHSFdTZlhlWFFPSEZIYXFlVFVSVEpQSGd1RE5jQjVLSHpibUdwa0JTYWVwcVZtZHJPYUdneXo2WXpyLXRJUlRPZmxXeWtrZTZaQVpLMklMWE1uWVg0SjI5eThNdkZycUM0eWQ3aWJUcWtTR1BWYVVBNmdFMk84UUt2YWFmYTMtT0IwSk5mZ2RVSTcxamhzdEJKR0VMbVRYYU0zakptdUN0TWF4OExjWTFvU0h3YV94TUgtcE9WcnF3cHVVaDBJd0kzV0FNLUlaR3VrMElTTGlMNzI2TmpBT2RyeXowcjB5ZTl6S3BfVnN6QThJai1FT0FSRlZOSDJiWdIBlgJBVV95cUxPRFpoeGZIWEstMEFkNFJ5RVVvUVljZHJqXzNKdUo5MlZrTnhGRWllcFkxMUlmZWw4NDEyMS1GLXIzMEhEakNVdW1DSkw2dnJRVHJiT19fM20tU3RVR3I3VVZjNzkyV3hEaVpmSEVsaUE0ZU5PYUVJcGR5Y3lrUEd1TnkxamJINFJYSk9uczFudHJ0X0FQb2JVbDhmWVktb3o5NzBEWldpb3UyM05aVldEN0pHeTdoeGtQaVhpcnZ3aDVsLVVNY3dCQmJPVVdROExYa3huU3ZtZ3A0WXhsX2s2d3ZqbVZORHlwMzd0Zl9VNUh2QzBKbDBybVBjTDhKUE5PZGNkeXZLWUc1TzU2VENsUlh2eGR2Zw"
         },
         {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/tim-perde-17-milhao-de-clientes-em-12-meses-claro-e-vivo-crescem"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/11/12/2026/tecnologia/itau-usa-ia-para-renegociar-dividas-e-ampliar-recuperacao-de-credito"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/brasil-chega-a-342-mil-pontos-de-recarga-para-carros-eletricos-e-mais-de-40-ja-sao-rapidos"
         }
       ]
     }
