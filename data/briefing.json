@@ -1,58 +1,62 @@
 {
-  "edition_id": "2026-12-12-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-12-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-12",
-  "updated_at": "2026-12-12T05:30:36-03:00",
+  "updated_at": "2026-12-12T11:30:34-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O pedido da PGR para que o STF adie a redução da jornada de trabalho e a avaliação de nomes para vagas no Supremo Tribunal Federal concentram as atenções desta manhã.",
+  "lead": "A promulgação da Emenda Constitucional do pacote de ajuste fiscal e a resistência da indústria à reforma tributária concentram as atenções desta edição.",
   "epigraph": {
     "text": "O obstáculo à ação impulsiona a ação. O que está no caminho torna-se o caminho.",
     "author": "Marco Aurélio"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & ECONOMIA",
-      "headline": "PGR pede adiamento da redução de jornada e Executivo avalia indicações ao STF",
-      "body": "A Procuradoria-Geral da República solicitou ao Supremo Tribunal Federal a suspensão da primeira etapa de redução da jornada de trabalho, prevista para dezembro. Paralelamente, o governo federal avalia perfis femininos para futuras indicações de vagas na mais alta corte do Judiciário brasileiro. Em outra frente, o Congresso Nacional aprovou uma exceção orçamentária destinada à realização da Copa Feminina de Futebol em 2027.",
+      "kicker": "ECONOMIA & MERCADO",
+      "headline": "Congresso promulga pacote de ajuste fiscal enquanto indústria busca adiamento tributário",
+      "body": "O Congresso Nacional promulgou a Emenda Constitucional 143/2026, estabelecendo novos mecanismos para a contenção de despesas públicas. Paralelamente, pesquisa da Confederação Nacional da Indústria aponta que quase oito em cada dez empresários do setor defendem o adiamento da reforma tributária. Em outra frente, o debate sobre o financiamento de campanhas ganhou tração após a aprovação de regras na Câmara dos Deputados.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/12/12/2026/noticias/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHhmTTBURVMteFlmOERYb25PWXlEZC02a0IzLXdjMHRZM1h5WXJtbmprLUFOVEZYRUpKVWR2MjNxa0l6MzdMVGk2ZkEwQmQ2ZnVLel85blo4Mzk1SkVIMHZxSGpmZGxCRHA1RlN2a0RLcXFQcmc0QTBzMDlYdnNyTlAxdjdqZEtDNjlRaDUzajFiVV95WVlDX0pDZ2xOLTA5bTduaFkybw"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/doacoes-de-empresas-a-candidatos-passaram-de-r-1-bi-quando-ainda-eram-permitidas"
         }
       ]
     },
     {
-      "kicker": "MERCADOS & GLOBAL",
-      "headline": "Diretora do Fed aponta juros e impactos do bloqueio norte-americano a Cuba",
-      "body": "A dirigente do banco central norte-americano Lisa Cook afirmou que a instituição ainda precisa elevar as taxas de juros para conter a inflação persistente acima da meta. No exterior, o governo dos Estados Unidos mantém restrições rigorosas sobre importações de petróleo para Cuba, agravando o cenário humanitário na ilha carبenha. Analistas econômicos também apontam os limites das tarifas comerciais na repatriação de fábricas para solo norte-americano.",
+      "kicker": "POLÍTICA & SOCIEDADE",
+      "headline": "Rio de Janeiro reforça segurança nas praias e PGR defende revisão em pautas laborais",
+      "body": "A Prefeitura do Rio de Janeiro iniciou uma operação com sessenta dias de revistas e patrulhamento intensificado nas praias para conter índices de criminalidade. Em Brasília, o procurador-geral da República manifestou-se contrariamente ao início imediato da vigência da escala 5x2 aprovada pelo Legislativo. No cenário internacional, autoridades acompanham os desdobramentos de um grave acidente industrial registrado na Sérvia.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Aconselhamento sobre cibersegurança e novas aplicações de inteligência artificial",
-      "body": "O governo dos Estados Unidos ordenou inspeção federal de cibersegurança enquanto empresas do setor tecnológico alertam para riscos de ataques automatizados de IA. Paralelamente, instituições financeiras ampliam o uso de inteligência artificial em processos de renegociação de dívidas com clientes. Em outra frente, a infraestrutura nacional de recarga para veículos eletrificados atingiu dezenas de milhares de pontos de abastecimento.",
-      "sources": [
-        {
-          "name": "O GLOBO",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSkIzMDFENXpHSFdTZlhlWFFPSEZIYXFlVFVSVEpQSGd1RE5jQjVLSHpibUdwa0JTYWVwcVZtZHJPYUdneXo2WXpyLXRJUlRPZmxXeWtrZTZaQVpLMklMWE1uWVg0SjI5eThNdkZycUM0eWQ3aWJUcWtTR1BWYVVBNmdFMk84UUt2YWFmYTMtT0IwSk5mZ2RVSTcxamhzdEJKR0VMbVRYYU0zakptdUN0TWF4OExjWTFvU0h3YV94TUgtcE9WcnF3cHVVaDBJd0kzV0FNLUlaR3VrMElTTGlMNzI2TmpBT2RyeXowcjB5ZTl6S3BfVnN6QThJai1FT0FSRlZOSDJiWdIBlgJBVV95cUxPRFpoeGZIWEstMEFkNFJ5RVVvUVljZHJqXzNKdUo5MlZrTnhGRWllcFkxMUlmZWw4NDEyMS1GLXIzMEhEakNVdW1DSkw2dnJRVHJiT19fM20tU3RVR3I3VVZjNzkyV3hEaVpmSEVsaUE0ZU5PYUVJcGR5Y3lrUEd1TnkxamJINFJYSk9uczFudHJ0X0FQb2JVbDhmWVktb3o5NzBEWldpb3UyM05aVldEN0pHeTdoeGtQaVhpcnZ3aDVsLVVNY3dCQmJPVVdROExYa3huU3ZtZ3A0WXhsX2s2d3ZqbVZORHlwMzd0Zl9VNUh2QzBKbDBybVBjTDhKUE5PZGNkeXZLWUc1TzU2VENsUlh2eGR2Zw"
+          "url": "https://www.infomoney.com.br/brasil/rio-tera-60-dias-de-revistas-e-patrulhamento-reforcado-nas-praias"
         },
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/11/12/2026/tecnologia/itau-usa-ia-para-renegociar-dividas-e-ampliar-recuperacao-de-credito"
+          "url": "https://mercadoeconsumo.com.br/12/12/2026/estadao-conteudo/pgr-defende-adiamento-do-inicio-da-escala-5x2"
+        }
+      ]
+    },
+    {
+      "kicker": "CIÊNCIA & TECNOLOGIA",
+      "headline": "Nasa divulga novas imagens espaciais e tecnologia ganha espaço na inclusão social",
+      "body": "A agência espacial americana publicou registros inéditos capturados por seu novo telescópio espacial, detalhando regiões distantes do universo. Em âmbito regional, Goiânia anunciou a implementação de dispositivos equipados com inteligência artificial para auxiliar estudantes com deficiência visual. Paralelamente, analistas apontam que a alta global dos juros tem imposto maior pressão sobre o financiamento de empresas do setor tecnológico.",
+      "sources": [
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmJtSXhSQjBnd29JY25pRnNJNFBweHRJci1sdXFuWEtSR0t6eGdBZFQ1UkZwVThrSFJjU0plZHNpT3NMTXYwVlZpcGxHYVlOMzlKS3FDRG9nQ0NSb0RHOTFtSllYQm9OYkk4cjB3MDVxNldEWGk4Y0lIZDdCREhiR0Nzd0M1UTROeDRsel9qQVZTbHFPdWcxYl9ZeTA3UXhaYUNlb3JMTy1ZcXpMYUJrWEhJdlFuc0E"
         },
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/brasil-chega-a-342-mil-pontos-de-recarga-para-carros-eletricos-e-mais-de-40-ja-sao-rapidos"
+          "name": "Poder Goiás",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3psb01KZW9VRHRuMlA1UkJMd0k5c1NrcnBvZWlRaFZreGM2MlJmUU5nMWd3VDdQREs3SERFdUkzNFIzc1dtRGVLSDhJSWJoOW93clVnYzROME9GWFNLQUdWS2hFd05SaEd4MXB5RFBSQ1VGWUlnT3hrQ0NrR0lUYUZ1Y09KdlJnTXh2dHAzRURBYi1wZlB0R0trX2JtRWxvRDZYRjJMTlJVckJBTnhBc25nUEY5bFZ0cXZNa1BhU1o3amVQMDV0UC1HOVg"
+        },
+        {
+          "name": "Vero Notícias",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOURRanQ5N1VOLXdNbXl3dFZlZDRHUWpFTWVRNFp6VDFzQjFSdHdqODJhUXJVQTBBVDcxdnhIV3RQdXpjeEhhSzdrWE1xMHphbGF4VG1kUklGS213d1RHVDNRMnoycEhkNHJodm5GdzBoTGJYWGZJa1dSZXJ6YUIwd1VtMDNCUVFGd1YtMW02bEx3YUJwX2tSV2NiejRtNDJkcmtadVp3Nm9jb0VjUlpxSERwclhQQ09sYURabDdFV09ZWTJSZkdnOWFiM0o"
         }
       ]
     }
