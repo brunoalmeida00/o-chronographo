@@ -1,62 +1,43 @@
 {
-  "edition_id": "2026-12-12-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-12-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-12",
-  "updated_at": "2026-12-12T11:30:34-03:00",
+  "updated_at": "2026-12-12T17:30:39-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A promulgação da Emenda Constitucional do pacote de ajuste fiscal e a resistência da indústria à reforma tributária concentram as atenções desta edição.",
+  "lead": "A sanção do projeto orçamentário dos EUA pelo presidente Donald Trump, o corte de patrocínio estatal ao Carnaval de Belo Horizonte e o ataque cibernético a companhias aéreas europeias concentram as atenções desta noite.",
   "epigraph": {
     "text": "O obstáculo à ação impulsiona a ação. O que está no caminho torna-se o caminho.",
     "author": "Marco Aurélio"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & MERCADO",
-      "headline": "Congresso promulga pacote de ajuste fiscal enquanto indústria busca adiamento tributário",
-      "body": "O Congresso Nacional promulgou a Emenda Constitucional 143/2026, estabelecendo novos mecanismos para a contenção de despesas públicas. Paralelamente, pesquisa da Confederação Nacional da Indústria aponta que quase oito em cada dez empresários do setor defendem o adiamento da reforma tributária. Em outra frente, o debate sobre o financiamento de campanhas ganhou tração após a aprovação de regras na Câmara dos Deputados.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "Trump sanciona orçamento para evitar paralisação nos EUA",
+      "body": "O presidente dos Estados Unidos, Donald Trump, sancionou uma medida emergencial para evitar a paralisação do governo federal. Em outra frente, o governador eleito Cleitinho anunciou o corte de R$ 15 milhões em recursos estatais destinados ao Carnaval de Belo Horizonte de 2027. Paralelamente, autoridades do estado americano de Maryland decretaram emergência após um salto de sessenta por cento nos incidentes cibernéticos atribuídos ao uso de inteligência artificial.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/12/12/2026/noticias/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/doacoes-de-empresas-a-candidatos-passaram-de-r-1-bi-quando-ainda-eram-permitidas"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/cleitinho-corta-patrocinio-de-r-15-mi-de-estatal-ao-carnaval-de-bh"
         }
       ]
     },
     {
-      "kicker": "POLÍTICA & SOCIEDADE",
-      "headline": "Rio de Janeiro reforça segurança nas praias e PGR defende revisão em pautas laborais",
-      "body": "A Prefeitura do Rio de Janeiro iniciou uma operação com sessenta dias de revistas e patrulhamento intensificado nas praias para conter índices de criminalidade. Em Brasília, o procurador-geral da República manifestou-se contrariamente ao início imediato da vigência da escala 5x2 aprovada pelo Legislativo. No cenário internacional, autoridades acompanham os desdobramentos de um grave acidente industrial registrado na Sérvia.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Ataque cibernético atinge companhias aéreas na Europa",
+      "body": "Mais de quinhentos mil passageiros de companhias aéreas de baixo custo, incluindo Ryanair, Wizz Air e Jet2, tiveram dados pessoais roubados em um ataque cibernético recente. Em outra frente, a Confederação Nacional da Indústria divulgou que quase oitenta por cento das empresas industriais defendem o adiamento da reforma tributária. Paralelamente, dados econômicos recentes indicam que a covid-19 responde atualmente por mais da metade das mortes decorrentes de síndromes respiratórias no país.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/rio-tera-60-dias-de-revistas-e-patrulhamento-reforcado-nas-praias"
+          "url": "https://www.infomoney.com.br/mundo/ryanair-wizz-e-jet2-aereas-de-baixo-custo-sofrem-vazamentos-de-dados"
         },
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/12/12/2026/estadao-conteudo/pgr-defende-adiamento-do-inicio-da-escala-5x2"
-        }
-      ]
-    },
-    {
-      "kicker": "CIÊNCIA & TECNOLOGIA",
-      "headline": "Nasa divulga novas imagens espaciais e tecnologia ganha espaço na inclusão social",
-      "body": "A agência espacial americana publicou registros inéditos capturados por seu novo telescópio espacial, detalhando regiões distantes do universo. Em âmbito regional, Goiânia anunciou a implementação de dispositivos equipados com inteligência artificial para auxiliar estudantes com deficiência visual. Paralelamente, analistas apontam que a alta global dos juros tem imposto maior pressão sobre o financiamento de empresas do setor tecnológico.",
-      "sources": [
-        {
-          "name": "Notícias ao Minuto",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmJtSXhSQjBnd29JY25pRnNJNFBweHRJci1sdXFuWEtSR0t6eGdBZFQ1UkZwVThrSFJjU0plZHNpT3NMTXYwVlZpcGxHYVlOMzlKS3FDRG9nQ0NSb0RHOTFtSllYQm9OYkk4cjB3MDVxNldEWGk4Y0lIZDdCREhiR0Nzd0M1UTROeDRsel9qQVZTbHFPdWcxYl9ZeTA3UXhaYUNlb3JMTy1ZcXpMYUJrWEhJdlFuc0E"
-        },
-        {
-          "name": "Poder Goiás",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3psb01KZW9VRHRuMlA1UkJMd0k5c1NrcnBvZWlRaFZreGM2MlJmUU5nMWd3VDdQREs3SERFdUkzNFIzc1dtRGVLSDhJSWJoOW93clVnYzROME9GWFNLQUdWS2hFd05SaEd4MXB5RFBSQ1VGWUlnT3hrQ0NrR0lUYUZ1Y09KdlJnTXh2dHAzRURBYi1wZlB0R0trX2JtRWxvRDZYRjJMTlJVckJBTnhBc25nUEY5bFZ0cXZNa1BhU1o3amVQMDV0UC1HOVg"
-        },
-        {
-          "name": "Vero Notícias",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOURRanQ5N1VOLXdNbXl3dFZlZDRHUWpFTWVRNFp6VDFzQjFSdHdqODJhUXJVQTBBVDcxdnhIV3RQdXpjeEhhSzdrWE1xMHphbGF4VG1kUklGS213d1RHVDNRMnoycEhkNHJodm5GdzBoTGJYWGZJa1dSZXJ6YUIwd1VtMDNCUVFGd1YtMW02bEx3YUJwX2tSV2NiejRtNDJkcmtadVp3Nm9jb0VjUlpxSERwclhQQ09sYURabDdFV09ZWTJSZkdnOWFiM0o"
+          "url": "https://mercadoeconsumo.com.br/12/12/2026/industria/cni-oito-em-cada-dez-empresas-da-industria-querem-adiamento-da-reforma-tributaria"
         }
       ]
     }
