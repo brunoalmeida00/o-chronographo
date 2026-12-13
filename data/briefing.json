@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-13-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-13-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-13",
-  "updated_at": "2026-12-13T05:30:39-03:00",
+  "updated_at": "2026-12-13T11:30:35-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A viagem do presidente Lula aos Estados Unidos para a cúpula do G20 e o avanço de pesquisas com vírus emergentes em São Paulo concentram as atenções desta manhã.",
+  "lead": "A vitória dos republicanos em vagas na Câmara dos Estados Unidos e as projeções econômicas sobre a política de juros do Federal Reserve concentram as atenções desta edição.",
   "epigraph": {
     "text": "Não há vento favorável para quem não sabe a que porto se dirige.",
     "author": "Sêneca"
@@ -13,65 +13,61 @@
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "Presidente Lula embarca para o G20 nos Estados Unidos",
-      "body": "O presidente Luiz Inácio Lula da Silva embarca neste domingo para os Estados Unidos para participar da cúpula do G20, onde debaterá pautas econômicas globais. Em outra frente, o governo federal promulgou a inclusão do Dia Nacional do Autocuidado no calendário oficial para estimular ações preventivas no SUS. Paralelamente, especialistas apontam desafios na identificação de quadros de demência no país devido à dificuldade no reconhecimento precoce dos sintomas.",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkhWdmcxV3BIa21LcGVYcTZsbGxxdXZGd1hnM3JmVG5XN1ZRWFo3QmxxRGpFZS03c2NlcWtGZm5GcnRYOGl3TUxVemJ3eVpVemFwZGh5OXkza3FfUW1YeFpsTjdJUzB6akVpQ0hkUzV3U2x3bWVwdHMtell0TW9vaXlTUjNmRWhVdGoxaXdVY1htamdPcUlSLVI1YnBOZzg"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-saude/dia-nacional-do-autocuidado-sera-celebrado-em-24-de-julho"
-        }
-      ]
-    },
-    {
-      "kicker": "CIÊNCIA & SAÚDE",
-      "headline": "Novos laboratórios em São Paulo focam em vírus emergentes",
-      "body": "Instituições de pesquisa em São Paulo uniram forças na criação de laboratórios de alta segurança voltados à investigação de vírus emergentes. O projeto integra esforços de centros acadêmicos e fundações científicas para ampliar a capacidade de resposta a patógenos. Em outra frente, a Nasa fechou contratos estratégicos de engenharia para o desenvolvimento de infraestrutura de transporte destinada à futura base lunar.",
+      "headline": "Republicanos avançam na Câmara dos EUA",
+      "body": "O Partido Republicano conquistou novas cadeiras na Câmara dos Representantes em disputa na Louisiana, embora os democratas tenham preservado a maioria na Casa legislativa ao término do calendário eleitoral. Em outra frente, o governo norte-americano sinalizou que novos desdobramentos diplomáticos e políticos envolvendo Cuba devem ocorrer em breve, segundo declarações recentes da presidência.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-saude/laboratorios-de-alta-seguranca-em-sp-vao-investigar-virus-emergentes"
+          "url": "https://www.poder360.com.br/poder-internacional/eua-republicanos-vencem-na-louisiana-mas-nao-terao-maioria-na-camara"
         },
         {
-          "name": "Astronomia no Zênite",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FYWZtSjR2QlpCbDNBUmJ2Y2lUWGdFN2pkVjl3Y0Y2UHI4MGphWVJseHFFM0NQeWh3bWNzWjlJdWpUQ2FjT21IcA"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/republicanos-ficam-com-ultimas-vagas-na-camara-dos-eua-mas-democratas-mantem-maioria"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Canadá e Índia fecham acordo bilionário de livre comércio",
-      "body": "Canadá e Índia concluíram as negociações para a assinatura de um tratado bilateral de livre comércio focado na redução de tarifas aduaneiras. No setor industrial, a Kodak retomou a produção de microfilmes diante da busca crescente por métodos analógicos de armazenamento de dados. Paralelamente, o mercado varejista paulistano projeta retração nas vendas de dezembro, mesmo com o impacto positivo do décimo terceiro salário.",
+      "headline": "Incertezas sobre juros e tarifas energéticas",
+      "body": "Analistas financeiros avaliam o impacto de possíveis novas altas de juros pelo Federal Reserve nos Estados Unidos caso o mercado acionário sofra retrações expressivas nos próximos meses. Paralelamente, a Agência Nacional de Energia Elétrica esclareceu que o recorde histórico de geração na usina de Itaipu não resulta em redução automática nas tarifas cobradas dos consumidores brasileiros.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio"
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/economia/o-fed-vai-frear-a-alta-dos-juros-dos-eua-economista-revela-quanto-o-sp-500-precisa-cair-para-mudar-o-rumo-da-politica-monetaria-davs"
         },
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/12/12/2026/noticias/nem-o-natal-salva-varejo-paulistano-deve-registrar-queda-de-99-nas-vendas"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/recorde-de-itaipu-pode-reduzir-o-preco-da-conta-de-luz-entenda-o-que-diz-a-aneel"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "EUA preparam novos controles para computação quântica",
-      "body": "O governo dos Estados Unidos anunciou a implementação de rígidos controles à exportação de tecnologias voltadas à computação quântica. No setor de inteligência artificial, ferramentas desenvolvidas por empresas chinesas ganham tração e espaço no mercado brasileiro. Em outra frente, companhias avançam no desenvolvimento de interfaces físicas para robôs humanoides com expressões controladas por software.",
+      "kicker": "CIÊNCIA & ESPAÇO",
+      "headline": "Recuperação espacial e projeções climáticas",
+      "body": "Especialistas da NASA conseguiram restabelecer a comunicação com a sonda Voyager 1 após dias de testes baseados em documentações técnicas originais de 1981. Em outra frente, novas pesquisas científicas alertam que atóis oceânicos globais correm o risco de perder parcela significativa de suas terras habitáveis até o ano de 2100 devido à elevação do nível do mar.",
       "sources": [
         {
-          "name": "O GLOBO",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeERzSEFlU3NRYWx2WkpWZVFTVmNVTXlqUno4UzVUaHBYRDE5M1dYaFJzd2hZaFhmbjRGRGVXelc1YkN2RTNzMUVhZVJDWDlhUERVMUdIMjdHUE9Sb1ZJcE9NREZrZndnN24xZkdWbzR2LWlra1owTmxxX21QbmtoU3l2U1hManlTSEw2MG94TmdiVGk4RGZ4b2tKT2F0VE5vQW44TUI4ZWlMQlhZbm5Nd3ZUR2RUODlfN25VUTVPUmM4cjlmeU9GZEh6WXNfNjZERmtjSXJiS03SAecBQVVfeXFMTVVNQWVBU1NVYkQ0WTZUc0lpRVJSZmNqOXlSTS1PSDlOcVJENnllZHpUb09lS2VqT2ZFdExjVnlETUF0YnpzUHJBVXoxYnZPUVN6SGNLX2dPSlpHS0hvcHM5ZGNXVjVGazQ2N2pvQndMMG5SVGRSMkd3bGVjdzB3M3NDRGF2VWZwZ3ViMmJQZVhLNVFURkxVem5Jd0ZSOHpVUkVwcnNJUjZQWGxrdGRSRGtsb0oxVXl5TXZuV1hUaXB1dlBOVk1iVmlneTlNdTAtQU9vVmloTEp3bnJlSWxvdnh1NnRFV2FN"
+          "name": "www.meteored.com.br",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQU1NUWEQtSUZvWGIyTk1oX3hVaHpPanpmak1UTTBPTVFuTzFPUWNBanBIQks2b09HM1J3R3J0MW1GS19FNjN4VVNMeG5zOWFGcUFJMmtMdGZSeFBJQ05rV19kd0htRkl5X1F4cEZLTHhCU19pRUFReGZzMlg3ei12YW5kT2Rvc1F6SENxeFgzVEJBMHM3OWpmZmg2RDVRU2NPMlVNVU9HTTMwVTA5eVRvN1F2XzJaMldKb182eGdUeVdYalVsSzJGMUJ1bXNIZ3JCdXAyQ0lkUEQ1SU5QTEI4LWQ5YS1QdWN5X3hmVzZXcjRBcXRiQkRyLQ"
         },
         {
-          "name": "Exame",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWJGVk11MmhwOXk4cUhYWV9QOTBvOHEzVGhfRWdkM0Z3NGVTazhVb2pyMS1xQkJZNlFqbUNjakpSbVc3ODhUQW5DclFUdGx3U2g2V09RcllzNU10OWdxMkNVeHl1bnpFY3RBNFNpbTZPcW5LRHIwajVRQ05wMjQ3aFBKT1BZdFFvUzFRYVgwVEplTEV1S3Btdm10Q0I0REpVSEhrOFM3aw"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-sustentavel/atois-podem-perder-45-das-terras-habitaveis-ate-2100"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & TECNOLOGIA",
+      "headline": "Avanço de investimentos e consumo em bem-estar",
+      "body": "O governo federal brasileiro destinou recursos bilionários para iniciativas voltadas à expansão de tecnologias em 5G, inteligência artificial e telemedicina no país. No setor corporativo, pesquisas recentes indicam um crescimento consistente nas vendas de produtos voltados ao autocuidado e bem-estar, em contraste com a retração registrada nas categorias tradicionais de indulgência.",
+      "sources": [
+        {
+          "name": "ISTOÉ Independente",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTnlNWm1oRW5pVTdKNlgyOUIwU3ZNY3h6SFZxN1M1ZFBEcGVfUlZiSjV6bnF0WmhLNV9QbC01ei1FMGl1cFhYeldRSkQ3SWpNc0dxMmU1WUhMSFU5UHZVYUVWWnRuUDJ6MHZ0N2RZSWRkTFF6eEc3X3dLOE9nMmVWSGEwZEtuZw"
         },
         {
-          "name": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMkxoTURQZFVzdmx6d1ExYUdfLV83ck50Nk14eDBCTmlQV2tzTDlJaFBDV0l2eE1WTlBobjd4ZHpxSlNfUjV1T19LVXA1ektXbHFqZ2NuTWJqc19CLUxnNUgyUk42VlFUVVlnRTFHSkJMa1pfSzhUWkl3NVBSWWtKQmxfTHRRN0dicHRmeHl1S1pHOEZkQU5R"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/13/12/2026/consumo/consumo-de-produtos-de-bem-estar-avanca-no-brasil-enquanto-cesta-de-indulgencia-recua"
         }
       ]
     }
