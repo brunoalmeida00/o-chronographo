@@ -1,43 +1,77 @@
 {
-  "edition_id": "2026-12-12-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-12",
-  "updated_at": "2026-12-12T17:30:39-03:00",
+  "edition_id": "2026-12-13-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-13",
+  "updated_at": "2026-12-13T05:30:39-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A sanção do projeto orçamentário dos EUA pelo presidente Donald Trump, o corte de patrocínio estatal ao Carnaval de Belo Horizonte e o ataque cibernético a companhias aéreas europeias concentram as atenções desta noite.",
+  "lead": "A viagem do presidente Lula aos Estados Unidos para a cúpula do G20 e o avanço de pesquisas com vírus emergentes em São Paulo concentram as atenções desta manhã.",
   "epigraph": {
-    "text": "O obstáculo à ação impulsiona a ação. O que está no caminho torna-se o caminho.",
-    "author": "Marco Aurélio"
+    "text": "Não há vento favorável para quem não sabe a que porto se dirige.",
+    "author": "Sêneca"
   },
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "Trump sanciona orçamento para evitar paralisação nos EUA",
-      "body": "O presidente dos Estados Unidos, Donald Trump, sancionou uma medida emergencial para evitar a paralisação do governo federal. Em outra frente, o governador eleito Cleitinho anunciou o corte de R$ 15 milhões em recursos estatais destinados ao Carnaval de Belo Horizonte de 2027. Paralelamente, autoridades do estado americano de Maryland decretaram emergência após um salto de sessenta por cento nos incidentes cibernéticos atribuídos ao uso de inteligência artificial.",
+      "headline": "Presidente Lula embarca para o G20 nos Estados Unidos",
+      "body": "O presidente Luiz Inácio Lula da Silva embarca neste domingo para os Estados Unidos para participar da cúpula do G20, onde debaterá pautas econômicas globais. Em outra frente, o governo federal promulgou a inclusão do Dia Nacional do Autocuidado no calendário oficial para estimular ações preventivas no SUS. Paralelamente, especialistas apontam desafios na identificação de quadros de demência no país devido à dificuldade no reconhecimento precoce dos sintomas.",
       "sources": [
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkhWdmcxV3BIa21LcGVYcTZsbGxxdXZGd1hnM3JmVG5XN1ZRWFo3QmxxRGpFZS03c2NlcWtGZm5GcnRYOGl3TUxVemJ3eVpVemFwZGh5OXkza3FfUW1YeFpsTjdJUzB6akVpQ0hkUzV3U2x3bWVwdHMtell0TW9vaXlTUjNmRWhVdGoxaXdVY1htamdPcUlSLVI1YnBOZzg"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/cleitinho-corta-patrocinio-de-r-15-mi-de-estatal-ao-carnaval-de-bh"
+          "url": "https://www.poder360.com.br/poder-saude/dia-nacional-do-autocuidado-sera-celebrado-em-24-de-julho"
+        }
+      ]
+    },
+    {
+      "kicker": "CIÊNCIA & SAÚDE",
+      "headline": "Novos laboratórios em São Paulo focam em vírus emergentes",
+      "body": "Instituições de pesquisa em São Paulo uniram forças na criação de laboratórios de alta segurança voltados à investigação de vírus emergentes. O projeto integra esforços de centros acadêmicos e fundações científicas para ampliar a capacidade de resposta a patógenos. Em outra frente, a Nasa fechou contratos estratégicos de engenharia para o desenvolvimento de infraestrutura de transporte destinada à futura base lunar.",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-saude/laboratorios-de-alta-seguranca-em-sp-vao-investigar-virus-emergentes"
+        },
+        {
+          "name": "Astronomia no Zênite",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FYWZtSjR2QlpCbDNBUmJ2Y2lUWGdFN2pkVjl3Y0Y2UHI4MGphWVJseHFFM0NQeWh3bWNzWjlJdWpUQ2FjT21IcA"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Ataque cibernético atinge companhias aéreas na Europa",
-      "body": "Mais de quinhentos mil passageiros de companhias aéreas de baixo custo, incluindo Ryanair, Wizz Air e Jet2, tiveram dados pessoais roubados em um ataque cibernético recente. Em outra frente, a Confederação Nacional da Indústria divulgou que quase oitenta por cento das empresas industriais defendem o adiamento da reforma tributária. Paralelamente, dados econômicos recentes indicam que a covid-19 responde atualmente por mais da metade das mortes decorrentes de síndromes respiratórias no país.",
+      "headline": "Canadá e Índia fecham acordo bilionário de livre comércio",
+      "body": "Canadá e Índia concluíram as negociações para a assinatura de um tratado bilateral de livre comércio focado na redução de tarifas aduaneiras. No setor industrial, a Kodak retomou a produção de microfilmes diante da busca crescente por métodos analógicos de armazenamento de dados. Paralelamente, o mercado varejista paulistano projeta retração nas vendas de dezembro, mesmo com o impacto positivo do décimo terceiro salário.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/ryanair-wizz-e-jet2-aereas-de-baixo-custo-sofrem-vazamentos-de-dados"
+          "url": "https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio"
         },
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/12/12/2026/industria/cni-oito-em-cada-dez-empresas-da-industria-querem-adiamento-da-reforma-tributaria"
+          "url": "https://mercadoeconsumo.com.br/12/12/2026/noticias/nem-o-natal-salva-varejo-paulistano-deve-registrar-queda-de-99-nas-vendas"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "EUA preparam novos controles para computação quântica",
+      "body": "O governo dos Estados Unidos anunciou a implementação de rígidos controles à exportação de tecnologias voltadas à computação quântica. No setor de inteligência artificial, ferramentas desenvolvidas por empresas chinesas ganham tração e espaço no mercado brasileiro. Em outra frente, companhias avançam no desenvolvimento de interfaces físicas para robôs humanoides com expressões controladas por software.",
+      "sources": [
+        {
+          "name": "O GLOBO",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeERzSEFlU3NRYWx2WkpWZVFTVmNVTXlqUno4UzVUaHBYRDE5M1dYaFJzd2hZaFhmbjRGRGVXelc1YkN2RTNzMUVhZVJDWDlhUERVMUdIMjdHUE9Sb1ZJcE9NREZrZndnN24xZkdWbzR2LWlra1owTmxxX21QbmtoU3l2U1hManlTSEw2MG94TmdiVGk4RGZ4b2tKT2F0VE5vQW44TUI4ZWlMQlhZbm5Nd3ZUR2RUODlfN25VUTVPUmM4cjlmeU9GZEh6WXNfNjZERmtjSXJiS03SAecBQVVfeXFMTVVNQWVBU1NVYkQ0WTZUc0lpRVJSZmNqOXlSTS1PSDlOcVJENnllZHpUb09lS2VqT2ZFdExjVnlETUF0YnpzUHJBVXoxYnZPUVN6SGNLX2dPSlpHS0hvcHM5ZGNXVjVGazQ2N2pvQndMMG5SVGRSMkd3bGVjdzB3M3NDRGF2VWZwZ3ViMmJQZVhLNVFURkxVem5Jd0ZSOHpVUkVwcnNJUjZQWGxrdGRSRGtsb0oxVXl5TXZuV1hUaXB1dlBOVk1iVmlneTlNdTAtQU9vVmloTEp3bnJlSWxvdnh1NnRFV2FN"
+        },
+        {
+          "name": "Exame",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWJGVk11MmhwOXk4cUhYWV9QOTBvOHEzVGhfRWdkM0Z3NGVTazhVb2pyMS1xQkJZNlFqbUNjakpSbVc3ODhUQW5DclFUdGx3U2g2V09RcllzNU10OWdxMkNVeHl1bnpFY3RBNFNpbTZPcW5LRHIwajVRQ05wMjQ3aFBKT1BZdFFvUzFRYVgwVEplTEV1S3Btdm10Q0I0REpVSEhrOFM3aw"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMkxoTURQZFVzdmx6d1ExYUdfLV83ck50Nk14eDBCTmlQV2tzTDlJaFBDV0l2eE1WTlBobjd4ZHpxSlNfUjV1T19LVXA1ektXbHFqZ2NuTWJqc19CLUxnNUgyUk42VlFUVVlnRTFHSkJMa1pfSzhUWkl3NVBSWWtKQmxfTHRRN0dicHRmeHl1S1pHOEZkQU5R"
         }
       ]
     }
