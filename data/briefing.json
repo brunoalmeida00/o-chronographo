@@ -1,73 +1,50 @@
 {
-  "edition_id": "2026-12-13-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-13-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-13",
-  "updated_at": "2026-12-13T11:30:35-03:00",
+  "updated_at": "2026-12-13T17:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A vitória dos republicanos em vagas na Câmara dos Estados Unidos e as projeções econômicas sobre a política de juros do Federal Reserve concentram as atenções desta edição.",
+  "lead": "A regulamentação do novo CEP Digital no país, a preparação dos mercados para a ata do Copom e o avanço de discussões sobre inteligência artificial e cibersegurança concentram as atenções desta noite.",
   "epigraph": {
     "text": "Não há vento favorável para quem não sabe a que porto se dirige.",
     "author": "Sêneca"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "Republicanos avançam na Câmara dos EUA",
-      "body": "O Partido Republicano conquistou novas cadeiras na Câmara dos Representantes em disputa na Louisiana, embora os democratas tenham preservado a maioria na Casa legislativa ao término do calendário eleitoral. Em outra frente, o governo norte-americano sinalizou que novos desdobramentos diplomáticos e políticos envolvendo Cuba devem ocorrer em breve, segundo declarações recentes da presidência.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Governo regulamenta CEP Digital e cenário político monitora eleições",
+      "body": "O Ministério das Comunicações regulamentou o novo sistema de identificação de endereços, chamado CEP Digital, para trazer mais precisão à localização no país. Em outra frente, o cenário político acompanha os desdobramentos e articulações para a disputa da mesa diretora no Congresso. As movimentações indicam forte alinhamento entre lideranças partidárias para votações decisivas nas próximas semanas. A medida de endereçamento digital busca integrar serviços públicos e privados de forma unificada.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/eua-republicanos-vencem-na-louisiana-mas-nao-terao-maioria-na-camara"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/republicanos-ficam-com-ultimas-vagas-na-camara-dos-eua-mas-democratas-mantem-maioria"
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Incertezas sobre juros e tarifas energéticas",
-      "body": "Analistas financeiros avaliam o impacto de possíveis novas altas de juros pelo Federal Reserve nos Estados Unidos caso o mercado acionário sofra retrações expressivas nos próximos meses. Paralelamente, a Agência Nacional de Energia Elétrica esclareceu que o recorde histórico de geração na usina de Itaipu não resulta em redução automática nas tarifas cobradas dos consumidores brasileiros.",
+      "headline": "Mercados aguardam ata do Copom e bancos reagem a propostas nos EUA",
+      "body": "Investidores ajustam posições para a semana de indicadores, tendo a ata do Copom e o Relatório de Política Monetária como principais destaques do calendário econômico nacional. Paralelamente, no cenário internacional, bancos americanos mobilizam esforços de lobby para barrar propostas de teto nos juros do cartão de crédito. A ofensiva busca proteger uma das margens mais lucrativas do setor financeiro diante do cerco regulatório em Washington. Analistas acompanham os reflexos dessas discussões nos mercados globais.",
       "sources": [
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/economia/o-fed-vai-frear-a-alta-dos-juros-dos-eua-economista-revela-quanto-o-sp-500-precisa-cair-para-mudar-o-rumo-da-politica-monetaria-davs"
-        },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/consumo/recorde-de-itaipu-pode-reduzir-o-preco-da-conta-de-luz-entenda-o-que-diz-a-aneel"
+          "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques"
         }
       ]
     },
     {
-      "kicker": "CIÊNCIA & ESPAÇO",
-      "headline": "Recuperação espacial e projeções climáticas",
-      "body": "Especialistas da NASA conseguiram restabelecer a comunicação com a sonda Voyager 1 após dias de testes baseados em documentações técnicas originais de 1981. Em outra frente, novas pesquisas científicas alertam que atóis oceânicos globais correm o risco de perder parcela significativa de suas terras habitáveis até o ano de 2100 devido à elevação do nível do mar.",
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "Avanços em inteligência artificial geram alertas de segurança",
+      "body": "Novas ferramentas de inteligência artificial desenvolvidas pela OpenAI atingiram níveis críticos em cibersegurança, operando com autonomia em determinadas tarefas técnicas. Em outra frente, o Brasil avança na consolidação de sua comunidade de desenvolvedores, aproximando-se das principais nações usuárias da plataforma GitHub. Especialistas debatem os impactos operacionais e éticos dessas tecnologias no cotidiano corporativo.",
       "sources": [
         {
-          "name": "www.meteored.com.br",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQU1NUWEQtSUZvWGIyTk1oX3hVaHpPanpmak1UTTBPTVFuTzFPUWNBanBIQks2b09HM1J3R3J0MW1GS19FNjN4VVNMeG5zOWFGcUFJMmtMdGZSeFBJQ05rV19kd0htRkl5X1F4cEZLTHhCU19pRUFReGZzMlg3ei12YW5kT2Rvc1F6SENxeFgzVEJBMHM3OWpmZmg2RDVRU2NPMlVNVU9HTTMwVTA5eVRvN1F2XzJaMldKb182eGdUeVdYalVsSzJGMUJ1bXNIZ3JCdXAyQ0lkUEQ1SU5QTEI4LWQ5YS1QdWN5X3hmVzZXcjRBcXRiQkRyLQ"
+          "name": "www.radio96fmns.com.br",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0JTanhCT29SSlZ2VzdJb1FQYldSWkEzVXBCMVVuTnZLT2xZczVLTjVBZGV5UWt1RklTa2FVVGhmR29JOWZTUE81R0lhM2llNkJIcmhoT3U0TF9McmZ5R2Utc0ZEVkxDdFVfMllXRG41Qm1BeE5rT09Qc3dqcHU2UmplS1dvM09NWHpQOEdYbUF5V050S0J2V2w5RG5yZU1tUGJ4QjhKWUpsVDh0U0E3VGhmTnE2dlJ2bkdETmMzR19Uczlpcnc"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-sustentavel/atois-podem-perder-45-das-terras-habitaveis-ate-2100"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & TECNOLOGIA",
-      "headline": "Avanço de investimentos e consumo em bem-estar",
-      "body": "O governo federal brasileiro destinou recursos bilionários para iniciativas voltadas à expansão de tecnologias em 5G, inteligência artificial e telemedicina no país. No setor corporativo, pesquisas recentes indicam um crescimento consistente nas vendas de produtos voltados ao autocuidado e bem-estar, em contraste com a retração registrada nas categorias tradicionais de indulgência.",
-      "sources": [
-        {
-          "name": "ISTOÉ Independente",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTnlNWm1oRW5pVTdKNlgyOUIwU3ZNY3h6SFZxN1M1ZFBEcGVfUlZiSjV6bnF0WmhLNV9QbC01ei1FMGl1cFhYeldRSkQ3SWpNc0dxMmU1WUhMSFU5UHZVYUVWWnRuUDJ6MHZ0N2RZSWRkTFF6eEc3X3dLOE9nMmVWSGEwZEtuZw"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/13/12/2026/consumo/consumo-de-produtos-de-bem-estar-avanca-no-brasil-enquanto-cesta-de-indulgencia-recua"
+          "name": "Canaltech",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnFTUjU0emV4LTJJTmd2T016MWtNN0toUV9jXzFOanp2OGVEbVNxR1hTMEVSNURWczBXSFFCLXFBUlp6ZmtDT2syRTNzOC1kbWJiQzJ3TGNpME1mN3FseFI5ekR2U3NCN0Y2Nkp0eEhGel9kZVNsd1pHUm5rUFJZSGIwRHRMWWRtc1ktb00tcjNsMHpaSDR0WnN6RTdubWVvaWZlUnhHZEY4NEdLZmZ0M25XaW1kbkozNXc"
         }
       ]
     }
