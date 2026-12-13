@@ -1,10 +1,10 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-13T13:30:33-03:00",
+    "generated_at": "2026-12-13T15:30:33-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
-    "total_items": 164
+    "total_items": 166
   },
   "sections": [
     {
@@ -13,6 +13,114 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "d0606339cc1cb551",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTW1SeE00ZHM5c3d0a2JTMEp3LWtacEtxQy1VeE5DSktjbjRCc1JybXVEeU5KTl82SFdkVDFyNU1MdTJXLUIzYnp2OHVuSE5hQjVYN2kyMTVPQ1ZkNzFtcG5ZZGFTbjBxU1RVV3J1XzYtWFJFU2VWMmtSOXlWZjIyVUR4Z2lxTU5DNE5TRmc1YzJ5MldnbGdROURFZy1VdE1jUmltYjVlb25mQ185LVNGLVJVaHRKRVNUZkE",
+          "title": "Novo chanceler de Israel promete mudanças drásticas em primeira declaração",
+          "title_pt": "Novo chanceler de Israel promete mudanças drásticas em primeira declaração",
+          "summary_raw": "",
+          "summary_pt": "O novo ministro das Relações Exteriores de Israel anunciou que promoverá mudanças drásticas na pasta durante sua primeira declaração oficial.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-13T14:28:12-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "85ff404280166017",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRVVXZTNwa1R5a2k1RjJYNklkaS1WbENuTHZDYjBPN0l0NmFvbEhzMGdQOURRSTlfUUhHX3dKY1RQTFNKMklqcl9ncFhQRjhBOUctOXFFOHpBaTVJdkJaSXR1dU9YMURjMTE2X2U4b1d0bXlacVZwOUJVUUpjbmJRQ2VQS2VzVTRCUUo2aVZRQUxtX1loSWdvanh6WnNRb09sbmVxZEpjT1huU2U1eFE",
+          "title": "Sarney apresenta boa evolução e segue sem previsão de alta, diz boletim",
+          "title_pt": "Sarney apresenta boa evolução e segue sem previsão de alta, diz boletim",
+          "summary_raw": "",
+          "summary_pt": "O ex-presidente Sarney apresenta boa evolução clínica, mas continua sem previsão de alta hospitalar.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-13T14:04:48-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "f3bc30f9f7d2d30a",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZjFZeVB2V2RNQ1ozUEhSZzZuYzhBTUVwczdUMzBRWE1tRUNJUEtpeDdJVEktcEpmNFFIY1F0ZXJSYTVjd0I2YXk0bjliazhpWllvNkZfWjNTb2pxdFZ1NTFZWHBQRHJFaUdjbFdydk1NTHBjTWExZXd5OWFGUVZsWDItNHpCUDVHS21yRklQazdGanZMdEJoWlY5NmhONHRXUVczRW5oOG55NFl2TGlRaVBUempiY0xQ",
+          "title": "Conheça o magnata que escapou da pena de morte após violar sanções do Irã",
+          "title_pt": "Conheça o magnata que escapou da pena de morte após violar sanções do Irã",
+          "summary_raw": "",
+          "summary_pt": "Perfil detalha empresário que evitou a pena de morte após condenação por violação de sanções impostas ao Irã.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-13T14:00:06-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "af9de9a6a3eefad9",
+          "url": "https://www.poder360.com.br/poder-justica/oab-aciona-stf-contra-emenda-constitucional-do-ajuste-fiscal",
+          "title": "OAB aciona STF contra emenda constitucional do ajuste fiscal",
+          "title_pt": "OAB aciona STF contra emenda constitucional do ajuste fiscal",
+          "summary_raw": "Ordem dos Advogados do Brasil questiona regras de precatórios e benefícios previdenciários criadas por nova norma federal",
+          "summary_pt": "A OAB acionou o Supremo Tribunal Federal contra regras de precatórios e previdência da nova emenda constitucional.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-13T13:58:41-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "34fff554cc717ad2",
+          "url": "https://www.poder360.com.br/poder-governo/lula-embarca-para-o-g20-para-reunioes-com-china-mexico-e-canada",
+          "title": "Lula embarca para o G20 para reuniões com China, México e Canadá",
+          "title_pt": "Lula embarca para o G20 para reuniões com China, México e Canadá",
+          "summary_raw": "Presidente planeja quer discutir conflitos internacionais e oportunidades comerciais em cúpula nos EUA",
+          "summary_pt": "O presidente brasileiro viajou para a cúpula do G20, onde debaterá conflitos globais e acordos comerciais.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-13T13:34:16-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkhWdmcxV3BIa21LcGVYcTZsbGxxdXZGd1hnM3JmVG5XN1ZRWFo3QmxxRGpFZS03c2NlcWtGZm5GcnRYOGl3TUxVemJ3eVpVemFwZGh5OXkza3FfUW1YeFpsTjdJUzB6akVpQ0hkUzV3U2x3bWVwdHMtell0TW9vaXlTUjNmRWhVdGoxaXdVY1htamdPcUlSLVI1YnBOZzg"
+            }
+          ]
+        },
+        {
+          "id": "6a6ba370cb79767a",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+          "title": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+          "title_pt": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+          "summary_raw": "Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios internacionais de turismo concedidos pelo World Travel Awards. A premiação internacional reconhece destinos e empresas do setor e é conhecida como o \"Oscar do Turismo\". A cidade venceu nas categorias South America's Leading Beach Destination (principal destino de praia da América do Sul) – pela segunda vez consecutiva – e South America's Leading Sports Tourism Destination (principal destino de turismo esportivo), superando Buenos Aires, na Argentina, Lima, no Peru, entre outros destinos. Notícias relacionadas: Câmara do Rio aprova taxa para turistas que se hospedarem na cidade. Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde. Turismo estrangeiro movimentou R$ 53 bi na economia brasileira em 2026. No Rio, a premiação ainda reconheceu o Bondinho do Pão de Açúcar como o melhor teleférico do mundo, um prêmio inédito . A atração superou concorrentes do Vietnã, da África do Sul e da Armênia. Bondinho do Pão de Açúcar, no bairro da Urca, na zona sul do Rio de Janeiro - Foto: Tomaz Silva/Agência Brasil Maldivas foi a grande vencedora da edição de 2026 do prêmio, liderando a categoria World's Leading Destination. Já o Chile foi o mais votado como World's Leading Adventura Tourism Destination. A cidade portuguesa de Algarve foi escolhida a World’s Leading Beach Destination. Os vencedores foram definidos por votação on-line aberta a profissionais do turismo e ao público, embora o voto de especialistas tenha peso diferenciado. As categorias abrangem desde destino turísticos até atrativos e hotéis.",
+          "summary_pt": "A cidade do Rio de Janeiro conquistou prêmios internacionais de turismo e foi destacada pela premiação global.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-13T13:28:00-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "365ee30e0da7de86",
           "url": "https://www.poder360.com.br/poder-tech/pochmann-defende-criacao-de-big-tech-publica-brasileira-no-governo-lula",
@@ -134,7 +242,7 @@
           "related_sources": [
             {
               "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRng2RlkzdGtIVVVVZ0UzV19pZlBIc0JxbmRrVWxSLWEzRENNVVZXaU5EdGRTdF83MllxMVV4b0FTbDc2b0JMajd0cHB2QXU1SHA5VjJsUWtBeXF6OWNEZ1NkTG8zVXhsS25HWnFwcjZyUER2ZlJ4UWZoYWhNYU92SFdhdG8teXdSdUctZ3h4VTc4LVhYUU0yWlAtRW5wUFktX3c"
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3M4a3YwRTBXbzVreU1CSktwS2hsZDN5LU5iT2NaSlRKNWtRcFRpZWNSck1yc3NJMWpoS2RGcmNWZElDaWQ0OS00MEU0eWNzZVdhQ2xvSGNEZkZSR2FpSVRlNmYwRWR6QVkxMHFLQm01ZG8xQTlSZnBYTHlWb1oxY3ZkODRwWmhvWHZKOElzYUl5eHhnRy1KZWhBUzg"
             }
           ]
         },
@@ -353,114 +461,6 @@
           "fetched_at": "2026-12-13T11:30:35-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "860d64251d996592",
-          "url": "https://www.poder360.com.br/poder-tech/inteligencia-artificial-criara-e-destruira-milhoes-de-vagas-ate-2032-dw",
-          "title": "Inteligência artificial criará e destruirá milhões de vagas até 2032",
-          "title_pt": "Inteligência artificial criará e destruirá milhões de vagas até 2032",
-          "summary_raw": "Agricultura, construção e enfermagem lideram os ganhos, enquanto funções administrativas perdem espaço",
-          "summary_pt": "Agricultura, construção e enfermagem lideram os ganhos, enquanto funções administrativas perdem espaço",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-13T10:02:55-03:00",
-          "fetched_at": "2026-12-13T11:30:35-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "6a3dcaece672c24d",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0lVdnZJMjViLWVJLW1uQkRlWldQbERjM3hlMVVtTTRWdVZkOEl4MGdtZEZuUlhlWFhPcWJjUVNYU3c0V1RkWW5yLTMzTGdOYWRESFVkVUNoZGFCZkJIenZHaXBDRHQ2RFZsZ2h6RTNaYU40S1pNX1ctdGNLSkVLcC1ZTEFyTjZ3bV9EQUpPYnVyT1NNRlBZTUNwTDJzVnVHMm03M0hvdjZLeVpESnpxOA",
-          "title": "Por que Kaliningrado é alvo de tensões crescentes na Europa? Entenda",
-          "title_pt": "Por que Kaliningrado é alvo de tensões crescentes na Europa? Entenda",
-          "summary_raw": "",
-          "summary_pt": "Por que Kaliningrado é alvo de tensões crescentes na Europa? Entenda",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-13T10:02:37-03:00",
-          "fetched_at": "2026-12-13T11:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "b6dc40aa65dc8dd9",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2hDd21MWEtvTHBMSldVeHA5QS1fYldGT1VmZDB1YlA3cDlRLWZyZVZfZTZvUlpWWWVyTTExbnhpQTNGcWcwTk4ta2xRQXRaaDJtc3ZmcEhGVXhoZkdpUFAxMEl1Yy1sMlFia04wZVUtSTVnWF9oMUp6Sk5KSEpYWVlhcmxxSUZSRkJaSG8wbXhESGhOTmRaWXh5LXlfTVpkQzRKMFJzZ242ckRPV0szbVJmcGpIbDBfM3c",
-          "title": "Mais drones e menos tanques: Novas tecnologias moldam exército da Dinamarca",
-          "title_pt": "Mais drones e menos tanques: Novas tecnologias moldam exército da Dinamarca",
-          "summary_raw": "",
-          "summary_pt": "Mais drones e menos tanques: Novas tecnologias moldam exército da Dinamarca",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-13T10:00:09-03:00",
-          "fetched_at": "2026-12-13T11:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "24b334e5c79b4c42",
-          "url": "https://www.poder360.com.br/poder-china/produzir-carro-eletrico-na-china-custa-35-menos-que-na-europa",
-          "title": "Produzir carro elétrico na China custa 35% menos que na Europa",
-          "title_pt": "Produzir carro elétrico na China custa 35% menos que na Europa",
-          "summary_raw": "Montadoras no país gastam US$ 20.000 por unidade, ante US$ 31.000 das europeias; bateria é peça central dessa diferença",
-          "summary_pt": "Montadoras no país gastam US$ 20.000 por unidade, ante US$ 31.000 das europeias; bateria é peça central dessa diferença",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-13T10:00:08-03:00",
-          "fetched_at": "2026-12-13T11:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "ff8dfd55c0a4f56d",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2Z5YmoyMnJycEhaWFp5WlVxQV9NaU1TZ3FkaEkwcVJqZG1tOUJYbDRBeURuZmdhRVFZRU9Qd2NfamxOUzNRckJDRlVnWjRwMUljSUcwX2ZPek1HVm1ZU0R5ZXhFWkhET0JwOWJPb0sxRmRlejA0UGNwVkJwa3drRWIta3RMd3RtWEM1T0JEQngtSGRpNThicXA5VG5tSWgzQ2hRLVhNOF9xclk",
-          "title": "Bunkers gigantes na Polônia abrigavam o trem blindado de Hitler",
-          "title_pt": "Bunkers gigantes na Polônia abrigavam o trem blindado de Hitler",
-          "summary_raw": "",
-          "summary_pt": "Bunkers gigantes na Polônia abrigavam o trem blindado de Hitler",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-13T10:00:01-03:00",
-          "fetched_at": "2026-12-13T11:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "783cc8665a546b0e",
-          "url": "https://www.poder360.com.br/poder-sustentavel/para-santarem-tem-2a-morte-por-intoxicacao-causada-por-queimadas",
-          "title": "Pará: Santarém tem 2ª morte por intoxicação causada por queimadas",
-          "title_pt": "Pará: Santarém tem 2ª morte por intoxicação causada por queimadas",
-          "summary_raw": "Desde novembro, o município paraense decretou situação de emergência por causa dos focos de incêndio na região",
-          "summary_pt": "Desde novembro, o município paraense decretou situação de emergência por causa dos focos de incêndio na região",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-13T09:59:21-03:00",
-          "fetched_at": "2026-12-13T11:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas"
-            }
-          ]
         }
       ]
     },
@@ -470,6 +470,40 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "7a71d5d16932584b",
+          "url": "https://mercadoeconsumo.com.br/13/12/2026/noticias-varejo/so-91-dos-contatos-de-compra-nos-canais-digitais-viram-vendas",
+          "title": "Do total de contatos de compra nos canais digitais, apenas 9,1% viram vendas",
+          "title_pt": "Do total de contatos de compra nos canais digitais, apenas 9,1% viram vendas",
+          "summary_raw": "O consumidor procura as marcas pelos canais digitais, mas a conversa nem sempre termina em venda. Segundo levantamento da Cxpress, apenas 9,1% dos contatos classificados como compra chegam à efetivação do negócio. O estudo analisou cerca de 878,5 mil tickets iniciados por clientes de 106 empresas entre janeiro e outubro. O WhatsApp é o principal […]",
+          "summary_pt": "Apenas 9,1% dos contatos de compra realizados por canais digitais são convertidos em vendas efetivas. O dado consta em levantamento da Cxpress.",
+          "source": "Mercado & Consumo",
+          "source_domain": "mercadoeconsumo.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-13T15:00:28-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "6347b666fc3f6d25",
+          "url": "https://mercadoeconsumo.com.br/13/12/2026/industria/elly-lilly-ve-brasil-como-estrategico-e-quer-pais-em-seu-top-5",
+          "title": "Elly Lilly vê Brasil como estratégico e quer País em seu ‘top 5’",
+          "title_pt": "Elly Lilly vê Brasil como estratégico e quer País em seu ‘top 5’",
+          "summary_raw": "O que começou como uma revolução nos consultórios médicos rapidamente se transformou em um fenômeno de negócios trilionário, redesenhando o mapa da indústria farmacêutica global. No centro dessa transformação está a americana Eli Lilly, que surfou essa onda como ninguém e agora faz as contas para dar o próximo grande passo por aqui. A Elly […]",
+          "summary_pt": "A Eli Lilly considera o mercado brasileiro estratégico e busca posicionar o país entre os cinco principais de sua operação.",
+          "source": "Mercado & Consumo",
+          "source_domain": "mercadoeconsumo.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-13T14:06:23-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "4ab33301b9652904",
           "url": "https://braziljournal.com/conselhos-ao-meu-filho",
@@ -733,6 +767,125 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "4d54420526fc3732",
+          "url": "https://www.infomoney.com.br/mercados/kashkari-do-fed-diz-nao-estar-vendo-sinais-de-que-o-setor-de-ia-seja-uma-bolha",
+          "title": "Kashkari, do Fed, diz não estar vendo sinais de que o setor de IA seja uma bolha",
+          "title_pt": "Kashkari, do Fed, diz não estar vendo sinais de que o setor de IA seja uma bolha",
+          "summary_raw": "Segundo ele, empresas estão encontrando usos significativos e ganhos de produtividade com ‌a tecnologia",
+          "summary_pt": "Neel Kashkari afirmou que o setor de inteligência artificial não apresenta sinais de bolha. Empresas relatam ganhos de produtividade com a tecnologia.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-13T15:21:15-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "2504caaaf7d4f2d1",
+          "url": "https://www.infomoney.com.br/mundo/juiza-proibe-projeto-de-campo-de-golfe-de-trump-em-washington",
+          "title": "Juíza proíbe projeto de campo de golfe de Trump em Washington",
+          "title_pt": "Juíza proíbe projeto de campo de golfe de Trump em Washington",
+          "summary_raw": "Presidente sofreu novo revés para sua campanha de reurbanização da capital dos Estados Unidos",
+          "summary_pt": "Uma juíza barrou o projeto de um campo de golfe associado a Trump em Washington. A decisão representa um revés para planos de reurbanização na capital.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-13T15:06:51-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "7a153423498661dc",
+          "url": "https://www.seudinheiro.com/2026/politica/lula-viaja-aos-eua-com-agenda-de-reunioes-com-china-mexico-e-canada-encontro-com-trump-esta-no-radar-davs",
+          "title": "Lula terá encontro com Trump? Presidente viaja aos EUA para cúpula do G20; confira a agenda de reuniões",
+          "title_pt": "Lula terá encontro com Trump? Presidente viaja aos EUA para cúpula do G20; confira a agenda de reuniões",
+          "summary_raw": "Em transmissão realizada no sábado, Lula manifestou ainda interesse em conversar com os presidentes dos Estados Unidos, China e Rússia",
+          "summary_pt": "O presidente Lula viaja aos Estados Unidos para participar da cúpula do G20. Ele manifestou interesse em dialogar com líderes internacionais.",
+          "source": "Seu Dinheiro",
+          "source_domain": "seudinheiro.com",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-13T15:04:00-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "519f7a71f0a65e30",
+          "url": "https://www.infomoney.com.br/business/italac-assina-contrato-para-adquirir-ativos-da-rezende-e-entrar-no-nordeste",
+          "title": "Italac assina contrato para adquirir ativos da Rezende e entrar no Nordeste",
+          "title_pt": "Italac assina contrato para adquirir ativos da Rezende e entrar no Nordeste",
+          "summary_raw": "Segundo o comunicado, aquisição permitirá à empresa ampliar sua capacidade produtiva e expandir o portfólio",
+          "summary_pt": "A Italac firmou acordo para comprar ativos da Rezende, marcando sua entrada no mercado nordestino. A medida visa ampliar a capacidade produtiva da marca.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-13T14:46:00-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "2f04758e228cafd6",
+          "url": "https://www.infomoney.com.br/politica/bad-bunny-recusa-convite-para-posse-de-lula-por-conflito-de-agenda",
+          "title": "Bad Bunny recusa convite para posse de Lula por conflito de agenda",
+          "title_pt": "Bad Bunny recusa convite para posse de Lula por conflito de agenda",
+          "summary_raw": "Cantor porto-riquenho foi sondado pelo governo, mas sua equipe informou que ele não poderá viajar ao Brasil",
+          "summary_pt": "O cantor Bad Bunny recusou o convite para a posse de Lula devido a conflitos de agenda. A equipe informou que ele não poderá comparecer ao evento.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-13T14:44:20-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "960753948f7cd5ac",
+          "url": "https://www.infomoney.com.br/brasil/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+          "title": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+          "title_pt": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+          "summary_raw": "Rio também é principal destino de turismo esportivo na América do Sul",
+          "summary_pt": "A capital fluminense foi premiada como o melhor destino de praia e principal polo de turismo esportivo na América do Sul.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-13T13:51:56-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "2645dfecace0bc04",
+          "url": "https://www.infomoney.com.br/mundo/vietna-reduzira-a-zero-as-tarifas-sobre-produtos-industriais-dos-eua-diz-greer",
+          "title": "Vietnã reduzirá a zero as tarifas sobre produtos industriais dos EUA, diz Greer",
+          "title_pt": "Vietnã reduzirá a zero as tarifas sobre produtos industriais dos EUA, diz Greer",
+          "summary_raw": "Decisão é parte de um acordo comercial a ser assinado pelos dois países no Grupo dos 20",
+          "summary_pt": "O Vietnã planeja zerar as tarifas para produtos industriais norte-americanos como parte de um acordo comercial bilateral.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-13T13:34:40-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
         {
           "id": "c92e92599307fbf7",
           "url": "https://www.infomoney.com.br/mundo/papa-leao-nomeara-os-primeiros-sete-cardeais-de-seu-papado-incluindo-arcebispo-de-ny",
@@ -1038,125 +1191,6 @@
           "fetched_at": "2026-12-13T09:30:36-03:00",
           "boosted": true,
           "ai_processed": true
-        },
-        {
-          "id": "76ac458999be8f5d",
-          "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-dolar-e-bolsa-seletiva-o-mapa-de-2027-tracado-no-onde-investir-infomoney",
-          "title": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
-          "title_pt": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
-          "summary_raw": "Economistas, gestores e advogados que passaram pelo evento esperam um ano de atividade fraca e juros altos e recomendam renda fixa, seletividade na Bolsa, diversificação internacional e revisão do planejamento tributário",
-          "summary_pt": "Economistas, gestores e advogados que passaram pelo evento esperam um ano de atividade fraca e juros altos e recomendam renda fixa, seletividade na Bolsa, diversificação…",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-13T08:00:00-03:00",
-          "fetched_at": "2026-12-13T09:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "e2958fe5e4c69f32",
-          "url": "https://www.seudinheiro.com/2026/colunistas/o-incentivado-dos-fundos-em-tempos-de-alta-da-tributacao-este-investimento-te-ajuda-a-driblar-o-leao-julw",
-          "title": "O incentivado dos fundos: em tempos de alta da tributação, este investimento te ajuda a driblar o Leão",
-          "title_pt": "O incentivado dos fundos: em tempos de alta da tributação, este investimento te ajuda a driblar o Leão",
-          "summary_raw": "As vantagens tributárias dos fundos de previdência os colocam à frente de investimentos tradicionais, mas é preciso escolher um bom plano",
-          "summary_pt": "As vantagens tributárias dos fundos de previdência os colocam à frente de investimentos tradicionais, mas é preciso escolher um bom plano",
-          "source": "Seu Dinheiro",
-          "source_domain": "seudinheiro.com",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-13T08:00:00-03:00",
-          "fetched_at": "2026-12-13T09:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "84add93ce699a83d",
-          "url": "https://www.bloomberglinea.com.br/estilo-de-vida/michelin-ambulante-como-este-executivo-do-vinho-criou-um-guia-com-1137-restaurantes",
-          "title": "‘Michelin ambulante’: como este executivo do vinho criou um guia com 1.137 restaurantes",
-          "title_pt": "‘Michelin ambulante’: como este executivo do vinho criou um guia com 1.137 restaurantes",
-          "summary_raw": "Acostumado a receber pedidos de recomendações de amigos e conhecidos, Luli Dias, sócio da Épice, transformou a experiência acumulada em cerca de 40 viagens por ano em um guia com restaurantes em 42 países, que dispensa estrelas e notas, restringe o acesso de novos usuários e permite até encontrar vinhos específicos por faixa de preço",
-          "summary_pt": "Acostumado a receber pedidos de recomendações de amigos e conhecidos, Luli Dias, sócio da Épice, transformou a experiência acumulada em cerca de 40 viagens por ano em um guia com…",
-          "source": "Bloomberg Línea Brasil",
-          "source_domain": "bloomberglinea.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-13T07:52:09-03:00",
-          "fetched_at": "2026-12-13T09:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "29b1f86b95538a27",
-          "url": "https://www.infomoney.com.br/business/global/jaqueta-de-michael-jackson-usada-em-thriller-e-leiloada-por-us-133-milhoes",
-          "title": "Jaqueta de Michael Jackson usada em “Thriller” é leiloada por US$ 13,3 milhões",
-          "title_pt": "Jaqueta de Michael Jackson usada em “Thriller” é leiloada por US$ 13,3 milhões",
-          "summary_raw": "Peça bate recorde como a roupa usada em um videoclipe mais cara já vendida em leilão; valor supera em sete vezes o preço alcançado em 2011",
-          "summary_pt": "Roupa utilizada por Michael Jackson no clipe de Thriller atinge valor recorde em leilão internacional.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-13T05:00:00-03:00",
-          "fetched_at": "2026-12-13T05:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "ddbc6f40d262988b",
-          "url": "https://www.infomoney.com.br/business/global/em-meio-a-tensao-no-golfo-persico-museu-guggenheim-de-us-1-bilhao-abre-as-portas",
-          "title": "Em meio à tensão no Golfo Pérsico, museu Guggenheim de US$ 1 bilhão abre as portas",
-          "title_pt": "Em meio à tensão no Golfo Pérsico, museu Guggenheim de US$ 1 bilhão abre as portas",
-          "summary_raw": "Projetado por Frank Gehry, o novo museu de Abu Dhabi levou duas décadas para ficar pronto e foi inaugurado após meses de ataques iranianos e ameaças de uma nova guerra na região",
-          "summary_pt": "Novo museu Guggenheim é inaugurado em Abu Dhabi após duas décadas de planejamento.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-13T05:00:00-03:00",
-          "fetched_at": "2026-12-13T05:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "40f9df630cbcb05a",
-          "url": "https://www.infomoney.com.br/mercados/por-que-a-kodak-esta-trazendo-de-volta-uma-tecnologia-de-quase-100-anos",
-          "title": "Por que a Kodak está trazendo de volta uma tecnologia de quase 100 anos?",
-          "title_pt": "Por que a Kodak está trazendo de volta uma tecnologia de quase 100 anos?",
-          "summary_raw": "A empresa anunciou que retomará a produção de microfilmes, em meio ao crescente interesse por registros analógicos diante das preocupações com ataques cibernéticos e perda de dados",
-          "summary_pt": "Companhia retoma a fabricação de microfilmes devido à busca por segurança contra falhas digitais.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-13T05:00:00-03:00",
-          "fetched_at": "2026-12-13T05:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "b0a270371ddc2870",
-          "url": "https://www.infomoney.com.br/business/diageo-brasil-laboratorio-inovacao",
-          "title": "Como o Brasil se tornou um laboratório de inovação para a Diageo",
-          "title_pt": "Como o Brasil se tornou um laboratório de inovação para a Diageo",
-          "summary_raw": "Da criação de um gim inspirado na cultura carioca ao desenvolvimento de uma tecnologia contra bebidas falsificadas, mercado brasileiro influencia a estratégia global da multinacional",
-          "summary_pt": "Mercado brasileiro inspira novos produtos e estratégias globais para a multinacional de bebidas.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-13T05:00:00-03:00",
-          "fetched_at": "2026-12-13T05:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -1166,6 +1200,57 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "749e65eebf717841",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSC1Mb213Q242ZThKajhsaGlLeS1YLUlRMFJIVF9Xd1JXcjM1MmxPblNLZ2tiNjUwMWNvNHlPX241Y2ROZ1plU19ERXdIa2dqWDN4MzhtbF9pZ2JGYTA1Z3lIREdNelFUb1g0Njh3eGRhTm9jb0xxRW1LQmxrNG1FWkVIUm9qSGxLNzJHZXhpSkdLbk9ILVE",
+          "title": "7 dicas que transformam o ChatGPT em um assistente completo no Android",
+          "title_pt": "7 dicas que transformam o ChatGPT em um assistente completo no Android",
+          "summary_raw": "",
+          "summary_pt": "Lista traz recomendações para otimizar o uso da ferramenta de inteligência artificial em celulares com o sistema Android.",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-13T15:00:00-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "8337986fed763f19",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oMjAzcjAzTmtvVHFUS0ZMNjdYSlBjSmFrLUExLV9jdXQtT0gyWkhSVk9wdjE0d0lIbVFoTTZ3a25ZSVg5aFRmcmhwME5xSXBIZEptVmxmZG55cjk4R1U2WHF3b0VYQ3FJQjQwSXBDYXF0Zw",
+          "title": "Vem aí a Big Tech brasileira? Entenda a proposta do IBGE",
+          "title_pt": "Vem aí a Big Tech brasileira? Entenda a proposta do IBGE",
+          "summary_raw": "",
+          "summary_pt": "O IBGE apresentou uma proposta voltada ao desenvolvimento tecnológico nacional. A iniciativa debate a criação de uma estrutura de grande porte no setor.",
+          "source": "Capital Política",
+          "source_domain": "capitalpolitica.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-13T14:10:00-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "73bb2afdbee38427",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSEVidElVdFRiSWZIYlNfSTBrMDVsci01ZUtEVzRVbFZvYUNwX0F6SHRtMFp3ajBwYkFYYXBFN1BZb215Nk4zRE5qaEhkSnUzRURZR0E3OHlrZU8xczFmdUFKV3RPVDd1NzB4c19EbEYyQ0lHMGdxd2xwbmdCXzUyWFBlS3BSaGZPelE",
+          "title": "Jornal das IAs: o Painel abre uma seção para a era da IA",
+          "title_pt": "Jornal das IAs: o Painel abre uma seção para a era da IA",
+          "summary_raw": "",
+          "summary_pt": "O veículo inaugurou um espaço editorial dedicado exclusivamente aos desdobramentos da inteligência artificial. A seção abordará os impactos da nova tecnologia.",
+          "source": "Painel Político",
+          "source_domain": "painelpolitico.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-13T14:07:52-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "d827bfd1ec48f6d5",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY21qWUo4Xy1lX3FCQUNTQ1lOUVpCQ09JNG1JeUhjNWYyX0I4ZlZySXhpWWd0RHhFNUhuMHFTOE5OVW55bFJwd2tRbGdJVjMyRnVzTG5mcmp0bktrUXI0cUY4WndHY3N6TDYtdDNCRGlKQnJ2bmRRb3doeUNPUXJ3UWNndmhyNTdpX3FZXzBtS2lDdzFfYmtXNkZNaDllTkt0QkRHSmlRVlFGbW1pS2J4Nw",
@@ -1178,9 +1263,32 @@
           "lang": "pt",
           "section_id": "tecnologia-inovacao",
           "subtopic": null,
-          "published_at": "2026-12-13T13:28:36-03:00",
+          "published_at": "2026-12-13T13:30:37-03:00",
           "fetched_at": "2026-12-13T13:30:33-03:00",
           "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Jornal Metropolitan",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDVCN2VoRVVIN2ZEY3RQTFpVS0Nia0l2WWdIbW9Hbi1URWN0TUs3ZHJ1Vmgwek00TlNRZ3Z3NjZJRE1tRVpfeUo3XzZUV0djVm1SWE85el9mYUo0X1YtSkpMT0VrMzBZYUhvTFh4dlVZUFNZZWg1YmM4MnBHRURtX3Y4elZwSXVVOW5zQkZR"
+            }
+          ]
+        },
+        {
+          "id": "cee7a431db660ed0",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDd1MXVVVWZ5WEFKMnFmczh6T001Y29UNW0wN3J2N19DblNMWmVqS01QZXo2R0N3N2J6cEd2cDBXdUZ6WThvVlRsMWRadlJSeWR1MFJ4X084RnB5RmtldW5wVnhseEZzU1pQTmg3V0Q2b1dUSFM1bzlENUhMaDViWEpkN0EwR2pCRGJRRVNtOEEtUnlBOWpkUnRDRDBGSmJCTGZpT1N1TjZBakRaSkFnQQ",
+          "title": "Ataques cibernéticos aumentam no mundo e inteligência artificial amplia ameaças",
+          "title_pt": "Ataques cibernéticos aumentam no mundo e inteligência artificial amplia ameaças",
+          "summary_raw": "",
+          "summary_pt": "Relatórios globais indicam crescimento nos ataques cibernéticos, impulsionados pelo avanço da inteligência artificial.",
+          "source": "Vero Notícias",
+          "source_domain": "veronoticias.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-13T13:30:00-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
           "ai_processed": true
         },
         {
@@ -1297,7 +1405,13 @@
           "published_at": "2026-12-13T12:04:13-03:00",
           "fetched_at": "2026-12-13T13:30:33-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Poder Goiás",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3psb01KZW9VRHRuMlA1UkJMd0k5c1NrcnBvZWlRaFZreGM2MlJmUU5nMWd3VDdQREs3SERFdUkzNFIzc1dtRGVLSDhJSWJoOW93clVnYzROME9GWFNLQUdWS2hFd05SaEd4MXB5RFBSQ1VGWUlnT3hrQ0NrR0lUYUZ1Y09KdlJnTXh2dHAzRURBYi1wZlB0R0trX2JtRWxvRDZYRjJMTlJVckJBTnhBc25nUEY5bFZ0cXZNa1BhU1o3amVQMDV0UC1HOVg"
+            }
+          ]
         },
         {
           "id": "8bcdd651a3ba6a32",
@@ -1351,6 +1465,23 @@
           "ai_processed": false
         },
         {
+          "id": "6a122f62f55fe437",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjRuYnVBblBsU2RuRzFjbVFkeXhBVkw2bjlKZWR0QnFFeUJiVVZxT2FtYVpkdElLOG9FUV91LUhkR3BTT1lKZWlmYkdpQVJuVWdlOGFMYWNZVDhHdlJuUGxrRHhadzRVLTVjQlFxOFdqaHFGODJPaDlzUV9hRm81ZG5LZjFYM1AxbmVreWdR",
+          "title": "E se a IA não tomar o controle, mas a gente entregar?",
+          "title_pt": "E se a IA não tomar o controle, mas a gente entregar?",
+          "summary_raw": "",
+          "summary_pt": "E se a IA não tomar o controle, mas a gente entregar?",
+          "source": "Fast Company Brasil",
+          "source_domain": "fastcompanybrasil.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-13T11:42:06-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
           "id": "298a3be925c1a968",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTA4VVZ5cDlVaVdlN1pmSUhWQ25zdnJlQ05BcmtvOVZ3VUo1Mk9STHBJWWpWT0VONlpxMFJMckNraXc1bjFPUm43bVRiYzluT1ZOLWY0Wkl2RXpDdHB4U0FUejVtOF9yN2xsLVc1YzYzRUlqMjgxSUU5Q3FOZlVnQXFjd2VvQ3FnQmdXU0psSENzTkRKREFj",
           "title": "Enfermeiros da Kaiser anunciam dois dias de greve contra a IA",
@@ -1387,10 +1518,33 @@
             {
               "name": "Poder360",
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUVVrSlN4RTBVV2ViZ0V2WDlsUlBxTlMyZnhHRkw4QlBNOVdKaUU3Ri1tZDh2dkh4OHhHQktqbHBOUTZnVGZPVENIaDRsNWtaT0FaSnJoV19ScUYzWmw1eGp4eWdBRHpUMXJvMHVwd2tNZVRJMy1ZSEZPNVB3aXpHdUdwR2NaWFV2cTlDWGM2R1E5YnRpNlNTWXBVVHZ4S0xqLUdBUEdmcXZET2RSb1lGSw"
+            }
+          ]
+        },
+        {
+          "id": "adf96310f0a994e9",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYjJCaDBRaFlHTGhUX2VsVEZCVEZoZ3A4dDRWYzNBeDVLSVBoc3dnSGZLWHBKZUdlc3JqbHk4d1RTcGY4X3MzdXJVS0FZLUgxdkxZWlBJZ0NNRkFZVmF1VXRLM0dMUjdZTGlKeEVWNEhrTmFfbVBHX28ya2U2eE5GSEUyMmgtOElKeUdSaU5JY3NOYVE",
+          "title": "Lições ancestrais africanas para a inteligência artificial",
+          "title_pt": "Lições ancestrais africanas para a inteligência artificial",
+          "summary_raw": "",
+          "summary_pt": "Lições ancestrais africanas para a inteligência artificial",
+          "source": "Meer | English edition",
+          "source_domain": "meer.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-13T11:15:55-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "G1",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ08tdEFPd0RSWjloei1HMW9DWW5Eci1JSjhNOXpHeV9tTGxPMlpIU0c5aXZYOUpjYllEd09xQmRnVEl5WTlWQzNpcVVyTHVDUGxfczFGVVpqakZZWFVweWZyNTNlZThQMGVQUVZ1ckNaa2NwbFk4MUl2b0NfZGtHOHFjYXh1YnNiTkxVVHhSWk9iWU1IdGcxLTJTRFVkSGgwS05PalMzejVENlZXajA2UHVQUjI2bUhsYTdxV29xQUzSAc8BQVVfeXFMUG0zOWZKaEFCejBwUHZjWjdVWmNQdmJrR0tMYXRQT0RkUlB5NndjWU03QXZ6VzlKcnljcGJ0aGdBYkg2eDh5UV9Kc1JZaDlxU09FbUtEaDF3WGh6QmZzRTNORDBMTURJUktONXgxNHVrZElHRWdVcHlCNE5jeUhRLTF3Y0pBem1Qb19KQVR5RDBKLU0xWnctRU5uUkotRFJsSUhELVRtb3hpVHV6ckFwWWNNblZQQWpTb0tBcURYOXoxcjJhVWpDX0hORm9PLVdj"
             },
             {
-              "name": "Poder Goiás",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3psb01KZW9VRHRuMlA1UkJMd0k5c1NrcnBvZWlRaFZreGM2MlJmUU5nMWd3VDdQREs3SERFdUkzNFIzc1dtRGVLSDhJSWJoOW93clVnYzROME9GWFNLQUdWS2hFd05SaEd4MXB5RFBSQ1VGWUlnT3hrQ0NrR0lUYUZ1Y09KdlJnTXh2dHAzRURBYi1wZlB0R0trX2JtRWxvRDZYRjJMTlJVckJBTnhBc25nUEY5bFZ0cXZNa1BhU1o3amVQMDV0UC1HOVg"
+              "name": "Conexão Safra",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdy1Zdk1YdEx6WlNQM3ZYR01hb2dOQ0h6T0pqRjYzU0Vnbk1MQUhDdXVPb1AzRlZkWktfMFBQWGZULXU1WV85NzRFN0NrUkRjM0dLdDFhQU1jbGkxUm9GOWdQQXVJeEdINmgxUXducV91V2dSSXduTS1Bdm9QbjR3WHFiMWM2TmM4VjFXekJZWThFUWZJTHNkVWx4WG9ZUFVTbFdKcDlmeE1PYVlHVkxvUVpPN0g2UQ"
             }
           ]
         },
@@ -1480,6 +1634,33 @@
           "ai_processed": true
         },
         {
+          "id": "53e1c530b62cee77",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUtzUUVLVldNYzZyN0JhMXFXd0dlNFhIdzY0dTFqQmFESHdNMVhHYUw4QXFSczBsN3B4VDNQUEk0elRibTR2X2o4eEpBMFg1dTdoVXNPN0V5ak9pZVVoTDgwandfNWtMYkhYMEcweGhPZjBaS19LazFxTGtzdm42cGpfWWVyR1B4eHlsR2NSLS1oVldqXzdWR0R0WFlwUEZseGlWZWhBeTJNWG1FdmtCcDFfVQ",
+          "title": "Série de Harry Potter será feita sem inteligência artificial, diz diretor",
+          "title_pt": "Série de Harry Potter será feita sem inteligência artificial, diz diretor",
+          "summary_raw": "",
+          "summary_pt": "Série de Harry Potter será feita sem inteligência artificial, diz diretor",
+          "source": "Critical Hits",
+          "source_domain": "criticalhits.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-13T09:39:06-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "IGN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc3ZQLWZWb09mVXg5WDRaQkI5TUlGT0xnQUQtN1NIaHdBYTdtSUVQV1M1LUFqTVJTUVdORmRzdG1yaEVUSHVxOHNnUjczZngydmpoZzRoTGwtRUVDcHZldDljNVpkYnBmMWZMdDBOSnZOYTZrUEE5Tjc3elZjMGV4YVZtMUExTERkWU14V0U5a1BnNWVFb21sdXl0bTNaOFRMdklRMThScVRxa24xcVdqSTFPODNfaVpPNXZUTllfelVLMW9WYTVlN2x5Zmk"
+            },
+            {
+              "name": "Hoje em Dia",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWlNteTZCRmV0MEhiaFRobGxMYkpQRjdoSUpRTGRMa0Vxakh5eDhwMTc4Zk9MRlFFbDN3WGdyYU50OUFHMWdmX0lxUWhQd2VkUm5URnNCdW02QUU0dUJVVXcwX2JxSlc4a0FNazBxMWJZaWIwMEItYngzWUxDT1VRYU95OTlIS1dkUjJ0NzVuQ0gwM2dIZzlVU1g4WndxMFRzeEZzdDl0Ri1DbDg2VkgzcERNbklNbjB4cnFPaVNrcmNiTHhaWkwzMmQ0T2FFT1VRaGFqeHVscGxPQmllWWtLWk11ZjdDdkEyZHc"
+            }
+          ]
+        },
+        {
           "id": "68178500e91782fb",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTFWVTZqV1cwUDB4MVJhTjBhNnMycUxRSXkyOUptZXZWWUkxNzl1OGRzQnk5MWttcFp2S1JZWXhQX2xMUndCR0pUNHZudVI3c3M2NFczUEYwSlVoOFE5Q0xlS2djVkJ0WFBmdXJVcjVIbmpXaGlYWU5pczZscEoyS3QyM0dwZ0k",
           "title": "Recife recebe Instituto Nacional de Inteligência Artificial e pacote de R$ 145 milhões em investimentos federais do MCTI",
@@ -1501,125 +1682,6 @@
               "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaFBaazJHRmRrR2hpMjZKR3EzVkFwdW9wTXBzSmVET0RDVnpYekFpTXJ3RHlmRWItNW5GSzR4MEExcHdqeVpZM1ZWWmFKaGwtU2VRaVZ3MWlWT1Z5Y2lQdldCcHdpQVN2WDdUbWlhbzVVVGNCSXltMHdvZ3BwUVNmWkhuMGllLW5MVURNV1RaMkpJQzMzRTZSVWdnWlZZT0RaNHdwQVA1czhVX1E3emFsdFc0RHBUQXF5UmRkWF84cllGZTZ0Ull6cjRWOGlkVlBxNzFhOENDV3J6RndYTVRUVmNSdmZZVjlYWFFjRWVzUW0xYXptV1BEOWtMLWltdEJlYmgwR3ZSM3RxdzBvSXBTckFTMF9FbThsVFE"
             }
           ]
-        },
-        {
-          "id": "3c8e9971aa0054a9",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMmNYQlhKQnk5eWJZejRCQ1hRa1VmcG9xRDFGSlZ1OFFWUFZwekJpWGRDV0JkbE1JSF8tMTAxRHpaR0VwVUpsSThIeVVnSHN0M2xQYlZxdTRhWDAwTnoyLU80VDhqZTBWVFRnS0ltdEpzb0lIZVp3MEQ0Z0tRT1Y0ajZZTk1LVEJQcm9GeFdaR1RLUQ",
-          "title": "7 melhores filmes de suspense dos anos 1970 que são obras-primas",
-          "title_pt": "7 melhores filmes de suspense dos anos 1970 que são obras-primas",
-          "summary_raw": "",
-          "summary_pt": "Lista destaca sete produções marcantes do gênero de suspense lançadas na década de 1970.",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-13T08:30:07-03:00",
-          "fetched_at": "2026-12-13T09:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "39483ea117189393",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2Q5a2JaYmNVZkw3eDJ1d3lWOXdHMnRfOWluRkx6TWRPN2tmdDFGU21vLVlkR18yTVhtdlBDRnhDS2h3enlKRW9HQzRBYWhpYVFVbUhuVS1nWnpTeDZOOHBXNHV3UVNybzEzQ19vUllla2tDR2FTc2NUbm0xcE9pSkdWd3JXY1Y0S2RYek5KVXpPVVp1ejNEM2NTaHh4VGFJYXVmWFhpcw",
-          "title": "Como identificar câmeras escondidas no Airbnb e hotéis?",
-          "title_pt": "Como identificar câmeras escondidas no Airbnb e hotéis?",
-          "summary_raw": "",
-          "summary_pt": "Como identificar câmeras escondidas no Airbnb e hotéis?",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-13T08:00:00-03:00",
-          "fetched_at": "2026-12-13T09:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "587dfcdd99cfb3b1",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWpSUWVtSnR6MzRUZ1pUc2dyMXoyZWc5LUNvZ095LVpZTVlMdmJ3WkdJVG85bnFEZXVQT1l2V0tHa01MSXQ5aldfeXRvQzFHTnBvNEZyRDF2NUdiRWd3bjdZZnpZckdkaXh4QUFheVhYUXZWVTRKeXFSU0MzMGZUREQ2UUhId2k4NDh2QW40enNYS2RmQlFWVllPYzVKbk0",
-          "title": "O que Frankenstein tem a ensinar à IA",
-          "title_pt": "O que Frankenstein tem a ensinar à IA",
-          "summary_raw": "",
-          "summary_pt": "O que Frankenstein tem a ensinar à IA",
-          "source": "A Tribuna",
-          "source_domain": "atribuna.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-13T07:48:00-03:00",
-          "fetched_at": "2026-12-13T09:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "8576964538e57b20",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWRzWWgxTmdWbHpkN3ZkbkV2XzhCblFOS0M5UnF5Nks2VFBFNGNZLXpWQ0l5S2J1QmlkN3N1SDVrYnRrUjJEMzdaYkYtWVBkZWhJYU52V0N3dkpZaXNXV1ZsOFo1Qlg5cjdGeVhuTjFZczdQYVlyeTBZTllLbTRBeFNDWk5ySnBTLVJTa2luVV9nYVlGbFlRMURMYl9HNEYtY1h0TjN0cTRqdw",
-          "title": "Lavar roupa com água quente ou fria: qual opção limpa melhor e gasta menos?",
-          "title_pt": "Lavar roupa com água quente ou fria: qual opção limpa melhor e gasta menos?",
-          "summary_raw": "",
-          "summary_pt": "Especialistas avaliam as diferenças entre lavar roupas com água quente ou fria em termos de eficiência de limpeza e consumo de energia.",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-13T07:00:00-03:00",
-          "fetched_at": "2026-12-13T07:30:31-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "661c3ec940b6cf5c",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMXZnRVExdDZwYm1mTEFGNlBrUm1udkxsNV9kcFhsLWd0WGZpSTdCbWVlSmFqR29rX2hFamNTM1hGaUR1OGgzeTBrMVJ0ZFgwSGRfTThtVjhiVXQxckF2enc0OE9qZl9ad2txaHVNMWhtX0dlejBYZXJmWjJKTFJkTVR4dUpyZFJpb01QakR2am1hLUZMVTNLdGRQejU",
-          "title": "Gerdau conquista prêmio de sustentabilidade com projeto que gera R$ 4,4 milhões em Ouro Branco",
-          "title_pt": "Gerdau conquista prêmio de sustentabilidade com projeto que gera R$ 4,4 milhões em Ouro Branco",
-          "summary_raw": "",
-          "summary_pt": "Gerdau conquista prêmio de sustentabilidade com projeto que gera R$ 4,4 milhões em Ouro Branco",
-          "source": "Cidades e Minerais",
-          "source_domain": "cidadeseminerais.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-13T06:58:00-03:00",
-          "fetched_at": "2026-12-13T09:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "0ccc108d9fdc3fd6",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdlRPcWhib1pVaEhwUlQ3VUhkeDE0QWxmQmZsczR2YnIzN2RlRFhpVkhuQzkxQl9XZnoxeWVra0lSWUlyRzMyQzVsaGhjcDBMY3A2ekZQNkY1d3l2UFVIemgtTmhqSXV2TlJxakJVcDVqdXNTQTRNMUR0SFh3TVgyZktRZEZvQkVmaDRtc2ZWRzA1cHBoOTZibkNUT0JKeGdOZGtNVTJVdFIwUGNndC1jVTYwbjNVdTFNY3BNZ3daS3lrM1VIVzJkWVRCYUNrQkhXd3hKZE1WclJ4cFVlaGVSUWdtdDNSc3NMTFE",
-          "title": "Onde investir lá fora em 2027? XP vê lucros corporativos e inteligência artificial como principais vetores globais",
-          "title_pt": "Onde investir lá fora em 2027? XP vê lucros corporativos e inteligência artificial como principais vetores globais",
-          "summary_raw": "",
-          "summary_pt": "A XP aponta lucros corporativos e inteligência artificial como os principais vetores globais para investimentos internacionais em 2027.",
-          "source": "Money Report",
-          "source_domain": "moneyreport.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-13T06:18:05-03:00",
-          "fetched_at": "2026-12-13T07:30:31-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "2e5b5f82bee50b01",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTTJLc0JDZHYydGkyb0pGUVUyeTFrR2drSHJqVzJsRHJzZkVMa3FCMk5UT0VhR0VCS1Y4OHZwWmNZV0NQSHJJZlRKaE12MzBibVN5TFEwQjYybTZoN3ZtbFgxUFI5SzdkRDNuSi14VjNITmpjM0JyTVNqQ3pqQUVEYXU3QnctWE50N3RpcUcyZDB4TmstWGdWX3M4WkFPOEpES1NLNW1LSjlmRmdCeW41U0JXQTctNU9UYmR3aHA4eTdTVmhyX2xvdmxKcDdFRFVqRGFVcGtzckpDOFR6QU9hVkZkM1hLdjZZ",
-          "title": "Rússia Aumenta Capacidades de Cibersegurança em Resposta a Ataques Durante Conflito na Ucrânia, Afirma Especialista Europeu",
-          "title_pt": "Rússia Aumenta Capacidades de Cibersegurança em Resposta a Ataques Durante Conflito na Ucrânia, Afirma Especialista Europeu",
-          "summary_raw": "",
-          "summary_pt": "A Rússia aumentou sua capacidade de cibersegurança em resposta a ataques durante o conflito na Ucrânia.",
-          "source": "Repórter Maceió",
-          "source_domain": "reportermaceio.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-13T06:03:00-03:00",
-          "fetched_at": "2026-12-13T07:30:31-03:00",
-          "boosted": true,
-          "ai_processed": true
         }
       ]
     },
@@ -1629,6 +1691,29 @@
       "default_open": false,
       "retention_hours": 72,
       "items": [
+        {
+          "id": "4343c5825c25ff50",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWXpZNVVjM0JvR2lETHhRUDBxOTd0c1FacHlLY1NfUzN3NE1UZTFNRDRjaV9TTHNBV1FGaV9rWE5XdllUZUQwTGJrZ05Oc0hDYS1GMzFsYjlPb3NhNGtZYmpLdEdoM2xwbUpDaGUxWE04V2JibEw3X0lMNU9zeUdEaHFxZzdEVjFnbGZRQ1hmdThWWlY4M0swMjV2NmZZUDNsWlNscnU4QmdXekszVG5nQ3dObkhKNjVmRjJCaDE2T1BSV0ZN",
+          "title": "Estudo com dados da NASA indica que queimadas na Amazônia podem ser subestimadas",
+          "title_pt": "Estudo com dados da NASA indica que queimadas na Amazônia podem ser subestimadas",
+          "summary_raw": "",
+          "summary_pt": "Estudo com dados da NASA indica que queimadas na Amazônia podem ser subestimadas",
+          "source": "Portal MPA",
+          "source_domain": "sistemampa.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-13T13:24:00-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Globo",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRGVra1dfS3dvem9nN0lSc1ZPbk9GUm1qejdHM2N2MTVqMThVNTl6NW1vV1ltUkh2cks4SzBnX28wejlud0xtaWl0LU8yd0tXUXpEYTBtekN5ZW9JTnV2VTZNYVR4a3M0eHdtZ1lQV29zUnFvLUZUbWo2TEgwSmI0OTRLTjdnaFRBMXlFZE93Y1BWS3pHLUhLbjRGMGhZZEgwcWRwTXhranQxMDY3d2E1ZzFmTVJrU1JSbk1zbU9HMzlTRldp0gHTAUFVX3lxTFB6LXVXaWUxVlFRZ1JUOTV1akh3bWkyVlEyRjhNeTROTVkyTk1UVzhaNjZqQ3NvVHNSMkZPQXFYdHlJRGY4ZVNSaFF5Rk8xbzlYSUNTNmZLbzFiQm9BU0hMZ2YtMjhmVjdKRGFnRWp3RDF5b3JCSEtTSWw3WlRTOUxqX3Zlbnptem1sMlhRR3JJcWFjcHFzQzdYa3hUZ0U1ZzM4c2RGcWJ6dGVPOFA4YURSRWhXLWZiNUx2RG9xTS1DcDNYalFsM3gwVl83dERQbTlzZGc"
+            }
+          ]
+        },
         {
           "id": "d75e0e7aa600627c",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnFHM29XcUpIZWNVQlYzclB1M0t1UkpHODNmbVg4ZGF1bjRSYUdSOVc1Y2o0Mk1KbVc4WTU0Z1BPc0lTN3hZRm14V294R005MVp6RGcyN3BaeXBFR3FkQm9XUFFGR21fRFgwNllYd3ZLc1IxRU9pdlI0NGFaTTlZWnN5UkctVEE3YU1aZnVMTXdJbHpQU0FqS3hyenFyc3FZS0tsc0xnbkZrVXhVSFVFb1Z6YUNjSGtlR19JVTNoRmZvd1E0",
@@ -1645,6 +1730,23 @@
           "fetched_at": "2026-12-13T13:30:33-03:00",
           "boosted": true,
           "ai_processed": true
+        },
+        {
+          "id": "2dfc9c92ada30989",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTmxsV2JYemxVcF9LUmNWYVVvVFo5QkVxc3NYQXBoaG1OaFRZd2tmTks0WGRMNWx4bzFuWnZ0MjIzQkozc0puRWNWbHc4Y242SUg1M0E1aUZWM09LLWxrMmUzQ3hqbHFvZEtUS2ZvZzhBemQxYXM1YzJtMG5oRTU5SDRQQk1hYnJqZlg5V0p6dDNxMVBNekYwbGpsREFmZUtIMEVuNkJCMA",
+          "title": "Espiral azul que surgiu no céu do Havaí foi causada por foguete da SpaceX",
+          "title_pt": "Espiral azul que surgiu no céu do Havaí foi causada por foguete da SpaceX",
+          "summary_raw": "",
+          "summary_pt": "Espiral azul que surgiu no céu do Havaí foi causada por foguete da SpaceX",
+          "source": "Diário do Pará",
+          "source_domain": "diariodopara.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-13T11:31:54-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": true,
+          "ai_processed": false
         },
         {
           "id": "f9f8d50ef3987fae",
@@ -1681,6 +1783,23 @@
           "ai_processed": true
         },
         {
+          "id": "34ba12657671fbd3",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zN0FyWlJRNzVhZFY2V0ZieEtzQVFlaTRYU1lqTDlHc1FvR1BkQnp3OXdrVVRZMU8xbFpZeVVRQXo4bXBIQ05pMmdMc2pNZzRlbGFCdHlUZ2ZDdTNZaFF3ZGlKLS1HVUowTXU3OWpGTTNkcHg1Zk15cnBEanlSZ2s",
+          "title": "Chuva de meteoros Geminídeas atinge pico nesta noite",
+          "title_pt": "Chuva de meteoros Geminídeas atinge pico nesta noite",
+          "summary_raw": "",
+          "summary_pt": "Chuva de meteoros Geminídeas atinge pico nesta noite",
+          "source": "40graus.com.br",
+          "source_domain": "40graus.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-13T11:07:09-03:00",
+          "fetched_at": "2026-12-13T15:30:33-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
           "id": "d7c087b2190108b0",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYnF3VVg0UHh0YjJyV1B3X09QQUt1bUdJV1JUNDN6cXp1YmxjS25GWGR3elF4T084MGoxLUVLR3dkSFF3enhiVzVlYUVfTVBpMV9UZjUwZjZOYndlMklyYkZxM1l2NTNhbVVPVlFvT1I2dzBZckgyVk14SFBqNGFHeFVreUMxMTVGcVJCOUh1ZDgwV0lfcGR1elhnVUlQZmlOb0lYVDZTTlRPSkludnd1LVZxVnN1NmkzRnhnMVNuQ1R6SHM",
           "title": "Foguete espacial cria espetáculo de cristais de gelo no céu do Havai em madrugada inesquecível",
@@ -1713,23 +1832,6 @@
           "fetched_at": "2026-12-13T09:30:36-03:00",
           "boosted": true,
           "ai_processed": true
-        },
-        {
-          "id": "440bc13763715004",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRGVra1dfS3dvem9nN0lSc1ZPbk9GUm1qejdHM2N2MTVqMThVNTl6NW1vV1ltUkh2cks4SzBnX28wejlud0xtaWl0LU8yd0tXUXpEYTBtekN5ZW9JTnV2VTZNYVR4a3M0eHdtZ1lQV29zUnFvLUZUbWo2TEgwSmI0OTRLTjdnaFRBMXlFZE93Y1BWS3pHLUhLbjRGMGhZZEgwcWRwTXhranQxMDY3d2E1ZzFmTVJrU1JSbk1zbU9HMzlTRldp0gHTAUFVX3lxTFB6LXVXaWUxVlFRZ1JUOTV1akh3bWkyVlEyRjhNeTROTVkyTk1UVzhaNjZqQ3NvVHNSMkZPQXFYdHlJRGY4ZVNSaFF5Rk8xbzlYSUNTNmZLbzFiQm9BU0hMZ2YtMjhmVjdKRGFnRWp3RDF5b3JCSEtTSWw3WlRTOUxqX3Zlbnptem1sMlhRR3JJcWFjcHFzQzdYa3hUZ0U1ZzM4c2RGcWJ6dGVPOFA4YURSRWhXLWZiNUx2RG9xTS1DcDNYalFsM3gwVl83dERQbTlzZGc",
-          "title": "Satélite da Nasa ajuda a flagrar queimadas “secretas” da Amazônia",
-          "title_pt": "Satélite da Nasa ajuda a flagrar queimadas “secretas” da Amazônia",
-          "summary_raw": "",
-          "summary_pt": "Satélite da Nasa ajuda a flagrar queimadas “secretas” da Amazônia",
-          "source": "Globo",
-          "source_domain": "revistagalileu.globo.com",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-13T09:25:24-03:00",
-          "fetched_at": "2026-12-13T11:30:35-03:00",
-          "boosted": true,
-          "ai_processed": false
         },
         {
           "id": "f2d74dddd7d23d45",
@@ -1766,12 +1868,12 @@
           "ai_processed": false,
           "related_sources": [
             {
-              "name": "O Mundo Diplomático",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmNMWElnR2lyZ0lPRk5sRG9ON2tMaDI0NGZYelN1TUZ6aWQ1RWZLdFF2S1BsVUhVa0tBMjlKX3g1WmpuVkc4bUw0Yy1saHlBemYtcWRTQWdHLWRmcXFsanVEMXU0bkhMS21tRVdubXJmQ2Rqc0VrMW5MWWFxTTBkQi1DM2tYLXhvbTBGdE81eWNrQ2NpdjEtbjNPUnp5NDlEY1ljWkI5ZWN2cWQ1NzRCMjFveW9FdEVvdnc"
-            },
-            {
               "name": "Italianismo",
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iWVloSmV1RHJSTVNxS2JEbDgzRWFMSG1uWk5xeTVodWc0b1gxV3hOc2xIclMyeVN0ZFQ5eUV6eDh4RUNCOUdXWWFNMFk4T0owSnNnZjdqZ0h4QzIwQnA3ZVJ0TTZuM2wyUXRpMg"
+            },
+            {
+              "name": "O Mundo Diplomático",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmNMWElnR2lyZ0lPRk5sRG9ON2tMaDI0NGZYelN1TUZ6aWQ1RWZLdFF2S1BsVUhVa0tBMjlKX3g1WmpuVkc4bUw0Yy1saHlBemYtcWRTQWdHLWRmcXFsanVEMXU0bkhMS21tRVdubXJmQ2Rqc0VrMW5MWWFxTTBkQi1DM2tYLXhvbTBGdE81eWNrQ2NpdjEtbjNPUnp5NDlEY1ljWkI5ZWN2cWQ1NzRCMjFveW9FdEVvdnc"
             }
           ]
         },
@@ -1844,16 +1946,16 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "ICL Notícias",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXRWxsMGtjZFNRajBXaGJSbGlGazBZU1g4Tl8xaGVPSC1VdmxycURlVDhxRmFBVmJCeXJMd0VvRWlUV3pLYXQ1ZzJUdlJDdllIa3JULVBVN2ZadDZJdld1UHNTeV83V3NsTnNnZHB3X2hzdmJi"
-            },
-            {
               "name": "CNN Brasil",
               "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXQ5OEpvNkJZdnNIcTk3UTdjRVk1Q09ocDVwbjIwSldZeTdHS0EtZDZQS0NBTVVfQWNKdElsU1hEbW5ldHJKcUlSaGUyb1FBWk5wUHUzZ3V5QlIxb2pQZGpZbUx5YmNPVDFWdndyYW9UWGFHaDVHWk5nRzV3Ry12UGk4bzNOdWNGcFhNc29vSExkYlBXNjBaenhCMGFKZk9BVnhqUUJUdkttNGlvMXdUSWJ6Q3JoVzRPTzd2Vl9lOW15YnUycVlN"
             },
             {
-              "name": "Globo",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1ZSSU9YYnJWVEVCZUd3UzlzU0swVFd3WGU1ZXM1UFMtRThFOGNzY0RCazRseGF0NV93ZEptOXFNVEJVNUZkZDZNTXpNVzBFVmE0VGZVVy1zRm9yUUVkSnJMT09vaHMtZ2JXRTRHQVVHSkNTMHVyZkljemxpYXFEZl9LalJWdVVlazg2bkM1RTh1VmFVSG1YVVBSMThicFpRVnVOeXM1UnpBVkxrQjkxMUFWRy0zTHVoc0p1Q2ZoS19XYWR0NVRR0gHWAUFVX3lxTE5aUHMydXlwM1BvSzRUOWM5Y0dwT0lOZzJWY2s0dGVTQlF6Nkg4X2tkc2gyYjB5ekZuSEJXWjVsUVBiLWVfd0s0NWJpeXowdmJ4X2ZMRl9ERDJVd1JyTEFxTG9ZUlp2UFJJRFAtY3NsR0RWSkpfa20tUklYSnA3eUlUUmkzMVlFempmZmQ3cWliTGtrQjl3WTNfcXlKUDRJVHZHeEY4WEpzZmUzdHVyUVlsb3ZtM1V3UGhOb0dNcm4yVU5NOVNrMDhoX2FoY09MT19xSHlEVWc"
+              "name": "O Cafezinho",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS3JmNEVudzI2V0xDZlRmblJZRkdrWlJtbVFJcm4xaUhyVUI1MTNHNm9rVEptcGROcExodmcyV3ZYcF9SQWJLbGl0NWhLV1ZyNkFNd2tmRS1Ndl8xb2ZJOTJYX2FqZVI2cWY4RzhxVDJWenB4TzA4cWE3MTJjY1E0QWxOZ08telMxVktiREd6NDkwRVloMm1JT0JUbDJjYXBURTV2ZkZhcFM0QdIBrwFBVV95cUxQUU9iT242NTFPRHdkOHBjRmtkSURQLWVkR1FlVTNHMTJxZmZDSjB5ZDBoc1hfMVEyeGd5bEJ4ZE1YWUxQeUdYWE1FQ1dVTkw0TmM2bi1rQkFUY0t3U3cxendCcHRpZTlKOXN1eE9mOE15eUp2LVRwRWFiVzA4eXpSZGVpUjVTelVIb3NLNmdYZTcyMjUyR2N0ZTRPSGVrbWRmVmVOX0JzX1Z1anE4M3RR"
+            },
+            {
+              "name": "ICL Notícias",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXRWxsMGtjZFNRajBXaGJSbGlGazBZU1g4Tl8xaGVPSC1VdmxycURlVDhxRmFBVmJCeXJMd0VvRWlUV3pLYXQ1ZzJUdlJDdllIa3JULVBVN2ZadDZJdld1UHNTeV83V3NsTnNnZHB3X2hzdmJi"
             }
           ]
         },
@@ -2039,7 +2141,13 @@
           "published_at": "2026-12-12T02:01:00-03:00",
           "fetched_at": "2026-12-12T05:30:36-03:00",
           "boosted": true,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "EpicGeek",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajNMX1dlMFdhQmI4Smg4dEo1aHlEY2FFcVhxWTFfX3JmdVBpcHhPSUE3T2dyZkZ4SDVKWGlwQ0FQNkljQWVWbDJSUHN3Q2VZMUR3YnlNMzlkNnBFQWk2cEVOQWRmcHFPYjJLekpXYmdSUTJCazdHOEotYms5b0tIUkQxdHVHWGZUbm1MQw"
+            }
+          ]
         },
         {
           "id": "b070112cf28fe699",
@@ -2057,40 +2165,6 @@
           "fetched_at": "2026-12-11T23:30:31-03:00",
           "boosted": true,
           "ai_processed": true
-        },
-        {
-          "id": "99fbb82a730f9dbc",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNURHRXE1Nkp0YllOaTdhbXpxQWlQU0l3NGtvYzRuM0lWd2VMNThjRGpTMDBjMC1wa0N0ekl4LUthZElIMlRQZmUyNWdBemd2SE9FaXJiT0V2bmhmNF9DZDNVMF9HTjZiTFkzMV9CeUwwcEVlZm9kYWNSa2drYzdkX18wVE52eUpaV1Zxcy14UEh6aWM",
-          "title": "SpaceX erguerá muro de 64 pés contra ruído",
-          "title_pt": "SpaceX erguerá muro de 64 pés contra ruído",
-          "summary_raw": "",
-          "summary_pt": "SpaceX erguerá muro de 64 pés contra ruído",
-          "source": "ativovirtual.com.br",
-          "source_domain": "ativovirtual.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-11T19:17:19-03:00",
-          "fetched_at": "2026-12-11T21:30:35-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "2dfe30974932e8e9",
-          "url": "https://jornal.usp.br/noticias/gilberto-gil-concede-a-usp-a-honra-de-ser-um-de-seus-doutores",
-          "title": "Gilberto Gil concede à USP a honra de ser um de seus doutores",
-          "title_pt": "Gilberto Gil concede à USP a honra de ser um de seus doutores",
-          "summary_raw": "Homenagem ultrapassa pessoa do cantor e simboliza reparação racial e valorização da cultura popular",
-          "summary_pt": "Homenagem ultrapassa pessoa do cantor e simboliza reparação racial e valorização da cultura popular",
-          "source": "Jornal da USP",
-          "source_domain": "jornal.usp.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-11T18:29:53-03:00",
-          "fetched_at": "2026-12-11T19:30:32-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -2441,10 +2515,44 @@
         "lang": "pt",
         "section_id": "banca",
         "subtopic": "Negócios",
-        "published_at": "2026-12-13T12:25:40-03:00",
+        "published_at": "2026-12-13T14:16:58-03:00",
         "fetched_at": "2026-12-13T11:30:35-03:00",
         "boosted": false,
         "ai_processed": true
+      },
+      {
+        "id": "a5c8d225a5a53b48",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa2hObURJdVJ1dXZlLXRIWVJ1a3FKeXBqUkV5dHBTejdWc3JIWTRNenRDdllKdUpralJYVVc4TXg4T3ctaEJpWjJnZ21RT2JVRU00Nk1hMmh0Ry1uV0k3blZOWHBUUWppYUpXWlhVVmctLVhTeUY1cWcwaGEtVVJwRHdMSmNhbklUX2JaM0pCTi1DQ3g5Wi1oOTB3VmpIOXB3S1NxX0otdGZVaUhTOEJwYmxISW5QbWNNQWE3bHctUlh3N1VNNVVsbklxdFVsSFYyRnNVdUtJYkRzZXVX0gHrAUFVX3lxTE0xaTg1NHJva3haelEySlUwRUtmdmpiU0NYMDJZc2JpU0JnUnpUUUsyTEUxaVpQR2owZjFqNV9OTkVBX3MyYU1Udi0yYW5RLWlUdTlJSXp5Z2dxbDVHNFhXTU1kdms4aGo2ekpjNDdXX20zd2JiT2ZsQWYwVmJrMXZYRlJLNzdvam5lTGNka09hSXpfWXBnNGtwTzJYclBzYURnY2M4aDU0OC1rSVNfU2ZCRkEwdm1WbmNXcWtJZnBRWVdwZjVkbllhcWZZWkYxenpwTkYyRFdKYXRySWVJUG4zUVM0dF9RMV9DMDg",
+        "title": "Turbulências no setor de tecnologia devem provocar novos picos de volatilidade em 2027",
+        "title_pt": "Turbulências no setor de tecnologia devem provocar novos picos de volatilidade em 2027",
+        "summary_raw": "",
+        "summary_pt": "Especialistas apontam que a instabilidade no mercado de tecnologia deverá gerar novos picos de volatilidade até 2027.",
+        "source": "Valor Econômico",
+        "source_domain": "valor.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-13T13:49:05-03:00",
+        "fetched_at": "2026-12-13T15:30:33-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "b8d265361320bae0",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcVF2bThtWmRoRzlOeTNQNWV2MGVHblBjaHROMGpUN193bWt4emhhYXF0bU5nTVF3UmpXZWlUOERyeV8tNUIwc0syNGZRbzdrZWprMjdLTkV0b3pPQ081QjJKaVYyNE4tc0N2YmpLNlZqVmpuVjE5MGN5REZrcTdvMWNYNHd0MkJPUEd3ZXBMTG1LeUFZZm1aMWlkcXF0QUJHeHUyLVhOb0ctVlh3OEowSllibE5oZzd2Vmd2UENmZzJPNUdfZVpZVk5vRW90NEhKQ1NOQndNSVUxOVloX1cwRE56eFNyUUE",
+        "title": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
+        "title_pt": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
+        "summary_raw": "",
+        "summary_pt": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-13T12:00:00-03:00",
+        "fetched_at": "2026-12-13T15:30:33-03:00",
+        "boosted": false,
+        "ai_processed": false
       },
       {
         "id": "93463ce6491ec74b",
@@ -2479,23 +2587,6 @@
         "fetched_at": "2026-12-13T13:30:33-03:00",
         "boosted": false,
         "ai_processed": false
-      },
-      {
-        "id": "12cf2e9da5d34e7a",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV1lWSVFBbGUwUUF0VG5JS2p1dXc2cE91NVk3RjZIcmpqb0dJbFk1OWVlenM0YVJKSHF1RHdQbk5NOVZZam9NT005MHlQYjNiRk0zT1IwNWN0V3p4ZGJ2R0FNejdhaDRYMlZMZVVERUU4TU4zWUhSVXJQZjlfUHpHbzZkMGZEWGtqYXFvNXFIVGtCckhyMjFSQjkyV3V0S3JKLWpmTWNJMWM2QQ",
-        "title": "Carlos Madeiro: Empresas fecham acessos e vendem praia como 'exclusiva' em Milagres (AL)",
-        "title_pt": "Carlos Madeiro: Empresas fecham acessos e vendem praia como 'exclusiva' em Milagres (AL)",
-        "summary_raw": "",
-        "summary_pt": "Empresas fecham acessos públicos e comercializam trechos de praia como áreas exclusivas em Passagem de Camaragibe, em Alagoas.",
-        "source": "UOL Notícias",
-        "source_domain": "noticias.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Negócios",
-        "published_at": "2026-12-13T10:30:00-03:00",
-        "fetched_at": "2026-12-13T07:30:31-03:00",
-        "boosted": false,
-        "ai_processed": true
       },
       {
         "id": "968e395730bbfa65",
@@ -2617,6 +2708,23 @@
         "ai_processed": true
       },
       {
+        "id": "ca34a8d18dc307fe",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOGhlTnZ1a3RYVVhwazUxQ3ZZWVFJREhFd3lmbHlLa2lXNHpyblUzVWRBYi1hVHRLNXFsRzhySjhnV0R2YWpjSnh6bjY1OUt1UTVJb0djR0EtX1k2cl9SVFRTX0NZajZzZnp2ZnQ1enFrOV9IQnkxaDZMblc1a0x3QTNpb0FLeHVyTWhqRFpWY0FXWEVUZjYxcHJaQXNRMk1ZYkY4dVdoQmZ1dDVNSENjb2FYSWVwSmNHZl9vaVBVZHFQeXRKTEJlTDNlcDI",
+        "title": "Governo lança nova Política das Mulheres nesta semana com foco em sistema único",
+        "title_pt": "Governo lança nova Política das Mulheres nesta semana com foco em sistema único",
+        "summary_raw": "",
+        "summary_pt": "Governo lança nova Política das Mulheres nesta semana com foco em sistema único",
+        "source": "R7",
+        "source_domain": "noticias.r7.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-13T09:00:00-03:00",
+        "fetched_at": "2026-12-13T15:30:33-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
         "id": "00ef63d4755860c4",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CQVFXRVVkcVhEajFqdU1qR0MyUk83Q1JhS1JsRy1kQ1R0YWRKTEtfSmtkeGctZHREbnd0RkwwSzBvWV9raFBIdUp1Wmdta2JL",
         "title": "AutoEsporte | Como Nascem os Pneus: a tecnologia do futuro",
@@ -2632,6 +2740,23 @@
         "fetched_at": "2026-12-13T09:30:36-03:00",
         "boosted": false,
         "ai_processed": true
+      },
+      {
+        "id": "0408df8095f64c37",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXFfSEtkeDNqaGc0dzFJbzJlSm5xU280Q283dUZna2dkR21oY1BvRnNzTFZlakhLZktmbnp4RnlWVDAwekZUcGN2bnBRZDg2NV94eGZCYmhBeG1vMGpnSkRHM19qVEczVDJzSlcxX1MxTDhObHpmdzB4NENOMGpYZl9yVVRCT0VOdlN2a0hISmM5eU41S2luc09Xd2tCbHZ4aHFIdkR4Q1pBOEUzQkF0ZkN0Q2RDWHoxQmfSAb8BQVVfeXFMT3lZT0t0VGtpbzFobGxZd0lKN3JBWUpIRWJLaXg3Q056OXdoZlp0d1ZOM3hwczVtS1VOc3hnenZOSlJNRkNyUjZOU0lWb25HZW1HbWF4U2pSZzBaUE1yMlUyQUZfM0Nhckw1ajhwM01rRDVHRzlOVnBxb0oweHZRUTFKLTIySGhSWmtncHB4S1Z6NVlRdk1xLXNsdDk3UlVqWDV3Z0NBcHBScGJjSlIwc1JCdnZqYTVEbkZpaDlnaUk",
+        "title": "Microsoft alerta que inteligência artificial escapa do controle humano",
+        "title_pt": "Microsoft alerta que inteligência artificial escapa do controle humano",
+        "summary_raw": "",
+        "summary_pt": "Microsoft alerta que inteligência artificial escapa do controle humano",
+        "source": "Tribuna do Paraná",
+        "source_domain": "tribunapr.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-13T08:07:00-03:00",
+        "fetched_at": "2026-12-13T15:30:33-03:00",
+        "boosted": true,
+        "ai_processed": false
       },
       {
         "id": "c7ae811bf4e377f1",
@@ -2668,23 +2793,6 @@
         "ai_processed": false
       },
       {
-        "id": "5ab0837e9d9bb729",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNWJ2YVBYb2ExdzAwRnVFbWF5OERhZDNKeFByaUthZ1oySEREZXlFUEFnY0twUnZBczdGSUo4YWpEYm45MWZZQy14Q1YwYmhaOHlCTzUwblplOGZRdS1hSktPZXlQbEFDbHE3dmJtNGNIVnd6RGhmVTRTOEJWUUM5S3NrY0tRdWZhT2kxNWVoNlNXazR3Y2JVOS1sTmc4eTZVRU85dzNxclQyNTRvODNfUkp3bjFfNF9wNE9IcVVn",
-        "title": "A humanidade precisa de uma revolução que a tecnologia não pode oferecer",
-        "title_pt": "A humanidade precisa de uma revolução que a tecnologia não pode oferecer",
-        "summary_raw": "",
-        "summary_pt": "A humanidade precisa de uma revolução que a tecnologia não pode oferecer",
-        "source": "Gazeta do Povo",
-        "source_domain": "gazetadopovo.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-13T08:00:00-03:00",
-        "fetched_at": "2026-12-13T11:30:35-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
         "id": "92271e34d0b0f79a",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS1Y3djVKTjBpT01rUVhhVFR3TUNJRUJmblB0NmVLR0x3OUJjSmxvVGZFUFRRclRCOWtqV3JQYlE4VWt2dV9EZUV1aHhNdmxUbW9oVi1CV3NzNjc5WnJiaXBOMTVSSm1DTmloVlByOFEwa2VrOEt4OVVScUV0YWk4eTBfd01CaFlDVFdzN2hYaXAxaHlLbmppOG1wbWNBYjZKVmF3N0h2Rm56b2NydDN2UmY5TmZpLW5iX2xCTHU5b0M",
         "title": "O DNA do crime: avanços da ciência reacendem a esperança de identificar Jack, o Estripador",
@@ -2698,6 +2806,23 @@
         "subtopic": "Ciência",
         "published_at": "2026-12-13T08:00:00-03:00",
         "fetched_at": "2026-12-13T09:30:36-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "5ab0837e9d9bb729",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNWJ2YVBYb2ExdzAwRnVFbWF5OERhZDNKeFByaUthZ1oySEREZXlFUEFnY0twUnZBczdGSUo4YWpEYm45MWZZQy14Q1YwYmhaOHlCTzUwblplOGZRdS1hSktPZXlQbEFDbHE3dmJtNGNIVnd6RGhmVTRTOEJWUUM5S3NrY0tRdWZhT2kxNWVoNlNXazR3Y2JVOS1sTmc4eTZVRU85dzNxclQyNTRvODNfUkp3bjFfNF9wNE9IcVVn",
+        "title": "A humanidade precisa de uma revolução que a tecnologia não pode oferecer",
+        "title_pt": "A humanidade precisa de uma revolução que a tecnologia não pode oferecer",
+        "summary_raw": "",
+        "summary_pt": "A humanidade precisa de uma revolução que a tecnologia não pode oferecer",
+        "source": "Gazeta do Povo",
+        "source_domain": "gazetadopovo.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-13T08:00:00-03:00",
+        "fetched_at": "2026-12-13T11:30:35-03:00",
         "boosted": false,
         "ai_processed": false
       },
@@ -2736,6 +2861,23 @@
         "ai_processed": false
       },
       {
+        "id": "a7302e7121dae490",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGtVUENoYXkxQ0Mtc292dXp1VnhFXzdWbkxCNEJBWUxvZ284SVRuYmlPaHQ5eFRueHhRU21qT21tTFZMZEs1NGhWMHFtM3VtN1djQ19VU3otcldfM2dPUFEwQkhwZ3FFMTdTV2dJWGNIenh6WXNFbXZEc2ZWZnlRWE82b1I5OVhZcXducmJuODB6T1VjOUpNUzNRZFYtSnpKX2lWSGJybFc2enZsSUJLLXZCMmwxalU",
+        "title": "Linhagens de cachorros medievais estão na raiz de raças modernas",
+        "title_pt": "Linhagens de cachorros medievais estão na raiz de raças modernas",
+        "summary_raw": "",
+        "summary_pt": "Linhagens de cachorros medievais estão na raiz de raças modernas",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Ciência",
+        "published_at": "2026-12-13T06:00:00-03:00",
+        "fetched_at": "2026-12-13T09:30:36-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
         "id": "e174b0473b7a54d8",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0ZjQkFEUmI3aklyZmxRTXJoY3NKUW1sckhWY095RnNqRWJmMTJEMlBTNTRCeHVrRDRjLTVUQmEycjVUXzlYcVkwOUxIYnNiMTA1YWlGRkRpX0hUeGt3b2hOR0Fzdl9JSnlSUXB6MmtVVXRRd3lyNGNzZS1HSURyUTFSMnlsczRjdDVQRUpQS242MzN5VlBSUXpJTkxSSlROZWVyZzE0TdIBtgFBVV95cUxNc0tJaVRFRkxqT01HYk9hM3hqWDlVY0FLQjQ1X0RsQTY4b0htQ3k0bDNkOUFUZHdqRlViT0dwMXpFQ0JSSnJKVmFpMjJVb1BlVTdrdlBvUGw5bmJiUVRLem1ORlBlTHZIUHdBYXFGX1ZaTlppdzU5Ul9Ra3daeXhObzZ2OTlWdklUaGJwZWg4d21MY0NlTDJxWXNxUUxDVVRMMjFjWmt2OUlrWjk3MWF5dW14dXJ3QQ",
         "title": "Uma história de inovação e pioneirismo",
@@ -2753,21 +2895,21 @@
         "ai_processed": true
       },
       {
-        "id": "a7302e7121dae490",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGtVUENoYXkxQ0Mtc292dXp1VnhFXzdWbkxCNEJBWUxvZ284SVRuYmlPaHQ5eFRueHhRU21qT21tTFZMZEs1NGhWMHFtM3VtN1djQ19VU3otcldfM2dPUFEwQkhwZ3FFMTdTV2dJWGNIenh6WXNFbXZEc2ZWZnlRWE82b1I5OVhZcXducmJuODB6T1VjOUpNUzNRZFYtSnpKX2lWSGJybFc2enZsSUJLLXZCMmwxalU",
-        "title": "Linhagens de cachorros medievais estão na raiz de raças modernas",
-        "title_pt": "Linhagens de cachorros medievais estão na raiz de raças modernas",
+        "id": "12cf2e9da5d34e7a",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV1lWSVFBbGUwUUF0VG5JS2p1dXc2cE91NVk3RjZIcmpqb0dJbFk1OWVlenM0YVJKSHF1RHdQbk5NOVZZam9NT005MHlQYjNiRk0zT1IwNWN0V3p4ZGJ2R0FNejdhaDRYMlZMZVVERUU4TU4zWUhSVXJQZjlfUHpHbzZkMGZEWGtqYXFvNXFIVGtCckhyMjFSQjkyV3V0S3JKLWpmTWNJMWM2QQ",
+        "title": "Carlos Madeiro: Empresas fecham acessos e vendem praia como 'exclusiva' em Milagres (AL)",
+        "title_pt": "Carlos Madeiro: Empresas fecham acessos e vendem praia como 'exclusiva' em Milagres (AL)",
         "summary_raw": "",
-        "summary_pt": "Linhagens de cachorros medievais estão na raiz de raças modernas",
-        "source": "Folha de S.Paulo",
-        "source_domain": "www1.folha.uol.com.br",
+        "summary_pt": "Empresas fecham acessos públicos e comercializam trechos de praia como áreas exclusivas em Passagem de Camaragibe, em Alagoas.",
+        "source": "UOL Notícias",
+        "source_domain": "noticias.uol.com.br",
         "lang": "pt",
         "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-13T06:00:00-03:00",
-        "fetched_at": "2026-12-13T09:30:36-03:00",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-13T05:30:00-03:00",
+        "fetched_at": "2026-12-13T07:30:31-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "dec405ff266dcf6a",
@@ -2868,74 +3010,6 @@
         "subtopic": "Economia",
         "published_at": "2026-12-13T04:00:01-03:00",
         "fetched_at": "2026-12-13T07:30:31-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "09af712e84fcae0b",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNjNtazdnMTdCRU5yeGo5TFRvTzdaeGdGMzk5cHh5c01IaXBLT0FOaWNobVZpY2xTNF9SZ3BRdnZCREljUHZlRm12NlhRSVhUVFFtZTUxbktJWWhlUEJGOWVxUWEwNndJRzIzZkZaQVk3NmowYk1mcllDa1Y4WGJkejItWjlNQXZnNXJtVnREREVBV0tRWlNFSU1BR0pHZ2F1alBXZVEybktfWGxTNVRPdVJxNjQ3cW1Jbks5djFQUloyWVotSU9QN25JaHBJMkJQMEljT2YxNXhmbHZibjc2MHJrYXBEMl9y0gH3AUFVX3lxTE5zcXV1MnFHOVBza1ppR25fRXlYU2FrZUk1THRxc1NabEp5R3BITF80YzBwUFI0WVVnaVZkZUlxUktWUVdWeXNWZXFvcDE3cXNiTVNkTTBDSmtQUTdMbHU5bU15REd3YlM2S3VfYXhsN3RFNURwUWkzaVJlQmx6SUlJbXoxNzhlaHFYZjAxS0NOTWhhZElUVVVvWVdYV3lsbTV0Z0szSlBPNlVab3U1VnhJS1M2Z1JNQ3hjcEpiTUVLYjRDUmMxLUFVSFFnZFgxYXgxYzBQUFdfNnBuV05ra2xMdXNFdlBNUjBabDhLZHkxYnJES0tOOU0",
-        "title": "Brasileiro ganha destaque na Nature por projeto inédito, mas alerta para desafios da ciência no país",
-        "title_pt": "Brasileiro ganha destaque na Nature por projeto inédito, mas alerta para desafios da ciência no país",
-        "summary_raw": "",
-        "summary_pt": "Pesquisador brasileiro é destaque em revista científica internacional, mas aponta dificuldades na área.",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-13T04:00:01-03:00",
-        "fetched_at": "2026-12-13T05:30:39-03:00",
-        "boosted": false,
-        "ai_processed": true
-      },
-      {
-        "id": "fc1ffb18d45fbb83",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWM5QWQzSUwyYk9fUUJ2bmN1MjFUQjB3SU5HNXVUdERsQldBb0hRNTdBbWd0VUdxZFFSbUN4ejREMS1yeXBzb0x1Tm9SNmNBc280UmpmQUZ5SlByVnRwLUtEU1czclVCUktpX2hmYURqUzVkemRDRTI5S04xMTJFZTd5bEkyTVVrU3pWRy10OXFoTEVnOEljQ1hSNHB4ZkFNSUdoWlJ1TEZIM2s5WG9WTGZ0TjU2Vm1SRkp4WkotelZ4Y2JJTXpEa1VxenZKQnYtd3hfRl82MNIB5gFBVV95cUxPWDVhYV81b3F2cWM3dUVYajZfNmpCWjVqbDZJRlZrZnh0MGpnRUt1blBIZ1FRYkd4OTRiRmNfbHZaUWFfQUExRGk0d21vSm95eVJ2RWRnQ1VTNGZpbmg3VzNZUks2dURrVWlId1ZwWmJ3N05WT1dLVjBuQV9KY0VKWXJES0NpWFZ0bU1WS2t4Z2NkMkl2aDF0YU52YmtoVVNiTXliNVVQczlhMjFWcDlnbFJLMGN2MkZpS1J5STktQTNkTzdUdjdCalAzcUFaYkE1MHphUUZuV3RmY0QtX1JpX01XVWlMUQ",
-        "title": "Foto com o celular de ponta-cabeça: a imagem fica melhor ou é só um mito?",
-        "title_pt": "Foto com o celular de ponta-cabeça: a imagem fica melhor ou é só um mito?",
-        "summary_raw": "",
-        "summary_pt": "Foto com o celular de ponta-cabeça: a imagem fica melhor ou é só um mito?",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-13T02:00:00-03:00",
-        "fetched_at": "2026-12-13T07:30:31-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "8e604db653283aa3",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaVZSa2c2N2Y1SkpSZ3RsQnRQSDFObG12LS1mUkhqbzQyQTdjSUxjdFdBNnpjTmZleHAtZmUyZXp6cUM1YWdQYjU3T2FwSTdhS0o4cGpqcDJBNVpLZGRsWlk2TENNWjQtNEtiMEppSEdTaFp6Wncwc0R2ZTJrYkI3MG9Lendxb0Z1RHhlZXlzZ0gtRjNNRXhrSGNIU25wZ3BmYzNJYURjMnJoRkJrRnp6TVl1akFtQ3E4T1FhNUJZT3hBU0o5ZzBGS1pIOGNkbVZuMGQ0WjdlRm4",
-        "title": "IA pode ser \"novo começo\" para a ciência, dizem ganhadores do Nobel de Medicina",
-        "title_pt": "IA pode ser \"novo começo\" para a ciência, dizem ganhadores do Nobel de Medicina",
-        "summary_raw": "",
-        "summary_pt": "IA pode ser \"novo começo\" para a ciência, dizem ganhadores do Nobel de Medicina",
-        "source": "O POVO+",
-        "source_domain": "mais.opovo.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-13T01:00:00-03:00",
-        "fetched_at": "2026-12-13T05:30:39-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "824b228f4160dd58",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUkZTVWRrc2lvRXdVeHRTVWJBU1JhMW9PSXlRWlFZQzZxU3gzQUdBNVJmVTBEcVlEcFhJdmc0eW0wM2oyVnVacGJ2WUEwUUtJWWxod3MwcnlVQndVSFFoMGNQSHVxVXBBc00wdjZ6eGNVSUFhSXd5YVFKQ24wUTFpZGNKeWRwa1dCX1JPdVN5SdIBngFBVV95cUxPcTFBMW0zQlRDaHdGZThrUHpzVUFzTjFYakxzZE5PRDl0YXpFYWtUSmlSeV90cWU0X0JaTDI3b3NoTUtTT01SbXZVN3pTb3Q4MVVWODZTdl9UVXgtSTJ2VU9YY3ZkT1JDUHR3akFJV2piNkx5c1RGWWR1S28xZU9ZY0EwNDFLQzdBb2J5TmtQRm9xUm9MRnJ2SFM0NkNFZw",
-        "title": "Nova Lima (MG), Niterói (RJ) e Vitória (ES) lideram entre cidades com maior separação entre brancos e negros, diz pesquisa",
-        "title_pt": "Nova Lima (MG), Niterói (RJ) e Vitória (ES) lideram entre cidades com maior separação entre brancos e negros, diz pesquisa",
-        "summary_raw": "",
-        "summary_pt": "Nova Lima (MG), Niterói (RJ) e Vitória (ES) lideram entre cidades com maior separação entre brancos e negros, diz pesquisa",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Política",
-        "published_at": "2026-12-13T00:00:00-03:00",
-        "fetched_at": "2026-12-13T11:30:35-03:00",
         "boosted": false,
         "ai_processed": false
       }
