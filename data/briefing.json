@@ -1,58 +1,58 @@
 {
-  "edition_id": "2026-12-14-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-14-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-14",
-  "updated_at": "2026-12-14T11:30:42-03:00",
+  "updated_at": "2026-12-14T17:30:33-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "As críticas do ministro Luiz Fux à atuação do gabinete de Alexandre de Moraes no STF, a queda do Ibovespa abaixo dos 164 mil pontos pressionado pela Vale e a abertura de processo do Cade contra a Meta no WhatsApp concentram as atenções desta edição.",
+  "lead": "O luto oficial decretado pela morte do cacique Raoni, os debates econômicos sobre o protecionismo no G20 e as novas diretrizes regulatórias e tarifárias da Meta no Cade concentram as atenções desta noite.",
   "epigraph": {
     "text": "Não chores, não te indignes: procura compreender.",
     "author": "Baruch Spinoza"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & JUSTIÇA",
-      "headline": "Fux critica funcionamento do gabinete de Moraes e o inquérito das fake news",
-      "body": "O ministro Luiz Fux afirmou que o gabinete de Alexandre de Moraes se converteu em cartório e delegacia ao rejeitar a proibição de policiais na estrutura. Ao criticar o inquérito das fake news, Fux classificou a investigação como uma estrutura cartorária paralela dentro do Supremo Tribunal Federal. Paralelamente, o Instituto Nacional de Meteorologia emitiu aviso de grande perigo de tempestades com chuva, vento e queda de granizo para o Rio Grande do Sul.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "Lula decreta luto oficial pelo falecimento do cacique Raoni",
+      "body": "O presidente Luiz Inácio Lula da Silva decretou luto oficial de três dias em memória do cacique Raoni, figura central na defesa dos direitos indígenas e do meio ambiente, gerando repercussão nacional e internacional. Paralelamente, líderes globais reunidos no G20 debateram os impactos econômicos do protecionismo e a necessidade de cooperação internacional diante de conflitos geopolíticos persistentes.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/gabinete-de-moraes-se-converteu-em-cartorio-e-delegacia-diz-fux"
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cmglr7j4xx4ko"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXBZUEY4YlFCRmZhelhDQ1l0R2VfZGd4T0s1THBNRlFvUmhLYXpZZWdBMXJGVGNKSzZIOFFfRElrNkJUUXJjRFZ2SVJ2N0h2d3puNXFHNDU2ZUtuZWNBQ2RiOTNTanM3bm9VclVTZVdHVlZrbHhiVHE3ZjRxS190TFF2aFVkOEhyVVNZQzlFU2NaeHFEQzhGREZVYkI3ZGMtQzJ0RUZydVVoc1F2SWhCdQ"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Ibovespa recua abaixo de 164 mil pontos com influência negativa da Vale",
-      "body": "O principal índice da bolsa brasileira caiu abaixo de 164 mil pontos, pressionado pelo desempenho negativo das ações da Vale e pelo ceticismo de investidores em relação ao pacote fiscal aprovado. O movimento também reflete o aceno do Federal Reserve a novas altas de juros nos Estados Unidos ao longo de 2027. Em outra frente, o Ibre avaliou que um plano confiável para controlar a dívida pública pode abrir espaço para juros menores.",
+      "headline": "Empresas brasileiras enfrentam novos desafios regulatórios externos",
+      "body": "Grandes exportadoras brasileiras de carne lidam com novos riscos comerciais devido a investigações internacionais e restrições regulatórias na reta final de 2026. Em outra frente, o setor de energia registra projeções robustas de novos aportes financeiros no mercado nacional, impulsionado por um pipeline milionário de oportunidades de expansão.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale"
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/o-perigo-que-vem-de-fora-jbs-jbss32-e-mbrf-mbrf3-enfrentam-dois-novos-riscos-na-reta-final-de-2026-pads"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/ajuste-nas-contas-pode-abrir-espaco-para-juros-menores-diz-ibre"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/alta-energia-preve-investimentos-de-r-800-milhoes-no-brasil"
         }
       ]
     },
     {
       "kicker": "TECNOLOGIA & NEGÓCIOS",
-      "headline": "Cade abre processo administrativo contra a Meta por restrições a IAs no WhatsApp",
-      "body": "A superintendência-geral do Conselho Administrativo de Defesa Econômica instaurou processo administrativo contra a Meta para investigar barreiras impostas a inteligências artificiais concorrentes no WhatsApp Business. O órgão federal apura se a controladora favoreceu sua própria tecnologia ao restringir o acesso de assistentes rivais à plataforma. Separadamente, México e Estados Unidos buscar fechar um acordo comercial provisório antes da cúpula do G20.",
+      "headline": "Meta mantém tarifas no Brasil enquanto ajusta cobranças na Europa",
+      "body": "O Conselho Administrativo de Defesa Econômica acompanha a decisão da Meta de cessar a cobrança de concorrentes de inteligência artificial na Europa, mantendo contudo as tarifas aplicadas no mercado brasileiro. Paralelamente, o ecossistema corporativo registra movimentações estratégicas, incluindo o avanço de franquias voltadas a vending machines inteligentes para o setor de alimentação.",
       "sources": [
         {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/midia/cade-processa-meta-por-coibir-ia-de-terceiros-no-whatsapp"
-        },
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/cade-abre-processo-contra-meta-por-barrar-ias-rivais-no-whatsapp"
+          "name": "Santa Portal",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOalNrdnJwb3Z0SFlSVGhMbGxNbllkbVUyUWVDTkhtUDNtbmFtdWhHSTFPejk2c2JSaDNrdUZaakdJOHptd0pqN2JKcnRwM09IYTdVWjMwZldjbXlGTnRxVkR6aV9SdV9waE5fazFvb2w2aGh6ZGd2cHd3VmkzZjBZb2NmMWluNS1EdnVHSER3S2UwcXJXemVTRmFFTGprMTNyMTRpZVpkd0h2V1loempIMVE1dm82QjBHNm93Tw"
         },
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/14/12/2026/economia/mexico-e-eua-buscam-acordo-comercial-provisorio-antes-da-cupula-do-g20"
+          "url": "https://mercadoeconsumo.com.br/14/12/2026/franquias/mr-fit-lanca-formato-de-vending-machine-para-venda-de-refeicoes-saudaveis"
         }
       ]
     }
