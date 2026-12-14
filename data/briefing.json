@@ -1,73 +1,58 @@
 {
-  "edition_id": "2026-12-14-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-14-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-14",
-  "updated_at": "2026-12-14T05:30:36-03:00",
+  "updated_at": "2026-12-14T11:30:42-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A viagem do presidente Lula ao G20 e a urgência na votação do Orçamento de 2027 pelo Congresso concentram as atenções desta segunda-feira. Paralelamente, o impacto da transição tributária sobre o varejo e as projeções econômicas desafiadoras movimentam os mercados.",
+  "lead": "As críticas do ministro Luiz Fux à atuação do gabinete de Alexandre de Moraes no STF, a queda do Ibovespa abaixo dos 164 mil pontos pressionado pela Vale e a abertura de processo do Cade contra a Meta no WhatsApp concentram as atenções desta edição.",
   "epigraph": {
     "text": "Não chores, não te indignes: procura compreender.",
     "author": "Baruch Spinoza"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Lula viaja ao G20 e Congresso foca votação do Orçamento",
-      "body": "O presidente Luiz Inácio Lula da Silva embarcou para a reunião do G20, onde tem encontros bilaterais previstos com líderes de China, Canadá e México. Paralelamente, o Congresso Nacional inicia uma semana de esforço concentrado para aprovar o projeto de Orçamento federal para 2027 antes do recesso. Em outra frente judicial, o ministro Alexandre de Moraes votou pela condenação de um ex-assessor do TSE a onze anos de prisão.",
+      "kicker": "POLÍTICA & JUSTIÇA",
+      "headline": "Fux critica funcionamento do gabinete de Moraes e o inquérito das fake news",
+      "body": "O ministro Luiz Fux afirmou que o gabinete de Alexandre de Moraes se converteu em cartório e delegacia ao rejeitar a proibição de policiais na estrutura. Ao criticar o inquérito das fake news, Fux classificou a investigação como uma estrutura cartorária paralela dentro do Supremo Tribunal Federal. Paralelamente, o Instituto Nacional de Meteorologia emitiu aviso de grande perigo de tempestades com chuva, vento e queda de granizo para o Rio Grande do Sul.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/moraes-vota-para-condenar-tagliaferro-a-11-anos-de-prisao"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVhKSE8taF9SemdXNFE5V0h0eVpDZHN3bGN5WXlWZHFCbXVFdUdXdV9QRjNDTUp0SHFnU19LZ05tV2VNMi1OVkN5UmJoMVYtUmlZdjF4MmphVy00SUFzNjB2RVlYNG5ObWRzaEp0NTMtQkZxRjIzTU5pOEVzbFV6YUVzQkxkcG8wMFJtM0ZpUU5td3JSRmpsbkJsSElnY0wtdFhNTA"
+          "url": "https://www.poder360.com.br/poder-justica/gabinete-de-moraes-se-converteu-em-cartorio-e-delegacia-diz-fux"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Reforma tributária e pressões inflacionárias desafiam 2027",
-      "body": "Economistas projetam que a inflação pelo IPCA pode alcançar até 5,6% em 2027, impulsionada por efeitos climáticos, mudanças trabalhistas e impactos da reforma tributária. No setor financeiro, o fim da isenção de LCAs e CRAs exigirá que os Fiagros busquem novas alternativas de captação de crédito a partir do próximo ano. Em iniciativas corporativas sustentáveis, a Copersucar passou a adotar biometano no transporte marítimo de etanol.",
+      "headline": "Ibovespa recua abaixo de 164 mil pontos com influência negativa da Vale",
+      "body": "O principal índice da bolsa brasileira caiu abaixo de 164 mil pontos, pressionado pelo desempenho negativo das ações da Vale e pelo ceticismo de investidores em relação ao pacote fiscal aprovado. O movimento também reflete o aceno do Federal Reserve a novas altas de juros nos Estados Unidos ao longo de 2027. Em outra frente, o Ibre avaliou que um plano confiável para controlar a dívida pública pode abrir espaço para juros menores.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/com-fim-dos-isentos-fiagros-devem-recorrer-a-novas-lcas-em-2027"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & CONSUMO",
-      "headline": "CBS exige reavaliação de margens no varejo brasileiro",
-      "body": "A implementação da CBS obriga o setor varejista a recalcular preços, custos operacionais e margens de crédito antes da virada do ano. No comércio físico internacional, a rede brasileira de calçados Jorge Bischoff iniciou sua expansão no Chile com a abertura de uma nova unidade. Já em canais digitais, dados de mercado apontam que apenas 9,1% dos contatos de compra realizados por consumidores são convertidos em vendas efetivas.",
-      "sources": [
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/14/12/2026/economia/cbs-muda-a-conta-do-varejo-e-exige-revisao-de-precos-custos-e-margens"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Instabilidade global atinge redes sociais da Meta",
-      "body": "Plataformas digitais como Instagram, WhatsApp e Facebook registraram instabilidade global, com falhas de acesso reportadas por usuários em diversos países. A empresa informou que equipes técnicas atuam para normalizar os serviços o mais rápido possível. Paralelamente, investimentos governamentais buscam fortalecer o ecossistema nacional de inteligência artificial com novos centros de pesquisa.",
-      "sources": [
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale"
+        },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-tech/instagram-whatsapp-e-facebook-enfrentam-instabilidade-global"
+          "url": "https://www.poder360.com.br/poder-economia/ajuste-nas-contas-pode-abrir-espaco-para-juros-menores-diz-ibre"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & NEGÓCIOS",
+      "headline": "Cade abre processo administrativo contra a Meta por restrições a IAs no WhatsApp",
+      "body": "A superintendência-geral do Conselho Administrativo de Defesa Econômica instaurou processo administrativo contra a Meta para investigar barreiras impostas a inteligências artificiais concorrentes no WhatsApp Business. O órgão federal apura se a controladora favoreceu sua própria tecnologia ao restringir o acesso de assistentes rivais à plataforma. Separadamente, México e Estados Unidos buscar fechar um acordo comercial provisório antes da cúpula do G20.",
+      "sources": [
+        {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/cade-processa-meta-por-coibir-ia-de-terceiros-no-whatsapp"
         },
         {
-          "name": "Blog do Alberto Alves",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWlM4VklIMGw4MGpmVEhPZzRNcWEwQ1Z2N3NHWDFLYlV3Z3E0SHE3SkNTNlZZRGdZbmtVdklKWXdLLVV6LVpScVpRM3RSMFZMaTlPMU5VTkVHY3FmVjdSclRVd1htaXNjeGFhcG0wTDk1TzRzMHY2NXd4NXR5UDJkQnhEazNwWVl5OHB0a2pMcU45WDRELVhtcnU4SlhWZ3V1ZlgwWklwaW5GNUk4eVBaYnNpOXFNeWxBbmItR00yN0VIR09XX1g1MnZSUXF2TWxQdlhDS0NkdE1oczVUTEd2VTdnR1E1V1RjUEhNUWZXcWF4V3BOX2MzM0dtaDByeE1SbHNpdEJjaw"
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/cade-abre-processo-contra-meta-por-barrar-ias-rivais-no-whatsapp"
         },
         {
-          "name": "Estadão",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTWpZeS1CME12QlY3ZVJWOVpOeHNjRGRxdUJJb09nY05nQVJVRUtDU2lIbTJ4N2dQOURlUVZQeklOdDRqMHFROVU1T19ObFdCREJxU1RqTDQtZ2FxcmVKdnAwOUFub25NMnVCUk5kYzl2VGxtOWlWYlc3TUFnazJzUmZ6Zk9yUUo3enA0ZzBMTUNTRnRvTWQ5bHNLQVhIcUFXTkRpaUdmY25HTkxyTEI4NlJGMElJRVN6akhxQjktONIBxAFBVV95cUxOZGZmMkVsMFRLUzR1dm5lTGozNXRmSGh6Nm1kSVdaRXlBOXdKaDV0MF81RTN5ZW1LSmlsdzFoczlfdF8yck03NkNPeHZ4ZC0yVnEzVHJFTXBGQURRU0g0V0VDOHJrUUt5VjZJVlJUMEJ1d3lFbUQ4WUdSazdQZDk4MzdEc3MxeHRYb3o3eVR1bFBvQWZqOUZyUVVNaGlUWk5ZamV5cXR2ZjFISFVvdUo2Rld4Z3dMV0lKVV94LUlWRWN4ZUtN"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/14/12/2026/economia/mexico-e-eua-buscam-acordo-comercial-provisorio-antes-da-cupula-do-g20"
         }
       ]
     }
