@@ -1,50 +1,73 @@
 {
-  "edition_id": "2026-12-13-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-13",
-  "updated_at": "2026-12-13T17:30:36-03:00",
+  "edition_id": "2026-12-14-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-14",
+  "updated_at": "2026-12-14T05:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A regulamentação do novo CEP Digital no país, a preparação dos mercados para a ata do Copom e o avanço de discussões sobre inteligência artificial e cibersegurança concentram as atenções desta noite.",
+  "lead": "A viagem do presidente Lula ao G20 e a urgência na votação do Orçamento de 2027 pelo Congresso concentram as atenções desta segunda-feira. Paralelamente, o impacto da transição tributária sobre o varejo e as projeções econômicas desafiadoras movimentam os mercados.",
   "epigraph": {
-    "text": "Não há vento favorável para quem não sabe a que porto se dirige.",
-    "author": "Sêneca"
+    "text": "Não chores, não te indignes: procura compreender.",
+    "author": "Baruch Spinoza"
   },
   "sections": [
     {
       "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Governo regulamenta CEP Digital e cenário político monitora eleições",
-      "body": "O Ministério das Comunicações regulamentou o novo sistema de identificação de endereços, chamado CEP Digital, para trazer mais precisão à localização no país. Em outra frente, o cenário político acompanha os desdobramentos e articulações para a disputa da mesa diretora no Congresso. As movimentações indicam forte alinhamento entre lideranças partidárias para votações decisivas nas próximas semanas. A medida de endereçamento digital busca integrar serviços públicos e privados de forma unificada.",
+      "headline": "Lula viaja ao G20 e Congresso foca votação do Orçamento",
+      "body": "O presidente Luiz Inácio Lula da Silva embarcou para a reunião do G20, onde tem encontros bilaterais previstos com líderes de China, Canadá e México. Paralelamente, o Congresso Nacional inicia uma semana de esforço concentrado para aprovar o projeto de Orçamento federal para 2027 antes do recesso. Em outra frente judicial, o ministro Alexandre de Moraes votou pela condenação de um ex-assessor do TSE a onze anos de prisão.",
       "sources": [
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/moraes-vota-para-condenar-tagliaferro-a-11-anos-de-prisao"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVhKSE8taF9SemdXNFE5V0h0eVpDZHN3bGN5WXlWZHFCbXVFdUdXdV9QRjNDTUp0SHFnU19LZ05tV2VNMi1OVkN5UmJoMVYtUmlZdjF4MmphVy00SUFzNjB2RVlYNG5ObWRzaEp0NTMtQkZxRjIzTU5pOEVzbFV6YUVzQkxkcG8wMFJtM0ZpUU5td3JSRmpsbkJsSElnY0wtdFhNTA"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Mercados aguardam ata do Copom e bancos reagem a propostas nos EUA",
-      "body": "Investidores ajustam posições para a semana de indicadores, tendo a ata do Copom e o Relatório de Política Monetária como principais destaques do calendário econômico nacional. Paralelamente, no cenário internacional, bancos americanos mobilizam esforços de lobby para barrar propostas de teto nos juros do cartão de crédito. A ofensiva busca proteger uma das margens mais lucrativas do setor financeiro diante do cerco regulatório em Washington. Analistas acompanham os reflexos dessas discussões nos mercados globais.",
+      "headline": "Reforma tributária e pressões inflacionárias desafiam 2027",
+      "body": "Economistas projetam que a inflação pelo IPCA pode alcançar até 5,6% em 2027, impulsionada por efeitos climáticos, mudanças trabalhistas e impactos da reforma tributária. No setor financeiro, o fim da isenção de LCAs e CRAs exigirá que os Fiagros busquem novas alternativas de captação de crédito a partir do próximo ano. Em iniciativas corporativas sustentáveis, a Copersucar passou a adotar biometano no transporte marítimo de etanol.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques"
+          "url": "https://www.infomoney.com.br/onde-investir/com-fim-dos-isentos-fiagros-devem-recorrer-a-novas-lcas-em-2027"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Avanços em inteligência artificial geram alertas de segurança",
-      "body": "Novas ferramentas de inteligência artificial desenvolvidas pela OpenAI atingiram níveis críticos em cibersegurança, operando com autonomia em determinadas tarefas técnicas. Em outra frente, o Brasil avança na consolidação de sua comunidade de desenvolvedores, aproximando-se das principais nações usuárias da plataforma GitHub. Especialistas debatem os impactos operacionais e éticos dessas tecnologias no cotidiano corporativo.",
+      "kicker": "NEGÓCIOS & CONSUMO",
+      "headline": "CBS exige reavaliação de margens no varejo brasileiro",
+      "body": "A implementação da CBS obriga o setor varejista a recalcular preços, custos operacionais e margens de crédito antes da virada do ano. No comércio físico internacional, a rede brasileira de calçados Jorge Bischoff iniciou sua expansão no Chile com a abertura de uma nova unidade. Já em canais digitais, dados de mercado apontam que apenas 9,1% dos contatos de compra realizados por consumidores são convertidos em vendas efetivas.",
       "sources": [
         {
-          "name": "www.radio96fmns.com.br",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0JTanhCT29SSlZ2VzdJb1FQYldSWkEzVXBCMVVuTnZLT2xZczVLTjVBZGV5UWt1RklTa2FVVGhmR29JOWZTUE81R0lhM2llNkJIcmhoT3U0TF9McmZ5R2Utc0ZEVkxDdFVfMllXRG41Qm1BeE5rT09Qc3dqcHU2UmplS1dvM09NWHpQOEdYbUF5V050S0J2V2w5RG5yZU1tUGJ4QjhKWUpsVDh0U0E3VGhmTnE2dlJ2bkdETmMzR19Uczlpcnc"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/14/12/2026/economia/cbs-muda-a-conta-do-varejo-e-exige-revisao-de-precos-custos-e-margens"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Instabilidade global atinge redes sociais da Meta",
+      "body": "Plataformas digitais como Instagram, WhatsApp e Facebook registraram instabilidade global, com falhas de acesso reportadas por usuários em diversos países. A empresa informou que equipes técnicas atuam para normalizar os serviços o mais rápido possível. Paralelamente, investimentos governamentais buscam fortalecer o ecossistema nacional de inteligência artificial com novos centros de pesquisa.",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-tech/instagram-whatsapp-e-facebook-enfrentam-instabilidade-global"
         },
         {
-          "name": "Canaltech",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnFTUjU0emV4LTJJTmd2T016MWtNN0toUV9jXzFOanp2OGVEbVNxR1hTMEVSNURWczBXSFFCLXFBUlp6ZmtDT2syRTNzOC1kbWJiQzJ3TGNpME1mN3FseFI5ekR2U3NCN0Y2Nkp0eEhGel9kZVNsd1pHUm5rUFJZSGIwRHRMWWRtc1ktb00tcjNsMHpaSDR0WnN6RTdubWVvaWZlUnhHZEY4NEdLZmZ0M25XaW1kbkozNXc"
+          "name": "Blog do Alberto Alves",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWlM4VklIMGw4MGpmVEhPZzRNcWEwQ1Z2N3NHWDFLYlV3Z3E0SHE3SkNTNlZZRGdZbmtVdklKWXdLLVV6LVpScVpRM3RSMFZMaTlPMU5VTkVHY3FmVjdSclRVd1htaXNjeGFhcG0wTDk1TzRzMHY2NXd4NXR5UDJkQnhEazNwWVl5OHB0a2pMcU45WDRELVhtcnU4SlhWZ3V1ZlgwWklwaW5GNUk4eVBaYnNpOXFNeWxBbmItR00yN0VIR09XX1g1MnZSUXF2TWxQdlhDS0NkdE1oczVUTEd2VTdnR1E1V1RjUEhNUWZXcWF4V3BOX2MzM0dtaDByeE1SbHNpdEJjaw"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTWpZeS1CME12QlY3ZVJWOVpOeHNjRGRxdUJJb09nY05nQVJVRUtDU2lIbTJ4N2dQOURlUVZQeklOdDRqMHFROVU1T19ObFdCREJxU1RqTDQtZ2FxcmVKdnAwOUFub25NMnVCUk5kYzl2VGxtOWlWYlc3TUFnazJzUmZ6Zk9yUUo3enA0ZzBMTUNTRnRvTWQ5bHNLQVhIcUFXTkRpaUdmY25HTkxyTEI4NlJGMElJRVN6akhxQjktONIBxAFBVV95cUxOZGZmMkVsMFRLUzR1dm5lTGozNXRmSGh6Nm1kSVdaRXlBOXdKaDV0MF81RTN5ZW1LSmlsdzFoczlfdF8yck03NkNPeHZ4ZC0yVnEzVHJFTXBGQURRU0g0V0VDOHJrUUt5VjZJVlJUMEJ1d3lFbUQ4WUdSazdQZDk4MzdEc3MxeHRYb3o3eVR1bFBvQWZqOUZyUVVNaGlUWk5ZamV5cXR2ZjFISFVvdUo2Rld4Z3dMV0lKVV94LUlWRWN4ZUtN"
         }
       ]
     }
