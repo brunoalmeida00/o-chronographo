@@ -1,46 +1,58 @@
 {
-  "edition_id": "2026-12-15-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-15-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-15",
-  "updated_at": "2026-12-15T05:30:33-03:00",
+  "updated_at": "2026-12-15T11:30:37-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A revisão de receitas orçamentárias na CMO e a ruptura diplomática da Colômbia com Cuba e Nicarágua concentram as atenções desta edição. Paralelamente, o avanço no comércio global de minerais críticos movimenta os mercados internacionais.",
+  "lead": "A manutenção da Selic sinalizada pela ata do Copom, a aquisição bilionária da AstraZeneca no setor farmacêutico e o avanço de novos modelos de inteligência artificial concentram as atenções desta edição.",
   "epigraph": {
     "text": "A imaginação é mais importante do que o conhecimento; o conhecimento é limitado, a imaginação abraça o mundo.",
     "author": "Albert Einstein"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "CMO eleva previsão de receita e Colômbia rompe com governos autoritários",
-      "body": "A Comissão Mista de Orçamento elevou em R$ 15,1 bilhões a previsão de receita para o próximo ano, com expectativa de arrecadação expressiva em taxações tecnológicas. Em outra frente diplomática, o governo colombiano determinou a expulsão de diplomatas de Cuba e Nicarágua em vinte e quatro horas, justificando o corte de relações com regimes autoritários da região.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/colombia-rompe-relacoes-diplomaticas-com-cuba-e-nicaragua"
-        }
-      ]
-    },
-    {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Comércio de minerais críticos dispara e fundos revisam estratégias",
-      "body": "O comércio global de minerais essenciais para baterias e inteligência artificial registrou alta de sessenta e um por cento em um ano, segundo relatório recente da ONU. Paralelamente, gestores financeiros e investidores correm para reavaliar carteiras de títulos isentos e fundos imobiliários diante das novas regras de tributação implementadas para o próximo ciclo econômico.",
+      "headline": "Ata do Copom adia expectativas de corte nos juros para o meio de 2027",
+      "body": "Economistas avaliam que a desaceleração econômica atual não é suficiente para derrubar os juros diante de expectativas desancoradas, alta nos salários e pressões inflacionárias persistentes. Em outra frente, fundos imobiliários movimentaram bilhões em novas aquisições nesta terça-feira, incluindo um shopping center, um imóvel escolar e milhares de apartamentos residenciais voltados para locação.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/comercio-de-minerais-criticos-cresce-61-e-esta-entre-os-que-mais-avancam-em-2026"
+          "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/um-shopping-uma-escola-e-32-mil-apartamentos-fiis-movimentam-r-18-bilhao-em-negocios-veja-o-que-muda-igdl"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & CARREIRA",
-      "headline": "Varejo adapta jornadas com o fim da escala 6x1 e Mattel expande parcerias",
-      "body": "O setor varejista brasileiro implementa ajustes operacionais e de equipes após sessenta dias da promulgação da emenda constitucional que encerra a escala de trabalho seis por um. Em outra frente comercial, fabricantes tradicionais como a Mattel utilizam estratégias de colabs para ingressar em novos ramos do varejo e diversificar receitas.",
+      "kicker": "NEGÓCIOS & EMPRESAS",
+      "headline": "AstraZeneca amplia presença global com aquisição bilionária em novos mercados",
+      "body": "A farmacêutica fechou uma compra estratégica para ampliar sua atuação em doenças raras e reforçar sua competitividade em um mercado global que pode superar US$ 100 bilhões anuais. Paralelamente, a Oracle registrou alta expressiva em seu lucro líquido e em sua receita trimestral, impulsionada pelo crescimento contínuo de sua divisão corporativa de computação em nuvem.",
       "sources": [
         {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/astrazeneca-amplia-ofensiva-contra-obesidade-com-aquisicao-bilionaria"
+        },
+        {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/15/12/2026/noticias-varejo/com-o-fim-da-escala-6x1-varejo-reve-equipes-custos-e-jornadas"
+          "url": "https://mercadoeconsumo.com.br/15/12/2026/mc-capital/oracle-supera-em-lucro-e-receita-em-2o-tri-com-crescimento-de-divisao-de-nuvem"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "Desenvolvimento com inteligência artificial exige comprovação de retorno financeiro",
+      "body": "Levantamento aponta que, embora a adoção de IA na criação de produtos tenha se tornado acessível, metade das empresas ainda enfrenta dificuldades para mensurar o impacto financeiro real dessas ferramentas. No exterior, novas atualizações de softwares autônomos buscam ampliar a capacidade de execução de projetos complexos diretamente em computadores pessoais.",
+      "sources": [
+        {
+          "name": "Startups",
+          "url": "https://startups.com.br/pesquisas/endeavor-ia-tornou-facil-construir-produto-dificil-e-provar-que-ele-da-dinheiro"
+        },
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/15/12/2026/tecnologia/deepseek-atualiza-ia-para-criar-projetos-completos-e-operar-em-computadores"
         }
       ]
     }
