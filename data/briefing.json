@@ -1,58 +1,46 @@
 {
-  "edition_id": "2026-12-14-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-14",
-  "updated_at": "2026-12-14T17:30:33-03:00",
+  "edition_id": "2026-12-15-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-15",
+  "updated_at": "2026-12-15T05:30:33-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O luto oficial decretado pela morte do cacique Raoni, os debates econômicos sobre o protecionismo no G20 e as novas diretrizes regulatórias e tarifárias da Meta no Cade concentram as atenções desta noite.",
+  "lead": "A revisão de receitas orçamentárias na CMO e a ruptura diplomática da Colômbia com Cuba e Nicarágua concentram as atenções desta edição. Paralelamente, o avanço no comércio global de minerais críticos movimenta os mercados internacionais.",
   "epigraph": {
-    "text": "Não chores, não te indignes: procura compreender.",
-    "author": "Baruch Spinoza"
+    "text": "A imaginação é mais importante do que o conhecimento; o conhecimento é limitado, a imaginação abraça o mundo.",
+    "author": "Albert Einstein"
   },
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "Lula decreta luto oficial pelo falecimento do cacique Raoni",
-      "body": "O presidente Luiz Inácio Lula da Silva decretou luto oficial de três dias em memória do cacique Raoni, figura central na defesa dos direitos indígenas e do meio ambiente, gerando repercussão nacional e internacional. Paralelamente, líderes globais reunidos no G20 debateram os impactos econômicos do protecionismo e a necessidade de cooperação internacional diante de conflitos geopolíticos persistentes.",
+      "headline": "CMO eleva previsão de receita e Colômbia rompe com governos autoritários",
+      "body": "A Comissão Mista de Orçamento elevou em R$ 15,1 bilhões a previsão de receita para o próximo ano, com expectativa de arrecadação expressiva em taxações tecnológicas. Em outra frente diplomática, o governo colombiano determinou a expulsão de diplomatas de Cuba e Nicarágua em vinte e quatro horas, justificando o corte de relações com regimes autoritários da região.",
       "sources": [
         {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/cmglr7j4xx4ko"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXBZUEY4YlFCRmZhelhDQ1l0R2VfZGd4T0s1THBNRlFvUmhLYXpZZWdBMXJGVGNKSzZIOFFfRElrNkJUUXJjRFZ2SVJ2N0h2d3puNXFHNDU2ZUtuZWNBQ2RiOTNTanM3bm9VclVTZVdHVlZrbHhiVHE3ZjRxS190TFF2aFVkOEhyVVNZQzlFU2NaeHFEQzhGREZVYkI3ZGMtQzJ0RUZydVVoc1F2SWhCdQ"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/colombia-rompe-relacoes-diplomaticas-com-cuba-e-nicaragua"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Empresas brasileiras enfrentam novos desafios regulatórios externos",
-      "body": "Grandes exportadoras brasileiras de carne lidam com novos riscos comerciais devido a investigações internacionais e restrições regulatórias na reta final de 2026. Em outra frente, o setor de energia registra projeções robustas de novos aportes financeiros no mercado nacional, impulsionado por um pipeline milionário de oportunidades de expansão.",
+      "headline": "Comércio de minerais críticos dispara e fundos revisam estratégias",
+      "body": "O comércio global de minerais essenciais para baterias e inteligência artificial registrou alta de sessenta e um por cento em um ano, segundo relatório recente da ONU. Paralelamente, gestores financeiros e investidores correm para reavaliar carteiras de títulos isentos e fundos imobiliários diante das novas regras de tributação implementadas para o próximo ciclo econômico.",
       "sources": [
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/o-perigo-que-vem-de-fora-jbs-jbss32-e-mbrf-mbrf3-enfrentam-dois-novos-riscos-na-reta-final-de-2026-pads"
-        },
-        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/alta-energia-preve-investimentos-de-r-800-milhoes-no-brasil"
+          "url": "https://www.infomoney.com.br/mercados/comercio-de-minerais-criticos-cresce-61-e-esta-entre-os-que-mais-avancam-em-2026"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & NEGÓCIOS",
-      "headline": "Meta mantém tarifas no Brasil enquanto ajusta cobranças na Europa",
-      "body": "O Conselho Administrativo de Defesa Econômica acompanha a decisão da Meta de cessar a cobrança de concorrentes de inteligência artificial na Europa, mantendo contudo as tarifas aplicadas no mercado brasileiro. Paralelamente, o ecossistema corporativo registra movimentações estratégicas, incluindo o avanço de franquias voltadas a vending machines inteligentes para o setor de alimentação.",
+      "kicker": "NEGÓCIOS & CARREIRA",
+      "headline": "Varejo adapta jornadas com o fim da escala 6x1 e Mattel expande parcerias",
+      "body": "O setor varejista brasileiro implementa ajustes operacionais e de equipes após sessenta dias da promulgação da emenda constitucional que encerra a escala de trabalho seis por um. Em outra frente comercial, fabricantes tradicionais como a Mattel utilizam estratégias de colabs para ingressar em novos ramos do varejo e diversificar receitas.",
       "sources": [
         {
-          "name": "Santa Portal",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOalNrdnJwb3Z0SFlSVGhMbGxNbllkbVUyUWVDTkhtUDNtbmFtdWhHSTFPejk2c2JSaDNrdUZaakdJOHptd0pqN2JKcnRwM09IYTdVWjMwZldjbXlGTnRxVkR6aV9SdV9waE5fazFvb2w2aGh6ZGd2cHd3VmkzZjBZb2NmMWluNS1EdnVHSER3S2UwcXJXemVTRmFFTGprMTNyMTRpZVpkd0h2V1loempIMVE1dm82QjBHNm93Tw"
-        },
-        {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/14/12/2026/franquias/mr-fit-lanca-formato-de-vending-machine-para-venda-de-refeicoes-saudaveis"
+          "url": "https://mercadoeconsumo.com.br/15/12/2026/noticias-varejo/com-o-fim-da-escala-6x1-varejo-reve-equipes-custos-e-jornadas"
         }
       ]
     }
