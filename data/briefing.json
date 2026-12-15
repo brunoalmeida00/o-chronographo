@@ -1,58 +1,54 @@
 {
-  "edition_id": "2026-12-15-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-15-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-15",
-  "updated_at": "2026-12-15T11:30:37-03:00",
+  "updated_at": "2026-12-15T17:30:33-03:00",
   "ai_generated": true,
-  "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A manutenção da Selic sinalizada pela ata do Copom, a aquisição bilionária da AstraZeneca no setor farmacêutico e o avanço de novos modelos de inteligência artificial concentram as atenções desta edição.",
+  "ai_model": "gemini-flash-latest",
+  "lead": "A publicação da declaração do G20 pela Casa Branca sem a adesão do Brasil, os recados de juros restritivos na ata do Copom e a paralisação da CPI do Banco Master no STF concentram as atenções desta noite.",
   "epigraph": {
     "text": "A imaginação é mais importante do que o conhecimento; o conhecimento é limitado, a imaginação abraça o mundo.",
     "author": "Albert Einstein"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Ata do Copom adia expectativas de corte nos juros para o meio de 2027",
-      "body": "Economistas avaliam que a desaceleração econômica atual não é suficiente para derrubar os juros diante de expectativas desancoradas, alta nos salários e pressões inflacionárias persistentes. Em outra frente, fundos imobiliários movimentaram bilhões em novas aquisições nesta terça-feira, incluindo um shopping center, um imóvel escolar e milhares de apartamentos residenciais voltados para locação.",
+      "kicker": "DIPLOMACIA GLOBAL",
+      "headline": "Casa Branca divulga declaração do G20 sem a chancela de Brasília",
+      "body": "A Casa Branca publicou a declaração conjunta da cúpula do G20 realizada em Miami sem a assinatura do governo brasileiro. O texto negociado sob a presidência de Donald Trump foca em desregulamentação energética e inovação econômica, divergindo das prioridades diplomáticas do Brasil. Paralelamente na América do Sul, a Colômbia anunciou o rompimento formal de suas relações diplomáticas com Cuba e Nicarágua.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/casa-branca-divulga-declaracao-do-g20-sem-assinatura-do-brasil"
         },
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/um-shopping-uma-escola-e-32-mil-apartamentos-fiis-movimentam-r-18-bilhao-em-negocios-veja-o-que-muda-igdl"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFpOc253UThtZ1JnOUk1LW9ZN1ZCQnhoNjFzMjMzb1l3OGN4RGhjZGxsT0pldE1OVVE5VEF4Y3gyeV9MNVVjTW93YTAxekU4QkFMcDZqeTUxeVczcVZSaXJTYzRSOEJRTDIwUVljeTFVV25RVUNRNDAwNU5Vbk5ud3dPdUlubGR3Q2k0SHhuRWRZYzZKOU1EaURTWVZVdXdnQ3BReENjLTMteWlOUVV1Qw"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & EMPRESAS",
-      "headline": "AstraZeneca amplia presença global com aquisição bilionária em novos mercados",
-      "body": "A farmacêutica fechou uma compra estratégica para ampliar sua atuação em doenças raras e reforçar sua competitividade em um mercado global que pode superar US$ 100 bilhões anuais. Paralelamente, a Oracle registrou alta expressiva em seu lucro líquido e em sua receita trimestral, impulsionada pelo crescimento contínuo de sua divisão corporativa de computação em nuvem.",
+      "kicker": "MERCADOS & JUROS",
+      "headline": "Ata do Copom reforça cautela inflacionária e dólar encerra a R$ 5,77",
+      "body": "A ata do Comitê de Política Monetária divulgada nesta terça-feira reduziu as expectativas do mercado financeiro para cortes na taxa Selic no início de 2027. O Banco Central apontou sinais de desaceleração da atividade econômica, mas ressaltou a persistente desancoragem das projeções de inflação. O dólar comercial fechou estável a R$ 5,77, enquanto as taxas dos contratos futuros de juros recuaram acompanhando os títulos do Tesouro norte-americano.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/astrazeneca-amplia-ofensiva-contra-obesidade-com-aquisicao-bilionaria"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/15/12/2026/mc-capital/oracle-supera-em-lucro-e-receita-em-2o-tri-com-crescimento-de-divisao-de-nuvem"
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Desenvolvimento com inteligência artificial exige comprovação de retorno financeiro",
-      "body": "Levantamento aponta que, embora a adoção de IA na criação de produtos tenha se tornado acessível, metade das empresas ainda enfrenta dificuldades para mensurar o impacto financeiro real dessas ferramentas. No exterior, novas atualizações de softwares autônomos buscam ampliar a capacidade de execução de projetos complexos diretamente em computadores pessoais.",
+      "kicker": "PODER & JUSTIÇA",
+      "headline": "Pedido de vista de Luiz Fux paralisa no STF criação da CPI do Master",
+      "body": "O ministro Luiz Fux, do Supremo Tribunal Federal, pediu vista e suspendeu o julgamento que poderia obrigar o Congresso a instalar a CPI do Banco Master. A decisão adia por tempo indeterminado a análise do mandado de segurança sobre a comissão de inquérito. Em outra frente legislativa em Brasília, a Câmara dos Deputados intensificou as articulações para levar a plenário a votação do marco legal da inteligência artificial.",
       "sources": [
         {
-          "name": "Startups",
-          "url": "https://startups.com.br/pesquisas/endeavor-ia-tornou-facil-construir-produto-dificil-e-provar-que-ele-da-dinheiro"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTdwbGV4M1JnaVpwTTRyTjBVZlpyczVaOU5nRVFBS1pPakdtSHlxUTl0S2l2Mm9jWERxTTZfaUhZR2tQMXhoRnV3cjJmbTlDZ0JralRwZmN1eklUTVdBTzNqcE9mYWp2UDM0b1VJSjg1bmFiUXpkRjN1YlRfMHNXM015YnR5X3pZV3lsY2t2VE9BNWYzc1RoOUNCQmRVeUVYZGRJcmhMTDlkMmM"
         },
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/15/12/2026/tecnologia/deepseek-atualiza-ia-para-criar-projetos-completos-e-operar-em-computadores"
+          "name": "Brasil Fora da Caverna",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmt3UGFTdzlYZ3o5V1R5dWYxNWpNUmFJTEdkSG56UkhmTVNQclpwUzlKcEp0cmo5dUFpQkM3MmFjM1E5NkdkN255YWxYM3NSa3lzcWNKTVM5dTl6ZlpLRG1iSXNjSS1mSXJYbXV6TWxBZUNLbDd5VXRIV25YOXpteHk4WmVVWHNjOGxiLQ"
         }
       ]
     }
