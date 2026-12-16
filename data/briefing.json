@@ -1,54 +1,54 @@
 {
-  "edition_id": "2026-12-15-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-15",
-  "updated_at": "2026-12-15T17:30:33-03:00",
+  "edition_id": "2026-12-16-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-16",
+  "updated_at": "2026-12-16T05:30:30-03:00",
   "ai_generated": true,
-  "ai_model": "gemini-flash-latest",
-  "lead": "A publicação da declaração do G20 pela Casa Branca sem a adesão do Brasil, os recados de juros restritivos na ata do Copom e a paralisação da CPI do Banco Master no STF concentram as atenções desta noite.",
+  "ai_model": "gemini-3.5-flash-lite",
+  "lead": "A transição para o novo modelo de jornada de trabalho e os debates sobre a regulamentação tecnológica e de contas públicas no Congresso Nacional lideram os temas desta manhã de terça-feira.",
   "epigraph": {
-    "text": "A imaginação é mais importante do que o conhecimento; o conhecimento é limitado, a imaginação abraça o mundo.",
-    "author": "Albert Einstein"
+    "text": "Escrever bem é pensar bem, sentir bem e exprimir bem.",
+    "author": "Conde de Buffon"
   },
   "sections": [
     {
-      "kicker": "DIPLOMACIA GLOBAL",
-      "headline": "Casa Branca divulga declaração do G20 sem a chancela de Brasília",
-      "body": "A Casa Branca publicou a declaração conjunta da cúpula do G20 realizada em Miami sem a assinatura do governo brasileiro. O texto negociado sob a presidência de Donald Trump foca em desregulamentação energética e inovação econômica, divergindo das prioridades diplomáticas do Brasil. Paralelamente na América do Sul, a Colômbia anunciou o rompimento formal de suas relações diplomáticas com Cuba e Nicarágua.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/casa-branca-divulga-declaracao-do-g20-sem-assinatura-do-brasil"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFpOc253UThtZ1JnOUk1LW9ZN1ZCQnhoNjFzMjMzb1l3OGN4RGhjZGxsT0pldE1OVVE5VEF4Y3gyeV9MNVVjTW93YTAxekU4QkFMcDZqeTUxeVczcVZSaXJTYzRSOEJRTDIwUVljeTFVV25RVUNRNDAwNU5Vbk5ud3dPdUlubGR3Q2k0SHhuRWRZYzZKOU1EaURTWVZVdXdnQ3BReENjLTMteWlOUVV1Qw"
-        }
-      ]
-    },
-    {
-      "kicker": "MERCADOS & JUROS",
-      "headline": "Ata do Copom reforça cautela inflacionária e dólar encerra a R$ 5,77",
-      "body": "A ata do Comitê de Política Monetária divulgada nesta terça-feira reduziu as expectativas do mercado financeiro para cortes na taxa Selic no início de 2027. O Banco Central apontou sinais de desaceleração da atividade econômica, mas ressaltou a persistente desancoragem das projeções de inflação. O dólar comercial fechou estável a R$ 5,77, enquanto as taxas dos contratos futuros de juros recuaram acompanhando os títulos do Tesouro norte-americano.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Início da redução da jornada de trabalho e impacto nas regras de investimentos",
+      "body": "A redução da jornada de trabalho entra em vigor nesta quarta-feira com expectativa de elevação de custos operacionais em setores como varejo, saúde e indústria. Em outra frente, as novas regras de incidência de imposto de renda sobre as Letras de Crédito Imobiliário e do Agronegócio a partir de 2027 exigem ajustes nas taxas de retorno para empatar com os investimentos tradicionais em renda fixa.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026"
+          "url": "https://www.infomoney.com.br/mercados/fim-da-6x1-quais-acoes-da-bolsa-sao-mais-afetadas-por-inicio-do-modelo-5x2"
         }
       ]
     },
     {
-      "kicker": "PODER & JUSTIÇA",
-      "headline": "Pedido de vista de Luiz Fux paralisa no STF criação da CPI do Master",
-      "body": "O ministro Luiz Fux, do Supremo Tribunal Federal, pediu vista e suspendeu o julgamento que poderia obrigar o Congresso a instalar a CPI do Banco Master. A decisão adia por tempo indeterminado a análise do mandado de segurança sobre a comissão de inquérito. Em outra frente legislativa em Brasília, a Câmara dos Deputados intensificou as articulações para levar a plenário a votação do marco legal da inteligência artificial.",
+      "kicker": "POLÍTICA & BRASÍLIA",
+      "headline": "Câmara debate pautas regulatórias e o STF encerra ação eleitoral",
+      "body": "A Câmara dos Deputados articula a votação de pautas voltadas à ampliação do Simples Nacional e à regulamentação do setor de inteligência artificial. Paralelamente, o Supremo Tribunal Federal extinguiu, por maioria de votos, a ação judicial que pedia a instituição de segundo turno nas eleições municipais do Rio de Janeiro.",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTdwbGV4M1JnaVpwTTRyTjBVZlpyczVaOU5nRVFBS1pPakdtSHlxUTl0S2l2Mm9jWERxTTZfaUhZR2tQMXhoRnV3cjJmbTlDZ0JralRwZmN1eklUTVdBTzNqcE9mYWp2UDM0b1VJSjg1bmFiUXpkRjN1YlRfMHNXM015YnR5X3pZV3lsY2t2VE9BNWYzc1RoOUNCQmRVeUVYZGRJcmhMTDlkMmM"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/stf-extingue-acao-por-2o-turno-nas-eleicoes-do-rio-de-janeiro"
         },
         {
-          "name": "Brasil Fora da Caverna",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmt3UGFTdzlYZ3o5V1R5dWYxNWpNUmFJTEdkSG56UkhmTVNQclpwUzlKcEp0cmo5dUFpQkM3MmFjM1E5NkdkN255YWxYM3NSa3lzcWNKTVM5dTl6ZlpLRG1iSXNjSS1mSXJYbXV6TWxBZUNLbDd5VXRIV25YOXpteHk4WmVVWHNjOGxiLQ"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDdoYzVnVXNxTFB4VDczcmxOdlBxY2g4SkE1OENwNm41Q3ozRmdUYkl0R1RoRS1MY3BLd0FOdXdoTC1PWFF1SGZfZ3pHdG1NSGRKdnhESEZVY2w4UXlaQ3ZJZTdTTC1HY2FCMEFCS3ZWUi10b1hfVFRZRDlnWVJQWGYzSzM3SWF1bmhXeFQzNGpCdGRVdm9jODNDQkJIYjcyNlpXWEQyYjFWdUVpNFBN"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & TECNOLOGIA",
+      "headline": "Expansão de canais digitais e restrições comerciais internacionais",
+      "body": "O TikTok Shop alcançou volume bruto de mercadorias anualizado de R$ 3,5 bilhões no segmento de saúde e beleza no Brasil. No cenário internacional, Pequim respondeu aos controles de exportação de semicondutores impostos pelos Estados Unidos com restrições severas ao envio de cães-robôs e tecnologias avançadas para o exterior.",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/16/12/2026/noticias/tiktok-shop-ja-tem-gmv-anualizado-de-r-35-bilhoes-em-saude-e-beleza-estima-itau-bba"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/os-eua-tem-os-chips-mas-a-china-controla-os-robos"
         }
       ]
     }
