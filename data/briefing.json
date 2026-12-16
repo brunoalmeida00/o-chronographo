@@ -1,54 +1,50 @@
 {
-  "edition_id": "2026-12-16-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-16-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-16",
-  "updated_at": "2026-12-16T05:30:30-03:00",
+  "updated_at": "2026-12-16T11:30:34-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A transição para o novo modelo de jornada de trabalho e os debates sobre a regulamentação tecnológica e de contas públicas no Congresso Nacional lideram os temas desta manhã de terça-feira.",
+  "lead": "A sanção do novo imposto de 5% sobre big techs e as negociações em torno do PL das Big Techs no Congresso concentram as atenções desta edição.",
   "epigraph": {
     "text": "Escrever bem é pensar bem, sentir bem e exprimir bem.",
     "author": "Conde de Buffon"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Início da redução da jornada de trabalho e impacto nas regras de investimentos",
-      "body": "A redução da jornada de trabalho entra em vigor nesta quarta-feira com expectativa de elevação de custos operacionais em setores como varejo, saúde e indústria. Em outra frente, as novas regras de incidência de imposto de renda sobre as Letras de Crédito Imobiliário e do Agronegócio a partir de 2027 exigem ajustes nas taxas de retorno para empatar com os investimentos tradicionais em renda fixa.",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/fim-da-6x1-quais-acoes-da-bolsa-sao-mais-afetadas-por-inicio-do-modelo-5x2"
-        }
-      ]
-    },
-    {
-      "kicker": "POLÍTICA & BRASÍLIA",
-      "headline": "Câmara debate pautas regulatórias e o STF encerra ação eleitoral",
-      "body": "A Câmara dos Deputados articula a votação de pautas voltadas à ampliação do Simples Nacional e à regulamentação do setor de inteligência artificial. Paralelamente, o Supremo Tribunal Federal extinguiu, por maioria de votos, a ação judicial que pedia a instituição de segundo turno nas eleições municipais do Rio de Janeiro.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/stf-extingue-acao-por-2o-turno-nas-eleicoes-do-rio-de-janeiro"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDdoYzVnVXNxTFB4VDczcmxOdlBxY2g4SkE1OENwNm41Q3ozRmdUYkl0R1RoRS1MY3BLd0FOdXdoTC1PWFF1SGZfZ3pHdG1NSGRKdnhESEZVY2w4UXlaQ3ZJZTdTTC1HY2FCMEFCS3ZWUi10b1hfVFRZRDlnWVJQWGYzSzM3SWF1bmhXeFQzNGpCdGRVdm9jODNDQkJIYjcyNlpXWEQyYjFWdUVpNFBN"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & TECNOLOGIA",
-      "headline": "Expansão de canais digitais e restrições comerciais internacionais",
-      "body": "O TikTok Shop alcançou volume bruto de mercadorias anualizado de R$ 3,5 bilhões no segmento de saúde e beleza no Brasil. No cenário internacional, Pequim respondeu aos controles de exportação de semicondutores impostos pelos Estados Unidos com restrições severas ao envio de cães-robôs e tecnologias avançadas para o exterior.",
+      "kicker": "POLÍTICA & ECONOMIA",
+      "headline": "Governo sanciona tributação para big techs enquanto o Congresso negocia ajustes em projeto",
+      "body": "O governo federal sancionou, sem vetos, a Lei nº 15.588, que institui a Cide-Digital, fixando uma tributação de 5% sobre grandes plataformas a partir de 2027. Paralelamente, parlamentares articulam mudanças para evitar que o PL das Big Techs retorne para nova análise na Câmara dos Deputados.",
       "sources": [
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/16/12/2026/noticias/tiktok-shop-ja-tem-gmv-anualizado-de-r-35-bilhoes-em-saude-e-beleza-estima-itau-bba"
+          "url": "https://mercadoeconsumo.com.br/16/12/2026/economia/governo-sanciona-lei-que-cria-imposto-de-5-para-big-techs-a-partir-de-2027"
         },
         {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWXkyN29LWmFxdjZlQmhja095Y1VTcFNoeUh0NldxLXNoajlKM01RVkw0TjR5aTBLWEN4THphSjU3SGMtUXRwYkRtTFJxQXBnTklzUzEtV2Vnc3hyMnJkWTR4ZG9YeFcyM2l6RjIzU0ZIeGs0dVl6ZjJMZmduV2JGVDZxaTIyVF9VaXhFNGdYemtyekdDZjE1UklIR0xjRTRiOWlmcGFVSEFFWWFtZmJ2czZ3"
+        }
+      ]
+    },
+    {
+      "kicker": "MERCADOS & FINANÇAS",
+      "headline": "Ibovespa busca recuperação com suporte do setor bancário e dólar opera em alta",
+      "body": "O Ibovespa tenta estabilização após acumular perdas recentes, impulsionado pelo desempenho positivo dos bancos. Em outra frente, a moeda norte-americana avançou e aproximou-se da faixa de R$ 5,80, refletindo a cautela externa e a expectativa em torno de taxas de juros futuras.",
+      "sources": [
+        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/global/os-eua-tem-os-chips-mas-a-china-controla-os-robos"
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-tregua-com-apoio-de-bancos"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA",
+      "headline": "Ferramentas de inteligência artificial avançam em previsões de segurança e novos recursos",
+      "body": "Pesquisadores demonstraram que novas tecnologias conseguem prever senhas de celulares apenas analisando o movimento dos dedos em gravações. Paralelamente, assistentes virtuais equipados com IA começam a ser integrados a dispositivos domésticos inteligentes no mercado nacional.",
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/astra-consegue-prever-senha-do-celular-so-pelo-movimento-dos-dedos"
         }
       ]
     }
