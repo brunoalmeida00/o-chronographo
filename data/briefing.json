@@ -1,50 +1,43 @@
 {
-  "edition_id": "2026-12-16-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-16-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-16",
-  "updated_at": "2026-12-16T11:30:34-03:00",
+  "updated_at": "2026-12-16T17:30:32-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A sanção do novo imposto de 5% sobre big techs e as negociações em torno do PL das Big Techs no Congresso concentram as atenções desta edição.",
+  "lead": "A recessão técnica na Argentina e os debates sobre a ampliação do Simples Nacional no Congresso concentram as atenções desta noite.",
   "epigraph": {
     "text": "Escrever bem é pensar bem, sentir bem e exprimir bem.",
     "author": "Conde de Buffon"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & ECONOMIA",
-      "headline": "Governo sanciona tributação para big techs enquanto o Congresso negocia ajustes em projeto",
-      "body": "O governo federal sancionou, sem vetos, a Lei nº 15.588, que institui a Cide-Digital, fixando uma tributação de 5% sobre grandes plataformas a partir de 2027. Paralelamente, parlamentares articulam mudanças para evitar que o PL das Big Techs retorne para nova análise na Câmara dos Deputados.",
+      "kicker": "ECONOMIA INTERNACIONAL",
+      "headline": "PIB da Argentina recua 1,6% e confirma recessão técnica",
+      "body": "A economia argentina registrou dois trimestres consecutivos de retração, acumulando queda de 1,6% no Produto Interno Bruto. Os investimentos despencaram 11,3% na comparação anual, enquanto apenas seis dos dezessete segmentos analisados apresentaram alta no período. Paralelamente, o mercado cambial brasileiro operou estável, com o dólar cotado a R$ 5,77 e o Ibovespa em alta moderada impulsionado por ações bancarias.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/16/12/2026/economia/governo-sanciona-lei-que-cria-imposto-de-5-para-big-techs-a-partir-de-2027"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/argentina-entra-em-recessao-tecnica-com-queda-de-16-do-pib"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWXkyN29LWmFxdjZlQmhja095Y1VTcFNoeUh0NldxLXNoajlKM01RVkw0TjR5aTBLWEN4THphSjU3SGMtUXRwYkRtTFJxQXBnTklzUzEtV2Vnc3hyMnJkWTR4ZG9YeFcyM2l6RjIzU0ZIeGs0dVl6ZjJMZmduV2JGVDZxaTIyVF9VaXhFNGdYemtyekdDZjE1UklIR0xjRTRiOWlmcGFVSEFFWWFtZmJ2czZ3"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais"
         }
       ]
     },
     {
-      "kicker": "MERCADOS & FINANÇAS",
-      "headline": "Ibovespa busca recuperação com suporte do setor bancário e dólar opera em alta",
-      "body": "O Ibovespa tenta estabilização após acumular perdas recentes, impulsionado pelo desempenho positivo dos bancos. Em outra frente, a moeda norte-americana avançou e aproximou-se da faixa de R$ 5,80, refletindo a cautela externa e a expectativa em torno de taxas de juros futuras.",
+      "kicker": "POLÍTICA & LEGISLAÇÃO",
+      "headline": "Governo resiste à ampliação do Simples Nacional no Congresso",
+      "body": "A equipe econômica manifesta resistência à expansão do regime tributário do Simples Nacional, estimando uma perda de arrecadação de R$ 50 bilhões. Em contrapartida, o relator da matéria calcula impacto menor, de R$ 20 bilhões, e defende medidas para combater a pejotização. Em outra frente no cenário político, o julgamento sobre a diplomação de parlamentares teve pedido de vista após decisões divergentes no Supremo.",
       "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/governo-ainda-resiste-a-ampliar-o-simples-mas-relator-diz-ter-votos"
+        },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-tregua-com-apoio-de-bancos"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA",
-      "headline": "Ferramentas de inteligência artificial avançam em previsões de segurança e novos recursos",
-      "body": "Pesquisadores demonstraram que novas tecnologias conseguem prever senhas de celulares apenas analisando o movimento dos dedos em gravações. Paralelamente, assistentes virtuais equipados com IA começam a ser integrados a dispositivos domésticos inteligentes no mercado nacional.",
-      "sources": [
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/astra-consegue-prever-senha-do-celular-so-pelo-movimento-dos-dedos"
+          "url": "https://www.infomoney.com.br/politica/mendonca-pede-vista-em-julgamento-de-decisao-de-fux-sobre-diplomacao-de-dallagnol"
         }
       ]
     }
