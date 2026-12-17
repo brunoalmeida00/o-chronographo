@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-17-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-17-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-17",
-  "updated_at": "2026-12-17T05:30:35-03:00",
+  "updated_at": "2026-12-17T11:30:39-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação da MP do Desenrola 3.0 na Câmara e a confirmação da dosimetria da pena do ex-presidente Jair Bolsonaro pelo STF concentram as atenções desta edição.",
+  "lead": "A aprovação de novas atribuições para o Cade no projeto das big techs pelo Senado e a avaliação positiva do novo pacote fiscal do governo pelo Banco Central concentram as atenções desta edição.",
   "epigraph": {
     "text": "Quem tem um porquê para viver pode suportar quase qualquer como.",
     "author": "Friedrich Nietzsche"
@@ -13,38 +13,46 @@
   "sections": [
     {
       "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Câmara aprova Desenrola 3.0 e STF confirma pena de Bolsonaro",
-      "body": "A Câmara dos Deputados aprovou a medida provisória do Desenrola 3.0, permitindo que a União compre diretamente de bancos as dívidas de pessoas físicas e microempreendedores individuais com deságio. O texto segue agora para sanção presidencial. Em outra frente, o Supremo Tribunal Federal confirmou a dosimetria da pena do ex-presidente Jair Bolsonaro, condenado a 27 anos e 3 meses de prisão por liderar tentativa de golpe de Estado após as eleições de 2022.",
+      "headline": "Senado aprova novas atribuições para o Cade no projeto das big techs",
+      "body": "O Senado Federal aprovou o projeto de lei que estabelece novas atribuições para o Conselho Administrativo de Defesa Econômica na fiscalização das grandes empresas de tecnologia. Em outra frente, condenados pela trama golpista, incluindo Braga Netto e Anderson Torres, apresentaram petições ao Supremo Tribunal Federal solicitando a redução de penas após a validação da Lei da Dosimetria.",
       "sources": [
         {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/midia/pl-das-big-techs-senado-aprova-novas-atribuicoes-para-o-cade"
+        },
+        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/camara-aprova-mp-do-desenrola-3-0-texto-segue-para-sancao"
+          "url": "https://www.poder360.com.br/poder-justica/braga-netto-e-anderson-torres-pedem-reducao-de-pena-ao-stf"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Fim da escala 6x1 pressiona empresas e novas regras afetam FIDCs",
-      "body": "O fim da escala 6x1 e a entrada em vigor da carga semanal de 42 horas encareceram a hora de trabalho, forçando empresas a reorganizar equipes e revisar acordos trabalhistas às vésperas do Natal. Paralelamente, o mercado de ações na Justiça iniciou o período com regras mais rígidas para fundos de investimento em direitos creditórios. Os FIDCs deixaram de poder comprar créditos sem decisão definitiva, gerando expectativas de migração para outras estruturas financeiras.",
+      "headline": "Banco Central avalia que novo pacote fiscal representa melhora",
+      "body": "O presidente do Banco Central classificou o recente pacote fiscal apresentado pelo governo como passos na direção correta para a estabilidade macroeconômica. Paralelamente, o mercado financeiro registrou recuo nas taxas do Tesouro IPCA+ enquanto investidores digerem as projeções de inflação e a trajetória esperada para a taxa básica de juros.",
       "sources": [
         {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/novo-pacote-fiscal-do-governo-representa-melhora-diz-galipolo"
+        },
+        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/jornada-menor-eleva-custos-e-desafia-empresas-as-vesperas-do-natal"
+          "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-17122026"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & INTERACIONAL",
-      "headline": "Mercados globais reagem a novas diretrizes energéticas e de crédito",
-      "body": "Bancos apontam oportunidades no setor de petróleo e gás na Venezuela, com investimentos iniciais projetados em 200 milhões de dólares e retornos potenciais expressivos. No cenário corporativo brasileiro, a Comissão de Valores Mobiliários elevou as exigências para agências de classificação de risco, obrigando empresas a adaptarem notas locais ao padrão global.",
+      "kicker": "NEGÓCIOS & EMPRESAS",
+      "headline": "Empresas reorganizam operações diante de novos marcos tributários",
+      "body": "Grandes companhias estruturam equipes dedicadas para mitigar impactos operacionais e ajustar margens logísticas frente às novas exigências da Reforma Tributária. Em outra frente do mercado corporativo, o ecossistema de tecnologia viu a Bondy concluir a aquisição da Botnicks com recursos reforçados por rodadas recentes.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/eneva-enev3-venezuela-pode-abrir-avenida-de-crescimento-veja-onde-estao-oportunidades"
+          "name": "Startups",
+          "url": "https://startups.com.br/negocios/ma/com-caixa-reforcado-pela-gupy-bondy-compra-botnicks"
         },
         {
           "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/sete-agencias-de-rating-e-um-desafio-transformar-as-notas-locais-de-risco-de-credito-em-padrao-global"
+          "url": "https://neofeed.com.br/negocios/reforma-tributaria-escala-5x2-e-el-nino-a-dificil-equacao-das-empresas-para-equilibrar-as-margens"
         }
       ]
     }
