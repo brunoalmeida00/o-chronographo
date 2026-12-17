@@ -1,43 +1,50 @@
 {
-  "edition_id": "2026-12-16-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-16",
-  "updated_at": "2026-12-16T17:30:32-03:00",
+  "edition_id": "2026-12-17-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-17",
+  "updated_at": "2026-12-17T05:30:35-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A recessão técnica na Argentina e os debates sobre a ampliação do Simples Nacional no Congresso concentram as atenções desta noite.",
+  "lead": "A aprovação da MP do Desenrola 3.0 na Câmara e a confirmação da dosimetria da pena do ex-presidente Jair Bolsonaro pelo STF concentram as atenções desta edição.",
   "epigraph": {
-    "text": "Escrever bem é pensar bem, sentir bem e exprimir bem.",
-    "author": "Conde de Buffon"
+    "text": "Quem tem um porquê para viver pode suportar quase qualquer como.",
+    "author": "Friedrich Nietzsche"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA INTERNACIONAL",
-      "headline": "PIB da Argentina recua 1,6% e confirma recessão técnica",
-      "body": "A economia argentina registrou dois trimestres consecutivos de retração, acumulando queda de 1,6% no Produto Interno Bruto. Os investimentos despencaram 11,3% na comparação anual, enquanto apenas seis dos dezessete segmentos analisados apresentaram alta no período. Paralelamente, o mercado cambial brasileiro operou estável, com o dólar cotado a R$ 5,77 e o Ibovespa em alta moderada impulsionado por ações bancarias.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Câmara aprova Desenrola 3.0 e STF confirma pena de Bolsonaro",
+      "body": "A Câmara dos Deputados aprovou a medida provisória do Desenrola 3.0, permitindo que a União compre diretamente de bancos as dívidas de pessoas físicas e microempreendedores individuais com deságio. O texto segue agora para sanção presidencial. Em outra frente, o Supremo Tribunal Federal confirmou a dosimetria da pena do ex-presidente Jair Bolsonaro, condenado a 27 anos e 3 meses de prisão por liderar tentativa de golpe de Estado após as eleições de 2022.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/argentina-entra-em-recessao-tecnica-com-queda-de-16-do-pib"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais"
+          "url": "https://www.poder360.com.br/poder-congresso/camara-aprova-mp-do-desenrola-3-0-texto-segue-para-sancao"
         }
       ]
     },
     {
-      "kicker": "POLÍTICA & LEGISLAÇÃO",
-      "headline": "Governo resiste à ampliação do Simples Nacional no Congresso",
-      "body": "A equipe econômica manifesta resistência à expansão do regime tributário do Simples Nacional, estimando uma perda de arrecadação de R$ 50 bilhões. Em contrapartida, o relator da matéria calcula impacto menor, de R$ 20 bilhões, e defende medidas para combater a pejotização. Em outra frente no cenário político, o julgamento sobre a diplomação de parlamentares teve pedido de vista após decisões divergentes no Supremo.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Fim da escala 6x1 pressiona empresas e novas regras afetam FIDCs",
+      "body": "O fim da escala 6x1 e a entrada em vigor da carga semanal de 42 horas encareceram a hora de trabalho, forçando empresas a reorganizar equipes e revisar acordos trabalhistas às vésperas do Natal. Paralelamente, o mercado de ações na Justiça iniciou o período com regras mais rígidas para fundos de investimento em direitos creditórios. Os FIDCs deixaram de poder comprar créditos sem decisão definitiva, gerando expectativas de migração para outras estruturas financeiras.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/governo-ainda-resiste-a-ampliar-o-simples-mas-relator-diz-ter-votos"
-        },
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/jornada-menor-eleva-custos-e-desafia-empresas-as-vesperas-do-natal"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & INTERACIONAL",
+      "headline": "Mercados globais reagem a novas diretrizes energéticas e de crédito",
+      "body": "Bancos apontam oportunidades no setor de petróleo e gás na Venezuela, com investimentos iniciais projetados em 200 milhões de dólares e retornos potenciais expressivos. No cenário corporativo brasileiro, a Comissão de Valores Mobiliários elevou as exigências para agências de classificação de risco, obrigando empresas a adaptarem notas locais ao padrão global.",
+      "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/mendonca-pede-vista-em-julgamento-de-decisao-de-fux-sobre-diplomacao-de-dallagnol"
+          "url": "https://www.infomoney.com.br/mercados/eneva-enev3-venezuela-pode-abrir-avenida-de-crescimento-veja-onde-estao-oportunidades"
+        },
+        {
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/sete-agencias-de-rating-e-um-desafio-transformar-as-notas-locais-de-risco-de-credito-em-padrao-global"
         }
       ]
     }
