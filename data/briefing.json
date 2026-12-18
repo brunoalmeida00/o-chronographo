@@ -1,56 +1,59 @@
 {
-  "edition_id": "2026-12-18-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-18-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-18",
-  "updated_at": "2026-12-18T05:30:32-03:00",
-  "ai_generated": true,
-  "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A prisão do empresário Léo Valverde em Brasília e a inflação anual de 2,6% registrada em novembro no Japão concentram as atenções desta edição.",
+  "updated_at": "2026-12-18T11:30:39-03:00",
+  "ai_generated": false,
+  "lead": "Reino Unido propõe trocar Câmara dos Lordes por Senado e quase 20% das mulheres brasileiras já sofreram violência sexual, aponta ibge puxam os destaques desta Edição do Meio-Dia.",
   "epigraph": {
     "text": "A ciência é mais uma maneira de pensar do que um corpo de conhecimentos.",
     "author": "Carl Sagan"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & INTERNACIONAL",
-      "headline": "Léo Valverde é preso em Brasília e Japão anuncia expansão militar",
-      "body": "O empresário Léo Valverde, investigado como elo entre autoridades, foi preso após desembarcar em Brasília. Em outra frente, o Japão anunciou a maior expansão militar desde a Segunda Guerra Mundial, acompanhada por uma alta da inflação anual para 2,6% em novembro.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Reino Unido propõe trocar Câmara dos Lordes por Senado",
+      "body": "Proposta do primeiro-ministro Andy Burnham integra o programa de 10 anos “Hope for Britain”. Presidente do Supremo, Edson Fachin, presta contas e propõe 90 dias de debate interno sobre código de conduta dos ministros.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/investigado-como-elo-entre-ibaneis-e-vorcaro-leo-valverde-e-preso"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSGw0ME5QejJ6S3d4eFpPcldBS0hYYy1VXzBMMjJMWHdLY0luZWcwMFpOTDNzS05FMGtBLTlyanJyYU5tejFJbXcxb1UwOG52YU9ZMEtPbFdWWU1wejNiTUw2YjQ0MllFU2dzYkphS3V3NjFmaXpnekE2VUNObGNtTkdBMHhMRjgwVHZvVnctdzR1Yldnc0dSTV9vYTdqOWlvbWpSbU05dnhMYTJyS3hkcQ"
+          "url": "https://www.poder360.com.br/poder-internacional/reino-unido-propoe-trocar-camara-dos-lordes-por-senado"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Morgan Stanley projeta saída de recursos da Bolsa e analistas avaliam bancos para 2027",
-      "body": "O Morgan Stanley classificou a Bolsa brasileira como um cubo de gelo derretendo e prevê forte saída de capital estrangeiro e local. Paralelamente, analistas apontam que o lucro dos grandes bancos deve crescer de forma moderada em 2027 devido aos juros altos.",
+      "headline": "Quase 20% das mulheres brasileiras já sofreram violência sexual, aponta IBGE",
+      "body": "Pesquisa revela que 10,7 milhões de mulheres de 15 a 49 anos foram vítimas de violência sexual ao longo da vida; muitas sofreram a primeira agressão ainda na infância. Segundo a Instituição Fiscal Independente, os juros superam o crescimento da economia e mantêm o endividamento em alta até 2037.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027"
+          "url": "https://www.infomoney.com.br/brasil/quase-20-das-mulheres-brasileiras-ja-sofreram-violencia-sexual-aponta-ibge"
+        }
+      ]
+    },
+    {
+      "kicker": "EMPRESAS & NEGÓCIOS",
+      "headline": "FKD Creators contrata head de tecnologia e produtos",
+      "body": "A FKD Creators anuncia a chegada de Israel Lacerda como head de tecnologia e produto. Com mais de oito anos de experiência em desenvolvimento de produtos digitais e liderança técnica, o profissional acumula projetos para marcas como Samsung, Consul, Suvinil e Shoulder. A companhia também está lançando mais uma tecnologia proprietária: o Creator Sync, solução de inteligência de comunicação que cruza os objetivos de um briefing com o universo narrativo dos creators considerados para cada... Os índices de diversidade, equidade e inclusão (DE&I) das empresas brasileiras, ou que operam no País, dão sinais de melhoria contínua na base da pirâmide ao longo dos anos. Apesar disso, o maior gargalo está nas posições de liderança, conforme mostra a terceira edição do estudo Diversidade nas Empresas 2026, da Folha de S. Paulo em parceria com o Centro de Estudos em Finanças da Fundação Getílio Vargas (FGV). A pesquisa consultou 381 empresas de...",
+      "sources": [
+        {
+          "name": "Meio & Mensagem",
+          "url": "https://www.meioemensagem.com.br/gente/fkd-creators-contrata-head-de-tecnologia-e-produtos"
         }
       ]
     },
     {
       "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Coreia do Sul endurece combate a ciberataques e inteligência artificial reduz tempo de exames",
-      "body": "A Coreia do Sul planeja duplicar as penas por ciberataques e criar uma unidade especializada contra hackers estatais. Em outra frente, o uso de inteligência artificial tem reduzido significativamente o tempo de exames de ressonância magnética em hospitais.",
+      "headline": "Inteligência artificial pode aumentar em até 60% a receita por cirurgia nos hospitais",
+      "body": "Inteligência artificial pode aumentar em até 60% a receita por cirurgia nos hospitais.",
       "sources": [
         {
-          "name": "Tribuna do Paraná",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVZHN3U4Q0pNNkFFSWJuMlZ2b3dPcHB2RGxYa1FXa3I1UkVHbW5Uc0wyZkZsME0yUm1WOW5STkJtdk1ueDhfX0Q5TlNDRldrZERoaXlBNXNqMExZcU5aZC1DeHlncVVSamJiQlp3Z0xHS3l1MFFWaXZBTTNKTDRoVDdEVE9tRER1NDFWWVN2RFlEdlZGSE1QZGNCTmpINDd6UVJfVGV5RjRJZUxGYjhKR3JXVC1INmVjdUFmeXl30gHDAUFVX3lxTFBtX2o4NkxHNmRWOG1hc2Nzb1NkOVVJVDZ4cExOOEJObWNPd2JoeWYwcXBSeG1GSUE3REJYUTJYV2M3ZG5URUJ5Nzg5S0d3dWhiQXUzQi1zbFltbHNlZmY2VEU5QVFmSEdodHZfT25VWThvNFN5d1BGZTZhRHJKdTNxdHdCcjVLeHVBaV93bllIWkx1VmxKUHNhTlVOUWFQcmZGVC1CUk1acTZJU21kQV9lSjlyZFgxQUJLX2pBTzU3VVZ6UQ"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVRvZmc1aWdpRE1GanV5eFc4M0Exa0hpX3BSTnViaFMyWExwSkVTelhKNjRKMjJ6UkJhNGtQYlViT18wNURFZ2FvZUVUcFFYdG9WUDdaVVZtSjhBanBGSUtYbjRGcjlva20wM1pnREQtVThPbk1ibG5KcDBwVm1TWE5sN3VOYWlyTGY0aHdfZ0FfdDFYNmVkVHp2eDF0bHpOY094aXpaQjNXaTdVQ2JNWE8zMXVMNlFGRTlzUFNR"
+          "name": "Saúde Digital News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbzZpT3VTRkprZkxOZm5vUU5xTlpZdENnazViSnYxQXdsaWZBVGdIRk8xNG1xQWVBTkxRQXJqdjRBTVR5YUMyM25EWHVNTGE4bkgzaHRLUk9vcjBvdjVOLXB0WTlZZEZfZVBhc0Z4MHhVRVNod3o1S2pYOWVEc3YxY3dfTzVzYzh4aFVUYzFVZnZwLW1za2Q3Q0ptZ0J0aDcwWU5TQnVzejJteGtIVks2MXpLZlR2dTZGYmZCdm9zNkdBZ0IyV0U4"
         }
       ]
     }
-  ]
+  ],
+  "ai_error": "RuntimeError: gemini-3.5-flash-lite (t1): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite (t2): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spik"
 }
