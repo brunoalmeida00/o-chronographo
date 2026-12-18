@@ -1,54 +1,54 @@
 {
-  "edition_id": "2026-12-17-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-17",
-  "updated_at": "2026-12-17T17:30:35-03:00",
+  "edition_id": "2026-12-18-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-18",
+  "updated_at": "2026-12-18T05:30:32-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A aprovação do registro da federação entre PSB e PDT pelo TSE, a queda do dólar a R$ 5,67 e a alta do petróleo após ataques no Golfo Pérsico concentram as atenções desta noite.",
+  "lead": "A prisão do empresário Léo Valverde em Brasília e a inflação anual de 2,6% registrada em novembro no Japão concentram as atenções desta edição.",
   "epigraph": {
-    "text": "Quem tem um porquê para viver pode suportar quase qualquer como.",
-    "author": "Friedrich Nietzsche"
+    "text": "A ciência é mais uma maneira de pensar do que um corpo de conhecimentos.",
+    "author": "Carl Sagan"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & INSTITUCIONAL",
-      "headline": "TSE aprova federação entre PSB e PDT e Petrobras recorre sobre gás",
-      "body": "O Tribunal Superior Eleitoral aprovou o registro da federação partidária formada por PSB e PDT, que passam a contar com uma bancada conjunta de 21 deputados federais e cinco senadores. Em outra frente, a Petrobras enviou à Agência Nacional do Petróleo um parecer jurídico assinado pelo ex-ministro Carlos Ayres Barroso para tentar barrar o programa de desconcentração do mercado de gás.",
+      "kicker": "POLÍTICA & INTERNACIONAL",
+      "headline": "Léo Valverde é preso em Brasília e Japão anuncia expansão militar",
+      "body": "O empresário Léo Valverde, investigado como elo entre autoridades, foi preso após desembarcar em Brasília. Em outra frente, o Japão anunciou a maior expansão militar desde a Segunda Guerra Mundial, acompanhada por uma alta da inflação anual para 2,6% em novembro.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/tse-aprova-o-registro-da-federacao-entre-psb-e-pdt"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/investigado-como-elo-entre-ibaneis-e-vorcaro-leo-valverde-e-preso"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-energia/petrobras-usa-parecer-de-barroso-em-ultima-cartada-contra-gas-release"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSGw0ME5QejJ6S3d4eFpPcldBS0hYYy1VXzBMMjJMWHdLY0luZWcwMFpOTDNzS05FMGtBLTlyanJyYU5tejFJbXcxb1UwOG52YU9ZMEtPbFdWWU1wejNiTUw2YjQ0MllFU2dzYkphS3V3NjFmaXpnekE2VUNObGNtTkdBMHhMRjgwVHZvVnctdzR1Yldnc0dSTV9vYTdqOWlvbWpSbU05dnhMYTJyS3hkcQ"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Dólar recua para R$ 5,67 e petróleo sobe mais de 3% com conflito",
-      "body": "O dólar comercial registrou queda de 1,7% nesta quarta-feira, encerrando o pregão cotado a R$ 5,67 sob influência da busca global por ativos de risco. No setor energético, os contratos futuros de petróleo fecharam em alta superior a 3% após a Arábia Saudita interceptar mísseis balísticos lançados por rebeldes houthis no Golfo Pérsico.",
+      "headline": "Morgan Stanley projeta saída de recursos da Bolsa e analistas avaliam bancos para 2027",
+      "body": "O Morgan Stanley classificou a Bolsa brasileira como um cubo de gelo derretendo e prevê forte saída de capital estrangeiro e local. Paralelamente, analistas apontam que o lucro dos grandes bancos deve crescer de forma moderada em 2027 devido aos juros altos.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026"
+          "url": "https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & INFRAESTRUTURA",
-      "headline": "Governo leiloa malha ferroviária Minas-Rio e Grupo Pereira inicia transição de lojas",
-      "body": "O governo federal leiloou o Corredor Minas-Rio, malha ferroviária de aproximadamente 700 quilômetros que estreia um novo modelo operacional sem concorrência direta. Paralelamente, o Grupo Pereira iniciou o processo de conversão de nove lojas adquiridas do Carrefour para a bandeira Aloé Supermercados no estado de São Paulo.",
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "Coreia do Sul endurece combate a ciberataques e inteligência artificial reduz tempo de exames",
+      "body": "A Coreia do Sul planeja duplicar as penas por ciberataques e criar uma unidade especializada contra hackers estatais. Em outra frente, o uso de inteligência artificial tem reduzido significativamente o tempo de exames de ressonância magnética em hospitais.",
       "sources": [
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/economia/minas-rio-estreia-novo-modelo-ferroviario-sem-concorrencia-e-com-riscos-elevados"
+          "name": "Tribuna do Paraná",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVZHN3U4Q0pNNkFFSWJuMlZ2b3dPcHB2RGxYa1FXa3I1UkVHbW5Uc0wyZkZsME0yUm1WOW5STkJtdk1ueDhfX0Q5TlNDRldrZERoaXlBNXNqMExZcU5aZC1DeHlncVVSamJiQlp3Z0xHS3l1MFFWaXZBTTNKTDRoVDdEVE9tRER1NDFWWVN2RFlEdlZGSE1QZGNCTmpINDd6UVJfVGV5RjRJZUxGYjhKR3JXVC1INmVjdUFmeXl30gHDAUFVX3lxTFBtX2o4NkxHNmRWOG1hc2Nzb1NkOVVJVDZ4cExOOEJObWNPd2JoeWYwcXBSeG1GSUE3REJYUTJYV2M3ZG5URUJ5Nzg5S0d3dWhiQXUzQi1zbFltbHNlZmY2VEU5QVFmSEdodHZfT25VWThvNFN5d1BGZTZhRHJKdTNxdHdCcjVLeHVBaV93bllIWkx1VmxKUHNhTlVOUWFQcmZGVC1CUk1acTZJU21kQV9lSjlyZFgxQUJLX2pBTzU3VVZ6UQ"
         },
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/17/12/2026/supermercados/apos-comprar-lojas-do-carrefour-grupo-pereira-inicia-transicao-para-a-bandeira-aloe-em-sp"
+          "name": "Gazeta do Povo",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVRvZmc1aWdpRE1GanV5eFc4M0Exa0hpX3BSTnViaFMyWExwSkVTelhKNjRKMjJ6UkJhNGtQYlViT18wNURFZ2FvZUVUcFFYdG9WUDdaVVZtSjhBanBGSUtYbjRGcjlva20wM1pnREQtVThPbk1ibG5KcDBwVm1TWE5sN3VOYWlyTGY0aHdfZ0FfdDFYNmVkVHp2eDF0bHpOY094aXpaQjNXaTdVQ2JNWE8zMXVMNlFGRTlzUFNR"
         }
       ]
     }
