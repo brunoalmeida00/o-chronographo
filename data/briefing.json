@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-18-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-18-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-18",
-  "updated_at": "2026-12-18T13:30:54-03:00",
+  "updated_at": "2026-12-18T17:30:55-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A cobrança de Fachin ao TSE sobre o caso Deltan e a preocupação da CNC com os prazos da reforma tributária moldam o noticiário desta sexta-feira.",
+  "lead": "A aprovação do Orçamento para 2027 pelo Congresso, a homologação do acordo do BRB pelo STF e o anúncio de investimentos da General Motors no Ceará concentram as atenções desta noite.",
   "epigraph": {
     "text": "A ciência é mais uma maneira de pensar do que um corpo de conhecimentos.",
     "author": "Carl Sagan"
@@ -13,53 +13,46 @@
   "sections": [
     {
       "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Fachin cobra decisão do TSE e CNC alerta sobre prazos tributários",
-      "body": "O presidente do STF, Edson Fachin, cobrou a conclusão do julgamento no TSE e pediu que ministros evitem decisões individuais sobre o caso Deltan. Paralelamente, a Confederação Nacional do Comércio reafirmou preocupação com os prazos de implementação da reforma tributária, cuja entrada em vigor está prevista para 1º de janeiro de 2027.",
+      "headline": "Congresso aprova Orçamento e STF valida acordo do BRB",
+      "body": "O Congresso aprovou na noite de quinta-feira as propostas da Lei de Diretrizes Orçamentárias e do Orçamento federal para o exercício de 2027. Em outra frente, o ministro do STF Luiz Fux homologou o acordo negociado entre o Distrito Federal e a União para reorganizar os passivos do Banco de Brasília, garantindo a manutenção do controle sob gestão distrital.",
       "sources": [
         {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-treasuries-avancam"
+        },
+        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-integras/leia-a-integra-da-nota-em-que-fachin-cobra-do-tse-decisao-sobre-deltan"
+          "url": "https://www.poder360.com.br/poder-justica/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Bradesco aponta fim de aportes no VGBL após IOF e PGR se manifesta sobre BRB",
-      "body": "Grandes aportes em VGBL praticamente cessaram após a alteração na cobrança do IOF, com seguradoras projetando uma retomada gradual até 2027. Em outra frente, a Procuradoria-Geral da República informou ao Supremo Tribunal Federal que não se opõe ao acordo firmado entre a União e o Distrito Federal a respeito do BRB.",
+      "headline": "GM investe em fábrica no Ceará e taxas dos DIs fecham em baixa",
+      "body": "A General Motors anunciou a compra da antiga fábrica da Troller no Ceará, com previsão de aporte de R$ 1,4 bilhão voltado ao desenvolvimento de veículos eletrificados e híbridos. Paralelamente, as taxas dos contratos de DI fecharam em baixa no mercado financeiro nacional, enquanto os rendimentos dos Treasuries avançaram no exterior.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/minhas-financas/vgbl-aportes-acima-isencao-iof-bradesco"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & EMPRESAS",
-      "headline": "Juros altos pressionam endividamento corporativo e Braskem ganha prazo na justiça",
-      "body": "Um relatório recente aponta que as empresas brasileiras continuam perdendo fôlego para honrar suas dívidas devido ao patamar elevado das taxas de juros. No setor petroquímico, a Justiça ampliou o prazo de proteção da recuperação extrajudicial da Braskem contra cobranças até meados de 2027.",
-      "sources": [
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/as-empresas-brasileiras-estao-perdendo-folego-para-carregar-suas-dividas"
+          "name": "Bloomberg Línea Brasil",
+          "url": "https://www.bloomberglinea.com.br/negocios/gm-compra-fabrica-no-ceara-e-deve-investir-r-14-bi-com-foco-em-eletrificacao"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-energia/justica-amplia-prazo-de-recuperacao-extrajudicial-da-braskem"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-treasuries-avancam"
         }
       ]
     },
     {
       "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Uso de IA na matemática é eleita descoberta do ano e aportes em agentes crescem",
-      "body": "A aplicação de inteligência artificial na resolução de problemas matemáticos foi formalmente eleita a descoberta científica do ano pela comunidade acadêmica. No mercado corporativo, a empresa Humand expandiu suas operações com um novo aporte milionário voltado para o desenvolvimento de agentes autônomos.",
+      "headline": "Usuários criticam inteligência artificial no WhatsApp e NASA testa sonda",
+      "body": "A insistência da Meta em manter o ícone e o agente de inteligência artificial visíveis no WhatsApp gerou insatisfação de usuários e reclamações formais junto à Secretaria Nacional do Consumidor. Em outra frente, uma sonda da NASA captou o reflexo dos oceanos terrestres em um experimento voltado para futuras análises atmosféricas de exoplanetas distantes.",
       "sources": [
         {
           "name": "Tecnoblog",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGs1UkNvbms4eGc0N1A4MUkzNUF6MjRRT1ViN0JRWDZKaE01WExBcVVNZVlFMHRDb2E0RGFybWp3QW5CWVBQcGpOR2RkM0Z6bURRXzRUVVBIV09oZ3VRSTY5VUs1VlVtRmxLTHpYUk4wZkUzM3BOeHpqeHBkb285elVBczlSRUFHcnZGcHZwcw"
+          "url": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa"
         },
         {
-          "name": "Brasil Inovador",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX3dGX0l5RkZPWVZJMkpFSGJHWnpLY04yWU5EN0RZRXkyZDNSdUpxdU01OFdvLU9oX3FkRElONUFWeFpuVWF0U1Y1RzY1ei13NnRVY1FhNGJNX25QMnBNRUdmZWczNGR0YzF4NVpnRnV3d05DbjFOd2gwZHdoVGc1SmJxeUhXdUZ2WGxodUEwbTdxdHRjTk1JU0l6TnFVWElHZk1sdXdPVkNneUtzZ0UwVkcyeEVMV1p0WDJxdA"
+          "name": "Jornal Gazeta de Varginha",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNkR4ZGMxSURwcUVxNldwTlZZZXR4eF9DTWkzRmVqd0ZvSFNaenR5QVRwbkVuQm5VdzBtTXotVm9EXzVub0JKYTdjQ01jU3B3WTBFSVlGNl9Cdy1ETTBXdzBITWZmX1RfMEhacVBtV3V1V3ppVEVBQ3o2M3FmUHlVUm1SN2M2aEJ3Y0lFNXNHbFBNMlY1R3dSa2xFaTl3UlFGb3NJTWpWVnVSZ1NKWUc0d0dNVzhRVUlSbGI4TDIyWkkxZFJ6Q3c"
         }
       ]
     }
