@@ -2,9 +2,10 @@
   "edition_id": "2026-12-18-meio-dia",
   "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-18",
-  "updated_at": "2026-12-18T11:30:39-03:00",
-  "ai_generated": false,
-  "lead": "Reino Unido propõe trocar Câmara dos Lordes por Senado e quase 20% das mulheres brasileiras já sofreram violência sexual, aponta ibge puxam os destaques desta Edição do Meio-Dia.",
+  "updated_at": "2026-12-18T13:30:54-03:00",
+  "ai_generated": true,
+  "ai_model": "gemini-3.5-flash-lite",
+  "lead": "A cobrança de Fachin ao TSE sobre o caso Deltan e a preocupação da CNC com os prazos da reforma tributária moldam o noticiário desta sexta-feira.",
   "epigraph": {
     "text": "A ciência é mais uma maneira de pensar do que um corpo de conhecimentos.",
     "author": "Carl Sagan"
@@ -12,48 +13,55 @@
   "sections": [
     {
       "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Reino Unido propõe trocar Câmara dos Lordes por Senado",
-      "body": "Proposta do primeiro-ministro Andy Burnham integra o programa de 10 anos “Hope for Britain”. Presidente do Supremo, Edson Fachin, presta contas e propõe 90 dias de debate interno sobre código de conduta dos ministros.",
+      "headline": "Fachin cobra decisão do TSE e CNC alerta sobre prazos tributários",
+      "body": "O presidente do STF, Edson Fachin, cobrou a conclusão do julgamento no TSE e pediu que ministros evitem decisões individuais sobre o caso Deltan. Paralelamente, a Confederação Nacional do Comércio reafirmou preocupação com os prazos de implementação da reforma tributária, cuja entrada em vigor está prevista para 1º de janeiro de 2027.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/reino-unido-propoe-trocar-camara-dos-lordes-por-senado"
+          "url": "https://www.poder360.com.br/poder-integras/leia-a-integra-da-nota-em-que-fachin-cobra-do-tse-decisao-sobre-deltan"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Quase 20% das mulheres brasileiras já sofreram violência sexual, aponta IBGE",
-      "body": "Pesquisa revela que 10,7 milhões de mulheres de 15 a 49 anos foram vítimas de violência sexual ao longo da vida; muitas sofreram a primeira agressão ainda na infância. Segundo a Instituição Fiscal Independente, os juros superam o crescimento da economia e mantêm o endividamento em alta até 2037.",
+      "headline": "Bradesco aponta fim de aportes no VGBL após IOF e PGR se manifesta sobre BRB",
+      "body": "Grandes aportes em VGBL praticamente cessaram após a alteração na cobrança do IOF, com seguradoras projetando uma retomada gradual até 2027. Em outra frente, a Procuradoria-Geral da República informou ao Supremo Tribunal Federal que não se opõe ao acordo firmado entre a União e o Distrito Federal a respeito do BRB.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/quase-20-das-mulheres-brasileiras-ja-sofreram-violencia-sexual-aponta-ibge"
+          "url": "https://www.infomoney.com.br/minhas-financas/vgbl-aportes-acima-isencao-iof-bradesco"
         }
       ]
     },
     {
-      "kicker": "EMPRESAS & NEGÓCIOS",
-      "headline": "FKD Creators contrata head de tecnologia e produtos",
-      "body": "A FKD Creators anuncia a chegada de Israel Lacerda como head de tecnologia e produto. Com mais de oito anos de experiência em desenvolvimento de produtos digitais e liderança técnica, o profissional acumula projetos para marcas como Samsung, Consul, Suvinil e Shoulder. A companhia também está lançando mais uma tecnologia proprietária: o Creator Sync, solução de inteligência de comunicação que cruza os objetivos de um briefing com o universo narrativo dos creators considerados para cada... Os índices de diversidade, equidade e inclusão (DE&I) das empresas brasileiras, ou que operam no País, dão sinais de melhoria contínua na base da pirâmide ao longo dos anos. Apesar disso, o maior gargalo está nas posições de liderança, conforme mostra a terceira edição do estudo Diversidade nas Empresas 2026, da Folha de S. Paulo em parceria com o Centro de Estudos em Finanças da Fundação Getílio Vargas (FGV). A pesquisa consultou 381 empresas de...",
+      "kicker": "NEGÓCIOS & EMPRESAS",
+      "headline": "Juros altos pressionam endividamento corporativo e Braskem ganha prazo na justiça",
+      "body": "Um relatório recente aponta que as empresas brasileiras continuam perdendo fôlego para honrar suas dívidas devido ao patamar elevado das taxas de juros. No setor petroquímico, a Justiça ampliou o prazo de proteção da recuperação extrajudicial da Braskem contra cobranças até meados de 2027.",
       "sources": [
         {
-          "name": "Meio & Mensagem",
-          "url": "https://www.meioemensagem.com.br/gente/fkd-creators-contrata-head-de-tecnologia-e-produtos"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/as-empresas-brasileiras-estao-perdendo-folego-para-carregar-suas-dividas"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-energia/justica-amplia-prazo-de-recuperacao-extrajudicial-da-braskem"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Inteligência artificial pode aumentar em até 60% a receita por cirurgia nos hospitais",
-      "body": "Inteligência artificial pode aumentar em até 60% a receita por cirurgia nos hospitais.",
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Uso de IA na matemática é eleita descoberta do ano e aportes em agentes crescem",
+      "body": "A aplicação de inteligência artificial na resolução de problemas matemáticos foi formalmente eleita a descoberta científica do ano pela comunidade acadêmica. No mercado corporativo, a empresa Humand expandiu suas operações com um novo aporte milionário voltado para o desenvolvimento de agentes autônomos.",
       "sources": [
         {
-          "name": "Saúde Digital News",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbzZpT3VTRkprZkxOZm5vUU5xTlpZdENnazViSnYxQXdsaWZBVGdIRk8xNG1xQWVBTkxRQXJqdjRBTVR5YUMyM25EWHVNTGE4bkgzaHRLUk9vcjBvdjVOLXB0WTlZZEZfZVBhc0Z4MHhVRVNod3o1S2pYOWVEc3YxY3dfTzVzYzh4aFVUYzFVZnZwLW1za2Q3Q0ptZ0J0aDcwWU5TQnVzejJteGtIVks2MXpLZlR2dTZGYmZCdm9zNkdBZ0IyV0U4"
+          "name": "Tecnoblog",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGs1UkNvbms4eGc0N1A4MUkzNUF6MjRRT1ViN0JRWDZKaE01WExBcVVNZVlFMHRDb2E0RGFybWp3QW5CWVBQcGpOR2RkM0Z6bURRXzRUVVBIV09oZ3VRSTY5VUs1VlVtRmxLTHpYUk4wZkUzM3BOeHpqeHBkb285elVBczlSRUFHcnZGcHZwcw"
+        },
+        {
+          "name": "Brasil Inovador",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX3dGX0l5RkZPWVZJMkpFSGJHWnpLY04yWU5EN0RZRXkyZDNSdUpxdU01OFdvLU9oX3FkRElONUFWeFpuVWF0U1Y1RzY1ei13NnRVY1FhNGJNX25QMnBNRUdmZWczNGR0YzF4NVpnRnV3d05DbjFOd2gwZHdoVGc1SmJxeUhXdUZ2WGxodUEwbTdxdHRjTk1JU0l6TnFVWElHZk1sdXdPVkNneUtzZ0UwVkcyeEVMV1p0WDJxdA"
         }
       ]
     }
-  ],
-  "ai_error": "RuntimeError: gemini-3.5-flash-lite (t1): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite (t2): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spik"
+  ]
 }
