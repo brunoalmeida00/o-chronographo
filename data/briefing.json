@@ -1,61 +1,50 @@
 {
-  "edition_id": "2026-12-19-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-19-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-19",
-  "updated_at": "2026-12-19T05:30:45-03:00",
+  "updated_at": "2026-12-19T11:30:38-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A movimentação em torno das eleições para a mesa diretora do Congresso e a ação judicial movida pela AGU contra plataformas digitais concentram as atenções desta edição.",
+  "lead": "A condenação de um ex-assessor do STF e a compra de metade da fabricante de tanques KNDS pela Alemanha concentram as atenções desta edição.",
   "epigraph": {
     "text": "A vida é curta demais para que nos ocupemos de coisas pequenas.",
     "author": "Benjamin Disraeli"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & JUSTIÇA",
-      "headline": "AGU processa Meta e TikTok por anúncios de apostas e Congresso articula recesso",
-      "body": "A Advocacia-Geral da Union ajuizou ação contra as plataformas Meta e TikTok exigindo a restituição de R$ 3,14 milhões obtidos com a veiculação de anúncios irregulares de apostas esportivas. Paralelamente, no âmbito legislativo, parlamentares intensificam as articulações políticas e negociações de apoios partidários visando à disputa pelas presidências da Câmara e do Senado durante o período de recesso.",
+      "kicker": "POLÍCIA & JUSTIÇA",
+      "headline": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+      "body": "A Primeira Turma do Supremo Tribunal Federal encerrou julgamento virtual e fixou pena de 11 anos de prisão para o ex-assessor Tagliaferro. Paralelamente, o Banco Regional de Brasília busca superar desafios financeiros recentes com a injeção de recursos após acordo homologado pela mesma corte.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets"
+          "url": "https://www.poder360.com.br/poder-justica/stf-condena-tagliaferro-ex-assessor-de-moraes-a-11-anos-de-prisao"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTlRLMjIwUDVJcVExcDMtT3V4b0hnRmNQbHpkTXhlYjRfOURBQ0h6clBldFY5OGlqOHIzcGw3Nno0MGNZZ0kzckNJTkJxWjJZNjlSZEo4empMakVGeVZMREdtWjkxZGtsUzNJcWYya0J6aW1uMlFwREhKVUdBYzZ1UHEzVE45V2hKUFYxdXhVa1dXOE15U2E4NDRsYzkwM1BhbHVJOGFpRHg2UlN0Y1U2YmxubGdvVUNnQVNmZGJ4ZUlneFNRRV9HYXV1d0taeU5uMGVQR2JweVFVemRzbmZiMzJZcmozS08z"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/poder/a-caixa-de-r-3-bilhoes-que-tenta-estancar-a-crise-do-brb"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Perspectivas para a Vale e planejamento financeiro para o próximo ano",
-      "body": "Analistas avaliam que os resultados da mineradora Vale ao longo do próximo exercício dependerão fortemente de rigorosos cortes operacionais e da expansão na produção de cobre, diante da persistente pressão sobre os preços internacionais do minério de ferro. Em outra frente, especialistas em planejamento patrimonial recomendam a adoção de providências fiscais e estratégias com fundos de previdência privada antes da virada do calendário.",
+      "kicker": "ECONOMIA & DEFESA",
+      "headline": "Alemanha divide controle de fabricante de tanques com a França",
+      "body": "O governo alemão adquiriu cinquenta por cento da KNDS para dividir o controle da fabricante de tanques com a França, em movimento que visa consolidar a defesa europeia. Em outra frente, simulações mostram que novas regras trabalhistas para farmácias podem alterar custos operacionais e jornadas no setor.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/o-que-esperar-da-vale-vale3-em-2027"
+          "url": "https://www.infomoney.com.br/mundo/alemanha-compra-50-da-knds-e-divide-controle-da-fabricante-de-tanques-com-a-franca"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Recife sediará instituto nacional de IA e Correios anunciam CEP Digital",
-      "body": "A capital pernambucana receberá em janeiro a implantação do novo Instituto Nacional de Inteligência Artificial, que contará com um aporte inicial de R$ 120 milhões voltado ao fortalecimento da infraestrutura tecnológica do país. Separadamente, a Empresa Brasileira de Correios e Telégrafos divulgou o desenvolvimento de um sistema de CEP Digital baseado em geolocalização para elevar a precisão na entrega de correspondências e serviços públicos.",
+      "kicker": "TECNOLOGIA & MERCADOS",
+      "headline": "EUA preparam regras para chips de IA e Nvidia discute governança",
+      "body": "O governo dos Estados Unidos prepara exigências técnicas para monitorar o envio de chips avançados de inteligência artificial restritos à China. Enquanto isso, correspondências revelam que a diretoria da Nvidia consultou autoridades americanas antes de reorganizar cargos executivos na liderança da empresa.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-tech/instituto-nacional-de-ia-comecara-a-funcionar-em-janeiro-no-recife"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & EMPRESAS",
-      "headline": "Mudanças executivas no Bradesco e reestruturação nas Casas Bahia",
-      "body": "O executivo Alexandre Glüher assumiu formalmente a presidência dos conselhos de administração do Bradesco e da Bradespar, sucedendo Luiz Carlos Trabuco na liderança dos colegiados. No setor varejista, a rede Casas Bahia confirmou a nomeação de Frederico Oldani para o cargo de diretor financeiro, em meio aos preparativos finais para a apresentação oficial do plano de recuperação judicial da companhia.",
-      "sources": [
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/com-saida-de-trabuco-alexandre-gluher-assume-o-comando-dos-conselhos-do-bradesco-e-da-bradespar"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/eua-preparam-regra-para-desligar-chips-de-ia-restritos-que-chegarem-a-china"
         }
       ]
     }
