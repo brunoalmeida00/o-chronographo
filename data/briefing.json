@@ -1,58 +1,50 @@
 {
-  "edition_id": "2026-12-19-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-19",
-  "updated_at": "2026-12-19T17:30:33-03:00",
+  "edition_id": "2026-12-20-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-20",
+  "updated_at": "2026-12-20T05:30:41-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A pressão sobre a Nvidia envolvendo seu comando e o avanço de discussões regulatórias sobre inteligência artificial concentram as atenções desta edição. Paralelamente, o governo brasileiro propôs ajustes no cronograma fiscal e tributário.",
+  "lead": "A edição de hoje destaca a publicação da Medida Provisória para o socorro financeiro ao BRB e o avanço de negociações políticas em Brasília. Paralelamente, o avanço nas vendas do varejo chinês e novas demonstrações matemáticas geradas por inteligência artificial movimentam o cenário global.",
   "epigraph": {
-    "text": "A vida é curta demais para que nos ocupemos de coisas pequenas.",
-    "author": "Benjamin Disraeli"
+    "text": "O hábito é uma segunda natureza que molda em silêncio o caráter de uma vida inteira.",
+    "author": "Cícero"
   },
   "sections": [
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
-      "body": "O governo federal propôs um acordo para adiar a implementação de novos impostos previstos na reforma tributária para março. A nova data ainda depende do aval do Supremo Tribunal Federal e atende a um pedido formal de confederações empresariais. Em outra frente, a fabricante de chips Nvidia revelou detalhes internos sobre o retorno de Jensen Huang ao comando corporativo, após pressões vindas do Congresso americano relativas a questões de segurança nacional.",
+      "headline": "Governo edita MP para viabilizar socorro financeiro ao BRB",
+      "body": "O presidente Lula publicou Medida Provisória para viabilizar o acordo de socorro ao BRB, homologado pelo Supremo Tribunal Federal. A norma autoriza um empréstimo de três bilhões de reais da Caixa Econômica Federal ao banco distrital e estabelece contrapartidas. Em outra frente, analistas apontam os reflexos econômicos de discussões em torno da regulamentação tributária no Congresso nacional.",
       "sources": [
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/internacional/sob-pressao-do-congresso-nvidia-revela-os-bastidores-da-volta-de-jensen-huang-ao-comando-miql"
-        },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Engenheiro do Google pede demissão por preocupações com o controle da inteligência artificial",
-      "body": "O engenheiro Neel Nanda pediu demissão do Google devido a receios crescentes com a segurança e o controle dos modelos avançados de inteligência artificial. Trata-se do segundo profissional da área a deixar a companhia em menos de um mês. Paralelamente, órgãos governamentais dos Estados Unidos, incluindo a NASA e os departamentos de Justiça e de Energia, tornaram-se alvos recentes de ciberataques assistidos por inteligência artificial.",
-      "sources": [
-        {
-          "name": "Xataka Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdmpQWFlZWDIxalVCOGpoQ3Q4ZnB0VUZHZDRMZG5LeHRCdFgwZTlHdzNNSkxKUi0yN3RPQ0ZwMUs4S3FUQ3lmN1RKeFdueXQ5a204TW43WVFDQUtPMUZtX1NoejA0b25mcm1BTm9VQVRoUWJUel9zVlRXanZ0cU1oSWU1MjhyRU14ZEl3QWF1bGQtREhxU25jZ3dOUWFhRS0yclJnMEY4VWZCcHl3endPUmJPLXdYMXc0VzE3N3E0eThzYmwxRTk3UzhB"
-        },
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/a-ia-esta-dificil-demais-de-controlar-mais-um-engenheiro-do-google-pede-demissao-por-medo-dos-rumos-da-inteligencia-artificial-miql"
+          "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf"
         }
       ]
     },
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "AGU processa Meta e TikTok por anúncios de apostas esportivas após proibição",
-      "body": "A Advocacia-Geral da União ajuizou uma ação contra as plataformas Meta e TikTok cobrando indenização de R$ 3,1 milhões devido à veiculação de anúncios de apostas esportivas após a proibição oficial. Em outra frente, a Receita Federal apreendeu 63,4 toneladas de mochilas falsificadas avaliadas em R$ 6 milhões no Rio de Janeiro, carga que havia sido enviada da China com etiquetas disfarçadas.",
+      "headline": "Centrão articula apoio a projetos governamentais na Esplanada",
+      "body": "Partidos do Centrão mobilizaram mais de setenta por cento de suas bancadas federais para apoiar pautas de interesse do Executivo, em meio a negociações por espaço na Esplanada dos Ministérios. Paralelamente, aliados políticos avaliam os prazos estimados para eventuais reduções de pena no âmbito judicial de figuras públicas.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rj"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmxEeDgxWElhUktSM3hSa1hieHBxTmFXNUdTYnZ4Ym9VbjAzQzJMVDJwRlFMQlZuUk5KVkJJbEJXWUluTU1tajZGRVp2c1JiLWEzMkFYZjJadkFPRDVJV0pHb1BTYl85NV92UTJwRDdiLVlTcDYwZzROcDEwTDJZdlhJWjUzNUhiYnN0RmtGOTZ0TFljcV9YOHFxRTZoUElSVkZldnNzSGFnMWcyWkV0RllfbGZBdENDSjNhRGZTUFBHbllPb0RHcTJGYU1iQ044U2NVLThUdVNXdGZhQ2c"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "OpenAI apresenta demonstração matemática criada por sistema computacional",
+      "body": "A OpenAI divulgou uma prova matemática gerada por modelo de inteligência artificial sobre a complexa conjectura do posto BSD. Paralelamente, prefeituras municipais começam a adotar equipamentos tecnológicos assistivos, como óculos com inteligência artificial voltados a cidadãos com deficiência visual.",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjVrTEw4czJ2RmhxT1lQd3dWZ080eXlHaHdwT2pKMFNrb25KSG1XNER5YkgyaTBjN2NpNmZFblROeUFsMVJNU3dPYV95MGNHRzJBYmt6bkRwSGpBeVRjQ2lsa2ktTk1GMnhkNTRjVnpsMTloSXFTV082VER5R0Z0SV9KODVqSmYxWHptcElB"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUG9oR3VJRVhLV0VDUWMwSHJLMnZZd0NOU3hBbnY3dUxLMjZ6MFh6WFQxZHV5OFotamU2Um1iRXpGdFRIVHQxOURVdm5jNlNVaHhZdmFRZFRnZFJMMXJVUjdtSm5TTWlVWGRRdC0yZ1JsSmxSeUdpbWttVVFoNzRiNHJfZmJSTHNnWUtrblJ4c0xjMERtTzcxNGhjb2NYSlNsWUVGQzZBdVRQZ1NFZm9XX01MeEJmNktNemNQZTBWaw"
+          "name": "Notícia de Limeira",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWVJyMUMtd2pUd3BZNGNqN0JoaUZLMmFwX3RhWG1lR012OTkzeGNvalk1dDVCX0dFeENTTjRIZ04zNDFPbnRxTG9NdEdlLTY1czZRY213S3pOWkw5QUk1TDBJLUxXcnVsXzFmVGM5ejI2emJxbjl2Tzh1eU9ISEs0VGNlQnZ0d1g3U3dhM3ozNENNZkxfTGxpVFhSd2RMRFBLYV9WLXhuamR0VWFkQklLNF9wX2N5Sml3dzR0LWdnNk5xM3VRbjI2TFJzcjd2YUIyNDJZeWh5UzA"
         }
       ]
     }
