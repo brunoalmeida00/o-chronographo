@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-20-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-20-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-20",
-  "updated_at": "2026-12-20T05:30:41-03:00",
+  "updated_at": "2026-12-20T11:30:31-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A edição de hoje destaca a publicação da Medida Provisória para o socorro financeiro ao BRB e o avanço de negociações políticas em Brasília. Paralelamente, o avanço nas vendas do varejo chinês e novas demonstrações matemáticas geradas por inteligência artificial movimentam o cenário global.",
+  "lead": "O veto do Congresso dos EUA à lei anual de Defesa, a discussão sobre a conta fiscal brasileira para recuperar o grau de investimento e o acordo bilionário entre Brasil e China para inteligência artificial concentram as atenções desta edição.",
   "epigraph": {
     "text": "O hábito é uma segunda natureza que molda em silêncio o caráter de uma vida inteira.",
     "author": "Cícero"
@@ -13,38 +13,46 @@
   "sections": [
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Governo edita MP para viabilizar socorro financeiro ao BRB",
-      "body": "O presidente Lula publicou Medida Provisória para viabilizar o acordo de socorro ao BRB, homologado pelo Supremo Tribunal Federal. A norma autoriza um empréstimo de três bilhões de reais da Caixa Econômica Federal ao banco distrital e estabelece contrapartidas. Em outra frente, analistas apontam os reflexos econômicos de discussões em torno da regulamentação tributária no Congresso nacional.",
+      "headline": "Ajuste fiscal e impasse no orçamento de Defesa dos EUA",
+      "body": "Analistas apontam que o Brasil precisará de um ajuste fiscal robusto equivalente a 4% do PIB para retornar ao grupo de bons pagadores. Em outra frente, o Congresso dos EUA deixou de aprovar a lei anual de Defesa pela primeira vez em décadas, em meio a resistências contra ações militares no exterior.",
       "sources": [
         {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/economia/trabuco-anima-o-mercado-mas-tera-conta-de-r-450-bilhoes-para-colocar-o-brasil-de-volta-na-lista-de-bons-pagadores-sama"
+        },
+        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf"
+          "url": "https://www.infomoney.com.br/mundo/congresso-dos-eua-nao-aprova-lei-anual-de-defesa-pela-primeira-vez-em-65-anos"
         }
       ]
     },
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "Centrão articula apoio a projetos governamentais na Esplanada",
-      "body": "Partidos do Centrão mobilizaram mais de setenta por cento de suas bancadas federais para apoiar pautas de interesse do Executivo, em meio a negociações por espaço na Esplanada dos Ministérios. Paralelamente, aliados políticos avaliam os prazos estimados para eventuais reduções de pena no âmbito judicial de figuras públicas.",
+      "headline": "Protestos em Israel e tensões diplomáticas em Cuba",
+      "body": "O ex-primeiro-ministro Netanyahu liderou protestos contra o atual governo israelense, enquanto o atual premiê descartou ceder a pressões políticas. Paralelamente, o governo cubano declarou preparação total para resistir a eventuais intervenções militares externas, mantendo o impasse com Washington.",
       "sources": [
         {
           "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmxEeDgxWElhUktSM3hSa1hieHBxTmFXNUdTYnZ4Ym9VbjAzQzJMVDJwRlFMQlZuUk5KVkJJbEJXWUluTU1tajZGRVp2c1JiLWEzMkFYZjJadkFPRDVJV0pHb1BTYl85NV92UTJwRDdiLVlTcDYwZzROcDEwTDJZdlhJWjUzNUhiYnN0RmtGOTZ0TFljcV9YOHFxRTZoUElSVkZldnNzSGFnMWcyWkV0RllfbGZBdENDSjNhRGZTUFBHbllPb0RHcTJGYU1iQ044U2NVLThUdVNXdGZhQ2c"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3JaQmRkZmhUOHliYS11RkNONWdzZDBxR0lodG5oWHBHMzJPak1xRWliSE54enpVWjBxOWxCTF84eVRkcHItZkRfZWFjUHNVTzR5RFNzelluNzFpZW4wRHVvTjFMTHF4VDBzazZFeHhTcjRqdUtUd1JMMV94Tk5QM2V2UlNUMm1hLWFMc25tOUEwd1ZqemhOcm9jUzl1ZEc4UHlwT29VcG1XdVJHLVNIeG9hRHZfTzVfRjM1c3JVQ1ozeFU"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/premie-de-israel-diz-que-nao-cedera-a-violencia-apos-protestos"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "OpenAI apresenta demonstração matemática criada por sistema computacional",
-      "body": "A OpenAI divulgou uma prova matemática gerada por modelo de inteligência artificial sobre a complexa conjectura do posto BSD. Paralelamente, prefeituras municipais começam a adotar equipamentos tecnológicos assistivos, como óculos com inteligência artificial voltados a cidadãos com deficiência visual.",
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Parceria Brasil-China para inteligência artificial e avanço espacial",
+      "body": "O Brasil firmou um acordo de R$ 1,2 bilhão com a China para o desenvolvimento de modelos de inteligência artificial voltados à língua portuguesa. No setor espacial, a Itália e a NASA oficializaram uma cooperação para a construção de um habitat na futura base lunar.",
       "sources": [
         {
-          "name": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjVrTEw4czJ2RmhxT1lQd3dWZ080eXlHaHdwT2pKMFNrb25KSG1XNER5YkgyaTBjN2NpNmZFblROeUFsMVJNU3dPYV95MGNHRzJBYmt6bkRwSGpBeVRjQ2lsa2ktTk1GMnhkNTRjVnpsMTloSXFTV082VER5R0Z0SV9KODVqSmYxWHptcElB"
+          "name": "Brasil 247",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmw3X0hCTHdXSXVsVHMtLUhHZlhTUHJMcVI3YmNlLVhOZkdrYnFGV29OTC1VNWx6LTJOaHgtMWNRM21TQVhIcUk5dVhYWE5rMG1xckUyRXdQNTBISXRsRWRGQ1VOZk5VcFBsLUNnTUI3ZmxFQTI3VTBKX0JJRHFPUldxeGRNTGdVY2o3cGR0MVZ3RWVNbEFEby1nOXh1SlR5ZnI0QkRGN1pRM3pVeV9TZTdyTlRBZTQ"
         },
         {
-          "name": "Notícia de Limeira",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWVJyMUMtd2pUd3BZNGNqN0JoaUZLMmFwX3RhWG1lR012OTkzeGNvalk1dDVCX0dFeENTTjRIZ04zNDFPbnRxTG9NdEdlLTY1czZRY213S3pOWkw5QUk1TDBJLUxXcnVsXzFmVGM5ejI2emJxbjl2Tzh1eU9ISEs0VGNlQnZ0d1g3U3dhM3ozNENNZkxfTGxpVFhSd2RMRFBLYV9WLXhuamR0VWFkQklLNF9wX2N5Sml3dzR0LWdnNk5xM3VRbjI2TFJzcjd2YUIyNDJZeWh5UzA"
+          "name": "Space Today",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CcEs4NkMyLVN3ZUdTaG1QYnhTUWxOeWQtYkU2ZzBubnlreUc3SXBCdnhGdXFwTXhLUW5vNndSV3Z2d1JacHJVN19SSG9vbTE3akF1ZUpnZldEd09yQmxDZmlmRzY5eVNmYWh4bjZPbi1tM0FpNXc"
         }
       ]
     }
