@@ -1,58 +1,54 @@
 {
-  "edition_id": "2026-12-20-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-20-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-20",
-  "updated_at": "2026-12-20T11:30:31-03:00",
+  "updated_at": "2026-12-20T17:30:35-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O veto do Congresso dos EUA à lei anual de Defesa, a discussão sobre a conta fiscal brasileira para recuperar o grau de investimento e o acordo bilionário entre Brasil e China para inteligência artificial concentram as atenções desta edição.",
+  "lead": "As críticas do ex-ministro Adriano Sachsida aos impactos da reforma tributária sobre os pequenos negócios e os alertas de temporais no Rio de Janeiro concentram as atenções desta noite.",
   "epigraph": {
     "text": "O hábito é uma segunda natureza que molda em silêncio o caráter de uma vida inteira.",
     "author": "Cícero"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Ajuste fiscal e impasse no orçamento de Defesa dos EUA",
-      "body": "Analistas apontam que o Brasil precisará de um ajuste fiscal robusto equivalente a 4% do PIB para retornar ao grupo de bons pagadores. Em outra frente, o Congresso dos EUA deixou de aprovar a lei anual de Defesa pela primeira vez em décadas, em meio a resistências contra ações militares no exterior.",
+      "kicker": "BRASÍLIA & ECONOMIA",
+      "headline": "Sachsida aponta riscos da reforma tributária para o setor produtivo",
+      "body": "O ex-ministro Adriano Sachsida afirmou que as mudanças previstas na reforma tributária vão prejudicar pequenos negócios e elevar custos operacionais para empresários a partir de 2027. Em outra frente, o governo descartou uma pandemia de Mpox no país e prometeu a distribuição de vacinas para grupos de risco específicos.",
       "sources": [
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/economia/trabuco-anima-o-mercado-mas-tera-conta-de-r-450-bilhoes-para-colocar-o-brasil-de-volta-na-lista-de-bons-pagadores-sama"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida"
         },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/congresso-dos-eua-nao-aprova-lei-anual-de-defesa-pela-primeira-vez-em-65-anos"
+          "url": "https://www.infomoney.com.br/politica/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-grupo-de-risco"
         }
       ]
     },
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "Protestos em Israel e tensões diplomáticas em Cuba",
-      "body": "O ex-primeiro-ministro Netanyahu liderou protestos contra o atual governo israelense, enquanto o atual premiê descartou ceder a pressões políticas. Paralelamente, o governo cubano declarou preparação total para resistir a eventuais intervenções militares externas, mantendo o impasse com Washington.",
+      "kicker": "INFRAESTRUTURA & CLIMA",
+      "headline": "Alerta de temporais e alagamentos atinge dezenas de cidades",
+      "body": "O Rio de Janeiro registrou ventos superiores a 100 km/h e centenas de ocorrências atendidas pelos bombeiros, mantendo dezenas de municípios sob risco de novos alagamentos. Paralelamente, o governador de São Paulo, Tarcísio de Freitas, declarou que os problemas estruturais de enchentes no estado exigem investimentos vultosos de longo prazo.",
       "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3JaQmRkZmhUOHliYS11RkNONWdzZDBxR0lodG5oWHBHMzJPak1xRWliSE54enpVWjBxOWxCTF84eVRkcHItZkRfZWFjUHNVTzR5RFNzelluNzFpZW4wRHVvTjFMTHF4VDBzazZFeHhTcjRqdUtUd1JMMV94Tk5QM2V2UlNUMm1hLWFMc25tOUEwd1ZqemhOcm9jUzl1ZEc4UHlwT29VcG1XdVJHLVNIeG9hRHZfTzVfRjM1c3JVQ1ozeFU"
-        },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/premie-de-israel-diz-que-nao-cedera-a-violencia-apos-protestos"
+          "url": "https://www.poder360.com.br/poder-sustentavel/rio-tem-alerta-de-chuva-e-29-cidades-sob-risco-de-alagamentos"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Parceria Brasil-China para inteligência artificial e avanço espacial",
-      "body": "O Brasil firmou um acordo de R$ 1,2 bilhão com a China para o desenvolvimento de modelos de inteligência artificial voltados à língua portuguesa. No setor espacial, a Itália e a NASA oficializaram uma cooperação para a construção de um habitat na futura base lunar.",
+      "kicker": "TECNOLOGIA & MUNDO",
+      "headline": "Senado dos EUA aprova novas regras para semicondutores e conduta interna",
+      "body": "O Senado americano aprovou legislações mais rígidas voltadas para o controle de exportação de semicondutores estratégicos. Em outra frente, a mesma casa legislativa aprovou a proibição formal de relações sexuais entre senadores e funcionários de seus gabotes.",
       "sources": [
         {
-          "name": "Brasil 247",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmw3X0hCTHdXSXVsVHMtLUhHZlhTUHJMcVI3YmNlLVhOZkdrYnFGV29OTC1VNWx6LTJOaHgtMWNRM21TQVhIcUk5dVhYWE5rMG1xckUyRXdQNTBISXRsRWRGQ1VOZk5VcFBsLUNnTUI3ZmxFQTI3VTBKX0JJRHFPUldxeGRNTGdVY2o3cGR0MVZ3RWVNbEFEby1nOXh1SlR5ZnI0QkRGN1pRM3pVeV9TZTdyTlRBZTQ"
+          "name": "cadernomercado.com.br",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkJTVW1laGlzYW9UNXdMTE9ubDVUR2lwbVlfYmhrMUZ5dGZuQlRqc3BUM2RJUXVfbzY2MHFWdWlWR3V0TURtbndDdjlnUmdhQmtOUjAtYUI2RHNtanhUMGhBUEpKYzB4c2xvUXJhVndYb1VJVTNzbGhuaXlSVTgyRHJ3MFlWVnZjOXhqQzZrMW1jUHhhenhhdUlGT1QxRVBoUjdNellSeTRDdEZPdmFKQmxTemd3cldiWmZMdHBHcEQ0QQ"
         },
         {
-          "name": "Space Today",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CcEs4NkMyLVN3ZUdTaG1QYnhTUWxOeWQtYkU2ZzBubnlreUc3SXBCdnhGdXFwTXhLUW5vNndSV3Z2d1JacHJVN19SSG9vbTE3akF1ZUpnZldEd09yQmxDZmlmRzY5eVNmYWh4bjZPbi1tM0FpNXc"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-proibe-relacoes-sexuais-entre-senadores-e-funcionarios"
         }
       ]
     }
