@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-19T21:30:36-03:00",
+    "generated_at": "2026-12-19T23:30:40-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 176
@@ -13,6 +13,120 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "12b21bfdefcf2823",
+          "url": "https://www.poder360.com.br/poder-brasil/piscinao-de-r-145-milhoes-alaga-antes-da-inauguracao-em-sp",
+          "title": "Piscinão de R$ 145 milhões alaga antes da inauguração em SP",
+          "title_pt": "Piscinão de R$ 145 milhões alaga antes da inauguração em SP",
+          "summary_raw": "Obra da gestão Tarcísio no Morumbi atrasa e fica para o início de 2027; governo diz que estrutura já opera",
+          "summary_pt": "Obra contra alagamentos no Morumbi sofre atraso e entrega fica para 2027. Governo afirma que a estrutura já está em operação.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-19T23:23:02-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "a20dd47dc93f94a7",
+          "url": "https://www.poder360.com.br/poder-internacional/governo-trump-prepara-deportacao-de-4-400-refugiados-da-somalia",
+          "title": "Governo Trump prepara deportação de 4.400 refugiados da Somália",
+          "title_pt": "Governo Trump prepara deportação de 4.400 refugiados da Somália",
+          "summary_raw": "Marco Rubio diz que grupo representa “risco à política externa”; decisão atinge cidadãos sem residência permanente, o \"green card\"",
+          "summary_pt": "Administração de Trump planeja deportar refugiados somalianos sem residência permanente. Washington aponta risco à política externa.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-19T23:11:46-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVUtsOUJYMDYwVVJobTNpcm5HbzBfMTRNSzZYdjE1c3lfaVNTcGd4cG85b05DQWVnTEc3M3dIU3FFUG1TZ2ZoWXJ5RnRRdlVLU1JidFZEZWROUjB5dUNJQ08zdEpjMmg0bGZLc2VpSnpEUGxUUU1pWEZkQmtPOGJJZ2VTMmM2OXhmck1TaW01TzdWMHVQOUJGcVRJMUpoaWQwRW5PLUFSdmZPcnJla1pTeFRxS096dw"
+            }
+          ]
+        },
+        {
+          "id": "38a67c93afc18ad8",
+          "url": "https://www.poder360.com.br/poder-internacional/eua-atacam-barco-perto-da-colombia-3-pessoas-sao-resgatadas",
+          "title": "EUA atacam barco perto da Colômbia; 3 pessoas são resgatadas",
+          "title_pt": "EUA atacam barco perto da Colômbia; 3 pessoas são resgatadas",
+          "summary_raw": "Comando Sul dos EUA afirma que embarcação estava envolvida no narcotráfico; sobreviventes estão em condição estável",
+          "summary_pt": "Forças norte-americanas interceptam embarcação próxima à Colômbia associada ao tráfico. Três sobreviventes foram resgatados com saúde estável.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-19T23:01:48-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "0674fb9c8c805d0c",
+          "url": "https://www.poder360.com.br/poder-congresso/janones-rebate-roberto-freire-por-criticas-ao-exercito-do-lula",
+          "title": "Janones rebate Roberto Freire por críticas ao “Exército do Lula”",
+          "title_pt": "Janones rebate Roberto Freire por críticas ao “Exército do Lula”",
+          "summary_raw": "Ex-ministro questionou estratégia de comunicação dos aliados do petista; na resposta, deputado ironiza atuação da oposição e da imprensa",
+          "summary_pt": "Deputado federal responde publicamente a críticas feitas por ex-ministro sobre articulação digital governista.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-19T22:42:33-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "c0123236efccad00",
+          "url": "https://www.poder360.com.br/poder-justica/ex-candidato-do-pt-pede-que-fachin-leve-caso-dallagnol-ao-plenario-do-stf",
+          "title": "Ex-candidato do PT pede que Fachin leve caso Dallagnol ao plenário do STF",
+          "title_pt": "Ex-candidato do PT pede que Fachin leve caso Dallagnol ao plenário do STF",
+          "summary_raw": "Defesa de ex-candidato do PT quer suspensão da liminar de Fux que garantiu a diplomação do senador eleito",
+          "summary_pt": "Defesa solicita que ministro encaminhe discussão sobre diplomação de senador ao plenário da Suprema Corte.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-19T22:25:01-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "5576879bf5b730be",
+          "url": "https://www.poder360.com.br/poder-justica/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+          "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+          "title_pt": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+          "summary_raw": "Novo colegiado poderá interromper pagamentos diante de suspeitas de irregularidades e fraudes em créditos reconhecidos pela Justiça",
+          "summary_pt": "Nova comissão judicial ganha autoridade para paralisar quitação de dívidas públicas caso identifique indícios de fraude.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-19T21:55:52-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Agência Brasil",
+              "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios"
+            }
+          ]
+        },
         {
           "id": "dabd790691a19cc2",
           "url": "https://www.poder360.com.br/poder-brasil/adnet-questiona-tarcisio-sobre-corte-de-verba-contra-enchentes-em-sp",
@@ -344,120 +458,6 @@
           "section_id": "politica-mundo",
           "subtopic": null,
           "published_at": "2026-12-19T18:58:37-03:00",
-          "fetched_at": "2026-12-19T19:30:34-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "9700ce516b60a3bd",
-          "url": "https://www.poder360.com.br/poder-justica/justica-manda-governo-detalhar-show-de-roger-waters-na-posse-de-lula",
-          "title": "Justiça manda governo detalhar show de Roger Waters na posse de Lula",
-          "title_pt": "Justiça manda governo detalhar show de Roger Waters na posse de Lula",
-          "summary_raw": "Decisão dá até 28 de dezembro para União prestar esclarecimentos sobre a apresentação; ação questiona possíveis manifestações antissemitas",
-          "summary_pt": "Justiça determinou que o governo federal preste esclarecimentos sobre a apresentação de Roger Waters na posse presidencial.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-19T18:54:42-03:00",
-          "fetched_at": "2026-12-19T19:30:34-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOanJQNlBNbzZKeUZydEVHU2hKb0JObWEwS2kxSHlVMzN5d0tTX3o2UnpzZmNNdndnY21fejNsYU9yYmpJXzhIU2duRFZQbklHZlJKNkFMU0JuQ1IyUVR3WE9wdUhHOTdhOUZpZzE4LUlWLTNhcFlxMEF6UWVYQzdhcmZYRjlsQmhoYkRvR2haQWlPNG5GdFZ3a25JOFVJMkxqNFAxa3JxSTE"
-            }
-          ]
-        },
-        {
-          "id": "974e0c810a7f9426",
-          "url": "https://www.poder360.com.br/poder-seguranca-publica/reporter-do-sbt-tem-celular-furtado-durante-transmissao-ao-vivo-no-rio",
-          "title": "Repórter do “SBT” tem celular furtado durante transmissão ao vivo no Rio",
-          "title_pt": "Repórter do “SBT” tem celular furtado durante transmissão ao vivo no Rio",
-          "summary_raw": "Jornalista fazia reportagem sobre o crime organizado no Rio quando teve o aparelho levado por um homem de motocicleta",
-          "summary_pt": "Um repórter do SBT teve o celular furtado por um homem de motocicleta enquanto fazia transmissão ao vivo no Rio.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-19T18:46:24-03:00",
-          "fetched_at": "2026-12-19T19:30:34-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "51c8eae34f163dad",
-          "url": "https://www.poder360.com.br/poder-gente/sarney-segue-na-uti-e-esta-clinicamente-estavel-diz-sirio-libanes",
-          "title": "Sarney segue na UTI e está clinicamente estável, diz Sírio-Libanês",
-          "title_pt": "Sarney segue na UTI e está clinicamente estável, diz Sírio-Libanês",
-          "summary_raw": "Ex-presidente de 96 anos trata broncopneumonia e infecção do trato urinário; novo boletim foi divulgado às 16h deste sábado (19.dez)",
-          "summary_pt": "O ex-presidente permanece internado na UTI com quadro clínico estável. Ele trata uma broncopneumonia e infecção.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-19T18:22:51-03:00",
-          "fetched_at": "2026-12-19T19:30:34-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQXYwZW42MzlFcVU3SmplNVlUTWRXWmhYV3VZN2xGeUlyN0pXODQyRFVITzJjYTNlcURSTERrUkdoQW96b2tsNktnam5GbDFqVVVZVy1GZEp1QlA4WEk2Y1JwVGJEWEtlQjQ1V0lYcTZ0c3VqMkV6M1ZXcXZEbnU3aml3Skk3bzN6TXdtbXZtcnpsU2ZoWW9hNjRPMVBPS1pzMk5SbWZrWExEUQ"
-            }
-          ]
-        },
-        {
-          "id": "455e2bcb60224778",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-          "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-          "title_pt": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-          "summary_raw": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o cronograma de implementação em 60 dias . “Um gesto responsável e de atenção às reivindicações do setor produtivo”, disseram em nota conjunta as confederações nacionais da Indústria (CNI), do Comércio de Bens, Serviços e Turismo (CNC), da Agricultura e Pecuária do Brasil (CNA) e do Transporte (CNT) . Notícias relacionadas: Governo aceita aumentar período de testes da reforma tributária. Erros de boa-fé na reforma tributária não terão multa, diz Receita. Reforma tributária: Senado aprova CBS de 10,5% para 2027. A medida foi tomada pelo governo após o Supremo Tribunal Federal (STF) ter rejeitado um pedido das mesmas confederações para que o início da reforma, previsto para 1º de janeiro de 2027, fosse adiado. Por 7 votos a 3, os ministros do STF mantiveram o cronograma original para o início da cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). Neste sábado, o governo informou ter comunicado ao STF que concorda em deixar o início da cobrança dos novos tributos para 1º de março de 2027 . A transição completa para o novo modelo tributário deve ocorrer de forma progressiva até 2033. “Na avaliação das confederações, a decisão contribui para mitigar riscos e evitar prejuízos às atividades produtivas já nos primeiros dias de 2027”, diz o texto publicado pelas entidades. O comunicado acrescenta que “parte da cadeia produtiva não teve tempo suficiente para se preparar para o cumprimento das novas exigências fiscais”. As confederações dizem que o ideal seria um adiamento por seis meses , mas que o prazo de 60 dias a mais “reduz riscos e permite que mais empresas possam se ajustar ao cumprimento das novas obrigações tributárias”. Em nota, o Comitê Gestor do IBS disse que, havendo a homologação do acordo, os testes permanecerão nos meses de janeiro e fevereiro, e o Programa de Integração Social (PIS), a Contribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI) e o IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027. Ou seja, o acordo não suspende a exigibilidade de tributos antigos. Substituição de tributos Caso o STF dê o aval ao acordo proposto pelo governo, fica adiada a cobrança da CBS, do IBS e do Imposto Seletivo, o chamado imposto do pecado, que será aplicado no consumo ou produção de bens e serviços considerados nocivos à saúde ou ao meio ambiente. A CBS substituirá o PIS e a Cofins, que são contribuições federais; bem como parte do IPI. Já o IBS substituirá gradualmente o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), estadual, e o Imposto sobre Serviços (ISS), municipal. A cobrança efetiva poderá variar conforme o produto ou serviço, em razão das reduções e dos regimes diferenciados previstos na Reforma Tributária.",
-          "summary_pt": "Setores produtivos elogiaram a decisão do Ministério da Fazenda de postergar o cronograma da reforma tributária.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-19T18:20:00-03:00",
-          "fetched_at": "2026-12-19T19:30:34-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "8b46ce640d91e0f8",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
-          "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-          "title_pt": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-          "summary_raw": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias. O Corpo de Bombeiros informou que foi acionado pouco depois das 12h para atender à ocorrência, que foi nas proximidades da Praia do Diabo, no Arpoador. Notícias relacionadas: Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana. Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Acesso às praias do Rio terá controle e revista a partir de domingo. Equipes do 3º GMAR e do 17º GBM, ambos de Copacabana, atuaram com recursos terrestres e marítimos. O piloto, de 28 anos, estava sozinho na aeronave, pulou no mar e saiu nadando até as proximidades do Forte de Copacabana. Em seguida, recebeu atendimento dos bombeiros e foi liberado no local, sem ferimentos. O avião foi resgatado do mar e trazido pelos bombeiros para a areia da Praia de Copacabana.",
-          "summary_pt": "Um avião monomotor que fazia propaganda caiu no mar perto de Copacabana, no Rio, e o piloto foi resgatado.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-19T18:06:00-03:00",
-          "fetched_at": "2026-12-19T19:30:34-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "eefc1a85edfd2e9d",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX19lYVFMLWRTNktGb21aT0k5VEx0cFN5MXlFV3ZfbUF6dS1FdkxyM3VqM2tBNWw3VmluZDdpZ09oZEUwX3hyazlXTWF4Q1FsZTJYOUppNXhGYzlVd2RobnJ2cjF0TzlzeTBUSVNFREJSNUo3SWthMFd5WG5kWm96bktua1dLcFlma20teFpGMGVQVzdDRkJNMHlPaTZJTjdFa3hlblBNU3NBVkt6N19B",
-          "title": "Novos protestos na França terminam com centenas de pessoas detidas",
-          "title_pt": "Novos protestos na França terminam com centenas de pessoas detidas",
-          "summary_raw": "",
-          "summary_pt": "Novas manifestações realizadas na França resultaram na detenção de centenas de pessoas.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-19T18:02:52-03:00",
           "fetched_at": "2026-12-19T19:30:34-03:00",
           "boosted": false,
           "ai_processed": true
@@ -1011,7 +1011,7 @@
           "title": "Desastre em mina na Índia leva à revisão de contrato com operadora e auditoria",
           "title_pt": "Desastre em mina na Índia leva à revisão de contrato com operadora e auditoria",
           "summary_raw": "A mina de Chinakuri, no Estado de Bengala Ocidental, no leste do país, onde ocorreu a explosão no último domingo, é operada pela Innovative Mining Projects",
-          "summary_pt": "A mina de Chinakuri, no Estado de Bengala Ocidental, no leste do país, onde ocorreu a explosão no último domingo, é operada pela Innovative Mining Projects",
+          "summary_pt": "Explosão em mina na Índia motiva revisão de contratos e auditoria na operadora local.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -1020,7 +1020,7 @@
           "published_at": "2026-12-19T17:35:00-03:00",
           "fetched_at": "2026-12-19T19:30:34-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "d4fc08ee963f5155",
@@ -1028,7 +1028,7 @@
           "title": "Cantareira recebe em 7 dias o equivalente a 20 dias de captação",
           "title_pt": "Cantareira recebe em 7 dias o equivalente a 20 dias de captação",
           "summary_raw": "Depois de trabalhar os primeiros 11 meses de 2026 em alerta ou atenção, devido aos baixos níveis dos reservatórios, desde o dia 1º de dezembro o Sistema opera na faixa normal",
-          "summary_pt": "Depois de trabalhar os primeiros 11 meses de 2026 em alerta ou atenção, devido aos baixos níveis dos reservatórios, desde o dia 1º de dezembro o Sistema opera na faixa normal",
+          "summary_pt": "Sistema Cantareira registra chuvas expressivas em uma semana e retorna à faixa normal de operação.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -1037,7 +1037,7 @@
           "published_at": "2026-12-19T17:28:00-03:00",
           "fetched_at": "2026-12-19T19:30:34-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "5a629a1c4d6ce9a9",
@@ -1045,7 +1045,7 @@
           "title": "Show de Shakira em Salvador retoma venda de ingressos; veja quando",
           "title_pt": "Show de Shakira em Salvador retoma venda de ingressos; veja quando",
           "summary_raw": "A empresa ainda destaca que a retomada vale, no momento, apenas para a apresentação na capital baiana",
-          "summary_pt": "A empresa ainda destaca que a retomada vale, no momento, apenas para a apresentação na capital baiana",
+          "summary_pt": "Vendas de ingressos para o show da cantora Shakira em Salvador são retomadas.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -1054,7 +1054,7 @@
           "published_at": "2026-12-19T17:25:00-03:00",
           "fetched_at": "2026-12-19T19:30:34-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "ed21d66e3ef141f0",
@@ -1337,6 +1337,23 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "a6ca9a063f9bfc90",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjVrTEw4czJ2RmhxT1lQd3dWZ080eXlHaHdwT2pKMFNrb25KSG1XNER5YkgyaTBjN2NpNmZFblROeUFsMVJNU3dPYV95MGNHRzJBYmt6bkRwSGpBeVRjQ2lsa2ktTk1GMnhkNTRjVnpsMTloSXFTV082VER5R0Z0SV9KODVqSmYxWHptcElB",
+          "title": "OpenAI divulga prova gerada por modelo da conjectura do posto BSD",
+          "title_pt": "OpenAI divulga prova gerada por modelo da conjectura do posto BSD",
+          "summary_raw": "",
+          "summary_pt": "Empresa de inteligência artificial apresenta demonstração matemática criada por sistema computacional sobre problema matemático complexo.",
+          "source": "Unite.AI",
+          "source_domain": "unite.ai",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-19T23:05:11-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
           "id": "0ff5faf0474cad5d",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOWwtLTRiUDVYcXE1amU2M3F6WVR5emUyYkhGVmpMYkUySW5YaENyZEZwMjZWRWREVXk3cFk5UmtRZzB6ajM4aUZRQ2kwbEtWQWxjU0Q4dHFIWHRWTU1rWVZxOW1UZGNSUlNHWW5Vd0g0LXdsOWZHbkJTcWh4TlpnTDhmSzJESlpYNkxDTTFfSkxzSzJ6WmQzZ2p1WC1oazRmcmU0cHZ3OXdHNTRYQlpINVk4OEZuR3lEZ0Q1engwQ01EV2M",
           "title": "Microsoft detalha impactos da inteligência artificial sobre o trabalho em estudo anual de 2026",
@@ -1351,7 +1368,21 @@
           "published_at": "2026-12-19T20:05:08-03:00",
           "fetched_at": "2026-12-19T21:30:36-03:00",
           "boosted": true,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Tribuna do Planalto",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUJVVlNGaDJVb1lvY1JYbHBPNFpFbHNSdExWRlFqVXF0X01YbHB1UTZXWVVfdXhCME4xYVRqQnlWRVl2UUxUYUpmZlQyaVduaTFUcnJEVWRMSVhlZWpRWlN5MEdWWDI3bjRlb2NfS3RLRGFJdkQzdHlvbW91SUpaNVBZQ2lONXllWG9wc0ZPV1AzSVZSd2FITXZVWS1zVDJROW1zcDJkczNBWHI0TldlQlBzajVDZw"
+            },
+            {
+              "name": "Diplomatique",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWUhJWmw3Qy15eEM0Q1pzalpERWRNRjZXX0JoNUtnX21SX0JtTGRYdHB3ZU5ibV9rUVd0MlBrTG1zZjNNb1pnQjBjWWVsaDgtaGs2ZDlEenlDZV9ncXhCS1ZxN05rMlF1UjdKU3RBYzAwdXVvVVRPN2tRb2lzNjRHdFVyMDRWcGlvVExB"
+            },
+            {
+              "name": "G1",
+              "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMlZTOEROV1RqU25rNUV6TGVobGRrSWxuaXFUWkNEaS1qbXNfQ1R4ckxiaVhiMXJ4M3JrSDBmTGwxR3Q2ZGFoX2txT0dpZEIyQjctUXVBWkRjWE9VNTZTcF9BY0hrY3ZJYWU3MkdESlhva0g1X1lqRFJxd2NwVUVTUXFTTkRTRy1CSVNwbGxDSk5uV0RpZGtpSmVqWFk0TU80OWxMSF9kbkkxUVh6VGZmSzZxdEhvWW9DQ19nWExNQVdKbk9uZFBra1gzeTFadlFwY0ZqTURqMFlVOXk0WXJjNjhFcFhwN01xemgzamZFQk9sdjI0bEVqNTNIUkQwTjhvQzhUZdIBkwJBVV95cUxNOXBtQTRRLUNsUEJDaHhaUGZKNHQ2RGYzN2dqb1IzdmRGaUgtZENzSWgwU1FwU2hhRnJPbmlTOGg5UFUyX2Y2NTlZQW95Rk51RnZhM2VVZ19pOFZXa0pES1cyc1hQdzlOWTdLSlhSbmRxZ1FDN0VOQmRWQnBkRkhxbnpHZDNpcWNyN3BtVE5uVFQwQVo4RDdiX1hoTm1iNGVFTUYySTZEcjdrNjJmejViUm5CSGpBM1FGVGl0RlBTNGFGOGlKcXgxQkhmNnFYei1yVC1zS1lOVk9WTUh5QXo1aDhOTEQtYWp0eUEyY2Jic3hzbU4xOXBZeEpKWlVxbGZsYVNGazFRemM4Wlprdzd1NkxQTQ"
+            }
+          ]
         },
         {
           "id": "26d0e76fe44e9f67",
@@ -1373,14 +1404,6 @@
             {
               "name": "Guiacampos.com",
               "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2l6OE9wUHdOZ3NET2Z5Mm91UGhzcnZRVmdWdFl2V01OTlhQLVdabWNTWF9FREU0QldvcVcxUzJTTzBYMHUwOE1xbGRlUmV1MXJTSzBDdWNsU0ljUkVIYWlaazFvN1pXTWJyNzJLR1g5YmQ3Wm1XbWpLU21FcExyMFA5NFlaZ3NuNDlTcEFJbVVobXdWVmlONlFMWWhGX3RQUjNGOVZTZEJtVXF3b3VGWkp1U0xqMEQtNjFPaWpvUEpFd2tZYmUw"
-            },
-            {
-              "name": "Prefeitura de Missal",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYldmbHdBMjFvaFpSa1FNRXAtVTlaSVZtLXB5RGRSZ0ZWWVZ3WWZPYUpWelFhaXRMU1VGX0I5bHJpRFoyME10NHJDRzJhVENXLVRseERiM2RCQjRyUmNQMnFvQk1qNmZTRFhLQzNfWHhnZmlJVGNYUWZMTEktX1I3bkVxbDBqclUyXzZ4OFRjRkJ0T01vMUtONm1RTjlkUDdoQjl2QVdCRTRHLVdsTTVtbURCdGwyM2JxWHN6dUw3X1RXTmVOTWdqNGZaVHh6aWxNbXRlREttN0NFSTAxeDd6Rk9iWE80eFFOV1lYOEplOA"
-            },
-            {
-              "name": "MPCE",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUxQMGVQNVJQMTBfUmdtT1JBMWJZaEJpUWxVS3FsUG9ZcUdhc0tza3p2YXo3UGVCcXpaUkd1UFNKNHhFc3ZpRVBXalIzMk9KaHhsYnZFQlhkY19CRVVBNVRWRHUzY3M2Y1R2NGhLY2RSSV9uZGJVTHJSblRyZlAwT1JBVjVoNVpoWjJOeE1CWkQ2d0JMVFVKMzY3WkthQlIyYjlkSHBxbDBocllfQ1hXeHB3QWRmZEVJbmNmdHA3U2NMbkFzYWlQSHln"
             }
           ]
         },
@@ -1436,16 +1459,16 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "A Crítica",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNtUDRiVFB5Zkp2NGc2MVMwck4xTFVJTXRhcTZvYU9sczJESFdoT2lmVXZzVUc2dzdLQVA1R2RQQjNIa3NEeFZ6Qk1YOUhTemFJWnRsVVcwR0I0NWRVVm52bmxDT2h3T2hqRVJaNkFjZTRudGtYaXB6STVzdGFuTFg4cWxyd0FTSmFYeHpsN1NVcE5wd0lVU25PS3VTQUlVM24wN0NqLUVLZHpjNFlWZjRnS0o5blVidkE"
+              "name": "UOL Notícias",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbnZpUFU1bFM3b05NUHRZZTFPY29nM092MmlBU1lhYTFEY2JrYmh2ZjZYMEI4alhoQ3I1VjNlMjhrWlFWS1d0TDNabWRlUncyQno0Q1VvTWZKalJWUUVNaHZrLXl2MmRpZjU5OWJYWV9xN1N5VFRSM1UwaEYySnl5MEkwX2RYU0stNVc3TjM0cnFOdU9YWFdZM1c2YU5zczBROGhYNEk5ZDJ5clR6d19wODFWNmxWYTNidUdaOGpUWWtXYW4zcjNaQUFlMnZhc1hKdW9XMjRhNGYteEFVLU9WaHFRYw"
             },
             {
-              "name": "Revista Liberta",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTFaNkNvTlpiYTRsTENjZ2xKMXdSUU00cEhCZElITUgxODMycElpYnRlSmhQNHlvbnV3WC0tRTk2MnJnVU4tSW9zWkJCTS1OUkJaaGpvOWl2Rkc3WnNrbzk2YWJLYnlzcGlKaURLSmF4X1hLSUJkSnY1LXUxZnJIQ3ljZnZ6UQ"
+              "name": "Times Brasil | CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ0Q2MVI5aUhQVVc5UEdQczZWRlBMcEVLMTdiY2l4RmlDSnZpS1ptcjNzQWNmMkhFWVRYSVVSSld4M0J6NWI1LTFua2dYUlhhNl9Wd2FLbjhIaXNyUUVFM2RqQ1N3cDV2RG5LNGZ5T2lFMkp4WnVJejRubHd5OEtLZ2dtM050RGlkS0tlSHNQNWxlU292NXVZWUxMVDFjOHJCUnZXQ2tXek1IWmZSbmRqQmc4Q2Q2ZlZPZ01iRE1NdnZXYzRmT1p3M25uQQ"
             },
             {
-              "name": "Acia Araçatuba",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdERIY1ZlU1N2OUplZHFpZEdfcHMxRUs1NDdWam9VX2hxVHlGMXVaQjZTZkFZNHg2S2FaZjBjYU5Ua3d1V0FYT2ZDU2R4VkJsVUZuN0pNalduLXUzSEhmVXpXb2xjanZfYlRNeEEwZHRZb0tmT1NHbVVwTTB0ZDhaWFA4MmdEbXlTUzkxU0dnNmQ"
+              "name": "Vermelho",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUY4VjRfM0pNeVZIMXAxeTl1UDBuS0owakZMTHI0WnktdVQwaEZDSktmci1jSUtBSHZlWlpqb2RNdllTUEJ4b3lQdTFZd2lTVEd3VkxxNHdCRExGNU1aOUVzRHMyT09rRXlreW5ISTNkUFJwSzVFd2JOMk9wTk0wRkhoUEpsQlY1NzdobkJUTjdIT1dCWHB4dGJxeFZBSnNnMVpickJfX1dmZjRFaVMw"
             }
           ]
         },
@@ -1472,7 +1495,7 @@
           "title": "O que é Hashcover? A nova proposta para proteger o Bitcoin da computação quântica",
           "title_pt": "O que é Hashcover? A nova proposta para proteger o Bitcoin da computação quântica",
           "summary_raw": "",
-          "summary_pt": "O que é Hashcover? A nova proposta para proteger o Bitcoin da computação quântica",
+          "summary_pt": "Nova proposta tecnológica busca resguardar a rede Bitcoin contra ameaças da computação quântica.",
           "source": "BitNotícias",
           "source_domain": "bitnoticias.com.br",
           "lang": "pt",
@@ -1481,7 +1504,7 @@
           "published_at": "2026-12-19T17:00:44-03:00",
           "fetched_at": "2026-12-19T19:30:34-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "febd9de5ef373581",
@@ -1489,7 +1512,7 @@
           "title": "CazéTV testa narração de jogos com inteligência artificial",
           "title_pt": "CazéTV testa narração de jogos com inteligência artificial",
           "summary_raw": "",
-          "summary_pt": "CazéTV testa narração de jogos com inteligência artificial",
+          "summary_pt": "Canal esportivo realiza testes com inteligência artificial na transmissão e narração de partidas.",
           "source": "Oeste Esporte",
           "source_domain": "revistaoeste.com",
           "lang": "pt",
@@ -1498,15 +1521,19 @@
           "published_at": "2026-12-19T16:44:14-03:00",
           "fetched_at": "2026-12-19T21:30:36-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "IFBA",
               "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU2NWZHg4RUhpVkJNVkZILWhYal96WkVta3pOcm5IdUtKRGxIQ19wTTVCWExqejhFQkUyTENWT1RhdWxZNjJvektNRzhSWlNVaGl1Rmt4YVJuYnpZODV6SmtOTlpJQWNhT2xrSUR0dFE4WXdFUi1ENXpQNldZejVaVnBrZTR3X0ppMHlCTjJNOURTNnRTU01iNkFTdUJvbi0ydUFkX1JMc0NxZGNCVG9kZzJNVlptWS10WXYxNDZFVGhTTThVUTN2TmdHbw"
             },
             {
-              "name": "Revista Oeste",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQms1bWMzNGw2d09RR09keTBvTE8tRkl4OUtGaU1fSGczWkZRanRZc2xzbzV2cEZjX1RhQmt3cHFFeHNUWWNMRHh6VmNoWlJsZlRzU3hQYXdJQVd5czBzM29oVVdZZTRVeFZYellSNUlIbGdKdXcwQzlzckdtNG1YSUU0QW40b0MxUElUZVV3"
+              "name": "www.correiodamanha.com.br",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZlQtSWoxeWY4UFNwVTlOU3AyS1FmM2JVVVZ5NnJnQ3RmdDJzb3BWbUUyZGRtbFNXS291Q29MRlF0OVE0MW9lLTFheVR6bEZaVkVyUGNfMmp2MXNqYzBKcE9INjlfbEhHdmlZbzFMOFJpMUdqaXFGZ2JXZEEzc3V6bVlIUlNXdVlpWml1b3BpV050TWxMdV9DZ3QxMFpUbm5WUV9IR211Q1dJVzl6QVY4NEY1UWZ4ZHV2bHgwWk1lTVNObXJuVVJiV0NoRTlNUnZBeTBQcGZNMGpuOURDSlFfS25ZZ3oxTUtpNHc"
+            },
+            {
+              "name": "MPCE",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUxQMGVQNVJQMTBfUmdtT1JBMWJZaEJpUWxVS3FsUG9ZcUdhc0tza3p2YXo3UGVCcXpaUkd1UFNKNHhFc3ZpRVBXalIzMk9KaHhsYnZFQlhkY19CRVVBNVRWRHUzY3M2Y1R2NGhLY2RSSV9uZGJVTHJSblRyZlAwT1JBVjVoNVpoWjJOeE1CWkQ2d0JMVFVKMzY3WkthQlIyYjlkSHBxbDBocllfQ1hXeHB3QWRmZEVJbmNmdHA3U2NMbkFzYWlQSHln"
             }
           ]
         },
@@ -1545,12 +1572,43 @@
           "ai_processed": true
         },
         {
+          "id": "29b35c6c70a8b696",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORFhJM1gzUy1yOXhiQkhzRjEtc1pQa0lOMGcwWVVZNFd6aXVZcVBpNkNQS0plb29SamM0d2pTcVh2X3N2SzRWcnF4SVNLN3ZnUDNnaXo3NjQxbnpibFc0SWZScHNNZkE1VEFadkkwQjEzWXlaUnphUXM4RXpGenl4WEtxakNpR0VFTHI1ZWFSUnlxZ2x0WDV2ZmZWZ3dUZzQyLXdpVTJablBLYkRSUHlVZHZBT1FTUQ",
+          "title": "EUA estudam transferir à inteligência artificial funções de controladores de tráfego aéreo",
+          "title_pt": "EUA estudam transferir à inteligência artificial funções de controladores de tráfego aéreo",
+          "summary_raw": "",
+          "summary_pt": "Governo norte-americano avalia empregar sistemas de inteligência artificial no controle de tráfego aéreo.",
+          "source": "Exame",
+          "source_domain": "exame.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-19T16:14:57-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CartaCapital",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXA4Ymd4NGtwTWJpUjZtdlFzaDFvNXJGelhQeXV1Mk1tMFlwakRrY19FSDFZaDhBQlZBcEdTREJDdjBRYjFQZ3NiaV9OWTBuRjBIVDRwN3JHaDBnUV8tV0FXQzlTUXZ4MGVaVTZwQ3JtOW1iTWEwb1prbEZNTGg4cW9qaHJtRTZFZGlNOWgyRHlSbFZ6Q1NMTlozUTBERmM0c1ZsYkc5cFBHOGlk"
+            },
+            {
+              "name": "Portal do Estado do Rio Grande do Sul",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVlpzNFA2bmhZT2hGQ1RvLXlmdUhEUWd6cUxPbk5ZZkpGSVV1SlAwU2MyVDNnSkNmZE1WNW4wcGpZbGxqYmlRS2RWd0xzbWtTMlFRd1A5dHFCRkNKeG1QR1lfcFFIbTlYQno1Q0JpQWpDOUNsTUliYXdNS0hpaGt1U0ViNnZOQ3drX3ZYVmRWdU9ZWUY3RElnUUVScmJ1YXpSQ0ozY1FnNy0yeDc5NEMtbmQxdURiTHR6ODdVdVV6MGNyemtOZ0k2bFkwbndiWm1VU3dEaW1WWE5PQjFpcUJoalhjX1ZSNG5nRWVZ"
+            },
+            {
+              "name": "Canal Solar",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHItMlZTRHkwTmJUZTJ1TmNOWEttQUgwbHQzU0h6X2RqbUFzVTlZcjhOejk0RElqSUxhaVVHR2tzZW1yVWgzVkVNcXVHLTdNejhqaFNSQThrNjlXR0FaZEdnMVBzQk9ZdS1nRWRTdFVNdFlYZFdxRzB2bXJIYUF2TW9yVkxJdWxud25nZFJSQ09kc2ZDejB5QVM4VQ"
+            }
+          ]
+        },
+        {
           "id": "5970ddbb2eed250c",
           "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOY200NmVLU3h1U1ctQkNQNGdqbmx1VGFkTGs1Rm92V3pCNF9xUlVuNmlYSWpzXzB2bUF5Q0ZjQ0xCOVJuSlZ3UlgyWkV4QnJSLTdRVk02RktNaFMzXzNKNm9XVVUyd0xSM0FDX0hDazFNc3lrRkszemZPTVQ0cGwtU3h5Vkd4d1hzZ0cxNU52RWxRQmdRVUhyUHhQSUpILTJMcEZyVHlVUnVPWjdQdHJHZnVQZWEzT2tsWmE3Z1UxWG5ZQWo5d2FfUDNMQ0k1RTl3OWF2QTZEZXkxZjBfak42UDJ3dVNOaW13cFhxM2Z3cjkzWHlJVDY1QVBzR1FKY3o1aDlPaQ",
           "title": "O mercado começa a separar os vencedores dos perdedores na inteligência artificial",
           "title_pt": "O mercado começa a separar os vencedores dos perdedores na inteligência artificial",
           "summary_raw": "",
-          "summary_pt": "O mercado começa a separar os vencedores dos perdedores na inteligência artificial",
+          "summary_pt": "Analistas apontam que o setor tecnológico começa a diferenciar empresas bem-sucedidas das demais.",
           "source": "CNN Portugal",
           "source_domain": "cnnportugal.iol.pt",
           "lang": "pt",
@@ -1559,7 +1617,7 @@
           "published_at": "2026-12-19T16:06:36-03:00",
           "fetched_at": "2026-12-19T17:30:33-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "ba.gov.br",
@@ -1570,8 +1628,8 @@
               "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVhBRmFaZmdHTm1TVWh3N3FTSW1JbGxxOS1zQ3A5d2xBX3JLTWM4cE9PeTBvVERXanl3TlNCZ3U0eWhNeUpJeEx2alFiLVpqekN3cHFRMDRNekFvOE01YkowUmNickhNbDFRSDNFZ2l2MWp5WkNVVzRDZVJOcE96bVZVbXlydEVO"
             },
             {
-              "name": "sentidohorario.com.br",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdENsLWVGUEcxcDN4RnlfQm8xbWVXNjNTRUZsSC1Eb0NHOTQyaW5FQkdFeUVKVGVYbDRoMjV6dHJoa1V1M1ZteWJyYzZHeW5FLXVleHZrRGlNYUVhUEVPYkJHOHdWTVdzT01FMzllYWRhakMxQVBxQ011bHowY2V6YUhrSWtfTUhLX2J3QkJuTHhaSnYwV2E4Ri0tSWh1VFdidlVydFBEOTNpcUlLZzU5emJmQTY3ZkU4MXpXazJ3"
+              "name": "Valor Econômico",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVdyMGhsOVN0RjA0ZjJqSllkMm0xWHRHcHBtMWUwY3RNWUF0WHJtZk5McUpzS2dLelNHaGtaeHRzMS14dXdydjIzbjA3by1CaHh3N2U3M0hmTmdTTVFxNjZwV2NLdTF5c0phMVJITnl2cjh0SmhpekNtOTFPZU52a1ZpT2xtZ3J2V3o1a19hdkhCUkx1RDdLLWhleEMwRHAwcWVMOGxKLVJxTzJpN2p0d0ZDT2R5azg0MzVuRmRPY9IBzgFBVV95cUxNZVE0Z0cwcjkwUlhXUXQ2ODVaZDhDS3Z2S0ZDdzlMWFExV3Nrc0hTb1U3NEZTLXdoWTBwQzM4eVp5RlNhaXB6dG1EZ1hfZ29QZnhPMlpYMmFJRzBOWnJTOHpNeGtZWnBuMnVMNVhsQWctMS1JUVphM1NFYnY2SXFHOWdFNlM5YTA0M0FhR1lNVldva3psNjdpdWQ3aWZKREI5ZnJ5d0lpUFBqZXRfaENQenFRNU5NdVlrRUpTSGVQRldJRFNfXzJTdkFUXy13QQ"
             }
           ]
         },
@@ -1630,23 +1688,6 @@
           "published_at": "2026-12-19T15:00:00-03:00",
           "fetched_at": "2026-12-19T15:30:44-03:00",
           "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "d3cd1dc7a6b08f26",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUJVVlNGaDJVb1lvY1JYbHBPNFpFbHNSdExWRlFqVXF0X01YbHB1UTZXWVVfdXhCME4xYVRqQnlWRVl2UUxUYUpmZlQyaVduaTFUcnJEVWRMSVhlZWpRWlN5MEdWWDI3bjRlb2NfS3RLRGFJdkQzdHlvbW91SUpaNVBZQ2lONXllWG9wc0ZPV1AzSVZSd2FITXZVWS1zVDJROW1zcDJkczNBWHI0TldlQlBzajVDZw",
-          "title": "Nova regra limita uso da inteligência artificial e protege estudantes de punições",
-          "title_pt": "Nova regra limita uso da inteligência artificial e protege estudantes de punições",
-          "summary_raw": "",
-          "summary_pt": "Uma nova regulamentação restringe o emprego de inteligência artificial no ambiente acadêmico. A medida estabelece salvaguardas para proteger estudantes de sanções.",
-          "source": "Tribuna do Planalto",
-          "source_domain": "tribunadoplanalto.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-19T15:00:00-03:00",
-          "fetched_at": "2026-12-19T15:30:44-03:00",
-          "boosted": true,
           "ai_processed": true
         },
         {
@@ -1728,10 +1769,6 @@
               "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3duaEpMTTBSRmQxZzh6RjF4elNYaEEtWE5xOFd4TjlhTk9DUTJQWFY2c0lYVF9rV0xuVHEwVk5nYXJST1pPN0NvSUVQMWc5b0VfRzNPZXhXck50cUxOTXlfSXdvNVF0ZEFkdEhHVnI5QmpHdEdzVWZZd2hhUlA1N25pZXUydmRsZmdEZ1hqNmkwNjJwSTlvRmhYVDFHZklyT182MEE3WU5BOFRqUXM3ZmFVSzFjYW1kTG90cjcyZmFzTkk"
             },
             {
-              "name": "www.correiodamanha.com.br",
-              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZlQtSWoxeWY4UFNwVTlOU3AyS1FmM2JVVVZ5NnJnQ3RmdDJzb3BWbUUyZGRtbFNXS291Q29MRlF0OVE0MW9lLTFheVR6bEZaVkVyUGNfMmp2MXNqYzBKcE9INjlfbEhHdmlZbzFMOFJpMUdqaXFGZ2JXZEEzc3V6bVlIUlNXdVlpWml1b3BpV050TWxMdV9DZ3QxMFpUbm5WUV9IR211Q1dJVzl6QVY4NEY1UWZ4ZHV2bHgwWk1lTVNObXJuVVJiV0NoRTlNUnZBeTBQcGZNMGpuOURDSlFfS25ZZ3oxTUtpNHc"
-            },
-            {
               "name": "Bom Dia SC",
               "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZkhWQVVFQm00eldQNEpaQVBEa2RNZV9pNzViLWV0LTdPTkdNTENXZGFtOXFEbmE5WndpNEV4MlFqRFYza2VYMEpBU3ZydjZZZWM2U2hZUG9LOHpqU2pTRDVSTUg4VmFrQ2tVOWh1SUwyQmU2QU54dDYtYkdELVctZndBeFZodmpDZXF3THA5VjB5MGg2X0JJaGhUU0l6eTRYSE9qMDN6cFluSGJTSnRFSnFUdFhqWm9pdmlqWjl2WUtkVGExbkZORg"
             }
@@ -1753,6 +1790,29 @@
           "fetched_at": "2026-12-19T15:30:44-03:00",
           "boosted": false,
           "ai_processed": false
+        },
+        {
+          "id": "56144f67a632e124",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONW42dHJfeEZiYV9Qa2FaZmQxVS1oT1Z2WDU3WDVGM25XMDBrdnM1cFI1dU8tWnFDMW5oQVpQc2VEMGF2WGNGbk40YS04QmVKRjVDM3hGWmI0ME9yeE5IWWdhZzBiVXZuUGRJWkFZUXRoVWxuWlVHbUFTaE1fTXVvemNOaUhPekdBRG9ZVTdwZFlwVWdDZWltWEp2bTNHZHNmMWt0WGtQWjI",
+          "title": "A inteligência artificial não pode ser uma barreira ao atendimento",
+          "title_pt": "A inteligência artificial não pode ser uma barreira ao atendimento",
+          "summary_raw": "",
+          "summary_pt": "A inteligência artificial não pode ser uma barreira ao atendimento",
+          "source": "Repórter MT",
+          "source_domain": "reportermt.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-19T14:00:00-03:00",
+          "fetched_at": "2026-12-19T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Podemos",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1BrTHhqWjFhR0t1TkE4OVhkbTNBaTR5V1ltV3kzOEhSWHFkWUlIbUxCX0syczdUaU5tUGROOVh6LTRrMnpDeWdTUGhOQkdiS25ka1k4V25mUUxzOGlvVHRxMUdwWTBrZVdrU09MUWxwak1EMGRtcmdvY2s4MWtmQUNtTEZtaVU"
+            }
+          ]
         },
         {
           "id": "d956ce65f2f3d9a9",
@@ -1804,40 +1864,6 @@
           "fetched_at": "2026-12-19T13:30:38-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "f8236bb6bad899c4",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdWM3aWgySlpoYmEtMGxuWUt4U3BhM29PalJFN2dmVmFHTUFQVEEwYVVzNnJqR18zSXFYWDh0YkxVRWZrcTVLQ283cEQtT090TVA2cU9YSnpKZjdWdHQyODhjWU1DU0s1Ql9EWEx4bnhjX1Zfb0hiWDlBTDg4RHJXMTBDbTc1Y0hNMjgyMWtPYnRtbVhCRjFPNkFlRzZMWDY1VDlGcHAzcGhwYXZ6cEtzalVB",
-          "title": "Fabricante chinesa que \"sumiu\" do Brasil prepara surpresa no mercado de elétricos",
-          "title_pt": "Fabricante chinesa que \"sumiu\" do Brasil prepara surpresa no mercado de elétricos",
-          "summary_raw": "",
-          "summary_pt": "Marca chinesa ausente do mercado nacional articula novidades voltadas ao segmento de veículos elétricos.",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-19T13:05:05-03:00",
-          "fetched_at": "2026-12-19T13:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "5ef0217e75e5a516",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY3pkcWVvdFE5UnpKUFV6VU1mZC1LZkRrSXFEaXBZcUNvQXdURk1jN3FRZWVvbUxvVk1JV1ZGdlZSMmhoeEdUTEpCb191cVhOTmJDTUFDWHF4TEhwZkd5SFJ5TG40aC11STYzTG5zZnF2WW1VX0JabUc2Nlc5TV9ieDdBcW1yS0t2UW55cjZlRWFnaDMyUnlNRXVrZklYZ19XSDdkdmVJQWtrU3BmUnprRE1KRVFVbzNuMEh6TlV1TWNSc2FBaHNCYi0tM0FsMzVDM0RoLWNaOVBtNUM30gHiAUFVX3lxTE1lVUNadDJicDM3ZkxYbE9teVljNmRBcU94TUJ6TUhyWk91aVlnOEdNejlZWjJWRmJsOXJQWERtUUk0ZEhCZ2lsUEUzaXpGeENVQ19mcktPUkU4Wjd1WEczMjVaczNoNkVzQlBGemhIelF5WUJjX1hjS2RzSjdkVjNUZWlpRGMwdGJLWXNkc3prMEVWdm1vUk5Kc0EtNGV6NUxFZW14M3VZRXVwX09RZVNnYTFhWW5rUE1sNHYwVDZFVEhpYzJVdWVabU1ORE1SeWxJcGwwelotNnlRRC12ZmMxZ0E",
-          "title": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
-          "title_pt": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
-          "summary_raw": "",
-          "summary_pt": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
-          "source": "Estadão",
-          "source_domain": "estadao.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-19T13:03:00-03:00",
-          "fetched_at": "2026-12-19T15:30:44-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -1853,7 +1879,7 @@
           "title": "Após falha, Starship pode fazer história com tentativa de captura dos dois estágios em uma mesma missão com manobra inédita; como assistir",
           "title_pt": "Após falha, Starship pode fazer história com tentativa de captura dos dois estágios em uma mesma missão com manobra inédita; como assistir",
           "summary_raw": "",
-          "summary_pt": "Após falha, Starship pode fazer história com tentativa de captura dos dois estágios em uma mesma missão com manobra inédita; como assistir",
+          "summary_pt": "Foguete da SpaceX prepara nova tentativa de resgate simultâneo dos propulsores em voo.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -1862,7 +1888,7 @@
           "published_at": "2026-12-19T17:49:10-03:00",
           "fetched_at": "2026-12-19T19:30:34-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "Space Today",
@@ -1899,7 +1925,7 @@
           "title": "A NASA e os departamentos de Justiça e de Energia dos EUA, novas vítimas de ciberataques assistidos por IA",
           "title_pt": "A NASA e os departamentos de Justiça e de Energia dos EUA, novas vítimas de ciberataques assistidos por IA",
           "summary_raw": "",
-          "summary_pt": "A NASA e os departamentos de Justiça e de Energia dos EUA, novas vítimas de ciberataques assistidos por IA",
+          "summary_pt": "Órgãos do governo norte-americano e agência espacial são alvos de ataques cibernéticos com uso de IA.",
           "source": "Xataka Brasil",
           "source_domain": "xataka.com.br",
           "lang": "pt",
@@ -1908,7 +1934,7 @@
           "published_at": "2026-12-19T16:03:08-03:00",
           "fetched_at": "2026-12-19T17:30:33-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "Jornal Nossa Gente",
@@ -1970,7 +1996,7 @@
         {
           "id": "ee8948b2f77e599d",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcnB1cUg5ZDRGa3Jfend6Y2o2ajVYaFktV255bkdCWXNIeTk0eHl3ckF0YVlBWWRELXZQUXdCV1VrdnBxdUZBQ1FLN29Oa3N1aTRFYnl5WkxHQlNSMzQzMWktWGF3M0RoSzFXOGFubFF1cFFiZ0lrM1lXX3EwNXA4X3BJQVJrOUhLSmtCU1dZczZjU2M",
-          "title": "O quarteto solar da NASA que acompanhou uma tempestade até a Terra e acertou sua chegada com cerca de meia hora de precisão",
+          "title": "O quarteto solar da NASA que acompanhou uma tempestade até a Terra e acertou sua chegada com cerca de meia hora de precisão – Space Today",
           "title_pt": "O quarteto solar da NASA que acompanhou uma tempestade até a Terra e acertou sua chegada com cerca de meia hora de precisão – Space Today",
           "summary_raw": "",
           "summary_pt": "Quatro satélites da NASA monitoraram uma tempestade solar e previu sua chegada à Terra com alta precisão temporal.",
@@ -2330,7 +2356,7 @@
           "title": "VÍDEO: Falso entregador tenta roubar Rolex de R$ 100 mil em SP",
           "title_pt": "VÍDEO: Falso entregador tenta roubar Rolex de R$ 100 mil em SP",
           "summary_raw": "",
-          "summary_pt": "VÍDEO: Falso entregador tenta roubar Rolex de R$ 100 mil em SP",
+          "summary_pt": "Criminoso disfarçado de entregador tenta roubar relógio de alto valor na capital paulista.",
           "source": "SBT News",
           "source_domain": "sbtnews.sbt.com.br",
           "lang": "pt",
@@ -2339,7 +2365,7 @@
           "published_at": "2026-12-19T16:10:00-03:00",
           "fetched_at": "2026-12-19T21:30:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "0ce3eb1902375509",
@@ -2715,16 +2741,12 @@
         "ai_processed": true,
         "related_sources": [
           {
-            "name": "Band",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXRJSjJtQ2tGTlhRaWk1enNvRzJHWl9rS3VjcmxabGVxYzBmMmx1VGxOcWwtdFVpNXRNc1p6MktOblBkTE9hSVFIcDJnUmNKNVdnRXZLSm1NcjY4Zk1VZVdnbzNKZTYtbTFrV0VNSUdvWml1VzFhUnVYZkhkMldYTFpiX3g3NWF2WG5yR19wcXZhd1NSbmdURE56SWxkbWd1N2pjdUJ4R0MyVWdYZ2Rr"
-          },
-          {
             "name": "SBT News",
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVlxYUo4NG5sZ3FoSUZLdGxyRURKUzY2dkhqMWwyZDA1N195WEt1d2ZlY2djRk9DdUJSY1VxOWRFbUJ4UVlXZ0t5VzNLT1hMWmhPOHBTNmlQNlpWWTVrRFdlTHNEOFFYdV91bkN4bEY1eFNXUGNsUGEyakR3a0M5cV9oXzZvLWdDQkxVNzd2LWh3Tjg4MzhIeDhIWTZpRU9rQmdTUDhwX25Wbm5mVmY1bFBB"
           },
           {
-            "name": "Estadão",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPckN4TGYxOXFCek5COFhWS1Bub09ZWXZRa0NiM2VsVmFzQTlVdEIyR1NXV0h3aEFCbWk2RXZVaVhjMmpPdl9GQTRBLXBGU19nRWtNR1lPamYxQUYtUzVCak85T2RHYWcxSldFeDI5LVhtVDM5VVIzbGRpZGFaSks5ZTdhTGFEdldMZVlQbDlsUERST0NCX1JjRGJDWlVjbFFSNktZQ05vWlJlSkRrdGRsRDJHbVo2MjdkV0NXenhHZnQzRHJW0gHKAUFVX3lxTE9sY09JeE45TFBIbDM1Q3JtY3dnU09LODZ1VEtVaWtWU3hPMVV0RTJPMEZMM1hTeTl4STd5THVPSVlSY2txbFpMbmpDLWpOeER3aGJRM3pEa19PbHB0em5VNW94bFF5MXYyUmJndzhhMTNsS3dVaDgyNGZZdFFnNVNDTnBNMWdpLXFDWnlzcmUtdUpGbDlMcGNjWGxRUElRbVlUUHp2dHIyb3JYQzBxdndJSnpzTUtPQkt2YzJhYnNfb0lfb2NLeDNCU0E"
+            "name": "Band",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXRJSjJtQ2tGTlhRaWk1enNvRzJHWl9rS3VjcmxabGVxYzBmMmx1VGxOcWwtdFVpNXRNc1p6MktOblBkTE9hSVFIcDJnUmNKNVdnRXZLSm1NcjY4Zk1VZVdnbzNKZTYtbTFrV0VNSUdvWml1VzFhUnVYZkhkMldYTFpiX3g3NWF2WG5yR19wcXZhd1NSbmdURE56SWxkbWd1N2pjdUJ4R0MyVWdYZ2Rr"
           }
         ]
       },
@@ -2742,6 +2764,40 @@
         "subtopic": "Ciência",
         "published_at": "2026-12-19T18:48:00-03:00",
         "fetched_at": "2026-12-19T19:30:34-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "f383cd7255e383a3",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWhhTFc3M1AxdDVIWlFVNDBfZEhKenBLRnh6bWFKVmttamtCLW1iLUhlaHFpVEpHWEp1c1JzdEU1cjhVWFFLWkNTLTZEdWxrSzNqSktUaTlNS3RkWk9WUE5Gc0tCa1VLWG5CdmF2Y2tJRkJWUW5PSnhOOGoyN3FjdlBzOVNGRVJzcV9vc1JxWEM1Q2lGRWhxZ09MYXdmdk9kX2lvSEcwM05YNXhQRW1CanF3VTFXdU5X",
+        "title": "Governo do RN congela R$ 134,6 milhões no Orçamento após frustração de receitas",
+        "title_pt": "Governo do RN congela R$ 134,6 milhões no Orçamento após frustração de receitas",
+        "summary_raw": "",
+        "summary_pt": "Executivo estadual bloqueia recursos do orçamento devido à arrecadação abaixo do esperado.",
+        "source": "Tribuna do Norte",
+        "source_domain": "tribunadonorte.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-19T18:30:27-03:00",
+        "fetched_at": "2026-12-19T23:30:40-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "e8bb3172b04b974d",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS25vVHE1SFJUbHBkWDU0ZENlN1lxbG5yUXpOcW1xbWo0dmFOUHhtMUtXQ2tjVlJZbl9wbFBIQzJwejFuQUVtLXd2TUFIY0k0b0xpWWJ3aXNJMF9WRGlRd21ia0xXZTdWVzNFaDdROEUwbWRpbTA0blZ6bnJCRjMzZWszbFVTMFV1UWw5dGE0bmVKel9BSVhHaTh2ZGZ6Q3FGdDRNZDBTX3dGcEJsUEdTdFpXWDk2eV9BZTBTTHc2QklpRXpGeDdWTkZ0d2hLVXl0bnl1SE13",
+        "title": "Por que sonhamos? A ciência por trás de uma das experiências humanas mais intrigantes",
+        "title_pt": "Por que sonhamos? A ciência por trás de uma das experiências humanas mais intrigantes",
+        "summary_raw": "",
+        "summary_pt": "Pesquisadores explicam as origines biológicas e psicológicas do ato de sonhar durante o sono.",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Ciência",
+        "published_at": "2026-12-19T18:00:00-03:00",
+        "fetched_at": "2026-12-19T23:30:40-03:00",
         "boosted": false,
         "ai_processed": true
       },
@@ -2768,7 +2824,7 @@
         "title": "Adiamento da reforma tributária reduz riscos e dá mais tempo às empresas para ajustes, defendem confederações",
         "title_pt": "Adiamento da reforma tributária reduz riscos e dá mais tempo às empresas para ajustes, defendem confederações",
         "summary_raw": "",
-        "summary_pt": "Adiamento da reforma tributária reduz riscos e dá mais tempo às empresas para ajustes, defendem confederações",
+        "summary_pt": "Entidades empresariais avaliam que o adiamento tributário diminui riscos operacionais para o setor.",
         "source": "Valor Econômico",
         "source_domain": "valor.globo.com",
         "lang": "pt",
@@ -2777,7 +2833,7 @@
         "published_at": "2026-12-19T16:40:53-03:00",
         "fetched_at": "2026-12-19T19:30:34-03:00",
         "boosted": true,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "75ee3f2a73bbc1bb",
@@ -2969,6 +3025,23 @@
         "subtopic": "Tecnologia",
         "published_at": "2026-12-19T11:12:35-03:00",
         "fetched_at": "2026-12-19T13:30:38-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "d4d6572d1fe8e824",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUhsUEVHYVVJZzNBVGRRRW9zdXA5d3lEb0xacUg4Q24yVjJpS2huRUhxeS1QUzA4cXJLbVNMemZ2aEx5R1J1TXNZbzZxTk9IdWEwSUk4LUJtaU1jbExWZDQ2YmFIVEF5S0R4YkhoTmNzTnliVHJxWEdqZFBuUkhaXzktd0ZHT2ZLU2NqNF84V3FtWTR3V0NFYTE5dmM1SWhTbWRYTWNsNTNHV0dfbzc0d0pPZE1kdXVzeVE",
+        "title": "EUA restringem exportações de tecnologia a 47 alvos, incluindo empresa em São Paulo",
+        "title_pt": "EUA restringem exportações de tecnologia a 47 alvos, incluindo empresa em São Paulo",
+        "summary_raw": "",
+        "summary_pt": "EUA restringem exportações de tecnologia a 47 alvos, incluindo empresa em São Paulo",
+        "source": "VEJA",
+        "source_domain": "veja.abril.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-19T10:54:00-03:00",
+        "fetched_at": "2026-12-19T23:30:40-03:00",
         "boosted": false,
         "ai_processed": false
       },
@@ -3179,57 +3252,6 @@
         "subtopic": "Economia",
         "published_at": "2026-12-19T04:00:00-03:00",
         "fetched_at": "2026-12-19T05:30:45-03:00",
-        "boosted": false,
-        "ai_processed": true
-      },
-      {
-        "id": "997f573f08c4c3dd",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaUJFYmxueEQ5QWdLSHQ0dW9LcHVhUjBSb2JMU285ZjVXaGNVa1ZqZm5tcWU4SC0zOHVMRF9pMmYzS2JHZlNpUjNqaUJCU2Z6QklOMzVCX25vRThGalE4M3lMTTBvdEk0aUY1dUswdUdRLUNqakJqNlVqSmtWWXd2TzhrbER1UVlsRkUwN3JKbG5zcHJpNTNIMHY3Y3NZZzdHelJjSHdyZDVIaURtMDJkZmRDSHl0MzM5MHpMc1NMd0t2NjdKbnlTVnR3cjBIbW5UaHJjdUlGeDdCYjdyQ0JKNktIRdIB8gFBVV95cUxPNi02YXhRTjZyNGhvOGRadUducFY4ZWs1WmpIVUYyR01mcEpQd1ZHeXpQaDRQaG1QYW9OWHBxR1pnNVZVZjV6azlhNTk3dkd5VC1SUkhtQ2lyV2dmOUpPQ3g2WFNnbkc5V3lSdXQ0a1ctaklQdUlSSXBqRUpKU0pXZkI1SEJJbW5kR01pQzNvTUt3U29vNHBPVFBSNTRrZEpTdWtFQTRKUDBmcGlNbjNaMFAtTVlaUEtoQnJWSTFnblJIYUF2ZW9ibktYc1VKbUd5UHR2WWJLMHpiQUhoQUFrakxhdGhwdmFLYjJxVU1CZmpyQQ",
-        "title": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-        "title_pt": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-        "summary_raw": "",
-        "summary_pt": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-19T03:00:01-03:00",
-        "fetched_at": "2026-12-19T13:30:38-03:00",
-        "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "765d0de02a9bba07",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaTFhd2pxdi10VFRnMF9hWkZPMW5ZVDRNRE9Kb08tYzRfbE9MT0c1cmNFY1BZcDhHYkhVdlN5TU1SaVRQY01oMlQ5cGdUYXhkSEt0VEl2Y0ptZ2pBelhXMFBJZXk4cGtIRkZ6YkV2a1pBbDlSbVlCRlc5NUQxaTJXRGRfSVkxdldnMmxxSFNicEk2cVpxTVVqSWdibVNpbm0zWEJFZm9oWEtoel9MLVlUbEZEbF9QSEpNcmdGREgwSjkxOEl4Y2lIMzNaS2hjWkNiU1dZanQ0OTlBNzk3eXFhb21DUEVTQ2NqekVKcW9NZEsyRmFNcmfSAYQCQVVfeXFMTXRLZ3dESzNMOHhRZzFzUUtfRUZrbjQxWXNhTkRRRmxPXzBzejdJZ3o1QlQwUXEwbDNJSHVtVHNFQVp1eHd1OU1NY1VsX3FIdmRZX2lqWFM3NGZfVEVqemQzTXhQbG1LelgyYldBYVJJdmJWM3ltaGVoMEw0aUlEVWswbWctb3BMWmM3X1JfZ0pfM2Utdm9kYnNZczc5NmpFMDRpVDE4YVlYdjQwdkF1OG85ZWZQNEtfNF9SbmFJelhlTnNQdFlCNlhEZWZJRVloZ3dYNGEzQ0Y1NDBfSXVyOER6Y2trT3pMWkpsT2pmWDFUZnBWWGE0RjR3UzR5bFpnZ29uWkg",
-        "title": "Gilberto Gil diz que 'Não Chore Mais' agradou ao governo militar e ajudou na abertura política do Brasil",
-        "title_pt": "Gilberto Gil diz que 'Não Chore Mais' agradou ao governo militar e ajudou na abertura política do Brasil",
-        "summary_raw": "",
-        "summary_pt": "Gilberto Gil diz que 'Não Chore Mais' agradou ao governo militar e ajudou na abertura política do Brasil",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Política",
-        "published_at": "2026-12-18T23:43:50-03:00",
-        "fetched_at": "2026-12-19T05:30:45-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "3cc6ecf17eb90c89",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkF2Q0VIWGo2b3ktUkdwX1dPbUpQX3FITy1TenJiNHBDc2VsQllhNWRWeXdQLUJPUVEtT0dkdzlRVFRmXzIxQUhNZnlrWU05Z3pwZTEycUJZWHlnckdTVzVVY3hsTVJSX3JLc0hSZEdJYWRIX2RQZS1Dek41R0ZySjBrQVlzTkJnRkNOWWYzZWpGd1VfMVhuN0tXOXV1VHUwT1YzeWZhN0pqdWxHSTYxRGliclBTSllFTUxzMXhTLXBaNWZNN1A2RWJEY0dTNEE",
-        "title": "BC limita transferência de dinheiro recebido à noite em finais de semana e feriados",
-        "title_pt": "BC limita transferência de dinheiro recebido à noite em finais de semana e feriados",
-        "summary_raw": "",
-        "summary_pt": "O Banco Central estabeleceu novas restrições para transferências de valores recebidos durante o período noturno, finais de semana e feriados.",
-        "source": "Folha de S.Paulo",
-        "source_domain": "www1.folha.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Economia",
-        "published_at": "2026-12-18T22:47:00-03:00",
-        "fetched_at": "2026-12-18T23:30:38-03:00",
         "boosted": false,
         "ai_processed": true
       }
