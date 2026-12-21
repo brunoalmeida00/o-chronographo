@@ -1,58 +1,54 @@
 {
-  "edition_id": "2026-12-21-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-21-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-21",
-  "updated_at": "2026-12-21T13:30:39-03:00",
+  "updated_at": "2026-12-21T17:31:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A decisão do Supremo Tribunal Federal para frear a guerra de liminares e a revisão das exigências do Banco Central para fintechs e criptomoedas moldam os principais desdobramentos desta segunda-feira.",
+  "lead": "O endurecimento de regras bancárias pelo Banco Central, o adiamento da reforma tributária e o projeto de lei que limita o controle governamental sobre a mistura de diesel definem os principais tópicos da economia e da política desta segunda-feira.",
   "epigraph": {
     "text": "A confiança vem de estar preparado; a serenidade vem de aceitar o que escapa ao controle.",
     "author": "Epicteto"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "STF debate voto para conter decisões individuais conflitantes",
-      "body": "O ministro Gilmar Mendes apresentou voto no Supremo Tribunal Federal para conter a chamada guerra de liminares e o uso de decisões individuais conflitantes. Em outra frente, entidades empresariais e autoridades policiais reagiram a protestos e ocupações de estabelecimentos comerciais no Nordeste. Paralelamente, o tribunal homologou uma solução definitiva para a gestão e o futuro do Banco Regional de Brasília.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "CMN endurece exigências para bancos e dólar recua após adiamento tributário",
+      "body": "O Conselho Monetário Nacional e o Banco Central estabeleceram novas exigências operacionais para instituições financeiras, incluindo a obrigação de sede física e prazos definidos para início das atividades a partir de fevereiro de 2027. Paralelamente, a moeda norte-americana fechou em baixa de 0,05%, cotada a R$ 6,656, influenciada pelo acordo que adiou o início da reforma tributária para março de 2027.",
+      "sources": [
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/economia/cmn-endurece-regras-para-bancos-exige-sede-fisica-e-estabelece-prazo-para-inicio-das-operacoes-lmrs"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-com-adiamento-da-reforma-tributaria"
+        }
+      ]
+    },
+    {
+      "kicker": "POLÍTICA & CONGRESSO",
+      "headline": "Projeto restringe poder do Executivo sobre diesel e conselho defende secretarias estaduais",
+      "body": "Um novo projeto de lei apresentado no Congresso busca limitar a interferência do governo federal ao transformar o cronograma de expansão do biodiesel em política permanente, reduzindo a margem de manobra do CNPE. Em outra frente, entidades do setor pediram aos governadores a preservação das secretarias de Comunicação no primeiro escalão das administrações estaduais.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-voto-de-gilmar-para-frear-guerra-de-liminares-no-stf"
-        },
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/nem-federalizacao-nem-privatizacao-como-ficou-a-solucao-para-o-brb-que-agora-pode-finalmente-sair-do-papel-julw"
+          "url": "https://www.poder360.com.br/poder-congresso/projeto-de-lei-limita-poder-do-governo-sobre-mistura-do-diesel"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Banco Central endurece requisitos regulatórios para fintechs",
-      "body": "O Conselho Monetário Nacional e o Banco Central estabeleceram novas exigências operacionais e de capital para fintechs e corretoras de criptoativos. No setor energético, companhias como PRIO e ExxonMobil arremataram novas cargas de petróleo em leilão recente. No cenário internacional, o Pentágono avalia a movimentação de tropas para a base de Guantánamo em meio à tensão diplomática.",
+      "kicker": "TECNOLOGIA & INFRAESTRUTURA",
+      "headline": "Anatel bloqueia empresa por chamadas abusivas e tecnologia brasileira apoia a Nasa",
+      "body": "A Anatel aplicou um bloqueio severo contra uma administradora de consórcios após a identificação de dezenas de milhares de ligações curtas realizadas em um único dia. No setor científico, soluções tecnológicas desenvolvidas no Brasil com apoio da FAPESP passaram a ser aplicadas para otimizar o bem-estar de astronautas em missões espaciais da Nasa.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/startups-bc-endurece-regras-para-fintechs-e-exchanges-de-cripto"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Câmara dos Deputados adia votação do marco regulatório da IA",
-      "body": "A Câmara dos Deputados encerrou os trabalhos do período sem votar o marco legal da inteligência artificial, empurrando o tema para o próximo ano. Em âmbito estadual, governos locais começam a adotar ferramentas automatizadas para triagem de processos administrativos. Além disso, instituições de ensino debatem alternativas pedagógicas diante do avanço das ferramentas de geração de texto.",
-      "sources": [
-        {
-          "name": "Congresso em Foco",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRDBxb3JaelFzTEZtbzJXMVNOem4xeGh5QWh0T3JzTlY3Mm1XX2hxWXFvdFR5Q2lER2ZXMkl2dWs2QmRMNzZTVVNacDh1YzNTdW1XaXFLck9aekVMR3ZzVS1WeTY5c1p3RUw2Z1Z4U3RJVnZkcFc1NU96QlFtVV90OHpleEVFTkp0d1NiNVVGS2FFaWM3YlF1M3VDaXI1R190cGVIeWFsWWk"
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/anatel-bloqueia-empresa-apos-32-mil-chamadas-abusivas-em-um-dia"
         },
         {
-          "name": "folhadesabara.com.br",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdktYanVTMzgtNUJUM1d4THY0RFp2RVJMdFpBVHk1ZnlMb3hTeEtrd0NDS1JpVHg5X2d0NFNWWXFnVFNJTUdpTDVId25hZ2hSdVRjN0JnNGE0NHFhWUg2UlJJUWNfS3RoNnlIaHdvQnFGVkl3T1FucU5OUDlTX3VrVzZNbEpVWkxJaF8wSWNpWGpOWDdxOHQtaTBVNE5CR0owdi1JM2VpWnNNRUtVbUJCUHBqQzhFb1ZVcVpHUW9XSVdWUko4UWZBaE43aGtKMXIzanc"
-        },
-        {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/cwe880p7xkyro"
+          "name": "bra1.com.br",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFJCNDA1OHF3b3RFVG0zam00aURUX1YtampEcGlHT2JiV2hXYWpwYUdodldBOWZ2V1BXSnMyUGpZSlVqQTE1bFF6ZHBjRXNsSWowYzNHU3BVQlVhT2VnLXdqMmh1VGFVVHpWNjZxV2lGSFpray1icTJCSGNDallSQnhadmdaMnJ6UGlWRWw2YTFFc0tKUURDMkwxVEZBaFVwWTVEOU9Qc3BmN3JKc24yZnhHbGxtUUNleXNmTVl5QWhObmJISUE5TnpmOUlWQXZCTXM4"
         }
       ]
     }
