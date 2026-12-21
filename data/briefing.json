@@ -1,54 +1,54 @@
 {
-  "edition_id": "2026-12-20-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-20",
-  "updated_at": "2026-12-20T17:30:35-03:00",
+  "edition_id": "2026-12-21-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-21",
+  "updated_at": "2026-12-21T05:30:40-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "As críticas do ex-ministro Adriano Sachsida aos impactos da reforma tributária sobre os pequenos negócios e os alertas de temporais no Rio de Janeiro concentram as atenções desta noite.",
+  "lead": "A transição na chancelaria com a saída de Mauro Vieira e a discussão sobre o indulto natalino definem o cenário político desta segunda-feira.",
   "epigraph": {
-    "text": "O hábito é uma segunda natureza que molda em silêncio o caráter de uma vida inteira.",
-    "author": "Cícero"
+    "text": "A confiança vem de estar preparado; a serenidade vem de aceitar o que escapa ao controle.",
+    "author": "Epicteto"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & ECONOMIA",
-      "headline": "Sachsida aponta riscos da reforma tributária para o setor produtivo",
-      "body": "O ex-ministro Adriano Sachsida afirmou que as mudanças previstas na reforma tributária vão prejudicar pequenos negócios e elevar custos operacionais para empresários a partir de 2027. Em outra frente, o governo descartou uma pandemia de Mpox no país e prometeu a distribuição de vacinas para grupos de risco específicos.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Mauro Vieira deixa o Itamaraty e governo discute regras de indulto",
+      "body": "O ministro Mauro Vieira despediu-se do Itamaraty após o anúncio de uma troca na chancelaria, destacando o balanço de sua gestão na diplomacia. Em outra frente, a minuta do indulto de Natal aponta que o presidente Lula deve manter Jair Bolsonaro e os condenados pelos atos de oito de janeiro fora do benefício.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida"
-        },
-        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-grupo-de-risco"
+          "url": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria"
         }
       ]
     },
     {
-      "kicker": "INFRAESTRUTURA & CLIMA",
-      "headline": "Alerta de temporais e alagamentos atinge dezenas de cidades",
-      "body": "O Rio de Janeiro registrou ventos superiores a 100 km/h e centenas de ocorrências atendidas pelos bombeiros, mantendo dezenas de municípios sob risco de novos alagamentos. Paralelamente, o governador de São Paulo, Tarcísio de Freitas, declarou que os problemas estruturais de enchentes no estado exigem investimentos vultosos de longo prazo.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Varejo ajusta custos para 2027 enquanto setor farmacêutico avalia jornada",
+      "body": "Pressionado por um recorde de inadimplência e custos tributários, o varejo brasileiro entra em 2027 com foco estrito na preservação de margens e caixas. Paralelamente, um estudo técnico aponta que a eventual adoção da jornada de quarenta horas semanais pode mais do que duplicar os gastos com horas extras no setor farmacêutico.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-sustentavel/rio-tem-alerta-de-chuva-e-29-cidades-sob-risco-de-alagamentos"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/sem-folego-para-crescer-varejo-entra-em-2027-focado-em-cortar-custos-e-manter-margem"
+        },
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/20/12/2026/noticias-varejo/jornada-de-40-horas-pode-mais-que-dobrar-horas-extras-em-farmacias-aponta-consultoria"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & MUNDO",
-      "headline": "Senado dos EUA aprova novas regras para semicondutores e conduta interna",
-      "body": "O Senado americano aprovou legislações mais rígidas voltadas para o controle de exportação de semicondutores estratégicos. Em outra frente, a mesma casa legislativa aprovou a proibição formal de relações sexuais entre senadores e funcionários de seus gabotes.",
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Microsoft antecipa criptografia pós-quântica e regulamentação da IA avança",
+      "body": "A Microsoft decidiu antecipar para 2027 a implementação de criptografia pós-quântica para mitigar riscos associados ao avanço computacional da inteligência artificial. No Legislativo, o governo tenta costurar acordos para votar a regulamentação da IA ainda antes do recesso parlamentar, dependendo de ajustes finais no texto.",
       "sources": [
         {
-          "name": "cadernomercado.com.br",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkJTVW1laGlzYW9UNXdMTE9ubDVUR2lwbVlfYmhrMUZ5dGZuQlRqc3BUM2RJUXVfbzY2MHFWdWlWR3V0TURtbndDdjlnUmdhQmtOUjAtYUI2RHNtanhUMGhBUEpKYzB4c2xvUXJhVndYb1VJVTNzbGhuaXlSVTgyRHJ3MFlWVnZjOXhqQzZrMW1jUHhhenhhdUlGT1QxRVBoUjdNellSeTRDdEZPdmFKQmxTemd3cldiWmZMdHBHcEQ0QQ"
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZENaYjk2RmlhN1dWYWJ6YmlYQWdSU3J5YVMtZTg5M2VSXzEzMGdwUnZnSkdKRm54cnhUai00SDZjSFhIVkhHSDV0WkJkZ1VHZ1ZzVmJIMnNMWE9HcG1KMXpFRlRZUHd4eHJQU0RkY1luLVp3a1QxSW9JekNkUGd6SzltanFHNDlQbG1uX0xuYng"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-proibe-relacoes-sexuais-entre-senadores-e-funcionarios"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbmgwT2NsU1RfU2kzZVMtaGY4bnhsU0NRaE5tOV8xaHZBNGRyN2dYaHRONVRlTWJ5R1M3bi1QZ3NHWVprWVdRRzEzVnJwYzduSXNlWk15dXpkbGFhLXZCcG1WWE1XMGxYTy1kY3Blb0JwN3RVS0tqMU9WVkJ5SHhXaTJGUV83YnRsZG5BZGhoaWJ1UzY4anNUWXB5YTZMcmwxVGJvQzRBLUY3LWZIQWFNUl9BVUQ0ZVRBZ0VpQUJLSTJRZFdYRHVKeWZIbmdwZlRPSnN5TjE4eGQ0Nlk"
         }
       ]
     }
