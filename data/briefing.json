@@ -1,11 +1,10 @@
 {
-  "edition_id": "2026-12-21-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-21-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-21",
-  "updated_at": "2026-12-21T05:30:40-03:00",
-  "ai_generated": true,
-  "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A transição na chancelaria com a saída de Mauro Vieira e a discussão sobre o indulto natalino definem o cenário político desta segunda-feira.",
+  "updated_at": "2026-12-21T11:30:53-03:00",
+  "ai_generated": false,
+  "lead": "Bancos terão horário especial de atendimento no fim do ano e quais foram os nomes de bebê mais registrados no brasil em 2026? puxam os destaques desta Edição do Meio-Dia.",
   "epigraph": {
     "text": "A confiança vem de estar preparado; a serenidade vem de aceitar o que escapa ao controle.",
     "author": "Epicteto"
@@ -13,44 +12,52 @@
   "sections": [
     {
       "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Mauro Vieira deixa o Itamaraty e governo discute regras de indulto",
-      "body": "O ministro Mauro Vieira despediu-se do Itamaraty após o anúncio de uma troca na chancelaria, destacando o balanço de sua gestão na diplomacia. Em outra frente, a minuta do indulto de Natal aponta que o presidente Lula deve manter Jair Bolsonaro e os condenados pelos atos de oito de janeiro fora do benefício.",
+      "headline": "Bancos terão horário especial de atendimento no fim do ano",
+      "body": "Nos feriados de 25 de dezembro e 1º de janeiro, as agências não abrem e as compensações bancárias não são realizadas. Festa terá apresentações musicais, comida e bebida à vontade, discurso de Rui Costa Pimenta e sorteio de prêmios.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/bancos-terao-horario-especial-de-atendimento-no-fim-do-ano"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Varejo ajusta custos para 2027 enquanto setor farmacêutico avalia jornada",
-      "body": "Pressionado por um recorde de inadimplência e custos tributários, o varejo brasileiro entra em 2027 com foco estrito na preservação de margens e caixas. Paralelamente, um estudo técnico aponta que a eventual adoção da jornada de quarenta horas semanais pode mais do que duplicar os gastos com horas extras no setor farmacêutico.",
+      "headline": "Quais foram os nomes de bebê mais registrados no Brasil em 2026?",
+      "body": "Helena lidera pelo terceiro ano consecutivo, Miguel recupera a primeira posição entre os meninos e nomes como Aurora ganham espaço. Todos os prefixados e IPCA+ pagam mais que na sexta; IPCA+ 2040 lidera alta, a IPCA + 7,20%.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/sem-folego-para-crescer-varejo-entra-em-2027-focado-em-cortar-custos-e-manter-margem"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/20/12/2026/noticias-varejo/jornada-de-40-horas-pode-mais-que-dobrar-horas-extras-em-farmacias-aponta-consultoria"
+          "url": "https://www.infomoney.com.br/brasil/quais-foram-os-nomes-de-bebe-mais-registrados-no-brasil-em-2026"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Microsoft antecipa criptografia pós-quântica e regulamentação da IA avança",
-      "body": "A Microsoft decidiu antecipar para 2027 a implementação de criptografia pós-quântica para mitigar riscos associados ao avanço computacional da inteligência artificial. No Legislativo, o governo tenta costurar acordos para votar a regulamentação da IA ainda antes do recesso parlamentar, dependendo de ajustes finais no texto.",
+      "kicker": "EMPRESAS & NEGÓCIOS",
+      "headline": "Mariana Paiva assume como Diretora de RH na Pravaler",
+      "body": "Mariana Paiva, nova Diretora de RH da Pravaler (Imagem: Divulgação) Executiva chega ao cargo com foco no desenvolvimento de lideranças e no fortalecimento da cultura organizacional do Pravaler.",
       "sources": [
         {
-          "name": "Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZENaYjk2RmlhN1dWYWJ6YmlYQWdSU3J5YVMtZTg5M2VSXzEzMGdwUnZnSkdKRm54cnhUai00SDZjSFhIVkhHSDV0WkJkZ1VHZ1ZzVmJIMnNMWE9HcG1KMXpFRlRZUHd4eHJQU0RkY1luLVp3a1QxSW9JekNkUGd6SzltanFHNDlQbG1uX0xuYng"
+          "name": "Startups",
+          "url": "https://startups.com.br/negocios/mariana-paiva-assume-como-diretora-de-rh-na-pravaler"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "\"Starlink chinesa\" perde prazo no Brasil, mas já tem nova previsão de estreia",
+      "body": "\"Starlink chinesa\" perde prazo no Brasil, mas já tem nova previsão de estreia. Agentes de inteligência artificial avançam sobre a rotina e o trabalho; saiba o que delegar e o que exige critério humano.",
+      "sources": [
+        {
+          "name": "Canaltech",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0FUQzY5WEpNYkl0TzMyenpEZm42ZFZUSDJKMU1mWFBYblozQWlDaENhOXh3SXIxVVVlT0RoX2lLNmFabzBXajZfWFRXVHpmYXJ4bXd5SkVEeVZoYXJwSy1NbmJtYU9FcHRvdVZqYWRtT0FwRUo4WVk3WjlDMTBOT3JNVWhRczRkVFoxX09IamFzcVB1R3ZRV3g4RmNYY0F2RHdKMkdLRzZyaVR5"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbmgwT2NsU1RfU2kzZVMtaGY4bnhsU0NRaE5tOV8xaHZBNGRyN2dYaHRONVRlTWJ5R1M3bi1QZ3NHWVprWVdRRzEzVnJwYzduSXNlWk15dXpkbGFhLXZCcG1WWE1XMGxYTy1kY3Blb0JwN3RVS0tqMU9WVkJ5SHhXaTJGUV83YnRsZG5BZGhoaWJ1UzY4anNUWXB5YTZMcmwxVGJvQzRBLUY3LWZIQWFNUl9BVUQ0ZVRBZ0VpQUJLSTJRZFdYRHVKeWZIbmdwZlRPSnN5TjE4eGQ0Nlk"
+          "name": "Banda B",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMGJZbGZCcWFvOFY1M1VJcDZGY3lxMVEzWG9aTGNjeG1sMHVua1lsVkcwM2REX0RVbVVBQUt3eEwtZ0h3c3pVVnZDSkJzM3pIU1J3YW1CVkxQU3VRNG45bDMyQ0QtUWNGMU5HMThFRWRvYVRDa0lUSmdoNXdwR3ZNb25kdFEtSGNaNzV6NDVLY1hsRnRYZ01rYnZnSGxyMTNWRGRyLUpKcUVLRkpTdTdsWUdOQ1pld1dmSW5MZ1N0SGd1Q2ExclNTb2N2anhYNXU2QnVEN29DYTU0T1pHMndlWUlnUWIySzBjZUxGNdIB8gFBVV95cUxOeUlJRlpNa3lCWkNScmFZTUR0VVVRbEdVQVp4TmVrLVU0WThzY0dBZEhIRVpReFU1NmtGQ0M5S2RMZU1WSmxweEducVBna2xCdGpsT29SUmFzb1FSeXVyTUdMeEhqQ25BOGV1TFJsWHRadnJmUzllb2tQYnVXcTdFWkllVkZlVGFuT0pZcXd3NnlRaFo3QUU4dzhhaXlrQzVhb05MWWx5ZHVGdkZWWnZ3WU41ZGp2MkppWEN4QjNuQXlydHo1bTVjN0ZtcW5KSE12MXczVFNkbHUxaVJra0N4eVdmNUhMWmIyVmk2MW5lanc2dw"
         }
       ]
     }
-  ]
+  ],
+  "ai_error": "RuntimeError: gemini-3.5-flash-lite (t1): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite (t2): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spik"
 }
