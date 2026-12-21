@@ -2,9 +2,10 @@
   "edition_id": "2026-12-21-meio-dia",
   "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-21",
-  "updated_at": "2026-12-21T11:30:53-03:00",
-  "ai_generated": false,
-  "lead": "Bancos terão horário especial de atendimento no fim do ano e quais foram os nomes de bebê mais registrados no brasil em 2026? puxam os destaques desta Edição do Meio-Dia.",
+  "updated_at": "2026-12-21T13:30:39-03:00",
+  "ai_generated": true,
+  "ai_model": "gemini-3.5-flash-lite",
+  "lead": "A decisão do Supremo Tribunal Federal para frear a guerra de liminares e a revisão das exigências do Banco Central para fintechs e criptomoedas moldam os principais desdobramentos desta segunda-feira.",
   "epigraph": {
     "text": "A confiança vem de estar preparado; a serenidade vem de aceitar o que escapa ao controle.",
     "author": "Epicteto"
@@ -12,52 +13,48 @@
   "sections": [
     {
       "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Bancos terão horário especial de atendimento no fim do ano",
-      "body": "Nos feriados de 25 de dezembro e 1º de janeiro, as agências não abrem e as compensações bancárias não são realizadas. Festa terá apresentações musicais, comida e bebida à vontade, discurso de Rui Costa Pimenta e sorteio de prêmios.",
+      "headline": "STF debate voto para conter decisões individuais conflitantes",
+      "body": "O ministro Gilmar Mendes apresentou voto no Supremo Tribunal Federal para conter a chamada guerra de liminares e o uso de decisões individuais conflitantes. Em outra frente, entidades empresariais e autoridades policiais reagiram a protestos e ocupações de estabelecimentos comerciais no Nordeste. Paralelamente, o tribunal homologou uma solução definitiva para a gestão e o futuro do Banco Regional de Brasília.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/bancos-terao-horario-especial-de-atendimento-no-fim-do-ano"
+          "url": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-voto-de-gilmar-para-frear-guerra-de-liminares-no-stf"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/nem-federalizacao-nem-privatizacao-como-ficou-a-solucao-para-o-brb-que-agora-pode-finalmente-sair-do-papel-julw"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Quais foram os nomes de bebê mais registrados no Brasil em 2026?",
-      "body": "Helena lidera pelo terceiro ano consecutivo, Miguel recupera a primeira posição entre os meninos e nomes como Aurora ganham espaço. Todos os prefixados e IPCA+ pagam mais que na sexta; IPCA+ 2040 lidera alta, a IPCA + 7,20%.",
+      "headline": "Banco Central endurece requisitos regulatórios para fintechs",
+      "body": "O Conselho Monetário Nacional e o Banco Central estabeleceram novas exigências operacionais e de capital para fintechs e corretoras de criptoativos. No setor energético, companhias como PRIO e ExxonMobil arremataram novas cargas de petróleo em leilão recente. No cenário internacional, o Pentágono avalia a movimentação de tropas para a base de Guantánamo em meio à tensão diplomática.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/quais-foram-os-nomes-de-bebe-mais-registrados-no-brasil-em-2026"
-        }
-      ]
-    },
-    {
-      "kicker": "EMPRESAS & NEGÓCIOS",
-      "headline": "Mariana Paiva assume como Diretora de RH na Pravaler",
-      "body": "Mariana Paiva, nova Diretora de RH da Pravaler (Imagem: Divulgação) Executiva chega ao cargo com foco no desenvolvimento de lideranças e no fortalecimento da cultura organizacional do Pravaler.",
-      "sources": [
-        {
-          "name": "Startups",
-          "url": "https://startups.com.br/negocios/mariana-paiva-assume-como-diretora-de-rh-na-pravaler"
+          "url": "https://www.infomoney.com.br/business/startups-bc-endurece-regras-para-fintechs-e-exchanges-de-cripto"
         }
       ]
     },
     {
       "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "\"Starlink chinesa\" perde prazo no Brasil, mas já tem nova previsão de estreia",
-      "body": "\"Starlink chinesa\" perde prazo no Brasil, mas já tem nova previsão de estreia. Agentes de inteligência artificial avançam sobre a rotina e o trabalho; saiba o que delegar e o que exige critério humano.",
+      "headline": "Câmara dos Deputados adia votação do marco regulatório da IA",
+      "body": "A Câmara dos Deputados encerrou os trabalhos do período sem votar o marco legal da inteligência artificial, empurrando o tema para o próximo ano. Em âmbito estadual, governos locais começam a adotar ferramentas automatizadas para triagem de processos administrativos. Além disso, instituições de ensino debatem alternativas pedagógicas diante do avanço das ferramentas de geração de texto.",
       "sources": [
         {
-          "name": "Canaltech",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0FUQzY5WEpNYkl0TzMyenpEZm42ZFZUSDJKMU1mWFBYblozQWlDaENhOXh3SXIxVVVlT0RoX2lLNmFabzBXajZfWFRXVHpmYXJ4bXd5SkVEeVZoYXJwSy1NbmJtYU9FcHRvdVZqYWRtT0FwRUo4WVk3WjlDMTBOT3JNVWhRczRkVFoxX09IamFzcVB1R3ZRV3g4RmNYY0F2RHdKMkdLRzZyaVR5"
+          "name": "Congresso em Foco",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRDBxb3JaelFzTEZtbzJXMVNOem4xeGh5QWh0T3JzTlY3Mm1XX2hxWXFvdFR5Q2lER2ZXMkl2dWs2QmRMNzZTVVNacDh1YzNTdW1XaXFLck9aekVMR3ZzVS1WeTY5c1p3RUw2Z1Z4U3RJVnZkcFc1NU96QlFtVV90OHpleEVFTkp0d1NiNVVGS2FFaWM3YlF1M3VDaXI1R190cGVIeWFsWWk"
         },
         {
-          "name": "Banda B",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMGJZbGZCcWFvOFY1M1VJcDZGY3lxMVEzWG9aTGNjeG1sMHVua1lsVkcwM2REX0RVbVVBQUt3eEwtZ0h3c3pVVnZDSkJzM3pIU1J3YW1CVkxQU3VRNG45bDMyQ0QtUWNGMU5HMThFRWRvYVRDa0lUSmdoNXdwR3ZNb25kdFEtSGNaNzV6NDVLY1hsRnRYZ01rYnZnSGxyMTNWRGRyLUpKcUVLRkpTdTdsWUdOQ1pld1dmSW5MZ1N0SGd1Q2ExclNTb2N2anhYNXU2QnVEN29DYTU0T1pHMndlWUlnUWIySzBjZUxGNdIB8gFBVV95cUxOeUlJRlpNa3lCWkNScmFZTUR0VVVRbEdVQVp4TmVrLVU0WThzY0dBZEhIRVpReFU1NmtGQ0M5S2RMZU1WSmxweEducVBna2xCdGpsT29SUmFzb1FSeXVyTUdMeEhqQ25BOGV1TFJsWHRadnJmUzllb2tQYnVXcTdFWkllVkZlVGFuT0pZcXd3NnlRaFo3QUU4dzhhaXlrQzVhb05MWWx5ZHVGdkZWWnZ3WU41ZGp2MkppWEN4QjNuQXlydHo1bTVjN0ZtcW5KSE12MXczVFNkbHUxaVJra0N4eVdmNUhMWmIyVmk2MW5lanc2dw"
+          "name": "folhadesabara.com.br",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdktYanVTMzgtNUJUM1d4THY0RFp2RVJMdFpBVHk1ZnlMb3hTeEtrd0NDS1JpVHg5X2d0NFNWWXFnVFNJTUdpTDVId25hZ2hSdVRjN0JnNGE0NHFhWUg2UlJJUWNfS3RoNnlIaHdvQnFGVkl3T1FucU5OUDlTX3VrVzZNbEpVWkxJaF8wSWNpWGpOWDdxOHQtaTBVNE5CR0owdi1JM2VpWnNNRUtVbUJCUHBqQzhFb1ZVcVpHUW9XSVdWUko4UWZBaE43aGtKMXIzanc"
+        },
+        {
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cwe880p7xkyro"
         }
       ]
     }
-  ],
-  "ai_error": "RuntimeError: gemini-3.5-flash-lite (t1): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite (t2): ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spik"
+  ]
 }
