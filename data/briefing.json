@@ -1,54 +1,62 @@
 {
-  "edition_id": "2026-12-21-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-21",
-  "updated_at": "2026-12-21T17:31:36-03:00",
+  "edition_id": "2026-12-22-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-22",
+  "updated_at": "2026-12-22T05:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O endurecimento de regras bancárias pelo Banco Central, o adiamento da reforma tributária e o projeto de lei que limita o controle governamental sobre a mistura de diesel definem os principais tópicos da economia e da política desta segunda-feira.",
+  "lead": "As novas restrições impostas pelos Estados Unidos à importação de chips de inteligência artificial da Nvidia e a decisão do Supremo Tribunal Federal de adiar o início da reforma tributária concentram as atenções desta edição.",
   "epigraph": {
-    "text": "A confiança vem de estar preparado; a serenidade vem de aceitar o que escapa ao controle.",
-    "author": "Epicteto"
+    "text": "Conhece o terreno, conhece o tempo e a vitória não estará em risco.",
+    "author": "Sun Tzu"
   },
   "sections": [
     {
+      "kicker": "POLÍTICA & GEOPOLÍTICA",
+      "headline": "EUA miram o Brasil em restrições a semicondutores e sanções na América Latina",
+      "body": "O governo americano passou a exigir licenças para a venda de semicondutores avançados para o Brasil e outros quatro países, elevando o escrutínio sobre o fluxo tecnológico. Em outra frente diplomática, Washington impôs sanções econômicas na América Latina para conter a influência da China na região. Paralelamente, especialistas apontam que ações unilaterais em Cuba também aumentam as tensões geopolíticas globais.",
+      "sources": [
+        {
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/crpdw6p74zlyo"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdlp0aXVobGRDVkdidUNTZ1poaW5XZzltU3RmWExBVFpEWGMtc1FBaU84M0VINF96UWNiNXdQZUEzYnRKUVhhejU0LWdxdXR4NThnYXlNQjVVTWpBTzN0SUpHZ0xCVzRHZzN0QWJrS2RSVHZZSEs1bVVvSnZFWHJMNWxVZGE0MkVHOHVFYnI5ck82dDdzUHlYN2NSc3VxTFlZT1FLN1dNR1VuWjA"
+        }
+      ]
+    },
+    {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "CMN endurece exigências para bancos e dólar recua após adiamento tributário",
-      "body": "O Conselho Monetário Nacional e o Banco Central estabeleceram novas exigências operacionais para instituições financeiras, incluindo a obrigação de sede física e prazos definidos para início das atividades a partir de fevereiro de 2027. Paralelamente, a moeda norte-americana fechou em baixa de 0,05%, cotada a R$ 6,656, influenciada pelo acordo que adiou o início da reforma tributária para março de 2027.",
+      "headline": "Supremo adia reforma tributária para 2027 enquanto Bolsa tem alta seletiva",
+      "body": "Ministros do STF endossaram acordo que prorroga o início da cobrança dos novos tributos da reforma tributária para março de 2027. No mercado acionário, levantamento mostra que apenas quatro papéis superaram consistentemente o CDI durante a atual gestão federal. Em outra frente regulatória, advogados alertam que eventuais mudanças na jornada de trabalho podem impactar benefícios como vales-transporte e refeição.",
       "sources": [
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/economia/cmn-endurece-regras-para-bancos-exige-sede-fisica-e-estabelece-prazo-para-inicio-das-operacoes-lmrs"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/21/12/2026/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1o-de-marco-de-2027"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-com-adiamento-da-reforma-tributaria"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/so-4-acoes-da-bolsa-superaram-o-cdi-em-todos-os-anos-do-governo-lula-3-veja-quais"
         }
       ]
     },
     {
-      "kicker": "POLÍTICA & CONGRESSO",
-      "headline": "Projeto restringe poder do Executivo sobre diesel e conselho defende secretarias estaduais",
-      "body": "Um novo projeto de lei apresentado no Congresso busca limitar a interferência do governo federal ao transformar o cronograma de expansão do biodiesel em política permanente, reduzindo a margem de manobra do CNPE. Em outra frente, entidades do setor pediram aos governadores a preservação das secretarias de Comunicação no primeiro escalão das administrações estaduais.",
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Adoção corporativa de inteligência artificial avança sob monitoramento de emprego",
+      "body": "Dados recentes indicam que uma fração mínima de empresas opera inteligência artificial em escala total, apesar da expansão de ferramentas em PMEs. Relatório oficial nos Estados Unidos aponta que a tecnologia gera transição ocupacional, mas ainda sem evidências de demissões em massa generalizadas. No setor espacial, a SpaceX obteve sucesso na recuperação do propulsor Super Heavy em mais um teste da Starship.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/projeto-de-lei-limita-poder-do-governo-sobre-mistura-do-diesel"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & INFRAESTRUTURA",
-      "headline": "Anatel bloqueia empresa por chamadas abusivas e tecnologia brasileira apoia a Nasa",
-      "body": "A Anatel aplicou um bloqueio severo contra uma administradora de consórcios após a identificação de dezenas de milhares de ligações curtas realizadas em um único dia. No setor científico, soluções tecnológicas desenvolvidas no Brasil com apoio da FAPESP passaram a ser aplicadas para otimizar o bem-estar de astronautas em missões espaciais da Nasa.",
-      "sources": [
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/anatel-bloqueia-empresa-apos-32-mil-chamadas-abusivas-em-um-dia"
+          "name": "Brasil Inovador",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOThxZEhTNExrT0k3aEEzWms0LWtYVE9tSnpjNHQ3MGc3Q3oxc0I4LUkzZjZnT3Z1aG1yX0ZGS29ZRS15STA3bjg3bUUzbnlYMW9BMGJ0bi0tbzVjY21ON1Fvbm43UEFaWGs3R1dvQUpITFUwVFRaS2xPNUstV0g2ME9rbF9FS29QUWdJMDV0SWcxWUllUk9kaUpJbTlUcFZWVG5pbDVUaEgtNVE2X3RkS28zYzRGaVMwdEZwMQ"
         },
         {
-          "name": "bra1.com.br",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFJCNDA1OHF3b3RFVG0zam00aURUX1YtampEcGlHT2JiV2hXYWpwYUdodldBOWZ2V1BXSnMyUGpZSlVqQTE1bFF6ZHBjRXNsSWowYzNHU3BVQlVhT2VnLXdqMmh1VGFVVHpWNjZxV2lGSFpray1icTJCSGNDallSQnhadmdaMnJ6UGlWRWw2YTFFc0tKUURDMkwxVEZBaFVwWTVEOU9Qc3BmN3JKc24yZnhHbGxtUUNleXNmTVl5QWhObmJISUE5TnpmOUlWQXZCTXM4"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/rastreador-de-ia-da-casa-branca-ve-emprego-em-transicao-sem-demissoes-em-massa"
+        },
+        {
+          "name": "Tribuna do Sertão",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVBIaTBTQTdIbk12NnpTWUNQZTQwYWRIMko3WDVVTkpFOWl3UUZ4RGhyb1ZlVnBiSFBDTUFqc3pQMEU3M005Y3FKNFJYRG1kbU5KU2RsaHV3b2NDSkM1cVd4Q3lOcHRVZHpFQm9kWHBEcHBOZE1kY3NzWHpZTXppM2ZTMDhIS1R5bDF6Y0paTWJFdEZFTnpmaUF4Zm83VDluQWlrZFBQMkV1REpWOGNTYmtYMHp5cFBCNTNqaGRBYXV4Y3JBYjVqQXFIeTNOUUZvZmtDM0pZMA"
         }
       ]
     }
