@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-22T07:30:39-03:00",
+    "generated_at": "2026-12-22T09:30:43-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 174
@@ -13,6 +13,302 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "2f22b7cdde4ca078",
+          "url": "https://www.poder360.com.br/poder-justica/lula-e-alckmin-pedem-ao-tse-suspensao-de-acao-de-flavio-bolsonaro",
+          "title": "Lula e Alckmin pedem ao TSE suspensão de ação de Flávio Bolsonaro",
+          "title_pt": "Lula e Alckmin pedem ao TSE suspensão de ação de Flávio Bolsonaro",
+          "summary_raw": "Senador diz que a chapa do presidente usou a estrutura do governo na campanha à reeleição",
+          "summary_pt": "Defesa de Lula e Alckmin pede ao TSE a suspensão de ação movida por Flávio Bolsonaro.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:29:58-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb3BJbklJczlvTUdUbkFEbmlfQngtQzZWVUl2U0UtaHRSUDFJWmlrU25OT1dMZTVhc2JDTW5TNXgwcDl3OE9GallzVkthYkdTMkh3NmMwc1RIQnhXMnlhUnIyNmd5VU4wbUhIYjNnaGhMWnhMVjMtUk9XNGQ4ek1Gd3JGamJuVjhURUtFX2Z6VU9la29OSm9Lb2Z1OEpJZVladnU4VDJwbThGUmVDR29uTDJNWVprc2JzOXNURi16VGxmampyUkFOSEFNekI3b0diMHVqUDhCYVh0d2pGYUl5c1dnOW1FZU0"
+            }
+          ]
+        },
+        {
+          "id": "6bfb304b25ee12f1",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmdzUFNRQnFDNXMtZU9FNmlWYXRnV1owVkxvRTBQbndhcnlqb0VCbE1leGp4X290TzVhUEdtLTNfdHplazZyanJUNVRicE5TMXZfelJaYUxzTzNoZzhvblMzS0xqNUhGZ0c2eEw2OWR1R2FGaHNyMlppOWI5MVI1ZDJlbkJvNnB4Rk1TXzUyZVM5SmQ5NTVHX2V3UQ",
+          "title": "Republicanos insistirá em Pomini para ministério de Lula",
+          "title_pt": "Republicanos insistirá em Pomini para ministério de Lula",
+          "summary_raw": "",
+          "summary_pt": "Partido Republicanos mantém articulação política em torno de indicação para pasta ministerial.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:22:55-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "503d317eb88b75d6",
+          "url": "https://www.poder360.com.br/poder-brasil/receita-federal-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda",
+          "title": "Receita Federal abre consulta a lote da malha fina do Imposto de renda",
+          "title_pt": "Receita Federal abre consulta a lote da malha fina do Imposto de renda",
+          "summary_raw": "O pagamento será feito em 30 de dezembro, na conta ou na chave Pix do tipo CPF informada na declaração do Imposto de Renda",
+          "summary_pt": "Órgão fiscalizador libera consulta de lote residual do Imposto de Renda com pagamento previsto para dezembro.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:19:22-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "c973c51d01a629a8",
+          "url": "https://www.poder360.com.br/poder-saude/anvisa-proibe-venda-de-incensos-protetores-solares-e-repelentes",
+          "title": "Anvisa proíbe venda de incensos, protetores solares e repelentes",
+          "title_pt": "Anvisa proíbe venda de incensos, protetores solares e repelentes",
+          "summary_raw": "Agência identificou produtos sem regularização e cosméticos fabricados com fórmulas diferentes das autorizadas; medida também atinge dispositivo médico",
+          "summary_pt": "A Anvisa determinou a proibição da comercialização de itens irregulares, incluindo cosméticos e protetores solares.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:01:38-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "e06157e52d29c494",
+          "url": "https://www.poder360.com.br/poder-internacional/eua-revogam-vistos-para-conter-avanco-da-china-na-america-latina",
+          "title": "EUA revogam vistos para conter avanço da China na América Latina",
+          "title_pt": "EUA revogam vistos para conter avanço da China na América Latina",
+          "summary_raw": "Medida atinge 9 pessoas de Belize, Jamaica, Panamá e Trinidad e Tobago, acusadas de atuar em favor dos interesses chineses",
+          "summary_pt": "Medida atinge 9 pessoas de Belize, Jamaica, Panamá e Trinidad e Tobago, acusadas de atuar em favor dos interesses chineses",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:56:31-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdlp0aXVobGRDVkdidUNTZ1poaW5XZzltU3RmWExBVFpEWGMtc1FBaU84M0VINF96UWNiNXdQZUEzYnRKUVhhejU0LWdxdXR4NThnYXlNQjVVTWpBTzN0SUpHZ0xCVzRHZzN0QWJrS2RSVHZZSEs1bVVvSnZFWHJMNWxVZGE0MkVHOHVFYnI5ck82dDdzUHlYN2NSc3VxTFlZT1FLN1dNR1VuWjA"
+            }
+          ]
+        },
+        {
+          "id": "deaf9eb9b456b6da",
+          "url": "https://www.poder360.com.br/poder-brasil/prefeitura-do-rio-lanca-plano-municipal-de-seguranca-publica",
+          "title": "Prefeitura do Rio lança plano municipal de segurança pública",
+          "title_pt": "Prefeitura do Rio lança plano municipal de segurança pública",
+          "summary_raw": "Programa estabelece diretrizes para os próximos 10 anos, com ações integradas e uso de tecnologia e inteligência",
+          "summary_pt": "Programa estabelece diretrizes para os próximos 10 anos, com ações integradas e uso de tecnologia e inteligência",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:51:34-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Agência Brasil",
+              "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-lanca-plano-municipal-de-seguranca-publica"
+            }
+          ]
+        },
+        {
+          "id": "39b69782286a6d21",
+          "url": "https://www.bbc.com/portuguese/articles/c69w90ryyjw7o",
+          "title": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
+          "title_pt": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
+          "summary_raw": "Até hoje, não se sabe quais são os critérios para a boate criada em 2004 aceitar ou rejeitar alguém. 'Política de portas' é rejeitada por alguns, apoiada por outros.",
+          "summary_pt": "Até hoje, não se sabe quais são os critérios para a boate criada em 2004 aceitar ou rejeitar alguém. 'Política de portas' é rejeitada por alguns, apoiada por outros.",
+          "source": "BBC News Brasil",
+          "source_domain": "bbc.com",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:49:16-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "1cbca406a4bd7847",
+          "url": "https://www.poder360.com.br/poder-eleicoes-2026/4o-mandato-de-lula-nao-e-exemplo-de-democracia-diz-eduardo-leite",
+          "title": "4º mandato de Lula não é exemplo de democracia, diz Eduardo Leite",
+          "title_pt": "4º mandato de Lula não é exemplo de democracia, diz Eduardo Leite",
+          "summary_raw": "Governador do Rio Grande do Sul afirma estar preparado para disputar a Presidência em 2030 e defende a formação de novas lideranças políticas",
+          "summary_pt": "Governador do Rio Grande do Sul afirma estar preparado para disputar a Presidência em 2030 e defende a formação de novas lideranças políticas",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:48:56-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "b71f6040870e685a",
+          "url": "https://www.poder360.com.br/poder-internacional/amorim-diz-que-troca-no-itamaraty-nao-deve-mudar-politica-externa",
+          "title": "Amorim diz que troca no Itamaraty não deve mudar política externa",
+          "title_pt": "Amorim diz que troca no Itamaraty não deve mudar política externa",
+          "summary_raw": "Assessor de Lula classifica a escolha de Audo Faleiro para substituir Mauro Vieira como uma “renovação normal” no comando da diplomacia",
+          "summary_pt": "Assessor de Lula classifica a escolha de Audo Faleiro para substituir Mauro Vieira como uma “renovação normal” no comando da diplomacia",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:40:54-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "2a4f3154d174656e",
+          "url": "https://www.poder360.com.br/poder-brasil/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox",
+          "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+          "title_pt": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+          "summary_raw": "A doença causada pelo vírus mpox provocou duas mortes no Estado em 2026",
+          "summary_pt": "A doença causada pelo vírus mpox provocou duas mortes no Estado em 2026",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:40:34-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Agência Brasil",
+              "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox"
+            }
+          ]
+        },
+        {
+          "id": "26d577a148d32a19",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92S1NZYjlpakdOSUxyZWtfR0Z2V3BkZmRiNE9aWmQyZkRuWnp4SXFQZ3B6b2I1X2lUb0RUSDczbWhTVWlUQXVqaFQ5cDZIUUh5Q2xqbWZBYTRhdWhSVVg2dHRJWQ",
+          "title": "Últimas Notícias de São Paulo",
+          "title_pt": "Últimas Notícias de São Paulo",
+          "summary_raw": "",
+          "summary_pt": "Últimas Notícias de São Paulo",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:24:04-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "d1fbcd5aa13ab9b0",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano",
+          "title": "Bancos terão horários especiais de funcionamento no fim do ano",
+          "title_pt": "Bancos terão horários especiais de funcionamento no fim do ano",
+          "summary_raw": "As agências bancárias terão horários especiais de atendimento durante as festas de fim de ano. Segundo a Federação Brasileira de Bancos (Febraban), não haverá atendimento presencial nos dias 25 e 31 de dezembro e 1º de janeiro. O Pix, no entanto, funcionará normalmente, inclusive nos feriados. Na véspera de Natal, quinta-feira (24), as agências funcionarão das 9h às 11h nos estados que seguem o horário de Brasília. Nas localidades com diferença de uma ou duas horas em relação à capital federal, o atendimento será das 8h às 10h, no horário local. Notícias relacionadas: Maioria dos consumidores deixa compras de Natal para a última semana. O último dia de atendimento presencial em 2026 será 30 de dezembro, quarta-feira, com expediente e compensações bancárias normais. No dia 31, não haverá atendimento nas agências nem compensações bancárias, como transferências por TED. Apenas operações internas entre instituições financeiras serão feitas. As compensações também estarão suspensas no Natal e no Ano-Novo. As agências não abrirão nos sábados, 26 de dezembro e 2 de janeiro. As salas de autoatendimento poderão funcionar, conforme decisão de cada banco. O atendimento presencial será retomado na segunda-feira, 4 de janeiro de 2027. Pagamentos Durante o período, os clientes poderão utilizar aplicativos e internet banking para pagamentos, agendamentos e transferências por Pix, que funciona 24 horas por dia, inclusive nos feriados. Contas de água, energia elétrica e telefone com vencimento nos dias 25 e 31 de dezembro e 1º de janeiro poderão ser pagas no dia útil seguinte, sem acréscimo. Já os tributos e impostos com vencimento nessas datas deverão ser pagos antecipadamente para evitar juros e multas. “Os canais digitais, como aplicativos e internet banking , funcionam normalmente para pagamentos, transferências via Pix e agendamentos durante todo o recesso”, afirma o diretor de Serviços e Segurança da Febraban, Raphael Mielle. Boletos bancários também poderão ser pagos pelo Débito Direto Autorizado (DDA), para clientes cadastrados como sacados eletrônicos. Confira o horário de funcionamento dos bancos neste final de ano: Quinta-feira (24/12): das 9h às 11h (fuso de Brasília); das 8h às 10h (estados com diferença de uma ou duas horas, no horário local) Sexta e sábado (25 e 26/12): fechado Quarta-feira (30/12): expediente normal Quinta-feira a domingo (31/12 a 3/1): fechado Segunda-feira (4/1): expediente normal Informações úteis: Pix: funciona normalmente, inclusive nos feriados. TED: sem compensação em 25 e 31/12 e 1º/1. Contas de consumo: pagamento no próximo dia útil, sem acréscimo. Tributos: antecipar pagamentos para evitar multas e juros.",
+          "summary_pt": "As agências bancárias terão horários especiais de atendimento durante as festas de fim de ano. Segundo a Federação Brasileira de Bancos (Febraban), não haverá atendimento…",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:23:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "f3aae627fbabd084",
+          "url": "https://www.poder360.com.br/poder-pesquisas/datafolha-so-16-dizem-que-economia-melhorou-nos-ultimos-meses",
+          "title": "Datafolha: só 16% dizem que economia melhorou nos últimos meses",
+          "title_pt": "Datafolha: só 16% dizem que economia melhorou nos últimos meses",
+          "summary_raw": "Percentual é o menor do 3º mandato de Lula e recuou 13 pontos percentuais em 1 ano",
+          "summary_pt": "Percentual é o menor do 3º mandato de Lula e recuou 13 pontos percentuais em 1 ano",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:09:11-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "c67221ac9c383038",
+          "url": "https://www.poder360.com.br/poder-seguranca-publica/pf-mira-flavio-bolsonaro-e-willer-tomaz-em-operacao-sobre-bets",
+          "title": "PF mira Flávio Bolsonaro e Willer Tomaz em operação sobre bets",
+          "title_pt": "PF mira Flávio Bolsonaro e Willer Tomaz em operação sobre bets",
+          "summary_raw": "Investigação apura suspeitas de lavagem de dinheiro e evasão de divisas; agentes cumprem 21 mandados judiciais expedidos pelo STF",
+          "summary_pt": "Investigação apura suspeitas de lavagem de dinheiro e evasão de divisas; agentes cumprem 21 mandados judiciais expedidos pelo STF",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:07:58-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "e92bc143b611a241",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXI3MlB1VjU3TGYxWExzTEp5RWRmaDNJUzdOSG5iMnlzTHo1RHR0UmJUTFhsWmFPdl85N2RkQ3VQWWVTc3Q0YVM1NjBSNWI5eUJxOUJxSzh2V0pMZG5NUmk4ekRQc2U1Q2FyVjA4S1hSVzhyR3dMNWtTaE9WTXo5NlVJZGNqZU83QVhSS0h6a0xYSV9QXzJobzA5akNSRGNVT2VlR0VnRlBrZ1BiMndTdW16Z01jSjdKX09Z",
+          "title": "Organizações denunciam que ainda há quase 100 presos políticos na Venezuela",
+          "title_pt": "Organizações denunciam que ainda há quase 100 presos políticos na Venezuela",
+          "summary_raw": "",
+          "summary_pt": "Organizações denunciam que ainda há quase 100 presos políticos na Venezuela",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:56:18-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "041889b0ab24804a",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/hemorio-convoca-voluntarios-para-reforcar-estoques-de-sangue-no-verao",
+          "title": "Hemorio convoca voluntários para reforçar estoques de sangue no verão",
+          "title_pt": "Hemorio convoca voluntários para reforçar estoques de sangue no verão",
+          "summary_raw": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, duas mil a mais do que no mesmo período do ano passado. Com a chegada das festas de fim de ano e das férias de verão, a Secretaria de Estado de Saúde (SES-RJ) reforça o alerta para o risco de queda nos estoques de sangue . Entre o fim de dezembro e o início de janeiro, o comparecimento costuma recuar entre 15% e 20% em relação à média diária de 300 doadores, ficando abaixo do mínimo necessário de 250 coletas diárias e há necessidade do aumento de doadores nos postos de coleta. Notícias relacionadas: Portaria libera doação de sangue de pessoas com mais de 70 anos. Doação de sangue: espera para quem fez tatuagem e piercing será menor. A preocupação aumenta justamente no período em que cresce a demanda hospitalar em razão de acidentes e internações de pacientes em estado grave, enquanto o atendimento a pacientes com doenças hematológicas é mantido. O hemocentro é referência no estado nesses atendimentos e, em outubro, teve sua emergência ampliada de sete para 13 leitos. É responsável pelo abastecimento de mais de 100 unidades hospitalares públicas e conveniadas ao Sistema Único de Saúde (SUS) no estado do Rio de Janeiro. São hospitais de emergência estaduais, municipais e federais, além de maternidades, unidades de tratamento intensivo (UTIs) neonatais e centros de cirurgia, oncologia e transplantes. O crescimento registrado ao longo de 2026 reflete a reestruturação do Hemorio e do Hemonúcleo de Teresópolis, o reforço nas coletas externas e a abertura de unidades em Duque de Caxias e Santo Antônio de Pádua. “A doação de sangue tem que ser fácil. Por isso, criamos novos espaços e levamos coletas a shoppings, universidades e igrejas, pensando na circulação de pessoas e em aumentar o acesso dos doadores. Nossa meta é que a população mantenha esse compromisso de pé. Cada bolsa pode salvar até quatro vidas”, destaca o diretor do Hemorio, Luiz Amorim. Doadores - Para doar, o voluntário deve ter entre 16 e 69 anos (menores de 18 precisam de autorização do responsável. - Pesar mais de 50 kg, estar bem de saúde e apresentar documento oficial com foto. Doadores habituais podem doar após os 70 anos mediante avaliação médica. - Não é preciso estar em jejum. Evite alimentos gordurosos nas quatro horas anteriores e bebidas alcoólicas nas últimas 12 horas. - Homens podem doar a cada dois meses (até quatro vezes ao ano); mulheres, a cada três meses (até três vezes ao ano).",
+          "summary_pt": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas…",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:28:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
         {
           "id": "f9806d6cc43072df",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGpWZUduZWRhQWh1ZXhFT2FDQV91Y1VIZERIZlhyN201T0pxTDMwVW5ZdUJZWVZ5Z2RacEExYzRtaHBUTkpaTWRCbUlrbFZpUVo3eTFSQ1VZZTFKbm9lVVNKMEk5SWtKcTBTRFM1dWZGQ2NQZ0dnTWd3SlF6ZldLT2JzY3UtVHpLekdsZWlwY1BMQU13Z0J2UWoxZWNuS3NHWHFYdEtkSGZCbXJkUE90VkYwalM",
@@ -29,6 +325,23 @@
           "fetched_at": "2026-12-22T07:30:39-03:00",
           "boosted": false,
           "ai_processed": true
+        },
+        {
+          "id": "3c431aa481bd6c9a",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lei-da-mata-atlantica-completa-20-anos-com-floresta-em-recuperacao",
+          "title": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação",
+          "title_pt": "Lei da Mata Atlântica completa 20 anos com floresta em recuperação",
+          "summary_raw": "Nesse dia 22 de dezembro, a Lei da Mata Atlântica completa 20 anos consolidando os principais efeitos da regulamentação da Constituição Federal no seu artigo que reconhece o bioma como patrimônio nacional: menos desmatamento e mais restauração. Sancionada em 2006 após 14 anos de debate no Congresso Nacional, a Lei 11.428 , conhecida como Lei da Mata Atlântica, delimitou o domínio do bioma, proibiu o desmatamento de florestas primárias e criou regras para o uso sustentável dos recursos existentes na floresta. Segundo a diretora de Políticas Públicas da Fundação SOS Mata Atlântica, Malu Ribeiro, o efeito imediato observado foi a queda abrupta da devastação do que ainda restava de vegetação nativa. “Era um desmatamento que vinha na ordem de mais de 100 mil hectares ano, ou seja, hoje, se continuássemos nesse ritmo, nós não teríamos mais Mata Atlântica no Brasil”, diz. Diretora de políticas públicas da Fundação SOS Mata Atlântica, Malu Ribeiro - Foto: Léo Barrilari/Divulgação De acordo com a ambientalista, nos primeiros meses após a sanção da lei o desmatamento caiu para cerca de 10 mil hectares ao ano e a maior parte do que continuou a ser derrubado não era mais de floresta madura e sim de vegetação secundária, ou seja, em regeneração. “Agora, neste ano que se comemora os 20 anos da lei e de sua aplicação tivemos a menor taxa de desmatamento, ficando em cerca de 8 mil hectares”, reforça Malu Ribeiro. História O diretor executivo da Fundação SOS Mata Atlântica, Luís Fernando Pinto, recorda que o processo de sensibilização das pessoas e construção da legislação é muito anterior a 2006 e retoma o período de criação da própria Fundação SOS Mata Atlântica. Em 1986, um grupo de ambientalistas com diferentes formações, apostou no conhecimento científico a na educação ambiental para incidir nas políticas públicas e articular diferentes setores sociais para defender os últimos remanescentes de Mata Atlântica no país. “A primeira conquista foi que a Mata Atlântica foi reconhecida na Constituição de 88, no Artigo 225, como Patrimônio Nacional. A partir disso, começa o processo de propor uma lei específica para proteger a Mata Atlântica”, relembra. Com o reconhecimento, o debate sobre a importância da conservação do bioma ganhou força e mobilizou outros setores da sociedade para que a Constituição Federal fosse regulamentada, e a realidade da Mata Atlântica pudesse ser revelada. “Em 1989, começou uma parceria com o Inpe, o Instituto Nacional de Pesquisas Espaciais, para mapear a Mata Atlântica e monitorar o seu desmatamento. Era uma iniciativa pioneira de mapeamento de uma floresta tropical e monitoramento do seu desmatamento”, conta Pinto. Os estudos recuperaram dados desde 1985 e as informações qualificadas subsidiaram o trabalho de convencimento de políticos e da própria população. “Ainda no final dos anos 1980, a fundação mobilizou muitas pessoas, criou o logotipo e a campanha Estão Tirando o Verde da Nossa Terra”, lembra o diretor. Diretor executivo da Fundação SOS Mata Atlântica, Luís Fernando Pinto - Foto: Léo Barrilari/Divulgação Em 1992, um dos fundadores da SOS Mata Atlântica, o deputado Fábio Feldmann (PSDB-SP), propôs o Projeto de Lei 3.285/92 que viria a ser aprovado 14 anos depois, após muita resistência da bancada ruralista no Congresso Nacional. Mobilização Social A sensibilização da população que vive no bioma e também se juntou ao movimento foi decisiva para a aprovação da lei e os resultados que sucederam, diz Malu Ribeiro. “Temos que lembrar que 70% da população do Brasil vive no bioma Mata Atlântica. Então é uma floresta que ocorre nos sete estados mais adensados, com grandes regiões metropolitanas, nos estados mais industrializados, portanto, com maior pressão sobre a floresta”, diz. Regeneração De acordo com dados da Coleção 11 de mapas anuais de cobertura e uso da terra do MapBiomas, que reúne dados do Inpe no período entre 1985 e 2025, nos vinte anos que antecedem a lei, o bioma perdeu cerca de 3,3 milhões de hectares . Nos vinte anos seguintes, considerando as oscilações entre perdas e ganhos, a Mata Atlântica voltou a recuperar pouco mais de 300 mil hectares. Segundo Luís Fernando Pinto, a sanção do Código Florestal em 2012 fortaleceu a Lei da Mata Atlântica no aspecto de reflorestamento. “O Código Florestal obriga a recuperação de muitas áreas que foram desmatadas ilegalmente. Ele não explica sozinho a redução do desmatamento, mas ele ajuda a explicar, junto com a Lei da Mata Atlântica, a recuperação da vegetação nativa do bioma e do Brasil como um todo”, diz. Apesar do avanço na recomposição, Malu Ribeiro explica que a regeneração do bioma é lenta, o que torna o processo frágil e exige ainda mais empenho de conservação. “As áreas em estágio de regeneração podem ter supressão de vegetação com licenciamento ambiental. Então, às vezes, o que acontece é que essas áreas que vêm sendo recuperadas, tanto restaurada por plantio direto, por esforços da sociedade, ou por regeneração natural, ela vai poder, em tese, ser suprimida nos próximos anos”, diz. Para a ambientalista, a emergência climática exige um olhar mais atendo para essas áreas de floresta secundária no sentido de proteger especialmente aquelas que têm função mais nobre como as que guardam nascentes, abastecem aquíferos e seguram encostas, por exemplo. Os viadutos da Rodovia dos Imigrantes, inaugurada em 1976 e ampliada com a segunda pista em 2002, atravessam uma das áreas mais preservadas da Mata Atlântica - Rafa Neddermeyer/Agência Brasil Um dos caminhos apontados pela fundação passa pela valorização da floresta em pé, com a geração de renda associada à conservação, além da ampliação de instrumentos financeiros que garantam o pagamento por serviços ambientais. “Embora a gente tenha muito a celebrar, porque a restauração florestal traz esses compromissos com o acordo do clima, também é preciso reconhecer economicamente quem protege, quem restaura, quem conserva”, destaca Malu Ribeiro. Desafios Considerando tudo que já havia sido desmatado antes da lei e as perdas e ganhos da recomposição, a Mata Atlântica permanece sendo o bioma com menor percentual de vegetação nativa remanescente. Restam apenas 32% da cobertura verde que mantém ecossistemas, espécies e clima em equilíbrio. De acordo Malu Ribeiro, a ameaça vai além do ambiente natural. Nos últimos anos, o bioma voltou a entrar em disputa no campo legal. As mudanças na Lei Geral do Licenciamento Ambiental ( Lei 15.190/2025 ) impõem uma flexibilização aos parágrafos 1º e 2º do Artigo 14 da Lei da Mata Atlântica. Com isso, caíram as exigências de autorização prévia para desmatamento de vegetação em estágio avançado de regeneração. A gravidade dessa e de outras mudanças levaram o assunto à análise do Supremo Tribunal Federal e até nova decisão, a flexibilização segue suspensa, mas demonstra a pressão sobre o bioma. “A gente precisa estar em constante vigília, em constante ação de mobilização e informação da sociedade para que a floresta em pé seja, de fato, reconhecida pelos serviços que ela presta para a sociedade”, conclui Malu Ribeiro.",
+          "summary_pt": "Nesse dia 22 de dezembro, a Lei da Mata Atlântica completa 20 anos consolidando os principais efeitos da regulamentação da Constituição Federal no seu artigo que reconhece o…",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:21:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
         },
         {
           "id": "578c65d4bd092b05",
@@ -96,7 +409,13 @@
           "published_at": "2026-12-22T06:38:29-03:00",
           "fetched_at": "2026-12-22T07:30:39-03:00",
           "boosted": false,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEFDbXc5bWxCMms5TVRDSEFmdmd2aVZKZk45Rm1Sa2xfR2g3R0dsNDZXcFdPUndlSG5BTHNTUU5xZWRCMFR6UTkwekZCUXRiaF8xcmpiN2N0NmxsdTRLQTkydjZxNmZZWVJzNmFaY0kwWjJtUTYxUDhaWUJGbmFhN1czMV96OVpybER0QmJMbkdsb2lsSDU5SVFpeGhmdTRTdDBTRWM1eXE1RDlkYUdiQ0VBWFZzc2pnaS11dHhHaXM3bTFrTzZ6OXVsdw"
+            }
+          ]
         },
         {
           "id": "ebca5f33af950478",
@@ -148,307 +467,6 @@
           "fetched_at": "2026-12-22T07:30:39-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "2ec5cdb043ece897",
-          "url": "https://www.poder360.com.br/poder-sustentavel/diretrizes-orientam-protecao-de-florestas-plantadas-durante-o-el-nino",
-          "title": "Diretrizes orientam proteção de florestas plantadas durante o El Niño",
-          "title_pt": "Diretrizes orientam proteção de florestas plantadas durante o El Niño",
-          "summary_raw": "Pesquisadores da Embrapa sistematizaram diretrizes técnicas para o manejo de florestas plantadas",
-          "summary_pt": "Pesquisadores da Embrapa sistematizaram diretrizes técnicas para o manejo de florestas plantadas",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T06:10:42-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "ca22f06738536259",
-          "url": "https://www.poder360.com.br/poder-congresso/impasses-na-posse-de-4-senadores-podem-favorecer-reeleicao-de-alcolumbre",
-          "title": "Impasses na posse de 4 senadores podem favorecer reeleição de Alcolumbre",
-          "title_pt": "Impasses na posse de 4 senadores podem favorecer reeleição de Alcolumbre",
-          "summary_raw": "Questionamentos judiciais envolvem 3 eleitos do Novo, partido que apoia Rogério Marinho na disputa pela Presidência do Senado em 2027",
-          "summary_pt": "Questionamentos judiciais envolvem 3 eleitos do Novo, partido que apoia Rogério Marinho na disputa pela Presidência do Senado em 2027",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T06:00:30-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "0c020ce6563b7f37",
-          "url": "https://www.poder360.com.br/poder-governo/voa-brasil-nao-decola-e-vende-apenas-147-das-passagens-prometidas",
-          "title": "Voa Brasil não decola e vende só 1,47% das passagens prometidas",
-          "title_pt": "Voa Brasil não decola e vende só 1,47% das passagens prometidas",
-          "summary_raw": "Programa lançado em julho de 2024 pretendia oferecer 3 milhões de bilhetes a R$ 200; na prática só 44.208 passageiros embarcaram",
-          "summary_pt": "Programa lançado em julho de 2024 pretendia oferecer 3 milhões de bilhetes a R$ 200; na prática só 44.208 passageiros embarcaram",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T06:00:21-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "3723bf85951135ea",
-          "url": "https://www.bbc.com/portuguese/articles/cmd66qyndl83o",
-          "title": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
-          "title_pt": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
-          "summary_raw": "Daniel Everett não só ficou surpreso com a estrutura incomum do idioma dos pirahã, como pela vida cotidiana da tribo. O então missionário acabou se tornando ateu.",
-          "summary_pt": "Daniel Everett não só ficou surpreso com a estrutura incomum do idioma dos pirahã, como pela vida cotidiana da tribo. O então missionário acabou se tornando ateu.",
-          "source": "BBC News Brasil",
-          "source_domain": "bbc.com",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:49:13-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "d88eddca62fae0bf",
-          "url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o",
-          "title": "O que as recentes reformas em casas de Kim Jong-un revelam sobre o regime da Coreia do Norte",
-          "title_pt": "O que as recentes reformas em casas de Kim Jong-un revelam sobre o regime da Coreia do Norte",
-          "summary_raw": "Reparos nas residências começaram cerca de três meses depois que o ex-líder supremo do Irã, o aiatolá Ali Khamenei, foi morto em bombardeio em Teerã.",
-          "summary_pt": "Reformas em residências de Kim Jong-un ocorreram após eventos recentes no Irã.",
-          "source": "BBC News Brasil",
-          "source_domain": "bbc.com",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:21:44-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWWdCdURoWVBiS0szallBdXBES2ZLVjgwdTBWYkl5ZmhIb3FSWE9ySlFLOVMwN0NOY0UyWktiWGlmOWI3WGdtdTlPYTZUSHFCREtpZHdEY3c5RWNiSW02OHFrcnlkZnc0M3JJT3EySDl0STFMVVhYVVlwYi1laTIxTEZvSlJEOVc2c2o0cjE4WDM1MmREaTRSVnZGSDlGbXVaMG4zcEYtcTJkUkI5"
-            }
-          ]
-        },
-        {
-          "id": "ea44c899582dd745",
-          "url": "https://www.poder360.com.br/poder-saude/trabalho-noturno-tem-relacao-com-risco-de-cancer-de-prostata-e-intestino",
-          "title": "Trabalho noturno tem relação com risco de câncer de próstata e intestino",
-          "title_pt": "Trabalho noturno tem relação com risco de câncer de próstata e intestino",
-          "summary_raw": "A principal hipótese para explicar o fenômeno é a desregulação do ciclo circadiano, popularmente conhecido como relógio biológico",
-          "summary_pt": "Estudo aponta relação entre trabalho noturno e risco de câncer de próstata e intestino devido à desregulação do relógio biológico.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:20:49-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "f82665edf0c7056e",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXdWZFZMT3I4TWlkR0NWcVdqVTBjaDBZSE10QTEtcVVPanlIMFEySkxjWmxkU2hPVU9SNUlNU3k0S0dBN0tfWkowRURDNE53RnduTThMbE5lWEhGVDZ6UUkyRjFSV0NERnhwVDVidFNrQzNIRTByal9IVTR1MFo0TVBiaTNoR0FjWENJU1dwZWE4cnNpVlQxWWtXS3g4aU1iRFZNVi1RaENGMG9SRDQ2OTNmWW1EQQ",
-          "title": "China vê ameaça dos EUA a Cuba como ação unilateral, avalia especialista",
-          "title_pt": "China vê ameaça dos EUA a Cuba como ação unilateral, avalia especialista",
-          "summary_raw": "",
-          "summary_pt": "Especialista avalia que a postura dos Estados Unidos em relação a Cuba é considerada uma ação unilateral.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:07:37-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "41d0efa61f23a597",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdlp0aXVobGRDVkdidUNTZ1poaW5XZzltU3RmWExBVFpEWGMtc1FBaU84M0VINF96UWNiNXdQZUEzYnRKUVhhejU0LWdxdXR4NThnYXlNQjVVTWpBTzN0SUpHZ0xCVzRHZzN0QWJrS2RSVHZZSEs1bVVvSnZFWHJMNWxVZGE0MkVHOHVFYnI5ck82dDdzUHlYN2NSc3VxTFlZT1FLN1dNR1VuWjA",
-          "title": "EUA impõem sanções para frear avanço da China na América Latina",
-          "title_pt": "EUA impõem sanções para frear avanço da China na América Latina",
-          "summary_raw": "",
-          "summary_pt": "Governo norte-americano aplica novas sanções para conter a influência chinesa na América Latina.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:05:03-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "63307a044e9e9b90",
-          "url": "https://www.bbc.com/portuguese/articles/crpdw6p74zlyo",
-          "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-          "title_pt": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-          "summary_raw": "O Brasil e outros quatro países asiáticos agora precisam de licença do governo americano para comprar semicondutores avançados.",
-          "summary_pt": "O Brasil passou a exigir licença dos EUA para importar semicondutores avançados da Nvidia.",
-          "source": "BBC News Brasil",
-          "source_domain": "bbc.com",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:02:58-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "aaaaafdd6769b7f5",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmdlR2JIdFdLVHp0VTNBN2JjanZaT0NibVlKNTRGWldrMnpSREdQX3U0dkZ5WTlINXpuYWlWa3gydTBpU2FwbWJGb08zUXdHSGRrV2RicEY0bFZoOVB4eHBNZlgwYl84M0dLWW5XM3lmSVBYci0tR0M0Q3lsbmNZUXJFbk1yOVVxalBpeEVBNzFNaHBNOHcya0ZOenZlV2U0UTdNcnR0RjIzRlUwdDhCUVBR",
-          "title": "Cuba sob pressão: Relembre as intervenções dos EUA na ilha desde 1898",
-          "title_pt": "Cuba sob pressão: Relembre as intervenções dos EUA na ilha desde 1898",
-          "summary_raw": "",
-          "summary_pt": "Contexto histórico relembra as intervenções dos Estados Unidos em território cubano desde 1898.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:33-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "c68ce0823e2b4106",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTzJrblc3aFVGMFl1WXI1d1l3V2N1dHRRc1gzX0NJdTJuNHJreWpzQkNiVU9mTFNzRVJqOUpjMEFIWDR0Z3JOYmNELXdRT2RFeUVObXA2LTJXZDBtajYtdnJDSHE4cmJMNFlEUXQ0OXdZSHdZN3h5X0VuSWxoRTlWLTh4SHRHSVl5aGVQZXBodmJuR3lNSjBHUjJJcThMM180azN0MzZMaDJBSUpUUjc4c3ltREk5dTZIRlpXbDBTWFZfS2pUdlE",
-          "title": "Suposto golpe com passagens deixa 85 colombianos retidos em Foz do Iguaçu, no Paraná",
-          "title_pt": "Suposto golpe com passagens deixa 85 colombianos retidos em Foz do Iguaçu, no Paraná",
-          "summary_raw": "",
-          "summary_pt": "Suposto golpe com passagens deixa 85 colombianos retidos em Foz do Iguaçu, no Paraná",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T04:53:19-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "a108932e8978e8a9",
-          "url": "https://www.poder360.com.br/poder-justica/mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-liminares",
-          "title": "Mendonça pede vista e suspende julgamento sobre “guerra de liminares”",
-          "title_pt": "Mendonça pede vista e suspende julgamento sobre “guerra de liminares”",
-          "summary_raw": "Gilmar Mendes e Luiz Fux divergiram sobre proposta de barrar interferência em processo de outro ministro do STF",
-          "summary_pt": "Gilmar Mendes e Luiz Fux divergiram sobre proposta de barrar interferência em processo de outro ministro do STF",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T04:52:35-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbmRkakNIdWxzaEtSVHAxWXFKOFc4U3VuSmhEaVBSWkNmNEdmd0FWV3FIUU1SbzhqMDhXRWliSWpmNTB4ZmpZT1loYTRJNjZiMkQ0X0xHWFdZQ3hzLWF0ckFiWmNwT0ZNODV6ZHFRUVZhT254Q2JNQnYxdVgtUzdGOEtPamV5aDRLblhsaWVWX1pjYWZzWl9ieVVVckFYOEdJLUlMNk5JSk11R2VLT0U0dkp2SmdZdk9pMmNwT0tfYXJJWXF0WUNnTkc5Ylh3V2hiOW9KQXpzNF9rYU9V"
-            }
-          ]
-        },
-        {
-          "id": "bf3511400b2a8c7a",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1VEcEhBeVV4NVl6X01qVU5KNkJ0OXB1T0IxU0RjNTNXc25CcS15LTg1QzM1VUZoOFZOYWlmTnBQdW5CQ2pHeVNIOE13QWowR2xqVHVCWG1OVXMzeEZkb0puOGV1NUctMVNvaGZoUFM2R1U0SkwtaFNHbzhKQmV2TjZEM0liaXdvamNQS2d1bzdxSEhxYi1xSzR4WEpvWmQ4aXhwcXJOZkkzbUU",
-          "title": "Ameaças dos EUA contra Cuba tem cunho ideológico, diz professora",
-          "title_pt": "Ameaças dos EUA contra Cuba tem cunho ideológico, diz professora",
-          "summary_raw": "",
-          "summary_pt": "Ameaças dos EUA contra Cuba tem cunho ideológico, diz professora",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:48:03-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "df99613053750a9c",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa3hJdW5pSlJrTzE4dWxJZ2huN1FRMm14QlNySDFvUlVGU21QQmVSSXNWaTQ0cW1fc3ZUeGtpN3pCYXZmWmNVMHM0LU9yVU9FN3NOVFF0TWpCeUhfOU9xZzA5bU1jMldpR3NRQlB1NDFTRm1PSS1pSkQxRTVSUW5Cd3hQNDZhamtnYmxsNTZSdUhic21DYzk0RTdCLXBmNWFqNE1jUHgtalRlNXNnekJZRmlUWmdZWmZjRXV0WjJoZ2VxdnVlbHZBb1VqNUM0dw",
-          "title": "Congresso adia para 2027 votações do marco da IA, fim da reeleição, misoginia e maioridade penal",
-          "title_pt": "Congresso adia para 2027 votações do marco da IA, fim da reeleição, misoginia e maioridade penal",
-          "summary_raw": "",
-          "summary_pt": "Congresso adia para 2027 votações do marco da IA, fim da reeleição, misoginia e maioridade penal",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:45:47-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "16909cb2be37c5d3",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRFB3NnFsWFV2OU1yaXVmeXM1RFNtSG1QVk12eDN1ZEQ3U1FSd0RVT2x0b3Qxa1hYZDV6bk9kblhNTDhKLUp0V1JVdF9mX1d0SjNhXzJUVDN3czZhNXI2VzBBbkIwc04xUWhSb2l0NE10WUQxb29YNWdtczhUaF83eGVpcFRpVjYtNDJTcnJTcXdFdkNTR3JlVExQSGR4a3lrRmZpdk5B",
-          "title": "Lula fortalece MDB em busca de coalizão com centrão no Congresso",
-          "title_pt": "Lula fortalece MDB em busca de coalizão com centrão no Congresso",
-          "summary_raw": "",
-          "summary_pt": "Lula fortalece MDB em busca de coalizão com centrão no Congresso",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:35:13-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "b647206e6238730f",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1FLSUVYWmlreVNjMG9OVlVPbTA0Qi1qR3duaWhZWkZObHlUSmdkRUx5OUdaR0lOWDhQUzRxXzZQZHp6cDVRUXdQbTFKeTUxNzBldTdIV3doUVV4Y2thUG84MndzMWgyYVNuZEgxWHhlQU9sLWNpcHZfX193VmtPUFhHWVM3WW9STnlpcERYTUhON0tjWkE1QVNkcEpNWHF5aVhyemJvQkRXM2JseXJOLXBNcXAtQVVPaGxyTA",
-          "title": "Trump recebe novo premiê de Israel pela primeira vez, com Irã e Gaza na pauta",
-          "title_pt": "Trump recebe novo premiê de Israel pela primeira vez, com Irã e Gaza na pauta",
-          "summary_raw": "",
-          "summary_pt": "Trump recebe novo premiê de Israel pela primeira vez, com Irã e Gaza na pauta",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:14:09-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "950a5fe5e67b063d",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2RXYjRIS3A0NC1aRWFvTnc4MElqRzJSUlRucGcxem5JVjI4bDFzdDQtaVlvRjd0RFB6elEzMDZfTnB4Zy1Ja2pUdFJPa2N3cldyTVJESlFYX2VrV2cwZGdQWFBieVAtWGNjdGlKVUJEUVFNN3oxczVVRGdhaWJoZUxwT1pocnhOZ1RjaGZCQTRwSWh5LU5mVHp0NHJZZFFBMmluYnR1dWYyczViT0hGdDFnaU9vTEJnVGV1dEFVMlU5YzYzNV9kSlJRSUJMNXVKUlE",
-          "title": "Análise: Enquanto Trump cogita invadir Cuba, sinais de cautela surgem — inclusive de Marco Rubio",
-          "title_pt": "Análise: Enquanto Trump cogita invadir Cuba, sinais de cautela surgem — inclusive de Marco Rubio",
-          "summary_raw": "",
-          "summary_pt": "Análise: Enquanto Trump cogita invadir Cuba, sinais de cautela surgem — inclusive de Marco Rubio",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:00:04-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -458,6 +476,80 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "618fb8c84c19991a",
+          "url": "https://startups.com.br/media-for-equity/dona-de-afiliada-da-globo-em-mg-fecha-2o-investimento-em-startup",
+          "title": "Dona de afiliada da Globo em MG fecha 2º investimento em startup",
+          "title_pt": "Dona de afiliada da Globo em MG fecha 2º investimento em startup",
+          "summary_raw": "Da esquerda para a direita: Felipe Soares, André Lopes, Fabio Luiz Cezario e Duva (Imagem: Divulgação Escolhida foi a startup Handzo, de ERP, fundada em Uberlândia; empresa terá acesso a espaços nas mídias do grupo",
+          "summary_pt": "Da esquerda para a direita: Felipe Soares, André Lopes, Fabio Luiz Cezario e Duva (Imagem: Divulgação Escolhida foi a startup Handzo, de ERP, fundada em Uberlândia; empresa terá…",
+          "source": "Startups",
+          "source_domain": "startups.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:00:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "224cf9b38d5b648d",
+          "url": "https://neofeed.com.br/economia/a-infraestrutura-atraiu-bilhoes-em-2026-mas-nem-todos-os-setores-entraram-no-radar-dos-investidores",
+          "title": "A infraestrutura atraiu bilhões em 2026. Mas nem todos os setores entraram no radar dos investidores",
+          "title_pt": "A infraestrutura atraiu bilhões em 2026. Mas nem todos os setores entraram no radar dos investidores",
+          "summary_raw": "Apesar dos juros elevados, os setores de rodovias e energia atraíram novos investidores e contrataram projetos bilionários em 2026. O desempenho da infraestrutura brasileira, porém, não foi homogêneo, com leilões desertos no saneamento e adiamentos de projetos em ferrovias e portos. Os projetos de rodovias federais e de energia somaram quase R$ 150 bilhões em […]",
+          "summary_pt": "Apesar dos juros elevados, os setores de rodovias e energia atraíram novos investidores e contrataram projetos bilionários em 2026.",
+          "source": "NeoFeed",
+          "source_domain": "neofeed.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:59:08-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "1d607e4102fd6404",
+          "url": "https://neofeed.com.br/negocios/a-saida-de-alexandre-loures-da-fsb",
+          "title": "A saída de Alexandre Loures da FSB",
+          "title_pt": "A saída de Alexandre Loures da FSB",
+          "summary_raw": "Desde que iniciou a carreira na Folha de S. Paulo, em novembro de 1996, Alexandre Loures nunca ficou um único dia sem emprego. De lá para cá, trocou o jornalismo pela comunicação corporativa, fez carreira na Ambev, fundou uma agência de relações públicas e tornou-se sócio do grupo FSB. Ao fazer um balanço dessa caminhada, […]",
+          "summary_pt": "Desde que iniciou a carreira na Folha de S. Paulo, em novembro de 1996, Alexandre Loures nunca ficou um único dia sem emprego.",
+          "source": "NeoFeed",
+          "source_domain": "neofeed.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:58:08-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Brazil Journal",
+              "url": "https://braziljournal.com/alexandre-loures-esta-deixando-a-fsb"
+            }
+          ]
+        },
+        {
+          "id": "830c50cf0abc410a",
+          "url": "https://neofeed.com.br/negocios/briga-por-opa-na-toky-vai-parar-na-arbitragem",
+          "title": "Briga por OPA na Toky vai parar na arbitragem",
+          "title_pt": "Briga por OPA na Toky vai parar na arbitragem",
+          "summary_raw": "Após reclamações na Comissão de Valores Mobiliários (CVM) e pedidos de assembleia recusados pelo conselho, ganhou novo capítulo a disputa societária em torno do Grupo Toky, controlador da Tok&Stok e da Mobly. Acionistas minoritários instauraram um procedimento arbitral para debater se um conjunto de investidores atua de forma coordenada na companhia e se haveria obrigação […]",
+          "summary_pt": "Após reclamações na Comissão de Valores Mobiliários (CVM) e pedidos de assembleia recusados pelo conselho, ganhou novo capítulo a disputa societária em torno do Grupo Toky…",
+          "source": "NeoFeed",
+          "source_domain": "neofeed.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:57:50-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
         {
           "id": "f7f95886d01f28bc",
           "url": "https://braziljournal.com/galapagos-ve-bom-ponto-de-entrada-na-renda-fixa-americana",
@@ -525,23 +617,6 @@
           "fetched_at": "2026-12-22T05:30:36-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "617cfb0045cec1dc",
-          "url": "https://braziljournal.com/alexandre-loures-esta-deixando-a-fsb",
-          "title": "Alexandre Loures está deixando a FSB",
-          "title_pt": "Alexandre Loures está deixando a FSB",
-          "summary_raw": "Alexandre Loures, um dos executivos de public relations mais respeitados do País, está deixando a FSB depois de oito anos. Loures – que comandava a área de clientes privados da empresa e nos últimos anos atendeu pessoalmente clientes como Abílio Diniz, Rubens Ometto, Rubens Menin, José Seripieri Filho, Marcos Lutz e Alexandre Birman – anunciou sua saída ontem num comunicado interno, dizendo que pretende passar mais tempo com sua família.",
-          "summary_pt": "Alexandre Loures deixa a agência FSB após oito anos de atuação na liderança da área de clientes privados.",
-          "source": "Brazil Journal",
-          "source_domain": "braziljournal.com",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-21T21:49:00-03:00",
-          "fetched_at": "2026-12-21T23:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
         },
         {
           "id": "f61b3d1afa2b811d",
@@ -837,57 +912,6 @@
           "fetched_at": "2026-12-21T15:30:47-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "ff0c607bf1e21e95",
-          "url": "https://mercadoeconsumo.com.br/21/12/2026/servicos/confira-o-funcionamento-de-shoppings-outlets-e-supermercados-no-natal-e-ano-novo",
-          "title": "Confira o funcionamento de shoppings, outlets e supermercados no Natal e Ano-Novo",
-          "title_pt": "Confira o funcionamento de shoppings, outlets e supermercados no Natal e Ano-Novo",
-          "summary_raw": "Com a proximidade do Natal e do Ano-Novo, o comércio varejista adota horários especiais de funcionamento para atender à demanda das compras de fim de ano. Algumas unidades ampliam o expediente nos dias que antecedem as celebrações, enquanto outras fecham ou operam em horários reduzidos nos feriados e nas vésperas. Confira o funcionamento dos estabelecimentos […]",
-          "summary_pt": "Com a proximidade do Natal e do Ano-Novo, o comércio varejista adota horários especiais de funcionamento para atender à demanda das compras de fim de ano.",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-21T13:36:23-03:00",
-          "fetched_at": "2026-12-21T15:30:47-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "6c538cce137d86fa",
-          "url": "https://mercadoeconsumo.com.br/21/12/2026/longevidade/residencial-senior-avaliado-em-r-76-milhoes-prepara-expansao-para-o-interior-paulista",
-          "title": "Residencial sênior avaliado em R$ 7,6 milhões prepara expansão para o interior paulista",
-          "title_pt": "Residencial sênior avaliado em R$ 7,6 milhões prepara expansão para o interior paulista",
-          "summary_raw": "O Residencial Sênior Nova Floresta, fundado em 2025 em Guaxupé, no sul de Minas Gerais, foi avaliado em aproximadamente R$ 7,6 milhões em uma rodada interna de investimento concluída em outubro de 2026. Com faturamento mensal de R$ 250 mil, a empresa prepara a abertura de uma segunda unidade em São João da Boa Vista, […]",
-          "summary_pt": "O Residencial Sênior Nova Floresta, fundado em 2025 em Guaxupé, no sul de Minas Gerais, foi avaliado em aproximadamente R$ 7,6 milhões em uma rodada interna de investimento…",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-21T13:14:55-03:00",
-          "fetched_at": "2026-12-21T15:30:47-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "0cbc4499acb236e7",
-          "url": "https://mercadoeconsumo.com.br/21/12/2026/supermercados/rede-cooper-e-grupo-top-formalizam-contrato-para-transferencia-da-rede-catarinense",
-          "title": "Rede Cooper e Grupo Top formalizam contrato para transferência da rede catarinense",
-          "title_pt": "Rede Cooper e Grupo Top formalizam contrato para transferência da rede catarinense",
-          "summary_raw": "A Rede Cooper e o Grupo Top formalizaram o contrato de transferência do Grupo Top à cooperativa. A operação, que envolve duas redes com atuação no varejo catarinense, foi submetida à análise do Conselho Administrativo de Defesa Econômica (Cade) e ainda depende da aprovação do órgão concorrencial e de deliberação em Assembleia Geral Extraordinária (AGE) […]",
-          "summary_pt": "A Rede Cooper e o Grupo Top formalizaram o contrato de transferência do Grupo Top à cooperativa. A operação, que envolve duas redes com atuação no varejo catarinense, foi…",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-21T11:50:56-03:00",
-          "fetched_at": "2026-12-21T13:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -897,6 +921,193 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "d9a94c4ade54b549",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026",
+          "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+          "title_pt": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+          "summary_raw": "Índices futuros dos EUA operam mistos",
+          "summary_pt": "Mercado financeiro acompanha os principais indicadores da bolsa e o cenário externo nesta terça-feira.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:27:10-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "c56a5f65f3b2e325",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026",
+          "title": "Dólar hoje sobe ante real com menor liquidez e dados no radar",
+          "title_pt": "Dólar hoje sobe ante real com menor liquidez e dados no radar",
+          "summary_raw": "Agentes aguardam dados de inflação dos Estados Unidos e do IPCA-15, que serão divulgados na quarta-feira",
+          "summary_pt": "A moeda americana avança frente ao real em sessão de menor liquidez e cautela dos investidores.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:25:39-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "8934c713fe454a9e",
+          "url": "https://www.infomoney.com.br/mundo/netanyahu-tentou-atacar-ira-no-fim-do-mandato-mas-fracassou-diz-radio-do-exercito",
+          "title": "Netanyahu tentou atacar Irã no fim do mandato, mas fracassou, diz Rádio do Exército",
+          "title_pt": "Netanyahu tentou atacar Irã no fim do mandato, mas fracassou, diz Rádio do Exército",
+          "summary_raw": "Nem Washington nem as Forças Armadas de Israel apoiaram o ataque, segundo a Rádio",
+          "summary_pt": "Plano de ação militar contra o Irã não obteve o apoio necessário de aliados e das Forças Armadas.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:24:30-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "850850ad13eb8999",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia",
+          "title": "Ibovespa Futuro cai com pressão sobre ações de tecnologia e temor sobre IA",
+          "title_pt": "Ibovespa Futuro cai com pressão sobre ações de tecnologia e temor sobre IA",
+          "summary_raw": "No Brasil, o adiamento da reforma tributária para março, que segue valendo, mantém a atenção dos investidores.",
+          "summary_pt": "O Ibovespa Futuro recuou pressionado por techs e IA. Investidores acompanham também a pauta da reforma tributária.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:18:07-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "d1e5596c7fba1eb5",
+          "url": "https://www.infomoney.com.br/mundo/kremlin-confirma-cessar-fogo-de-natal-e-ataques-a-ponte-da-crimeia-nao-afetam-acordo",
+          "title": "Kremlin confirma cessar-fogo de Natal e ataques à ponte da Crimeia não afetam acordo",
+          "title_pt": "Kremlin confirma cessar-fogo de Natal e ataques à ponte da Crimeia não afetam acordo",
+          "summary_raw": "“O cessar-fogo foi ​confirmado. ⁠Não há ⁠mudanças”, disse porta-voz",
+          "summary_pt": "O Kremlin confirmou a manutenção do cessar-fogo natalino. Ataques na Crimeia não alteraram o acordo acordado.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:16:47-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "b34bbf22e2449a36",
+          "url": "https://www.infomoney.com.br/economia/lagarde-tem-aprovacao-do-bce-para-ingressar-no-forum-economico-mundial-e-ir-a-davos",
+          "title": "Lagarde tem aprovação do BCE para ingressar no Fórum Econômico Mundial e ir a Davos",
+          "title_pt": "Lagarde tem aprovação do BCE para ingressar no Fórum Econômico Mundial e ir a Davos",
+          "summary_raw": "Lagarde estará livre para assumir sua nova função na organização responsável pelo encontro anual de Davos",
+          "summary_pt": "Christine Lagarde recebeu aval do BCE para participar do Fórum Econômico Mundial em Davos.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:14:42-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "4224031c355d0891",
+          "url": "https://www.infomoney.com.br/mercados/eua-fed-mantem-exigencia-de-capital-adicional-de-grandes-bancos-ate-dezembro-de-2027",
+          "title": "EUA: Fed mantém exigência de capital adicional de grandes bancos até dezembro de 2027",
+          "title_pt": "EUA: Fed mantém exigência de capital adicional de grandes bancos até dezembro de 2027",
+          "summary_raw": "A manutenção dos mesmos parâmetros ocorre até que uma norma final que revisa essa exigência entre em vigor",
+          "summary_pt": "O Federal Reserve manteve exigências adicionais de capital para grandes bancos até o final de 2027.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:04:42-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "21d7f3a72749d574",
+          "url": "https://www.infomoney.com.br/mundo/alemanha-dois-sao-detidos-por-plano-de-incendio-contra-fabricante-de-armas-dos-eua",
+          "title": "Alemanha: dois são detidos por plano de incêndio contra fabricante de armas dos EUA",
+          "title_pt": "Alemanha: dois são detidos por plano de incêndio contra fabricante de armas dos EUA",
+          "summary_raw": "As investigações estão em andamento para ⁠apurar ‌se os homens agiam em ⁠nome de terceiros e quais seriam os motivos por trás dos supostos planos",
+          "summary_pt": "Duas pessoas foram presas na Alemanha sob suspeita de planejar ataques incendiários contra uma empresa de defesa.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:03:48-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "0a0a9c5e8f9ea0ca",
+          "url": "https://www.infomoney.com.br/mundo/ira-condena-ataque-dos-eua-no-iraque-que-matou-tres-iranianos",
+          "title": "Irã condena “ataque dos EUA” no Iraque que matou três iranianos",
+          "title_pt": "Irã condena “ataque dos EUA” no Iraque que matou três iranianos",
+          "summary_raw": "O site de notícias Axios citou uma autoridade norte-americana afirmando que os EUA realizaram o ataque tendo como alvo elementos iranianos",
+          "summary_pt": "O site de notícias Axios citou uma autoridade norte-americana afirmando que os EUA realizaram o ataque tendo como alvo elementos iranianos",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:57:15-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "eb1cda46adbde6aa",
+          "url": "https://www.seudinheiro.com/2026/colunistas/mercado-financeiro-hoje-em-semana-de-natal-investidor-avalia-projecoes-fracas-para-2027-e-adiamento-da-reforma-tributaria-confira-rmjk",
+          "title": "Mercado financeiro hoje: em semana de Natal, investidor avalia projeções fracas para 2027 e adiamento da reforma tributária; confira",
+          "title_pt": "Mercado financeiro hoje: em semana de Natal, investidor avalia projeções fracas para 2027 e adiamento da reforma tributária; confira",
+          "summary_raw": "Bancos projetam PIB de 0,3% e Selic quase parada em 2027; no STF, adiamento da CBS e do IBS para março pode custar até R$ 11,3 bilhões à União",
+          "summary_pt": "Bancos projetam PIB de 0,3% e Selic quase parada em 2027; no STF, adiamento da CBS e do IBS para março pode custar até R$ 11,3 bilhões à União",
+          "source": "Seu Dinheiro",
+          "source_domain": "seudinheiro.com",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:09:22-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "36dfec38b22cc3f3",
+          "url": "https://www.bloomberglinea.com.br/2026/12/22/regia-ve-agro-e-distribuicao-de-energia-como-foco-de-atencao-para-risco-climatico",
+          "title": "Régia vê agro e distribuição de energia como foco de atenção para risco climático",
+          "title_pt": "Régia vê agro e distribuição de energia como foco de atenção para risco climático",
+          "summary_raw": "Gestora criada por JGP e BB Asset destinou R$ 4 bilhões a soluções climáticas em 2025, segundo relatório; para diretor de sustentabilidade, mercado de soluções baseadas na natureza precisa de mecanismos de mitigação de risco para ganhar escala",
+          "summary_pt": "Gestora criada por JGP e BB Asset destinou R$ 4 bilhões a soluções climáticas em 2025, segundo relatório; para diretor de sustentabilidade, mercado de soluções baseadas na…",
+          "source": "Bloomberg Línea Brasil",
+          "source_domain": "bloomberglinea.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:44:38-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
         {
           "id": "7daf5d09c5c89e3c",
           "url": "https://www.seudinheiro.com/2026/colunistas/o-preco-de-adiar-a-reforma-tributaria-julw",
@@ -1134,193 +1345,6 @@
           "fetched_at": "2026-12-22T05:30:36-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "121706c0becf8b0e",
-          "url": "https://www.infomoney.com.br/business/global/refugio-de-robert-de-niro-em-barbuda-vai-virar-complexo-com-casas-de-us-12-mi",
-          "title": "Refúgio de Robert De Niro em Barbuda vai virar complexo com casas de US$ 12 mi",
-          "title_pt": "Refúgio de Robert De Niro em Barbuda vai virar complexo com casas de US$ 12 mi",
-          "summary_raw": "Ator conheceu praia Princess Diana, em Barbuda, há décadas e se juntou a bilionário australiano para construir um resort e casas de luxo na região, que fica a três horas de Miami",
-          "summary_pt": "Ator e bilionário desenvolvem resort de luxo e residências em ilha no Caribe.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "0874952c68de85b6",
-          "url": "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-pode-reduzir-vr-va-e-vale-transporte-advogados-respondem",
-          "title": "Fim da escala 6×1 pode reduzir VR, VA e vale-transporte? Advogados respondem",
-          "title_pt": "Fim da escala 6×1 pode reduzir VR, VA e vale-transporte? Advogados respondem",
-          "summary_raw": "Nova jornada preserva os salários, mas não garante a manutenção integral dos benefícios; entenda quando as empresas podem reduzir os pagamentos",
-          "summary_pt": "Mudança na jornada de trabalho levanta debates jurídicos sobre a manutenção de benefícios adicionais.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "5db0967a98cf6bd4",
-          "url": "https://www.infomoney.com.br/business/global/como-as-forcas-armadas-do-ira-se-tornaram-um-estado-dentro-do-estado",
-          "title": "Como as Forças Armadas do Irã se tornaram um Estado dentro do Estado",
-          "title_pt": "Como as Forças Armadas do Irã se tornaram um Estado dentro do Estado",
-          "summary_raw": "Embora o orçamento geral do Irã tenha aumentado modestamente na última década -- cerca de 13% , os gastos militares dispararam 78% no mesmo período",
-          "summary_pt": "Gastos militares do Irã cresceram significativamente na última década, superando o orçamento geral.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "f872afd60ba8a2ac",
-          "url": "https://www.infomoney.com.br/business/global/rastreador-de-ia-da-casa-branca-ve-emprego-em-transicao-sem-demissoes-em-massa",
-          "title": "Rastreador de IA da Casa Branca vê emprego em transição, sem demissões em massa",
-          "title_pt": "Rastreador de IA da Casa Branca vê emprego em transição, sem demissões em massa",
-          "summary_raw": "Embora o centro de monitoramento não tenha encontrado evidências de perdas generalizadas de empregos atribuídas à IA, dois grupos têm mais risco: profissionais em início da carreira e pessoas que ocupam funções administrativas rotineiras",
-          "summary_pt": "Monitoramento não aponta demissões em massa por IA, mas indica transição para profissionais iniciantes.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "97d3b05f474bfa02",
-          "url": "https://www.infomoney.com.br/minhas-financas/alta-dos-alugueis-comerciais-perde-forca-em-novembro-mas-ainda-supera-inflacao",
-          "title": "Alta dos aluguéis comerciais perde força em novembro, mas ainda supera inflação",
-          "title_pt": "Alta dos aluguéis comerciais perde força em novembro, mas ainda supera inflação",
-          "summary_raw": "Embora os preços de venda de salas e conjuntos comerciais tenham acumulado alta de apenas 2,14% no ano até novembro, os preços de locação subiram 11,07% no mesmo período",
-          "summary_pt": "O mercado de locação comercial desacelerou em novembro, mas mantém alta acumulada superior à inflação.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "46d16b2df09e38b4",
-          "url": "https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates",
-          "title": "Debêntures isentas pagam até IPCA+8,4% após onda de resgates",
-          "title_pt": "Debêntures isentas pagam até IPCA+8,4% após onda de resgates",
-          "summary_raw": "Saída de recursos derrubou os preços dos papéis de infraestrutura, e prêmio elevado já atrai até fundos sem isenção fiscal",
-          "summary_pt": "Saída de recursos reduziu preços de papéis de infraestrutura, elevando prêmios oferecidos ao mercado.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "c6a1c2357899c200",
-          "url": "https://www.infomoney.com.br/mercados/dez-anos-de-serra-sul-a-mina-que-redesenhou-o-municipio-que-mais-cresceu-no-pais",
-          "title": "Canaã dos Carajás: como a mina Serra Azul mudou a cidade que mais cresceu no Brasil",
-          "title_pt": "Canaã dos Carajás: como a mina Serra Azul mudou a cidade que mais cresceu no Brasil",
-          "summary_raw": "Canaã dos Carajás, no Pará, foi de 26,7 mil para 77 mil habitantes entre 2010 e 2022; complexo da Vale já iniciou expansão para 120 milhões de toneladas por ano",
-          "summary_pt": "Exploração mineral impulsionou o forte crescimento populacional e econômico do município paraense.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "db2aaefbfc83e9c3",
-          "url": "https://www.infomoney.com.br/carreira/profissoes-em-alta-saiba-quais-sao-os-salarios-e-habilidades-mais-valorizadas",
-          "title": "Profissões em alta em 2027: veja salários e as habilidades que pagam mais",
-          "title_pt": "Profissões em alta em 2027: veja salários e as habilidades que pagam mais",
-          "summary_raw": "Engenheiro de IA pode ganhar até R$ 28,2 mil por mês, segundo guia da Robert Half; 41% dos gestores pagam mais por domínio de inteligência artificial generativa",
-          "summary_pt": "Especialistas apontam valorização de carreiras ligadas a novas tecnologias e inteligência artificial.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-22T05:00:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "31e62cd9351baf7a",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/jcps-3-empresas-aprovam-r-11-bilhao-veja-como-aproveitar",
-          "title": "JCPs: 3 empresas aprovam R$ 1,1 bilhão; veja como aproveitar",
-          "title_pt": "JCPs: 3 empresas aprovam R$ 1,1 bilhão; veja como aproveitar",
-          "summary_raw": "Investidores têm até 28 de dezembro para garantir o direito aos pagamentos.",
-          "summary_pt": "Investidores têm até 28 de dezembro para garantir o direito aos pagamentos.",
-          "source": "Seu Dinheiro",
-          "source_domain": "seudinheiro.com",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-21T19:53:59-03:00",
-          "fetched_at": "2026-12-21T21:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "1c3784888f9dc353",
-          "url": "https://www.infomoney.com.br/politica/atlasintel-tarcisio-cai-tres-posicoes-em-ranking-dos-governadores",
-          "title": "AtlasIntel: Tarcísio cai três posições em ‘ranking dos governadores’",
-          "title_pt": "AtlasIntel: Tarcísio cai três posições em ‘ranking dos governadores’",
-          "summary_raw": "Mandatário do Estado de São Paulo tem 53% de aprovação",
-          "summary_pt": "Mandatário do Estado de São Paulo tem 53% de aprovação",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-21T19:53:14-03:00",
-          "fetched_at": "2026-12-21T21:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "3e0cbb281c3bd280",
-          "url": "https://www.seudinheiro.com/2026/renda-fixa/renda-fixa-isenta-vai-mudar-vale-investir-em-lci-lca-cri-e-cra-antes-do-imposto-de-renda",
-          "title": "Renda fixa isenta vai mudar: vale investir em LCI, LCA, CRI e CRA antes do imposto de renda?",
-          "title_pt": "Renda fixa isenta vai mudar: vale investir em LCI, LCA, CRI e CRA antes do imposto de renda?",
-          "summary_raw": "Títulos hoje isentos de IR passarão a ser tributados a partir de 2027; vale a pena correr para comprar esses papéis ainda neste ano e garantir a isenção?",
-          "summary_pt": "Títulos de renda fixa atualmente isentos de Imposto de Renda serão tributados a partir de 2027.",
-          "source": "Seu Dinheiro",
-          "source_domain": "seudinheiro.com",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-21T19:09:17-03:00",
-          "fetched_at": "2026-12-21T19:30:35-03:00",
-          "boosted": true,
-          "ai_processed": true
         }
       ]
     },
@@ -1330,6 +1354,230 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "bda7b0858f61b154",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGJXeTBnTWhSSHk4Wk03M241SEpmNmV1aXNlN2JrME1HTGQ5R3Y1TkJKcUZRYlVKMmJjQklocjJGWE9yajBqQW9qOU1JNWRSRWJWYWdkWngyc0Rua2NlcVBtaWhiVXFCcTdLdUwwRXNFa01ILUVvRjJaXzRwTlBlQVVpREFteWJ1MjhGVWxBN1NDMGQxNDQ5blZZRnBwTHdFU0lyYzVQNzRVdw",
+          "title": "Chip do Galaxy S27 chega sem tecnologia que deixa celular mais rápido",
+          "title_pt": "Chip do Galaxy S27 chega sem tecnologia que deixa celular mais rápido",
+          "summary_raw": "",
+          "summary_pt": "Próximo processador da linha Galaxy S prevê lançamento sem recurso avançado de desempenho.",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:28:16-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "74fbc2295db39514",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenllcjh5amtQM004Z2VjTmpfMThiUl80cGc4M0FVZkg3eWlDN0VtQzFvMWtTb2hjRFUtOHNDYkpVRkNEekZ0aVdnNWppV1BDSmkzRW9rX1RpcmRlTlFtZkpIc0VGN3hxXzNJb21CVmQ3SWh0Y2FMLXpTVmNud1oyM0tDSDFyX0lwbjlHS3kwRmZCS2hYVmc",
+          "title": "Da sucata à inovação: projeto prepara jovens para o futuro da tecnologia",
+          "title_pt": "Da sucata à inovação: projeto prepara jovens para o futuro da tecnologia",
+          "summary_raw": "",
+          "summary_pt": "Iniciativa voltada à capacitação tecnológica prepara novos estudantes para o mercado.",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:25:03-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "9568483053699904",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMEU2TDdIQ2U1TjNxSEk0bXlraS05c01BX2V2bmdfNk9GWU8zNXF4V2U4Nk9lc3d2d3c2d1pBWVh3YWNlRFlWMjNLaFBYY2wzY0tFMUxsdEhQS0xGNDJiOTBHcDF1N2FjUkU5bUxYVDJmRzBaRlJfazhUNTVKblZHbUVqcFZrem1pdzdwZjgwQmhubk9xdGwweUNHLWV0Vms0QlBPWVlNLWVjaGdmTlN4UlRNeTVQV0lrM0tTUGlkUUhaZFJJTDNwd0VmNlZYOEp6Rlk3czVXZHY1SXowdkRjQVFPSWc0YkpoVm1rcnllTHg",
+          "title": "Passo Fundo aplica inteligência artificial no atendimento do SUS",
+          "title_pt": "Passo Fundo aplica inteligência artificial no atendimento do SUS",
+          "summary_raw": "",
+          "summary_pt": "O município de Passo Fundo implementou ferramentas de inteligência artificial na rede pública de saúde.",
+          "source": "GZH",
+          "source_domain": "gauchazh.clicrbs.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:08:46-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "976d744c37f742bc",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHhaLVVOSl9BajRIMWlpaHR3UGtFSUVFd0RabUVQc0pFR2plWng3cnFXbmJRYXdhcjJKVGIzaGtKaHRKRTBDLXNKYU14bEMzYWo0REpWR1N4QUhHanVyUFZzRVJTMlRSYjFEajJtNVBLbW1KSUZ4dnIxanQwVVRRcDN6WVlNX3Voem1SMnB1SEFqdDdiVU84YlpqMmNKeWM",
+          "title": "BNCC Computação e IA na educação: retrospectiva 2026",
+          "title_pt": "BNCC Computação e IA na educação: retrospectiva 2026",
+          "summary_raw": "",
+          "summary_pt": "A iniciativa aborda os avanços e a implementação da BNCC de Computação e inteligência artificial na educação.",
+          "source": "Fundação Telefônica Vivo",
+          "source_domain": "fundacaotelefonicavivo.org.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:04:40-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "49a4ae0aa9c173bc",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVDdVMmtfbXFCbEszYnZicndrRHVIa1hsbDNvb2lyY0o1cEloRnloT25EX2dpRFBqbDlOZzBDaEZoMDQ0WE5fVVZHRHVKRGpfSlNrejBsVFhYbU16U0lkZ0lETDRndFpIakcxUFhtVmlmVmFSMzZabmFVWHJtQWtWa2t0enhaR3ZzOUpWX2FNaWl0cU5qYTNvTXlrNU1mSjBQdUttV19ZTEhJTFNRbnd1dldmSUNWc2tDN1pqY0xmOTVQaFFGM3FGR0U4T0lNUmU2Z1I5eV94OFQ",
+          "title": "Alphabet acumula alta de 10% em quatro pregões com novos lançamentos de inteligência artificial do Google",
+          "title_pt": "Alphabet acumula alta de 10% em quatro pregões com novos lançamentos de inteligência artificial do Google",
+          "summary_raw": "",
+          "summary_pt": "As ações da Alphabet registraram valorização impulsionadas por novidades em inteligência artificial do Google.",
+          "source": "ADVFN",
+          "source_domain": "br.advfn.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:58:31-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Brasil Inovador",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2pTc05GNzhRUTFMaUFlRjAyb0FneVoxajd0N2J3Vjl0Z1lMdDZaZGwxTUY2Q29uM1pZR01EV2V4LVdVcVpza3dMODFvTUNoTU9QdlM3MEdBQS1JLVNpREFmeENic0NFZVQ1S2NHdG15UjFzQTNiUTBJUnhYdXpUaDJpSnEweHoxTGk4YTE0dXFMQkp4cnE3SEkyS2FQRnJUN0ZjUWlacVlFUnRhakU4Qk9IdTVhNFVHZ1pET1NuNG5Udw"
+            },
+            {
+              "name": "Times Brasil | CNBC",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUHJOV20tZEFxMXNGcEZ6VmR3VjBPSElfSXYtbXk3LVZzSzRESU5vLWx1eHZMdHFhQXF1aWtzUkZHMWJ2Sk51S3lrTmJReTg2aEhKdkJIcUJ1MUJFWHJmUHpqbmhFN2Z1M2otVFd4RkpkbThiU1U3aWdFM0JLS3lzSGphci02RlptR3h6MVFpNGptYXNhMmpaSzdNQ2gtZVVpd1RIQ3dDXzE0X2E4MkhlWFRJQ0lqQjl5c2pPem9YWUE4UGVpWVd2eFZPcF9hS2g1MFhRMDc3TjVkWnNOblBnVVZSa0FDTzIwWDIxaktDbnpTUVpkakVSVC1B"
+            }
+          ]
+        },
+        {
+          "id": "0c967cd6e33b933a",
+          "url": "https://tecnoblog.net/publieditoriais/como-a-ia-ajuda-a-revisar-textos-e-editar-imagens-no-dia-a-dia",
+          "title": "Como a IA ajuda a revisar textos e editar imagens no dia a dia",
+          "title_pt": "Como a IA ajuda a revisar textos e editar imagens no dia a dia",
+          "summary_raw": "Ferramentas online permitem corrigir documentos, analisar conteúdos e remover fundos de imagens, agilizando tarefas de trabalho e estudo. Como a IA ajuda a revisar textos e editar imagens no dia a dia",
+          "summary_pt": "Ferramentas online permitem corrigir documentos, analisar conteúdos e remover fundos de imagens, agilizando tarefas de trabalho e estudo.",
+          "source": "Tecnoblog",
+          "source_domain": "tecnoblog.net",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:55:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "929b70e1cac7911b",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmpZakZfTHhUUE1CYy1EREZDWXRSWlc2dEN5NU1wSV9uQXB1SERPZlY2VExKanFrelJhOUw5MGhCOW1KSUpTZ0E0ZURDVjdLTkdoSXhwNVNXVkJ0RklNR2FZUHJrci1KNmpxM0FzWVNrUWl6MldhV1NUTXVCQmRMMmtoRWNKSk1mY1Jaay1odTJscWVsZVVzRFlJa1FaNi1tWkV4WEZn",
+          "title": "ANPD prepara regras para IA, publicidade digital e controle de algoritmos",
+          "title_pt": "ANPD prepara regras para IA, publicidade digital e controle de algoritmos",
+          "summary_raw": "",
+          "summary_pt": "ANPD prepara regras para IA, publicidade digital e controle de algoritmos",
+          "source": "Capital Digital",
+          "source_domain": "capitaldigital.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:54:14-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "56c13e0a18f85982",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV3FkYW1Pci1KRFhhcTVYRWRlUmYtNkpqVGpOY3ZMMkpRc3NkSjVMbkZFTk5Gc2xNdi1Oa1EtWlBfUDNpdm92RXpXbnliRzM5c0J6bTJwSS1sNGEzUXBQVk1OWVBHOTRoYVlEcVdndm84X3BiNnZNWmlRWW1JUTE5U19pYzdWeG1MMEN5Q2YzY0pISUhteTVWUXRYc2ptNmtxNGxzeXpVTnlRaWtEMkEwTUxrWDhKMUN0SmVZVzNqUE1VbUt0Mi1nYU44UW9CQlJsTGc",
+          "title": "NeuroComp utiliza inteligência artificial em pesquisas para melhorar triagens e tratamentos de doenças neurológicas",
+          "title_pt": "NeuroComp utiliza inteligência artificial em pesquisas para melhorar triagens e tratamentos de doenças neurológicas",
+          "summary_raw": "",
+          "summary_pt": "NeuroComp utiliza inteligência artificial em pesquisas para melhorar triagens e tratamentos de doenças neurológicas",
+          "source": "UEPB",
+          "source_domain": "uepb.edu.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:31:21-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "74adc196a9cd4dc3",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcHItVTdRYXJXU01ZZGkzUkdJNUNLelJuVGdfb015b1ZoQlB0X2NFQm0tVUlnaUVsT3hKTWtnRl9GUTd0dTlubFpMaEFfdnB1Q1VRTEo2QTc0dW96SHVhUmtkTXBYQU1OTXFaUjk5MTNqYk5NTXdnQlpGSTVTY3hteHY5M2h6aTBVd1NiR25XcENfUkk5UlphNGpYRTB0cW1yamRvNlZCOXBIZXp3S2FvOFQ0eUl5ZXpTUy1qb1kwaGZnTWpyUVpSWk5abmZzb2c",
+          "title": "Supercomputador: máquina do Rio Grande do Norte encalha, enquanto Luciana anuncia outro no Rio de Janeiro",
+          "title_pt": "Supercomputador: máquina do Rio Grande do Norte encalha, enquanto Luciana anuncia outro no Rio de Janeiro",
+          "summary_raw": "",
+          "summary_pt": "Supercomputador: máquina do Rio Grande do Norte encalha, enquanto Luciana anuncia outro no Rio de Janeiro",
+          "source": "Capital Digital",
+          "source_domain": "capitaldigital.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:24:14-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "21de425106dc28c8",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYXBENEZ4bzhyZkF2akZMWnNuTk5NdmFBMXUzTlAtekhVbFY1UlRoTktpQ2VfejRMQldnZjZ6bkZDeWVfNTNOTXJLV1FwdnBpcV9pYjNqdWl4d1MtN3p0M0UtVVRGYWQybkY5VWFXZXNfek9rbjkwYkZvVGZLODIxdlJYRWRRQnUtWGJQODFEVktLTFZtNjJhWkN2V0lTZ1daZUJpdkxYcmMxZVRzSjE5TThpWUdDbFROVEF4WTZ5UjRLVlBiWVFlNS13OUU5elZSQlZIbWRhbXE5T1dja0I4QzZ30gHwAUFVX3lxTFBpTTlFUXEyajk2b1lkWjVMMnJDcVBrQlRYWHNrREN0cmFveGRUdVBvNkxzelloSFNrcy1IVmFIdU1UclVCREptem5vR2ZxLXp4Z01tTGF2Yzl0S0cwZlBOWkRVQmJqY01YSHdrenpndHJRY1k3ZUdDb0U1WHVXaW5TdXdhTDhtb3Zwa055SUowQmVFS1ktRjdfMHdDOGkxTXpWdUFaLXQ5Ni1pNTB3aGVwQUpYUE0xMGpXZXRJRWZEdUo4UGJqV2d1Xzlwa1p6dk00TldmaE9WZVRxOTg1OUZtanZEMDg0enpzR1IxSmtZYg",
+          "title": "Bolsas asiáticas recuam com restrições dos EUA a semicondutores afetando o otimismo com IA",
+          "title_pt": "Bolsas asiáticas recuam com restrições dos EUA a semicondutores afetando o otimismo com IA",
+          "summary_raw": "",
+          "summary_pt": "Bolsas asiáticas recuam com restrições dos EUA a semicondutores afetando o otimismo com IA",
+          "source": "Valor Econômico",
+          "source_domain": "valor.globo.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:18:35-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "cadernomercado.com.br",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWEtPTDgyRWI5Q3V5M0I2R0JENjdhTlFaNnBXcmdjUjdScWFuX3lzclpSODdUbTJrcFNLdHA3SWRVcEVZMGc0R1R3MUVWY2FhN3hDMllSaFNNLWpxdHpvSlRqMzh4cE9uUXY3QlJRUC1ucHcyX21lMkpSUzhOUnRWOTFJY01wdzNPS1Y4dUZuNlFPVVhDZXBYSWFfN0J6eW9OT29jemRnR2dJRmVBZzBnaTI0eFZnNUxxVG9GUkxBdkFGTmVYVHFtYjFmV2pVUkVsMXNEMXkxSjJXUQ"
+            },
+            {
+              "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVN6Z0dfN0tOWUo1Vk56MDdyd1NURWg0ZmZhUGZsX2dGTkJxc2w4d2dxaEZ3Zld3OFo4YUo3Z1Q2eTI4cWtKcC12VHpycTBZM1lDRHlmOVZaRU5CYzU2cjVONmNrQmJqR1NZN19ELWMwSElmdFdUZ1A2VGl6aHhuVkplRmFJcjZVRDM5bUVMWFVjSDNTanc3REhvRVVUNkxWM1FHNU5wb041VUd6aVJ2SXdrQ290VU1sb0NOVEhZN25PeWhHNktHT3R4bw"
+            }
+          ]
+        },
+        {
+          "id": "51968b80fea36fc0",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3I5cDhILVZ5YWctYy1yeTk1VlNNNDNZYzYwQlpLd1lYSHNWc05EVmVhcW9QR3F2d1Q0LXdFWHdNcGNuYUFvZWJuZjBiTTdyZl9BczczNDRIZFY0cWhxZHlNMjFWX2lwZVNKSkRnNjg2NE1IdUVkdUhwWnpKNzFVSm5iMWRCVE8zamZwUndsYlU0WnV4ZGVUMFpHRzhSckNZUHc",
+          "title": "Judiciário terá nova estratégia de governança digital e inovação tecnológica",
+          "title_pt": "Judiciário terá nova estratégia de governança digital e inovação tecnológica",
+          "summary_raw": "",
+          "summary_pt": "Judiciário terá nova estratégia de governança digital e inovação tecnológica",
+          "source": "Portal CNJ",
+          "source_domain": "cnj.jus.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:05:32-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "d6746a91f6d0fe3d",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY0JjTTJ6OHZVbTR3N2pZV01Kay1GamlOVmZsLUV1Tnl5NkZodG9zOWdHbWVMZGw4WUZmc1dXMDVsUXNsZDR0R25EU0RoYlN4ckh6YXdGLVU3ajJZLS1kdjRFNGRtT04xMk9hRFpCcjJETDZJeHNnMktKS1VVdDl2ZnBON1lWNkloTno0RXZna3dlaVptLUtSZWVERy1kQTRJUnhDaVpOQnFubDNQdmp0bg",
+          "title": "Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre",
+          "title_pt": "Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre",
+          "summary_raw": "",
+          "summary_pt": "Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:00:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
         {
           "id": "a81d21fe8f4a96f2",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaEZWSUZtMl95T19JLS1RQmJYMV81OG8zMndWYi03TXE1dkcwbnRSWTRDMHo3UzZFZ0MzMmpYT2ZheFZiTi1OZVRLZmFxSjZNcDJEZm90eE55WUxFZUplOVo1d2p6Uzc5a0pWWl9yQ0x5YkJVbDlIVTBock1XNmZvLUtqVnN4a3hpTFRrUjFmQjk5R2hpR0VBc0Uxcm1hQQ",
@@ -1365,10 +1613,35 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "BNC Amazonas",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0huaHJkd0tlTjdlam9faGZuTWRkcG9iSGRTYUkza0pyWXpKU0ZJc0t3VS1DUlE0VUo1U3RkTnYySUFUaERvX1prMkxtVk4xWUdSTHZjWlBlc000ank4cDNUOWpyQkx4UUJsLVhnN3pzN2VydmNIdGhRZF9JYUMwaTVWZTZIeTJ0X1JfQkVYMDc4dXFNNXFHNlYwWmlueWcyVTUw"
+              "name": "Jornal Portuário",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSF8xM0k3Mm8wVHlnMkhVU2dFOWtvN2NKZGVCWlBrVmhlNDBZa2dLdmtKYUFOX3Nxd0tzcmllOTNMU1pGYVM2dmNUYlo2dXVlZ2hFYWlqNTY4am51SGxZcS1PUEk2eVltbmFtYjBhMmNMaHVkVW1WaGJPdW8tNk5FSld6Y2xSaURJcElNcEN1eXVZQWlkOW5VLXFFbF8tSUN5V1J6amxQZ2EwQ3FteWc"
+            },
+            {
+              "name": "O Popular do Paraná",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSjhmVnR2ZlhFZ3dEcVh1cVNTYTg4X0s5dzdYZ2dpRmp4UnFQTndhRnJTOENHQnRVbXh3UTJQcHBjY2RlMV9iVEJXbk5obC1tMjU4ZU9kSWVoQ3BFdXJYYnIwTkotYi1BTUtHV1lFR1gtTENGN0phdVhSWVRnV1huaHVvMnZPMkJTcjRrTUJieFRIZ2lWOGxQVk9VS3RXRkluVURnN3Ffaw"
+            },
+            {
+              "name": "Blog Edmar Lyra",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVW8xVXcwNXBaUm5RS2tSVFNmS29YOGRpc09ZT3JmVnFwZHpxSkZyZjQ1QnhYeVFfcUpXeXY2YVJ1X0VUM0pHSnNmNUNsc3plNWxscGJQVGlBdlRkdGxxdzMwcDFzcm9HS2FHZFZhRHRtMVhTLUhTa1BTN1N0YUd2SmNmNWlEczlCWkRkMHRtbklyVVlV"
             }
           ]
+        },
+        {
+          "id": "f21bf215202b09c3",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnJiMkptNk5UaGV1dWNFWlRqN05hZGQ1MEFwU0hOQ2xJdDMzVE5DN2FvSHJYbmx3aW4zTFFVdzlxMEJhSWUyY1BVUDRXZ3kwVDh5a1ZSM2dxbjMyeFlZelctVGRKd2ZHSUoxQUxKaTc1WnZHMGk5U1p1dnp3MVJhSVROZ01pY1NFWnFMTmIzamlPaFctamVhQ3dRNFZpZkZwbmtTcWViU1dpRXU1MWpFU1Z1a9IBuAFBVV95cUxPYTljLVpvckkxMEJma3lUaWZ0VnRHTGx0Z2RpVUhORTh2dWpEV21FdGttRHhoaTRNYUF1OWc1TGI3cFdRaDEzUlp2c0RVUmJOZ0I2Nl9KcExmOUw5MDhOckhmT0hxckNkY3FVSmhwZU0tLWRieXVHaGliVU02ZElaS2FWSWRYN2tERHh5bmdBd0g1VXEwTzhscWZqQU1IVWJMZzVMdnU3dXk4eEUtdlFaUHNlb3BTdWxX",
+          "title": "Rolex notifica clientes sobre vazamento de dados na Austrália",
+          "title_pt": "Rolex notifica clientes sobre vazamento de dados na Austrália",
+          "summary_raw": "",
+          "summary_pt": "Rolex notifica clientes sobre vazamento de dados na Austrália",
+          "source": "Estadão",
+          "source_domain": "estadao.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:00:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
         },
         {
           "id": "13f651084769070d",
@@ -1405,16 +1678,16 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "Brasil Inovador",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOThxZEhTNExrT0k3aEEzWms0LWtYVE9tSnpjNHQ3MGc3Q3oxc0I4LUkzZjZnT3Z1aG1yX0ZGS29ZRS15STA3bjg3bUUzbnlYMW9BMGJ0bi0tbzVjY21ON1Fvbm43UEFaWGs3R1dvQUpITFUwVFRaS2xPNUstV0g2ME9rbF9FS29QUWdJMDV0SWcxWUllUk9kaUpJbTlUcFZWVG5pbDVUaEgtNVE2X3RkS28zYzRGaVMwdEZwMQ"
+              "name": "Revista Soberana",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1RvN1VSNm9XNFZyZFEyQkVGcGIyVEtzMGFkUDhpU3poV3NYelQ1aVdKNkR5ZXUxVVJLemlHYTNwcjRCdHJnRVRoTkJER1FkM3NVc3h6RUZjZUhlNTJhdHlZTEQzQzQzMUhZWEtHUlBLc0JKdnNxaXJ6Z0UtdXhOOGxfanZqTDZ6cDVUWDZDOGZ5S3BpejFHaUZrMUlmeTJBMXhhOXpwV194SkJmcE45SzJLWHh4dUZQVHlwckNQT3g0QXcwRmQ1a3FvQ2NaUUdrczY4"
             },
             {
-              "name": "Goias.GOV",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkthMHpQWENJdW5OZEhhZ2JfWE0zcS1LNXRnT2FtOVNpYVRqOEZFbVBXR0dlZXFDYjFUODZSR240emRkQi1ZTzBNX01LeUw3ZVpXZ0FkWkNNaHJXLUVUVFdud3R6b1F1My1nZEJRa2lTRS1hb2QwcDhSQmpkSkdOMFhMY1dETnFUMHFQYUR0bl9xNnNpMERQRmk2TndsN3RVdnJzbElPYTMycm8tYWp4VzZzN1cwUWw4VVprdXF6SGFWNzktb3c"
+              "name": "Agência Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcTBvalA0VzZzNTlrWG1iYjd3clk4S1JpaE1RMjdVV0ZpbHdJODZ0WW9vM2p0Rm1acUpiamJ6X3o3a2NBYnp6UDZ1NmRSVE5FcDUzZTlKeXJ1R284TEEzRndwaGF3bTQxRS1KemIzWVlCYk84cnBYMjU4QVdrRmQxaXZBTGF2VWZwSm1NN3JZODhGMDZyNTJ3MlA3S1QyYVZkMnIyT3d1WGpfdmZPRzBzV0xtVE4wdUdTSjRB"
             },
             {
-              "name": "Diário do Poder",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNVhmMW5DWG9CdnlCb2Fqb2JTUkpPa0pQZkZPOUdSTlRjZWpBNEFUVTRlVldqcW5NOGk1b0Njd1BpU243Q19DMFFpam51YlNmeUVjOFJjZEpRRjZwRi0wVmUxeW5BOVVldVhFYThtOXF5RVN4RHdsbDJMUVBJWnN0ZWVGTTk5OHI3QnJlMEJBWGF0RS1hZUE1SmVxWWdNSW1DOGs4Yl9SYTRjbm9OVHVUVjBnVXPSAboBQVVfeXFMUGJmdV9GVWF1aEl3dGF0S0JJcVNUMlBYR3JkR0g1aDdpWlBxeVJWVGdMRC11Q044TGY4MW04NWZYcDhFVEVOWkQyNl9uTGhxUlhpemhnRmxWM2s4R01VQ3hMVmxGWlB1Tk1xTmRfT3hidUhveUNMOXBHdEdWbGFiMjBzNERBRFo4a0QzZWdPMXctOUZhZmU2WFlZQTNfTUlTS0Y2cHd4a3huWmZhVWZhN1NQWFd4TzBxS0Jn"
+              "name": "Portal da Câmara dos Deputados",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONjBmQlpiTmNzbzBIYWo5dXpjcFRGSmNBU2ItQjNDeWloZWFWUkFualFZWUp1WmJNTDMyZ29UT0xaRklTdXJuc1c3ZUh5bmpVQ1ZJR3h2bFFyNWJ6cEJhUzZwVTIwWFpSWGNrc3pGRnlReVdkcGRRRG14NVRTRV81eXpoTmRocnhTUm9DMGJBN2QtaElDQXJuLVZqUUI2WHpsdHZ1LXF1RzlKTzVDWGswajRqUzF1U3ZpdHNiZGdCS25waWdpVEdrR1ZneUV1d2NBR0t2NQ"
             }
           ]
         },
@@ -1498,14 +1771,14 @@
           "lang": "pt",
           "section_id": "tecnologia-inovacao",
           "subtopic": null,
-          "published_at": "2026-12-22T05:34:45-03:00",
+          "published_at": "2026-12-22T05:34:07-03:00",
           "fetched_at": "2026-12-22T07:30:39-03:00",
           "boosted": true,
           "ai_processed": false
         },
         {
-          "id": "ce8004643d53cbbe",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1BzWDVUTDBTbWFORFZLSVA4TE1LVThkWXMzTFZ0ZjlFbksxQmtDUUU5QzFKREpaMVR0cVdyMkVfTFhQYWgtTmoybFF3T2IxaU45cHZxbEFiS0c3VHBfNnA4cXdhSmVkTW1Db2Z0TWZLaUlqNzRKNWt4Vi00Nlgxb2pjZ3RsSUVSdzhtZU9vTlc4OXpfanhQUzBiQWFEQ3lwSFEyR3hVSVpNQ2J3WEJZUlFzdHAyWmvSAbwBQVVfeXFMT3BSaERTSC02eGZPUlg3a182S1NKWkc5dlpPWDBWREtnQkJVM3B1N1VaX2FLcFR1YjF5Z29GYzdWRGk5WmZjZjJrZ3Y1Uk1xZmpGaVFzMktEU2JmSkRfLWRzdjVqYnh3ZU96bE53NkJFcXdQcUZBWUVBUVRRUWxLZ3Z5aDBYZVJScGphZlduLTBHVzh2NkNtZ0gycjl4SUVoTlJxQXZDM0pHQ2hnQURkUC1ma3Z6WXdlbnZvWXc",
+          "id": "b74e76d2d4498bbf",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblJ4UnB3RXAxcVZTcDNRYU15UHVZcGt1WEhnbTJSS0k4U3EtNktRM1lsMW04dnVuUTdPaGRxREVSMmJVV3o0NUp4ZTJQTU1nOEZPbVZwc2RRSHM1SVY2SG13X2xfeWQxVVRhc0RqcG9oNzB0ejdiX244dWRjU1Y0azZ4RnkwLXVsbFctMElFbW0tcmQtVDhBcm91cFhfaUxwQ3A5SGVKb0pSWE9SMFNzZUpRZkdneFB1NmpmRFNTZHR0UQ",
           "title": "O freio de mão do Brasil na corrida da inteligência artificial",
           "title_pt": "O freio de mão do Brasil na corrida da inteligência artificial",
           "summary_raw": "",
@@ -1515,22 +1788,18 @@
           "lang": "pt",
           "section_id": "tecnologia-inovacao",
           "subtopic": null,
-          "published_at": "2026-12-22T05:30:00-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
+          "published_at": "2026-12-22T05:33:40-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
           "boosted": true,
           "ai_processed": false,
           "related_sources": [
-            {
-              "name": "Brasil Inovador",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWR3OGwwQm1uMXRmUzFRVEx1NGVUb2xqTXdxRXRjb2x4cHBUeDFfM2lmUURqS1BCWjlka2VONXctMnhSeHJDM0FXOEJwV1lfd2I2TVotbnhXdWNpZi1PNFJhSnZ3TnBXdHVUcFZSYS1UUldjdzdrdm94U2x5QTE3M3Jpa0FWQ3ZnWmVTZHJVb052QmJaNl8tSEVyS21xVk5aVWY0VHRXWmtQN0hxODhOM3V1Mi00UGQ4T3RMZw"
-            },
             {
               "name": "BBC",
               "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GdEFkSms1aFlnS1g2MTcwbnViOXJCZlZYOEU0UXFLR0dGS2lET3ZJcXJuN2ljWElna2ZTaUptWUhLZVNMSUYwYTl3UE92N3o2YUtWQmpQdUVNZGtYY3Q4SUd0c9IBaEFVX3lxTE9ubWJYR213Z1NOWElhZ2pleGhNQUVMaTBNY2d5QmZseVpYeW83TzYxZ1k2Mjg5aGRkbHNudnNSeERCbDF0WEt5YlJHYS1YVFZHWkkya0Y3Q2h5QjVtbFctZURaUEQ3bUs0"
             },
             {
-              "name": "Comunica UFU",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOblloOGF1V0dacFl6STZTaUtDTF9VaWJaVjZhY1h1LUIwOTBtY01kTmFvS1pCektkMHgwMU1XN0lpbG03WW5VeTl2TldORldlNUxsSXBMRjgwRzBNQ2YxR0JBTGZ6Z1h3MFBkaVRWV1FkbHJQVy1MMy1MMlhTRU5uMERadkVGNzNwNkhLWXZFSGllNFNtWHd5aDd0akRaVVNKMl9oRGtnOTNkZEV1SHpaVFBSZmwzMTdhSUxVbw"
+              "name": "Brasil Inovador",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFVLeHJqU1FJOUlEMDUyVlctV0YxYnBoV05NTzVCQjJEOFBuUGQtVWZDQWRybHlWVmZwUlhYaldBbDVLUzJwRXlManlqQng1VUJVeWpyaHZEWmNFRVlaVENvSktadzBKdWRwUkR5dGZTYUhlZHhEQ2pxeTI0YlN5YWZJTTFTR3drenFPU1BzRnQwczdiSFZYVFcxV3pnd21VQWNDY3FNcnBRaWlFWDVhdlR1LXhHb24wcWpPNE03dw"
             }
           ]
         },
@@ -1567,263 +1836,6 @@
           "fetched_at": "2026-12-22T05:30:36-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "e850ae1a0df4d7c5",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtOXdpak1SSjVUUEs1Ykp3endpQWJnSVZZeVV6ZjhlMGd6MlZuM3VsWmU2dXFkYnlBODVIQU1HeWZxOVBGYU1OaVBmTklfcGFrWVo2MHhHb1dfYzZtNnR5UHdzNDhhcjZ1NlZLaVI3aW1RUTF4T244",
-          "title": "Agência italiana de cibersegurança alerta para aumento do risco de ataques durante os feriados",
-          "title_pt": "Agência italiana de cibersegurança alerta para aumento do risco de ataques durante os feriados",
-          "summary_raw": "",
-          "summary_pt": "Agência italiana de cibersegurança alerta para aumento do risco de ataques durante os feriados",
-          "source": "TradingView",
-          "source_domain": "br.tradingview.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:58:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "78678acb1798ffa3",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2pTc05GNzhRUTFMaUFlRjAyb0FneVoxajd0N2J3Vjl0Z1lMdDZaZGwxTUY2Q29uM1pZR01EV2V4LVdVcVpza3dMODFvTUNoTU9QdlM3MEdBQS1JLVNpREFmeENic0NFZVQ1S2NHdG15UjFzQTNiUTBJUnhYdXpUaDJpSnEweHoxTGk4YTE0dXFMQkp4cnE3SEkyS2FQRnJUN0ZjUWlacVlFUnRhakU4Qk9IdTVhNFVHZ1pET1NuNG5Udw",
-          "title": "Vivo lança Hub de Agentes com Google para ampliar inteligência artificial em PMEs brasileiras",
-          "title_pt": "Vivo lança Hub de Agentes com Google para ampliar inteligência artificial em PMEs brasileiras",
-          "summary_raw": "",
-          "summary_pt": "Vivo lança Hub de Agentes com Google para ampliar inteligência artificial em PMEs brasileiras",
-          "source": "Brasil Inovador",
-          "source_domain": "brasilinovador.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:30:07-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Diário de São Paulo",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelF4Y2NVdGlnZ0ZaYXdIeGRPQ3VSY3pKTDhuNy10aTY0eldGM3MwMkZXUlhJZXBGeGFReE1OYXFLRWFKN0hvWlNkQUo3akxfOGVYR3NnR2RYUFJ1Z0dNc291WnUwaUlJU0FONXVNend6TVhqOUlCR1ozZWF2djJZNjJucFZFOTV3V3RqZnV3RE02RmRqMzJqdklBUy1vLVR6M05OQVpkd2plMGpqRkxUSXdVamd0bmdUc2w5SmNySkxGb3BDcDByb3JMQkc1bVBsbHZuS9IB2gFBVV95cUxNVGt4b2JZdTdKTHhPbTBQQ1k2bHBPOWVCZ2cyT2NabWNmRWhCc2JaOXJsYTFya0loN043OUxCSWlMVDJLMTBJNi1jOTA2dFF0SEdySXJxYUozOHh0Z1hqMHdJak5JSTM2cy00WE45UnRDUlFtSDN0R1BNb19Qdnh3T2lYLW1FdlVNUXFDdnItM3d4WnZ3TW8tZ2tUUW4wTGVPdUVkbVhYenUtdFdmOVhFRkdWQkZIUlBBM3BoNEhMamlJcXZlR0NHSnpYaHpRSnJPN01mZW9fZTZOQQ"
-            },
-            {
-              "name": "Portal NN1",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXFVU3dhbUpSN2hEd2s2dzBBUXU4RExmeFNGRFgxc19xS0tSbThScjlhbkRTTUJWZjhtM2ZDX0Qtc1Y0T0hYWTRseldTbUVXYWQ5OTVsX3RLbzc0Snd0dEhTZG5mUkhrb2twWnFSdk1LRFM2QnIyWV83REEwbkFGVlRxM2Fta2lrRUwwQ0ZQbV8wVF83REppdGx3eFdHWWRyWkExWnlZVmV0UUxyOTNZaDEzTTBoLWpwT3VrTU1QWQ"
-            }
-          ]
-        },
-        {
-          "id": "3f70bee8f7438125",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkYtV2p0QjRwc2d6UGhvTGNzMjFWOERTZjhUMUl0M3lPQ0FENjJ1b3ozQUFkVm1BQzlCcklab2NULW04ZF9xZElSak9peVdFNm5tY01wZkZkbTBtUXh2N0pOY0FVcW5YRTFSS2w4UkR5QkdKWnJvUk44OFIyZjBGWFZpcEVpQ3AydTBTbmNOLS1JblZONS00S3ZkZER1RlhMeHk3V196aVdSaFhWNEtuUE1lVXF6cEdDci1nd0xVc0fSAcYBQVVfeXFMT0xnWjJHWFdDZlNUbU5lMWl5cUE3SmpBT3A3VUFHQ1poQ2NFYVl4MUJFQktyOUo5WFc1YkhnMjhTT3EydXQtcmhSOTlMZHRycFZDTFJidHZaTjNUV1BJYmdOV1R6UnpNM19PcjllVzhNbEx1NDIxMUVuaWI4dDNOazExWXN3S0hjcmRXQURPcFktVGVLVWprb25xVC02STNKTnlMN3M3X2dldEw4N0U5R0w3eEVzVFpCSlp0NWZzV0VybzlDMXhn",
-          "title": "Austrália alerta para ciberataques com IA que imitam suporte técnico",
-          "title_pt": "Austrália alerta para ciberataques com IA que imitam suporte técnico",
-          "summary_raw": "",
-          "summary_pt": "Austrália alerta para ciberataques com IA que imitam suporte técnico",
-          "source": "Tribuna do Paraná",
-          "source_domain": "tribunapr.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:06:00-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "cf47571d50ee9384",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbF96NWR5dHVrNGZJYklELW9NNWpWVFlVQUF3SWhBdkhKU0J2dmdBVF90WUo2UVd5RVk1VXFKUXBaOF9Zdm5SeEozWHVpMjB0X1E2S1phOE45U0N0RWwwY05EOWRtRWM0NUlCbVZoWVJpOU5hMlo2RW9tOTZGSzhiNzV0Q3B5c0lDSTNMVlYxR0M0dVRwQ3ZQaFp2dXJ3c29UaTk2WG02UTBXMG92VFlCcHYyZUxWaHRQZDZhVmxmNmFpRXZWR00w0gHMAUFVX3lxTE4wQzZ0dlctUS1BZDRSUzR3ZXgyVXpsYnNCMXBYX0RlWThPWUZxdWpzb2hnVHJSY1RRdVp3bzhtQzVkVUdaaTBCWnRfR1FIVFFjUndKeC1pT2J3bW9CU2RXYTFNVXNza2JtOW1ieFJhZDhpMlVvWnJaSUhnNk0yTFZtdTlibjBZMHRtNl9XRE9xd0tES0hFalFCYmFPbm5qWThscE5fLTFJeFdmdHBvamgxRExVWk84bk1fRUlsc1lDQVdRR2ZhN2NRNEQ5MA",
-          "title": "China ameaça reagir às novas leis de exportações de chips de inteligência artificial dos Estados Unidos",
-          "title_pt": "China ameaça reagir às novas leis de exportações de chips de inteligência artificial dos Estados Unidos",
-          "summary_raw": "",
-          "summary_pt": "Governo chinês declarou que responderá às novas restrições impostas pelos EUA sobre chips de IA.",
-          "source": "Jornal O Sul",
-          "source_domain": "osul.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T02:37:30-03:00",
-          "fetched_at": "2026-12-21T21:30:35-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Plataforma Media",
-              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU1ZwYVN0anNJX19nLU16Nk5qMDFQSVFxU1BmVTNJRlNwTlZEdXhNRkhDb2lRQmNGRE5oODZCTDFqVGM3VEJVek5GR3VCNWdfYjk4VXMzdk1WdW1fNlh6UllHVmxFTHJvT21oYnNkWlRSc2dINkZjejJHOW1vRlZDamNzYUl5TTRwTU5YX2Z2VlJwQ2RXcTFNWmVsZ3BYWEFxRW5RRmN2MDN4SE9jQTBUS2J4X2lDZ0xGLUNnazBjV0dndGRMWUtOMDZEMGdwLXRVQ1R1WnV5RTVEcEw3cVg4N3pPMi1RTW9KWnBSWE5R"
-            }
-          ]
-        },
-        {
-          "id": "fc520327d27126d1",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWEtPTDgyRWI5Q3V5M0I2R0JENjdhTlFaNnBXcmdjUjdScWFuX3lzclpSODdUbTJrcFNLdHA3SWRVcEVZMGc0R1R3MUVWY2FhN3hDMllSaFNNLWpxdHpvSlRqMzh4cE9uUXY3QlJRUC1ucHcyX21lMkpSUzhOUnRWOTFJY01wdzNPS1Y4dUZuNlFPVVhDZXBYSWFfN0J6eW9OT29jemRnR2dJRmVBZzBnaTI0eFZnNUxxVG9GUkxBdkFGTmVYVHFtYjFmV2pVUkVsMXNEMXkxSjJXUQ",
-          "title": "EUA aprovam novas restrições a exportações de semicondutores",
-          "title_pt": "EUA aprovam novas restrições a exportações de semicondutores",
-          "summary_raw": "",
-          "summary_pt": "EUA aprovam novas restrições a exportações de semicondutores",
-          "source": "cadernomercado.com.br",
-          "source_domain": "cadernomercado.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T02:23:09-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVN6Z0dfN0tOWUo1Vk56MDdyd1NURWg0ZmZhUGZsX2dGTkJxc2w4d2dxaEZ3Zld3OFo4YUo3Z1Q2eTI4cWtKcC12VHpycTBZM1lDRHlmOVZaRU5CYzU2cjVONmNrQmJqR1NZN19ELWMwSElmdFdUZ1A2VGl6aHhuVkplRmFJcjZVRDM5bUVMWFVjSDNTanc3REhvRVVUNkxWM1FHNU5wb041VUd6aVJ2SXdrQ290VU1sb0NOVEhZN25PeWhHNktHT3R4bw"
-            }
-          ]
-        },
-        {
-          "id": "35214ec26ab5b195",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV3hkY28xQ3ppQlZiZDhXUTFFNTVkbVlIR1NLd29STjV4a2c2d2JCTUVOS25Md0tZakdrelNFME03VUl6UThaMi0tWG5LX2p1aWoxQ2lJQ0pzRXF3eUtxNzZOY2RweTRhWDgxRGVJMEdTUU9JUUI4SXA4RmVaYTg5YXR5d0lGMTFCeFBWd0hDWjdKRmpra3pZUDdZWWMtb0NDVmNHalZpUldiSkNyUzVEOXZCekx1bDhUaGk5MWdB",
-          "title": "KPMG aponta cibersegurança como maior risco ao crescimento dos negócios para CEOs até 2029",
-          "title_pt": "KPMG aponta cibersegurança como maior risco ao crescimento dos negócios para CEOs até 2029",
-          "summary_raw": "",
-          "summary_pt": "Levantamento da KPMG aponta que a segurança digital é vista por executivos como principal fator de risco para os negócios até 2029.",
-          "source": "Brasil Inovador",
-          "source_domain": "brasilinovador.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T00:40:05-03:00",
-          "fetched_at": "2026-12-21T23:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "974a6148ab957275",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlBGbzFmT2gyNFdKTXZOT2Q0ZjlLRjJBTDRzMi1yLWpPQUpNdWtNTTZWN0pVTUgyYWtrQlY4MkNMSGNZWmpWVk5vRHhsVkxmRGhKbkhVUVFqUi0xX3U2T0NvSDc2Y3dlQmhnWEtDUGJibUdGLUpOX2JQV1FLREYxMi1ldUhzLVlxd3drVVNkeHlqUUlVOU5jZzNGelVLWW5Ua0xXbFFURExnMzR5MjFhQ1hhQlNjVUpaRUFWMktLLVFqODNuRGo5LTNXRE8",
-          "title": "MBRF identifica mais de 2,5 mil oportunidades de eficiência com Inteligência Artificial",
-          "title_pt": "MBRF identifica mais de 2,5 mil oportunidades de eficiência com Inteligência Artificial",
-          "summary_raw": "",
-          "summary_pt": "MBRF identifica mais de 2,5 mil oportunidades de eficiência com Inteligência Artificial",
-          "source": "Portal Revista Kdea 360",
-          "source_domain": "revistakdea360.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T00:15:19-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "e6432c9e6803edb6",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWmlwZmpXTlRoa0x3LUViczNNSFUwRDJpNU9fMUpDVk9hWDVxbnF1N0ZHa3pHV2xld2hIZlNMdEt0TU9mZHhMSEtWSnZMUDd4YTcteVY5R0dQejNqZ09ESF9fcDRqY3Nkd2pBcDVvaXZqcnB0SkpBSHR1UHJ6cWEwQWVZdWtyZllCNzhKMWc1OXNvMXJQNXVtd3dNQzNGaUp4N051dlFseUY0X3IwR0NSTW1KVk9pWHBySUdKSDR5b09ZVm0yTGJqX1haSjcxYllkMDA3Ql9oMjdhM1ROdnZEMzBPbVZzVlRVZmRYUy1GQQ",
-          "title": "Prêmio Nacional Justiça em Foco: Igor Morais Vasconcelos vence por atuação em Direito Digital e Inteligência Artificial",
-          "title_pt": "Prêmio Nacional Justiça em Foco: Igor Morais Vasconcelos vence por atuação em Direito Digital e Inteligência Artificial",
-          "summary_raw": "",
-          "summary_pt": "Prêmio Nacional Justiça em Foco: Igor Morais Vasconcelos vence por atuação em Direito Digital e Inteligência Artificial",
-          "source": "Coluna Política",
-          "source_domain": "colunapolitica.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T00:06:04-03:00",
-          "fetched_at": "2026-12-22T05:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "b2ce1e468fcb5344",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSF8xM0k3Mm8wVHlnMkhVU2dFOWtvN2NKZGVCWlBrVmhlNDBZa2dLdmtKYUFOX3Nxd0tzcmllOTNMU1pGYVM2dmNUYlo2dXVlZ2hFYWlqNTY4am51SGxZcS1PUEk2eVltbmFtYjBhMmNMaHVkVW1WaGJPdW8tNk5FSld6Y2xSaURJcElNcEN1eXVZQWlkOW5VLXFFbF8tSUN5V1J6amxQZ2EwQ3FteWc",
-          "title": "Inteligência artificial generativa na otimização de pátios portuários",
-          "title_pt": "Inteligência artificial generativa na otimização de pátios portuários",
-          "summary_raw": "",
-          "summary_pt": "O uso de inteligência artificial generativa surge como ferramenta para otimizar operações e fluxos em pátios portuários.",
-          "source": "Jornal Portuário",
-          "source_domain": "jornalportuario.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-21T22:30:31-03:00",
-          "fetched_at": "2026-12-21T23:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "10c4c087d44557f7",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV3ZYQlhJYkVSbjZwZDFMVWZwTHFQRFZCWnlkSXdJZGJYdVZSajNoenA2Y0lUbktDWjlJR2RpdU1IT3BpWmN1UTM3bDltaHR1OW5RUmRHcGtNZEIwcExlekY3MVJYOTF4Z2U5bExqcGp3WjZZQWtPVEwyNmtDdFFzU01UVFh1R2gxZXV3M1JiUnotVHBaaEFKNXg4MGRfUVRGRXdyX1Fxc0JpNDQxUGp3X1l0U0pJTnRYRHdkYXcxS1doZEljZFlmclptVXnSAdIBQVVfeXFMTXBpNm4tS2JISEp4TmVxS0hHd2ZacDFzT0pUMVdTLThHQ1dKNWpTeUJ3cm5qMS1kT0xTREdsUGZvcjBWUVlEcWc1Y1BIZmJnQTR0X0t3Q24xRkNBMUloV0hPaHFqRzF2RVlWaXlGVGNYWEQxZzlBUVY3SHYwNVZYR3FEejNMV25RTDMtbGRwUUpFMGF0TTktZ205OXRleHUxRE8zMGduZzRncDRCRzRpcDlQS01GOVA2dlZkRm43WkprMklSVTZLcFpMTENfSnZ2M0tn",
-          "title": "Data centers de inteligência artificial no espaço: melhor para o planeta ou um experimento arriscado? Entenda",
-          "title_pt": "Data centers de inteligência artificial no espaço: melhor para o planeta ou um experimento arriscado? Entenda",
-          "summary_raw": "",
-          "summary_pt": "Especialistas discutem a viabilidade e os potenciais impactos ambientais de instalar estruturas de computação e dados no espaço.",
-          "source": "Jornal O Sul",
-          "source_domain": "osul.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-21T22:05:11-03:00",
-          "fetched_at": "2026-12-21T23:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "9fe4b7cde173be0b",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1RvN1VSNm9XNFZyZFEyQkVGcGIyVEtzMGFkUDhpU3poV3NYelQ1aVdKNkR5ZXUxVVJLemlHYTNwcjRCdHJnRVRoTkJER1FkM3NVc3h6RUZjZUhlNTJhdHlZTEQzQzQzMUhZWEtHUlBLc0JKdnNxaXJ6Z0UtdXhOOGxfanZqTDZ6cDVUWDZDOGZ5S3BpejFHaUZrMUlmeTJBMXhhOXpwV194SkJmcE45SzJLWHh4dUZQVHlwckNQT3g0QXcwRmQ1a3FvQ2NaUUdrczY4",
-          "title": "Câmara dos Deputados adia votação do projeto que regulamenta inteligência artificial no Brasil",
-          "title_pt": "Câmara dos Deputados adia votação do projeto que regulamenta inteligência artificial no Brasil",
-          "summary_raw": "",
-          "summary_pt": "A votação do projeto de lei que visa regulamentar a inteligência artificial no Brasil foi adiada pela Câmara dos Deputados.",
-          "source": "Revista Soberana",
-          "source_domain": "revistasoberana.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-21T21:40:08-03:00",
-          "fetched_at": "2026-12-21T23:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Portal da Câmara dos Deputados",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONjBmQlpiTmNzbzBIYWo5dXpjcFRGSmNBU2ItQjNDeWloZWFWUkFualFZWUp1WmJNTDMyZ29UT0xaRklTdXJuc1c3ZUh5bmpVQ1ZJR3h2bFFyNWJ6cEJhUzZwVTIwWFpSWGNrc3pGRnlReVdkcGRRRG14NVRTRV81eXpoTmRocnhTUm9DMGJBN2QtaElDQXJuLVZqUUI2WHpsdHZ1LXF1RzlKTzVDWGswajRqUzF1U3ZpdHNiZGdCS25waWdpVEdrR1ZneUV1d2NBR0t2NQ"
-            },
-            {
-              "name": "Hora do Povo",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGJWQWtVWVJ5azFRTXRpOE1TdnBJSWpLenpCSkhSWEY0aFE4bjJSVXhicHNUY1dpeHNlUkdPcS02S25qa1hvUTV2cEU4Q2oxZ3lxd2F0MWNCa1E5ZWxoY1JLX0hGS1poZzB3SjRCTUxHYURIWWJkM2NkZGRIRlRRdzVjaGRBU1lfbTc1Sjc1Z3hDM0NsMnlwY3JWbEFKZWF0bFVGdGpETQ"
-            },
-            {
-              "name": "Contraf-CUT",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGlzUWVCT0xIU0N1aE9mcjdYMUNZdkp3THhqYUMtbEpQWmJVdkVkLWY0aThaTzlfOVh2MEttb2llRF92NlN4THNYNVktTUFQaGZlZHZmYm9lUTFhUnhMX2F3ZjFneG50aklXRjJ2SmVadTF0S2pOY1RJVXkxX1FpcU1DeTRCT2k4Y0NqWl9mOFhRb1Y4dFM5TG43d2ZNc2FteFhkSkVUSkJxTDhUallHMGdncWlaNWVkd0E"
-            }
-          ]
-        },
-        {
-          "id": "c19c5ced3fc2cd47",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2NPZDBZVjdkX29ZaU1odDFVM2JJZUp6VUZRbWg1eFlhbEdfR1FTR3dUcTFzQkxFWXFvcUdXRTFMOFd1dUh3aUNCZ1poSDdVN1Frak02Wmt2WGU5V1ZMNV9NU0pLNlVYUVRnYXZ2U2VhblJvM19fVjdFUVI2S0hRcDZLUml4bndVU0U5NFlwUGR3ck8zQzFCTExvMFk1MVdLUE9MakRRbEpjRmFHYi02aEtKbG8xd1U",
-          "title": "Regulamentação da IA, misoginia e MEIs: Câmara empurra votações para o próximo ano",
-          "title_pt": "Regulamentação da IA, misoginia e MEIs: Câmara empurra votações para o próximo ano",
-          "summary_raw": "",
-          "summary_pt": "Regulamentação da IA, misoginia e MEIs: Câmara empurra votações para o próximo ano",
-          "source": "Brasil Fora da Caverna",
-          "source_domain": "brasilforadacaverna.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-21T21:00:01-03:00",
-          "fetched_at": "2026-12-21T23:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "beed726efa84e332",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQazltU1FvV0dabks2aFNmMGhEZVA2eHhGeUJUY2x2dE9QakEyYW9JYTdYdnR4c21vX0tyYU0yQVA3ektMQ2VMRzdIZHBfdk5rOVZOYklaVlFBYWpPLXlHR215QU5TR1ppaTJJdVVfNzNiVHMxTUZXN0p4SXFEbUQ3SVh2ZVA4ajJqeTUtcW1lZlE5MG1PM3BfZTREbXNUdXoycVM1UTdPYy1CX2Z0UUE",
-          "title": "Muse no WhatsApp: o que a inteligência artificial pode e não pode acessar?",
-          "title_pt": "Muse no WhatsApp: o que a inteligência artificial pode e não pode acessar?",
-          "summary_raw": "",
-          "summary_pt": "Especialistas detalham quais dados pessoais e conversas podem ou não ser acessados pela nova ferramenta de inteligência artificial.",
-          "source": "Times Brasil | CNBC",
-          "source_domain": "timesbrasil.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-21T21:00:00-03:00",
-          "fetched_at": "2026-12-21T21:30:35-03:00",
-          "boosted": true,
-          "ai_processed": true
         }
       ]
     },
@@ -1833,6 +1845,88 @@
       "default_open": false,
       "retention_hours": 72,
       "items": [
+        {
+          "id": "e6ca33a7e21f4270",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR2pSQk1WUzZxOU5fUkFOQ0VVLVF4QTQ0NTZ5X2N5aWZhNWtha0NndGU1OWk3VTZjR2k5Nm5oeDRMMi1MQXZtVjZRQTNXeU1paEhzWFhKRE0yYVhpQ0tveUVYemxuMzRVZ05QTjcwLWVqdFZxWnM0UHV6S2RYRkZKa184VmpRWlU",
+          "title": "Starship voo 16: SpaceX captura propulsor V3 na torre pela primeira vez e tenta agarrar a nave nesta terça",
+          "title_pt": "Starship voo 16: SpaceX captura propulsor V3 na torre pela primeira vez e tenta agarrar a nave nesta terça",
+          "summary_raw": "",
+          "summary_pt": "SpaceX realiza testes com o sistema Starship e busca capturar componentes durante o voo.",
+          "source": "Engenharia é",
+          "source_domain": "engenhariae.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:25:25-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV21oemc4OUE4WXBlZzFZOEh4ODNrUEdUM195eElEckFMZ3FjX280bjQ5ekhkUTVGNnRfcVZNbzNJSk1zUUJLdDNfWm0wbFR1dkVxNkw0MDNNYWcyM0NLMk10XzdSLW5VeGV4aF9xa2ZOdVBDQnRsLXVuSlV0ZVA1RmYzalBrbVFzUDZpU3B4REhrWnQzRlhuUFJxd2xkZmZVVXdmY1VjbHBhV1lWMThLMlBiTGI0eGRsMTRiUl9lQ3hyU2MycGIzenQ2bW94YXI5YmFQVE1MREZDTF9TTWxZ"
+            },
+            {
+              "name": "www.diariodenoticias.com.br",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaHhqNWRmWWhZVTl0ZHdNOW9SNGJFRGNCcnJlTjgxSVIzbkpVVUNKdnhfQm82bm9GQUtMLXJBRlA1RkZGMDJfY0lFR2xSNkJ1LUE0VDNYUk5BQzhENi1WTlFSWHMzbHRlbzNCYW1FeW9YTENxRUZIaTlEYXRNcnVmOUdpUUpqemZEQjg2QWVpRzhwWWIzZVNwMXQ5bEh2TnctdzF6V0VDWnBuaVFnZjlBMEQ5cHlWUjA"
+            },
+            {
+              "name": "Exame",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnWVpxMGt0R2F5ZHV0Z3Q4QnlIRzNxSnZNVEFnZ2FIYXJqaDhPQmxUQnQ4WlV6bldPZXhIcExpZjBFcVVRenAzR294anNCZzN1V3BzQlBTSE41dlNIaGU1d2pxSXUxMWRFbVotX24zMy12NkxNQ1VN"
+            }
+          ]
+        },
+        {
+          "id": "fa94654a490dcff6",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3BETHFMQzVmcmF6UmY5Vm9Fc210enNnTVNpWmdKTElhTV8xTXNRV0xNTjNXbXJuR3N2U2J2TXphcFB1ZF9VbXVJaWFyNXJldElLUmlFTzNyUk1HRzM2YTZUVGpHNlJIOE9pV3JoS0ZucUdReGVYYkhKX01yZmxSQ1BmZTY0WTlKS3Z6ZGV5eUl5cDRiNlhaMnJGSDNQQ3AxVkE",
+          "title": "Estrela de Belém: O que a Astronomia pode nos revelar? | Opinião | Eduardo Baldaci",
+          "title_pt": "Estrela de Belém: O que a Astronomia pode nos revelar? | Opinião | Eduardo Baldaci",
+          "summary_raw": "",
+          "summary_pt": "Artigo de opinião aborda a perspectiva científica e astronômica sobre o fenômeno histórico.",
+          "source": "Pleno.News",
+          "source_domain": "pleno.news",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-22T09:22:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "37317b37e4b61dd5",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYmdBRUJhd0tQM0o2RnhyVXI4eU5mcHJJSVNESDZmbzNzaFo5dkpBY3pSRWFJdmRncXYtcVdTMml0akxuOGx2U3BSZkg0eHR3dWJIRXdnWnhSbVY0RzQwZ3NwZVY2ZFg5OTN1bFVuUUExcUt4R2c4TEZLUU1ncDBXUA",
+          "title": "NASA investiga problema no sistema térmico da ISS",
+          "title_pt": "NASA investiga problema no sistema térmico da ISS",
+          "summary_raw": "",
+          "summary_pt": "NASA investiga problema no sistema térmico da ISS",
+          "source": "Astronomia no Zênite",
+          "source_domain": "orbita.zenite.nu",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-22T08:06:23-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "17ac0c95d7209335",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQmhoOXUzUkJXWDBES2FUSVJTMm1fSWNwTE1VSFp1YS1pS0lfcmxpNnRWc1FvM3ZRMEpqb0tSU1dRTzJuY1JsS1lodVAxUktRUHo4MFpseGJEQmMyQ0FNNWp1NFRUMmJsX1pPRW1BWm51NlhtenpDUjA3VGtNamd2elAxa0xYRjktczB1eUlld21YdkNHZk9yOEswYlhwSGE3UlZ5ZWFCTWNzMEp6QnRmVWFtNXpQVTRQRm54TEhiVEZ1Q1RPd3k0TkFoVF80QnNOenJiQXk4YnZjZEpYcnpmTA",
+          "title": "SpaceX faz história e coloca o maior foguete já construído na órbita da terra",
+          "title_pt": "SpaceX faz história e coloca o maior foguete já construído na órbita da terra",
+          "summary_raw": "",
+          "summary_pt": "SpaceX faz história e coloca o maior foguete já construído na órbita da terra",
+          "source": "Diamante Online",
+          "source_domain": "diamanteonline.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-22T07:49:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
         {
           "id": "f0588976ecc0596b",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOck1jVndZaFNraUxyc04tSDJBSHRQNFNfTmVrQnJZNnZLT3AzWFhPR1BEZzc1LWpWWjY0OFRNcHkzb1JvMlE3aXVqcGVHd1VxWGFvQmZzTTFWcENYTHZqUlhUYWFudm9vVUlIcDV2RkhaV2NYbVFZMUxocU5aenFObkkyeUlUd2RSS25oSmU4N3FacDRLY2U2Qw",
@@ -1885,16 +1979,16 @@
           "ai_processed": false,
           "related_sources": [
             {
-              "name": "cadernomercado.com.br",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeDB1TTZTNXFlMTRRNWZIUTBueFRLcFgxMmRCNmJIUkduWmVSbmFTYW9HbFpSS3NsMm1KM3AxbGlpOWpRS3lkWU9vZkluOUxya1RLcFRZdXVfSTE5Q1F0OGtGbi1sWGR0WmtFSjlBNlNRdFhaVXZ0S3h1N2N6U2R6UGdYQTZzd25ZTHowcEtVXzZkVzdjS2xib1ZZRHJjdW9Md0FYYTdreXNCWVhXLXgtRXFPTGFxMmRVMGpjT3BTdzJQTk1F"
-            },
-            {
               "name": "Times Brasil | CNBC",
               "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVW1KMHU4S3I4RWhBX2lrTlZiSmtmU3lyVlZ2Y0czOW5WQW5XRkVINjBLTV9QemxaYmxTa1p5NFdDaHdYZE5NZVQxM1ZwdHAxYmpZN1NsYkxGT3lTNDlPYUo4b1BtUmQtUDdvY2lUZ3JZR09FZDJaQURvOTlTNFVTOEhFaHA4bmNkUldzcl9yNy1NWFBMZU0xNGJyU0FDUzRncUlnekQyYWJPek9pdWU0RlpCY05GelR6eENJVl93"
             },
             {
               "name": "BeInCrypto",
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IWFFQb19mdjY1dWprZUROeVVWYWF0ZmZPWmNmNUhhQmlXU0szYmpSdmZnbmFaWkp2bVBMalFJY1E4N05aVFBBM3FKZXdnR0ptaVpPTTBJdW1BamRSRmFjMW1tdF9fY2ViTmQzRA"
+            },
+            {
+              "name": "RTP",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHJ4SkJ0dDZ4UUctcGJoN2d3OC1Gai1udVFrbXh3b2I5V1A1NS12X1FyZGdaRVRRb2xnTUtQXzY0bExiMUllSHdXNlJyb3JkU2U3clRjbG9EelF1V1h3SlRaUmxHZFBlckV2VllVOTgxMkZlRzhYNHRmR1R6R21UN25PdzZBVGVVa3l2Y1pkSmNnYm9iTm02S2dMd1FxUE5EeUtuQUU4QTNCaWxNUERLUTh5aGoxNHF3"
             }
           ]
         },
@@ -1914,23 +2008,6 @@
           "fetched_at": "2026-12-22T05:30:36-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "a29d7b3b51a380c9",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV21oemc4OUE4WXBlZzFZOEh4ODNrUEdUM195eElEckFMZ3FjX280bjQ5ekhkUTVGNnRfcVZNbzNJSk1zUUJLdDNfWm0wbFR1dkVxNkw0MDNNYWcyM0NLMk10XzdSLW5VeGV4aF9xa2ZOdVBDQnRsLXVuSlV0ZVA1RmYzalBrbVFzUDZpU3B4REhrWnQzRlhuUFJxd2xkZmZVVXdmY1VjbHBhV1lWMThLMlBiTGI0eGRsMTRiUl9lQ3hyU2MycGIzenQ2bW94YXI5YmFQVE1MREZDTF9TTWxZ",
-          "title": "Nave Starship tenta hoje retorno inédito à Terra com captura por braços mecânicos: “Isso nunca foi feito antes”",
-          "title_pt": "Nave Starship tenta hoje retorno inédito à Terra com captura por braços mecânicos: “Isso nunca foi feito antes”",
-          "summary_raw": "",
-          "summary_pt": "Nave Starship tenta hoje retorno inédito à Terra com captura por braços mecânicos: “Isso nunca foi feito antes”",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-22T03:43:06-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
         },
         {
           "id": "ea84a8036ddaf2ed",
@@ -1964,21 +2041,7 @@
           "published_at": "2026-12-22T01:50:49-03:00",
           "fetched_at": "2026-12-22T07:30:39-03:00",
           "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Tribuna do Sertão",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeXNhYlZoeHU4bmtpRGdQUjJtZ2JCdlNNYUxWbFh3SEJnZ2sxTkZYN3RBZElsa28yYWk3V0JINm9tZHFFRXkteG9ndGx2R0thZDRhM2lfdTFBWHhMQ05GQ1FvVE0xdjdPM2RFWjJSX2ZKVTN4RklOTHdhQmlBRTVZOFZWbUM4ZUQtc3ZQVjlNZ0tVakpybExKblNpMmVkSjVQOEg0azJxVm8tNG1keENTamhiZ084NWRnMUMwU2xXZG5PMzRfRkRsS0tB"
-            },
-            {
-              "name": "Tribuna do Agreste",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGpRMjYtOVA0N1lPYjVObXprcWlEODdJWEVpU0F5NUVZZDB0Y2R5ZWZRVFhiVHlVY3VmQm5qZGdsNGNlaHpkQXdGN2stOHZ6TWNiMWFHQ293dXBiNWdKZmk1ZzhYLTdLM0R3alZfVGhsQTRDQXI0ZWRZeUJ3RzVncTVzV0w1R000ZlNGa2ExbzJHc2RLWWREQ3hUVkYtbkNvWG5NTXNGc1Q0TEJIWlB4Ml9FYlBGVDJ3ck1oY3llOTdzd2tON0JmcGt6Q0NoenFBazQ4MUp3"
-            },
-            {
-              "name": "Superinteressante",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb0Q5b2FNM1NpS3ljU09qQXpTZlJXQWJNWDcxNVNPMXMyVThLS3JsSzd0MWZTckpBMHlfVHl4cFJ1UGs3eV94VlJ5Y2lGbGNfcnVaaXdBc3VSSURrWjkzRmREa20yd0ZWeGtOeFVYNG9jLVJ5MlhNR1ZCY0dCZWFMdVltSHp2d1RKaDlGZ01yZkZhR1l2eDRrZHhSSk1GbzV5TDR5Z29PaTNqMGJ3OG5ramZEcHM2Z2pZTXNVS3JB"
-            }
-          ]
+          "ai_processed": false
         },
         {
           "id": "a8f81ac0fc1a3fb6",
@@ -1996,6 +2059,29 @@
           "fetched_at": "2026-12-22T05:30:36-03:00",
           "boosted": false,
           "ai_processed": false
+        },
+        {
+          "id": "18da08ddd163e33c",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeXNhYlZoeHU4bmtpRGdQUjJtZ2JCdlNNYUxWbFh3SEJnZ2sxTkZYN3RBZElsa28yYWk3V0JINm9tZHFFRXkteG9ndGx2R0thZDRhM2lfdTFBWHhMQ05GQ1FvVE0xdjdPM2RFWjJSX2ZKVTN4RklOTHdhQmlBRTVZOFZWbUM4ZUQtc3ZQVjlNZ0tVakpybExKblNpMmVkSjVQOEg0azJxVm8tNG1keENTamhiZ084NWRnMUMwU2xXZG5PMzRfRkRsS0tB",
+          "title": "NASA desliga equipamentos da Estação Espacial Internacional após falha",
+          "title_pt": "NASA desliga equipamentos da Estação Espacial Internacional após falha",
+          "summary_raw": "",
+          "summary_pt": "NASA desliga equipamentos da Estação Espacial Internacional após falha",
+          "source": "Tribuna do Sertão",
+          "source_domain": "tribunadosertao.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-22T01:17:00-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Tribuna do Agreste",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGpRMjYtOVA0N1lPYjVObXprcWlEODdJWEVpU0F5NUVZZDB0Y2R5ZWZRVFhiVHlVY3VmQm5qZGdsNGNlaHpkQXdGN2stOHZ6TWNiMWFHQ293dXBiNWdKZmk1ZzhYLTdLM0R3alZfVGhsQTRDQXI0ZWRZeUJ3RzVncTVzV0w1R000ZlNGa2ExbzJHc2RLWWREQ3hUVkYtbkNvWG5NTXNGc1Q0TEJIWlB4Ml9FYlBGVDJ3ck1oY3llOTdzd2tON0JmcGt6Q0NoenFBazQ4MUp3"
+            }
+          ]
         },
         {
           "id": "327c3f4891373c3f",
@@ -2019,12 +2105,12 @@
               "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnNaTUU0THVhX1E3T201Tk5wc05zYXJiS2U2VTBMNlhnWUFIams4YmVrbDRrREJ1eFZLSUpSbmpzWlNOMGNyTjJjREFSbHJkNWE2WEhWQlFGWWJiWVhPSDZCcTR5N2hrM2FIUDdvcUFhclAwU2xtMVZlM2t4Y0owbW41eEg3SF9FM0VROG9QcHhIRnB3MmJESzhYQmM0MEF1eEtqQXU5d2xLZHpEWlE"
             },
             {
-              "name": "www.diariodenoticias.com.br",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaHhqNWRmWWhZVTl0ZHdNOW9SNGJFRGNCcnJlTjgxSVIzbkpVVUNKdnhfQm82bm9GQUtMLXJBRlA1RkZGMDJfY0lFR2xSNkJ1LUE0VDNYUk5BQzhENi1WTlFSWHMzbHRlbzNCYW1FeW9YTENxRUZIaTlEYXRNcnVmOUdpUUpqemZEQjg2QWVpRzhwWWIzZVNwMXQ5bEh2TnctdzF6V0VDWnBuaVFnZjlBMEQ5cHlWUjA"
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGJXWnZCVWhvUTcwdGFzeFo3NTBmU012RVVYLUNwOFJDS1l4QnlsZ2dGNmk0Ul9sZEFZTHE0eVNJMkJ0MTVST3VzbVBlZkhsWDlMaDZaUzBqRVlQdXo5T1JmZE5OODBoTDRtQ2FIdXBLeFlVNGl0ZTVieUlQMTFyZDRBckYzLU5uWVlob2Fpa2RtR005b19IZGpHclNlS19lMXp4SXVIUlVWNm9xRThZblRVYnQzZw"
             },
             {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMnF0a1F1VmhmSndOcGVNRmZsSGtidU81ZDRwc2JkUGQ2bWJ4Mjk2NmlQa2NIQWw5YVc3OW1pN01DSFljaHJ3aVVMZnBfMnc4cVNqUWd0bFNYdWREWXh2ckVxeGhQQUNFSWsteEFsWkFHa3FkemxEbkJTb1RSRGJteWMxNHJIMlJSUThCR2hzTFhMSFpGZ2JZY1k3bENjM3c4NzhFOURnbzNaLTEyS0tSY2V2czhWVThfc0ZuU081S3hISFpfUG9vTDJLVGNxbEF4RUV6ZjRLdldlV3lIWVkyUmRtQnFUT1ZVZUhZ"
+              "name": "Exame",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXB6QXhmOWgwQ2sxN1FqNE1BbXV4U0NhS2IxZmI2RWhLSmdyN21ZdDU0dHVzbkZnWjMwbkRzZUxKY09wMFExWFJDYVNKOEJDT1U0azBtOUQ3UFA4Qk5HNGFQZjB3VEdlZFFfdmY5SFVlZUZwSzRaak84WFJWWHRRcWpnUjFMTTlBc0hfUWs5aG1STHFuekhMS2h1OXlsWnNuQzVwRnhpNS1MUlVoXzE0NDJHeFZ2QzNPNHVnTw"
             }
           ]
         },
@@ -2046,16 +2132,8 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "SeLigaPB",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTJjOV8wQnpZel9qOThOREhSR2RYZWNYbHhldGUwemo5ZWFINFpuQThqYUgtaVlwemJocVNQMmRMNF9GVU9NajJjV3Q1ZlhrVllrVFBSTlJqRGtheVR4M0wwNkpCVmZmS1JLTl9pZ3NFcGhSaV9xR1hGcHY3aW4tV01rNUxsZnVhbXc"
-            },
-            {
-              "name": "O Potiguar",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTVpZl92VXpSaEtuQmxVd040OEVOUEk4ZzYxYkEyaWx0UEJsZFdyY1Q5NndmRzd1S0Rib1BQR1BIeEtrd2l4WW9pVnZVd1JPME5ZX0FXQkVSNWNPWURrUnhndmhEOVZoNmlIaUdNUGxvVWFuSUoyV3RlV0RLWTJEcHdqLWwxc1duc013MC1QSmZMbU9kOTBLSzhjSFd4NXZrSGc"
-            },
-            {
-              "name": "Blog do Anthony Medeiros",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3Fpc0JlR1BqREplalRwdS1NUUswN0hyRHlXNWZXNTlEaGxjalJ4VFhacnczUUcxaW05ZW1TT1RyTTBRcWk3MkYxaERtV2pteTN4VW5OYlJ4RWFWalBPMkhNeE5lZjJUdDBNcnIxX0JkUXcxNkc3VGU3Q1RBMkRtSk9WWXBFZlpscHZmLUo2aGdDa19SWnVvTld6SldHOUppTFRWUWxKRlg4OVUtMUE"
+              "name": "NOVO Notícias",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDRaNmw2TEZJM2ptYnQxNTBtM1JvTzgtTWR2OWsxdF9ES05sWVdxVExlZTZmQmNwV21UZTQxR1RWSHRKNkxsOGYtUWh0dDRNQS1jR0NBVXhJVmlDZHJRd1VhUlRxckVxbzZULTNXTDRpbktOR1BYblVZTFk3WGtWdmRXM1FOVDZZZXdMNnZQWHNsQllNWGVN"
             }
           ]
         },
@@ -2108,21 +2186,7 @@
           "published_at": "2026-12-21T20:34:06-03:00",
           "fetched_at": "2026-12-21T21:30:35-03:00",
           "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Exame",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXB6QXhmOWgwQ2sxN1FqNE1BbXV4U0NhS2IxZmI2RWhLSmdyN21ZdDU0dHVzbkZnWjMwbkRzZUxKY09wMFExWFJDYVNKOEJDT1U0azBtOUQ3UFA4Qk5HNGFQZjB3VEdlZFFfdmY5SFVlZUZwSzRaak84WFJWWHRRcWpnUjFMTTlBc0hfUWs5aG1STHFuekhMS2h1OXlsWnNuQzVwRnhpNS1MUlVoXzE0NDJHeFZ2QzNPNHVnTw"
-            },
-            {
-              "name": "TV Sim Brasil",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0ZTLUN0VkRIb1NzVFJNLVkwU2c5NlQza3B2N3dEdl9jS3NLY29MY2N3d05pczZHVnJoUnVVNWFqeGpmOHBWeUJEUTUwYVVicUxKRVpEM1kzQmFzRjlOZk5BMHRvcWhEWmNtZmp5VHNBWlpidXNmR3ZibzVYWWpQVTdkSkh6OFpqU3IxMDFFTF9pWGc4VjlVVUZfNXRqeDRJMzh1UGVobW1Qa19v"
-            },
-            {
-              "name": "Jornal da Paraíba",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMU1ScGVjald2TFNPcF95R2lhLXpfR2l3SDVRMldSTHloWGlZY3h0MHhtSTA4d1JxLUIyX1ZrS2pTSU1BQUFVY011RWVWOGUyOUdmSmN0RTBzb3FTbnBBeUhPZHdtNWVJQy1wS093TklhWjFOMG1QN2hicUZzUk9GSm5rVTlsTFAyS1hHeE9oYWFRMmFsRHVKTE93QWJEU2dVYmlVR1I1XzZyYWdvdkROQjZiX1hMck1fR3fSAcIBQVVfeXFMT0MxeHo4N0JDU09GUjROOXktNTFLQ0N1LWRSbE1vRWl3NDVqaXFIQVB3NzNFZXZyMS1nY0FRMllDc1pyWEJ2YXEwYVVrYVpBd2hjdXYtS0Q1QUVRcXdlOTJXT0ZGazFDWHdyVExDVnJlR3hjY19VV0NReDZ3TlpEWkU2enpWbnpQeUVpRkgySjQySDBtRHlDeEg0WG1MVVlhM3pYSVU5YWNEZ1BnMmhOVlpsUHlSeEFZaURxR0lSLTdPOUE"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "c6482702ec18197e",
@@ -2244,23 +2308,6 @@
           "ai_processed": false
         },
         {
-          "id": "60249e9d4dcd1020",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2JmRUUxT2tfcHIzY2FqQ0hjWXRQVjE1a05MSXpabDhRZV9ld1hGb0dreGM3b2FaZ3luU3NVczNqWnRqQW12QzhPUzhFaEVIQjNfeGJUeDNCNVRDMzNDR0t0RVQweXF2d0o1ekRjREVXMVZ3ZjJiUm00bmtRVzgwQWFfQ2g1ZWlBTWc",
-          "title": "NASA contrata a Voyager para levar a carga LID-1 da Northrop Grumman ao Polo Sul da Lua e avança na construção da Base Lunar – Space Today",
-          "title_pt": "NASA contrata a Voyager para levar a carga LID-1 da Northrop Grumman ao Polo Sul da Lua e avança na construção da Base Lunar – Space Today",
-          "summary_raw": "",
-          "summary_pt": "NASA contrata a Voyager para levar a carga LID-1 da Northrop Grumman ao Polo Sul da Lua e avança na construção da Base Lunar – Space Today",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-21T19:35:57-03:00",
-          "fetched_at": "2026-12-21T21:30:35-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
           "id": "f8da2c01caf17ff6",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZG1Sc0pST1ZsYjZIR1FhR2t5MXkyU1U2azNPaF9URzRwZ3J2Y3Fyd1ZCWklCSWZmRy1HUGRqZDd0dUhvM2xzZHJENVNYMDBLdmt1Sk00dldJclNYanVaV1NR",
           "title": "SpaceX lança sua Starship com objetivo de recuperar ambos os estágios do foguete",
@@ -2286,57 +2333,6 @@
               "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaktwOG92TV9vUzk0cVhWREVyWkN4Uk41b0huMjJVNGZ4bW5wczVqOHhMQ3I4UUhUZVdPcWtmUExyT3VhcTI3VGtVX3c0T3YxbnJkVC1MM0ZyTklwWGxWeHcwUzdfcncxMkRaZ1V5WGVOOUZZTkJqaWpOODhUN0pJUGZQbGs4NlhBTG9NckNuUzVqRk1jR2sycl9lcHBtQUhneW9DOGpNbVBLeUdaaEg2Xy0wWnRqSHpCV056eWtPaURISVgz"
             }
           ]
-        },
-        {
-          "id": "b41793d2e39fff3e",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUnJ2dDgtWXlvY29xMTlNa24zYXdpZUNFVFlIczM4dEdkNmtBbG01cV9xQ3JPdURldjhNUnFJZlBIRmQyNHl4U3o5clc5X0QwLTFZOF9sbW1MaXkydTVpUUVQRkRVeTlLMndJZm1vNHRQcDBYOXBoVlZ1M29CLUFNWFlsTVpMRzBwTFFyQ0l6V3hTeHltZkpzclhzQ1dDdzN4OGtMX3NxeHJOV0JkU3dUdnE1Y1NjY3RyaUx0QVZhMWN4cWQ0bDhUMnpNZkszcU5HajZoZw",
-          "title": "Cientistas criam IA que diferencia estrelas, galáxias e quasares",
-          "title_pt": "Cientistas criam IA que diferencia estrelas, galáxias e quasares",
-          "summary_raw": "",
-          "summary_pt": "Pesquisadores desenvolveram um sistema de inteligência artificial capaz de classificar estrelas, galáxias e quasares.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-21T19:01:00-03:00",
-          "fetched_at": "2026-12-21T19:30:35-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "67ebfe536745e5cd",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMml0VHZDV3g0LVNYUWw0ODRNTGh6YjAweTB5NlZiU2l1b1FGa3EzSDJQRzduRzhUMmo1c2dJZ25GeXlTczhKbmZhQWVBQXlBT2FodEJRM1pGcWFTTTViNGkwU0pBTlo4c0poa1RmQ3p4MEpOVVByRjduSG1HWFJKMHU5QTIzb2JfTDVuZW9xblJmWDllMDNmZTRLMFdEVzBDdmlIRk5KOGprOHoyemQ3aE1KTW8ybHZTc1Riblc5RHhlZkc3bTNJcGRCYW9wdmhpZVF6cGZxckFrVXNDczRkdWJSbGtSbjBIVC10TTNiUQ",
-          "title": "SpaceX realiza novo lançamento da Starship após falha no abastecimento",
-          "title_pt": "SpaceX realiza novo lançamento da Starship após falha no abastecimento",
-          "summary_raw": "",
-          "summary_pt": "SpaceX realiza novo lançamento da Starship após falha no abastecimento",
-          "source": "Times Brasil | CNBC",
-          "source_domain": "timesbrasil.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-21T18:03:00-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "565f624aed86561c",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSmU0Mlg5LXdGbl9IaGZnZnV2QndkNjFtOUx5NjZIcEtHaU90TUM4ZHY2OUxQUmd0SFpCajJ1TnFETDJWOXFVVFQtbjc2QTFQNjFTOUdrMVhnZHVnUnVmS0NuSTEtWkRzT2kxMng1MlpOQkZFNGRLc2owNkxUbExFT002cE02QQ",
-          "title": "O ‘Rosto em Marte’: como uma ilusão de luz e sombra fotografada pela Viking 1 em Cydonia virou lenda — e foi desfeita por novas imagens",
-          "title_pt": "O ‘Rosto em Marte’: como uma ilusão de luz e sombra fotografada pela Viking 1 em Cydonia virou lenda — e foi desfeita por novas imagens",
-          "summary_raw": "",
-          "summary_pt": "O ‘Rosto em Marte’: como uma ilusão de luz e sombra fotografada pela Viking 1 em Cydonia virou lenda — e foi desfeita por novas imagens",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-21T17:41:13-03:00",
-          "fetched_at": "2026-12-21T19:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -2346,6 +2342,23 @@
       "default_open": false,
       "retention_hours": 168,
       "items": [
+        {
+          "id": "9689477310f562ba",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTJmSk5GSDZsNFlHcFpBMzBibkJJZkxibHNVN2VTQVdIQ0pPV1NjblNlQ1ROa0ZUNXhjbVJUWnN4bDhHeW85RFo4TC1FSlNGa2dVUjJrSEJ1STd6bGlEWFEycG1IMm5YSFk0d1ZHLXI3dmwwa29VVTZJczU3SXMwZUdwVGJSVnNaNm9nd2xYOEJ3ZTFrelM5aXV5dVNfYVc4T1h6TjBQSFduM1d1M1FvbGpJbw",
+          "title": "Escultor transcende a deficiência como única existência",
+          "title_pt": "Escultor transcende a deficiência como única existência",
+          "summary_raw": "",
+          "summary_pt": "Escultor transcende a deficiência como única existência",
+          "source": "Estadão",
+          "source_domain": "estadao.com.br",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Relojoaria",
+          "published_at": "2026-12-22T07:28:47-03:00",
+          "fetched_at": "2026-12-22T09:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
         {
           "id": "879b0869591bf130",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbVE3Z3E2RUpCd2JwNmtDTno5cm5rYzJEZkdzbXJoZ3hNSHRxcFZxY1ZXZGJtTmJuaXpOaTNXTE9MZzdTN29FN2JTamZPZVJUYVdvdTNhOU1iZ2x4WkVJS3V5a0NkVVUxa1lLMmo1VVRxQ2QzLTQ4bnpuUTk5VFhYM2FLaFlPVFkyUXNHTUVUc3VLNFpYZVNYUEowVDVvRUxQbGFzd0dqUkEtcUk",
@@ -2586,23 +2599,6 @@
           "ai_processed": false
         },
         {
-          "id": "f4aa499fdc7dec4d",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSThzUjA5bUFkdTlqRm5FRHVjMDEyOWFiaVRleWRtWVRfLV90NnotOWgtYkVFc1hFNHBKVjNxOEVLdGtpcTlEMElEbVdUdlF5aHlLWW9jNENpeFNVNFpuWE16c3FHb1Bock84NWdZdXMtdHVxVVlWaVRvWk94bnFaNWhWeXZBSnI3SUhlSXFXb0pyZTd4bmpKZlM5X1QwM1lZRW1VWkI4QnNPS05iMGhFRHNGVnpidnFkN0E",
-          "title": "Vol.1 O que torna algo atemporal? | King Seiko Criadores que transcendem o tempo",
-          "title_pt": "Vol.1 O que torna algo atemporal? | King Seiko Criadores que transcendem o tempo",
-          "summary_raw": "",
-          "summary_pt": "Vol.1 O que torna algo atemporal? | King Seiko Criadores que transcendem o tempo",
-          "source": "SEIKO WATCH",
-          "source_domain": "seikowatches.com",
-          "lang": "pt",
-          "section_id": "nichos",
-          "subtopic": "Relojoaria",
-          "published_at": "2026-12-19T03:15:15-03:00",
-          "fetched_at": "2026-12-19T07:30:34-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
           "id": "1dbfa3090cbb305a",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjlxVG5ZdGdyUHNsVW1mSE5UVUJQamtsYS1udzYtV2xIZUc0NmNCTG5fS0ZOWVhNNUVrYnNPN0FOb25mNWctV3Z4THJMUHRadjMtdE55YzAtZThrTFBQSHU2MktvQ21NVnc4QTM2ZU04VC1VQ2I0dWZfeGQ3R2RDT0wxTWxWSVFWS09KcF9venFmU3MydTdvSWhnLVlFYnBlZ0xoTHpMbzdMV1JVYzlfQU5NbzVjTUhC0gG-AUFVX3lxTE91M05ITmVpcHN5LTF6WURWV0sycmZSNHRLV1FPb3Z5Z3E1Y05tNEstX0x4WlQ5Q0ktRDdvZ3BRMzk1QjVzdTczY045QWc3Y0V1enFiNllDcTBZamVoRnZ3d3Q4aWlfQldxc0tCaFduU0RlS1JBVUdSdHhndzlNZy1pZ2EzTHNkUGtlWXNPblFtLUItSUF6UjNnTWNRWGt1UkhCY3BSVDJPNi11SWd4UVpDMXdoY2xLSGlvZWhnLUE",
           "title": "Como o Malbec, do Boticário, se tornou o perfume masculino mais vendido do mundo",
@@ -2704,6 +2700,80 @@
     "title": "Banca",
     "items": [
       {
+        "id": "90de197f00e62bf2",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZmdsMlU1Y2V6UzlXUEdReU1WSFR3VXdyQkViSy0tUGwwNm4tTHpXNzhIMHVpamR0cXZqdENwNnc5d2UzcUhQZThUY2lYeTFWcHZIMmRqdEZUZGUwWGlBQWJrSmpHTzdrNmRNQVQwRHV4ak9LTm5oZnF4RzlLaU42Qk9faGVjN0s0MURlZ250dXVnVmxTZE53dzVoaklFaFFtOW9UZmFaSzJiLWp2U0IwdWtZT2xiZlVkdjRPSWs2VWc4NFA5UnV5eWlXYkptLVhOT055RVhqR1FmME9UYmJJSFZkeUR1SXVnQlHSAfgBQVVfeXFMTzI3Q0F4QzJoOVVCUFI4eG9wUTZYdnFtSU9XZTk3ZlpBZ1dackJXdGJpcmJpWG1QUXloYnF1YkN2RVZKMEVXQjFfVHZEbllJQnVDNEdxbTJpQ0t6enJFVzh0c1BLRkVlSXF1U1VPXzZ3RlJ0TDZlWmRYMEwwUGJSWUpZSnJSWXZ4VElZb2RyaGVvNjFwZjIybkJnU0RwSHZ2Y3dtTGVwTy02WDExR1pjV0RkNTE0azNhNi1zaEw2RmthLVB0Y1k3Q0lCNzZSdXJHWEVwVUtNY29JZG1JUEc5QmZNRG1EM01udXU1a05YeGN0RmhELXN6aGM",
+        "title": "PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro",
+        "title_pt": "PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro",
+        "summary_raw": "",
+        "summary_pt": "A Polícia Federal realizou operação contra lavagem de dinheiro visando alvos específicos em investigação.",
+        "source": "G1",
+        "source_domain": "g1.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-22T09:11:34-03:00",
+        "fetched_at": "2026-12-22T09:30:43-03:00",
+        "boosted": false,
+        "ai_processed": true,
+        "related_sources": [
+          {
+            "name": "c-level.folha.uol.com.br",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVdNX2tobG5lMHk2T3pOWkItWVJGQWdBOGZJTVcydWdvYTU3MWJmelJTUi02T25tNEpPU1Zmc2ZMZUtBSHhFUEdIQWU3ZVAzLWNKRXNKRDZrdWFqR0VRa2dkRktIXzJldDF6dTFyeU5rOFROMzJiUmdUZ1M3akJGLVpqZ2w3VnNaMHYxdEsxWVNqb2xsWDQ1cmpyVjBiSDJqOGhOVVJDZUJyLWo1Rk84SFo5YzZPUTBWN1Y4TQ"
+          }
+        ]
+      },
+      {
+        "id": "bcad13d741797f37",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzl6UVpYaUo3UVUzcVBlVkFmS002OUlYeVRYZWluSkhiZlg3dzhLSFgtRTNneFY2aVdYTXZNc1h5aWZ3bmhuRjhBajdFQjZsZkVWVFQ0RTk0cTVPdldxcHYwRlRqc2FJOHBkUGk3SDRUano1enJVMXFIV05zb25nTUtGbnhMVUpEbDk1RXZkcERiaUF2TXBhYW8zVFdyRGI2UnB0a0txM1pBYS1QNjB0d2JnTdIBwgFBVV95cUxQUkh4dWY4VnJpaVhTVjJwZXNwNXpQa3M0c0p0TmxET3JkU1BmTkhLc1NzSFQ1Smh0M1QxRW0wQ2llcUhya3JLNG1uaWdQdVhZcE1NdWI0OWVFVUtqYll4elNPR2w3bndGcW5ZQzdYQUF4b09taDN2VzhwSmswMUFlNFVGS2RQemZlTWNJWkFFclBUMHRKcENNM2taLVdxU1lUNUJNcXY3cXB2Q29jNE9EWTNTeDZjZGF4aTZ5dkF3d3RfUQ",
+        "title": "Grupo Casas Bahia apresenta plano de recuperação judicial",
+        "title_pt": "Grupo Casas Bahia apresenta plano de recuperação judicial",
+        "summary_raw": "",
+        "summary_pt": "Grupo Casas Bahia apresenta plano de recuperação judicial",
+        "source": "Valor Econômico",
+        "source_domain": "valor.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-22T08:33:39-03:00",
+        "fetched_at": "2026-12-22T09:30:43-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "9359fe0c7ca0b0e8",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOWNtMk5wRFRoWXQ5b2ctcEE1THJyamZMU1U2U0Y1Q0wzSVVKTzZEeG5mZkhKQUF5RmlkSmttY1l2M3J0R0tfOUF6UXV0OU1OVTlVS1VYcml5YjVhcTkzWENnd3FQcWcyYkxiSjdvREhoUUd2ejhpdFBmLTJISXg1R182LXgtNnYwSllKdDVkR09fVkdTSlg1UExrYWNoV1dLN0lCZWxCNmRudVlMY19YbExNWDBQU052Y3pXT1JzWXZDRGx2Qnl4M2ZGWlFldzJUd2RYWWJoT2xwNjZfOGJJ0gHuAUFVX3lxTE1pLTNQcmt5dVIzRnpaZDFsVm5lb29aV3AxMndhLUwtTmE2Ujc4ZkRZTExteV9LdjFseHdMYXoxMlgxZVUwSUU5V3c2eXgtZ3BJdHh1MTYzMEtvbnNrV0dZQWNLX1VDdC03SFZidFJrcTBKeXZUMTQxcjNWZktnV3BwTm1yVmVWZTNzTVdwOVA0Nk5FeC01Q256Z3kwNGlPY0VzcGtNODBEMW4tb21mTllQZVJIWlh2YmlCZzJwWVl4MGNPa2pXZnc3eDBZamVtcGNqTGNfcC14b0d2SW10a1NBb3FrblRKT2xiQml0TEE",
+        "title": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores do Brasil; veja lista",
+        "title_pt": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores do Brasil; veja lista",
+        "summary_raw": "",
+        "summary_pt": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores do Brasil; veja lista",
+        "source": "O GLOBO",
+        "source_domain": "oglobo.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-22T07:27:11-03:00",
+        "fetched_at": "2026-12-22T09:30:43-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "236d49db239ff97c",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTVJGUllmNUpGMTdPX0FBTXd2eF9QTXpya0M5LTZWbFdiT2ZST1RmNlRjeWRLV1NSTlFvYUJYamJ3dHRmMEo0bUp4ZDk3XzdmTWFUYkR1bnMyZkJjTDFqYVN3QlU5MjFMeV9TaEJqR2hSYkQ1bDlvclRIMV84N3NLWjJET3hUR1pveXY1TG9adDFMSFpfZmdpUkNMSVc2bG9yZ3hxWHAxRi11Qjg5RkhXdTloZ200WnpOdC1ZeEFPV3B1SDAtOFVWWXB3UmFUdUZyWEpmS1hnV3BDVHluRURFVzRyYUI4c3dheGJuRzNoczYwVnFmNHc",
+        "title": "Ações chinesas fecham em baixa; restrições dos EUA ao setor de tecnologia pesando sobre ânimo do mercado",
+        "title_pt": "Ações chinesas fecham em baixa; restrições dos EUA ao setor de tecnologia pesando sobre ânimo do mercado",
+        "summary_raw": "",
+        "summary_pt": "Ações chinesas fecham em baixa; restrições dos EUA ao setor de tecnologia pesando sobre ânimo do mercado",
+        "source": "UOL Economia",
+        "source_domain": "economia.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-22T07:24:04-03:00",
+        "fetched_at": "2026-12-22T09:30:43-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
         "id": "a7c4651f4eb1086e",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONGZaLXNqUVBWNkVRTWkzR3dxWHp0NjRMQWlURjFVTEZlTWVoNHl2S0Ffb0psM18yaFE2WERSTVEtT0dyNUpkSURoOHhvQTVDeXZNcW9lVVgwRzczd0VXZDA2dzIwOXdkeHliek5BQmxrbzJ4ZkFMeGxUUTlFVnVUaHg4RGY0T2l2d3I2Yk9SOU5QdTNyVzZHOWxlWlVCT1BaX2VCdllkUHpObXo0R0k0TFBPYmwtM016bGhNS3ZIMm9zVUhT",
         "title": "Marcas em ossos lançam dúvidas sobre o suposto canibalismo dos neandertais",
@@ -2718,6 +2788,23 @@
         "published_at": "2026-12-22T06:00:00-03:00",
         "fetched_at": "2026-12-22T07:30:39-03:00",
         "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "ed39341bbeff83ca",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWmh6MGFzUE9hMU8wM2dmeXAxOWtnckI1bm5ES0hSNWs4N2hVdVptU2dWRGs4TVdqYTZuQl9JNTJkc1N5SnBQcXM2ZmZEbEVHQ1h6Znc5aUpOTjRUeWptZ2NvNENpcldqU0xpMHA4ZURrYmtJYjFEYnlxZUN6NnQxczJReXMtRlZSTm5PbmZITEFwSURYS2RUSGZKTGhqa01Zd19QS0M3ZFNPXzIwWkJYSkYtNjBuZEd2QWp6V3RXWnpfX3J4T1lFLTU4NldIejFnMWRaaG92V2lVcXRTRVU4",
+        "title": "Por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027",
+        "title_pt": "Por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027",
+        "summary_raw": "",
+        "summary_pt": "Por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027",
+        "source": "Brasil de Fato",
+        "source_domain": "brasildefato.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
+        "published_at": "2026-12-22T06:00:00-03:00",
+        "fetched_at": "2026-12-22T09:30:43-03:00",
+        "boosted": true,
         "ai_processed": false
       },
       {
@@ -2806,6 +2893,23 @@
         "ai_processed": false
       },
       {
+        "id": "e18ec848d5dce275",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcEJDUmZYdnZ3ZmVDQVd2X2dBdEp2WU9heVRWVExIWUd2WVJleklmV04yb0Z1clA4RUVka0xxSGI4OGdqUnZMVnBUYnZZLTdXMWpORTUwX1dJZzFRV3ZmcHNQSjl5VzZWZDZhaThObWlQSzFURlUtMklnQWNiV2h4QjBfMW5wSVZYZHBzRXZmclpKb0Y4TGNZVWR3Z0RnRng2WmppTy1JSTZfaWdtbVBubi1zNkVzQkdBYW9rbnJPb0gwRHZKbVpr0gHMAUFVX3lxTFBzeF9ySElCTV9lQU84ZDVuTl9Ga0FvZGR1Z09tZE84b1hhbFFGLU5RZGxWb0tpd3Y4WjJYMFRlcDV4bHc5Tno5ZWpYMGxjV1dBQTJrNFZFNm1MRmJ4T3FGa0lWN2VnaF9aVk9oVUxXdFhsT2F1ZFF4MWN2YTY2bUsxY0pCQkhqQ0FBaWpHbHVEcWJROFktemp4ckFvX2ZhMlZtdUZGbUNxektOcjJMbHBZcm1EWk5kSlRBWVo0SENIMS1wQ3MyY2dwaUQ2QQ",
+        "title": "Brasil precisa conter gastos para reconquistar grau de investimento",
+        "title_pt": "Brasil precisa conter gastos para reconquistar grau de investimento",
+        "summary_raw": "",
+        "summary_pt": "Brasil precisa conter gastos para reconquistar grau de investimento",
+        "source": "Tribuna do Paraná",
+        "source_domain": "tribunapr.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
+        "published_at": "2026-12-22T00:06:00-03:00",
+        "fetched_at": "2026-12-22T09:30:43-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
         "id": "dad16abe8d92c202",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT3RERzJDOHhJTnZFZmk2NVFFLWpISkw2SWVTWjRfT1FlRHc5aWhsZDdLMzZGcEhERXliTXZYNGNZVnF4UWxWeTd4MW1id3BIUlBSd3NIR0NBd0xYc3VhZUQzUnA4YUtJZDBJRXhWbW90X2NQU1dCR2xtRkplZE8zS3FQamowcERJZVlhNEc5Ym5Vc09nTkpKNl8zRWVpc3FaaUxZbVBpcDI4Zm1RNWlKQzlxemE4VlkwSzZnWGJB",
         "title": "Varejo chega ao Natal pressionado por gigantes digitais e dívidas",
@@ -2868,13 +2972,7 @@
         "published_at": "2026-12-21T21:18:00-03:00",
         "fetched_at": "2026-12-21T21:30:35-03:00",
         "boosted": false,
-        "ai_processed": true,
-        "related_sources": [
-          {
-            "name": "Tribuna do Paraná",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcEJDUmZYdnZ3ZmVDQVd2X2dBdEp2WU9heVRWVExIWUd2WVJleklmV04yb0Z1clA4RUVka0xxSGI4OGdqUnZMVnBUYnZZLTdXMWpORTUwX1dJZzFRV3ZmcHNQSjl5VzZWZDZhaThObWlQSzFURlUtMklnQWNiV2h4QjBfMW5wSVZYZHBzRXZmclpKb0Y4TGNZVWR3Z0RnRng2WmppTy1JSTZfaWdtbVBubi1zNkVzQkdBYW9rbnJPb0gwRHZKbVpr0gHMAUFVX3lxTFBzeF9ySElCTV9lQU84ZDVuTl9Ga0FvZGR1Z09tZE84b1hhbFFGLU5RZGxWb0tpd3Y4WjJYMFRlcDV4bHc5Tno5ZWpYMGxjV1dBQTJrNFZFNm1MRmJ4T3FGa0lWN2VnaF9aVk9oVUxXdFhsT2F1ZFF4MWN2YTY2bUsxY0pCQkhqQ0FBaWpHbHVEcWJROFktemp4ckFvX2ZhMlZtdUZGbUNxektOcjJMbHBZcm1EWk5kSlRBWVo0SENIMS1wQ3MyY2dwaUQ2QQ"
-          }
-        ]
+        "ai_processed": true
       },
       {
         "id": "c9a43fbb3d7bdff6",
@@ -3145,108 +3243,6 @@
         "published_at": "2026-12-21T15:10:00-03:00",
         "fetched_at": "2026-12-21T21:30:35-03:00",
         "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "16b53e0bcc857a46",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdEdCNVJSVFNKMXN2LWJyOXBhMktRcmhmalFQbVBkdEtSTUV6SmtrVGQ0M3N4Z0FfTi1oLVVMOGJMWjJlM0hvb0FyNGUyNFZzWUYybVpOcTdwNEZkTFRLZ1NHNEhLeVY5ekNCNEdQVHY0Qmp1eldrMjB5elA0dEIwRGtleldBUmlHTnExak5NV3JxR3JjMFBSaWFyWQ",
-        "title": "Doação privada para a ciência ganha terreno no Brasil",
-        "title_pt": "Doação privada para a ciência ganha terreno no Brasil",
-        "summary_raw": "",
-        "summary_pt": "Doação privada para a ciência ganha terreno no Brasil",
-        "source": "Nexo Jornal",
-        "source_domain": "nexojornal.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-21T14:58:44-03:00",
-        "fetched_at": "2026-12-21T17:31:36-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "c3667a39400a743b",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYno3bW00V0ZWdzhnSEJiRGJ2ZmRHVFFKcFNzV3J1Q2tra3NMUDVNanNzMFlXNkp5ZmlRREcya3ZwbEl0c1ZySzctWVR0ZE5TTmd3TTRiczhjRWlRdnBQTHpFSl9uRHlJc1JhWG4zeXFUV1RiM3VzSXV0U0lNdDZoWVVRY1pPY3ZGbkdHQTMzTzQ0UTFrbXdDLWVZdFdLT1B0QmVGZTdZN2FCTGhlcU5NSFlIdUVRUGU3QUtzRm82QlJhR0NkLVRtNmZxTDY0azM2SC1VRXpBbU5NTktKSUZfZy1NYlFmd2ZXRzdjU2hueXNnSkFnN3g1WmtwRTI5T1FLbkRfUGtRb9IBlgJBVV95cUxNazktU3RMNnFReFROV2VzcmR1b1VZYzFsaTltRWtzOUVLYkhsXzZjMjZLQTdDa2VGczNRdzJXT1Z3XzFCMG9LcEEyOVRERUtvVXEyVFJyc1V3MU1LLVBfbzNtdUtBM09ja3B3aXRxNVlVYzJvS2g1MW1Kc2FuYW84ZnpvTExKejVrZEszRGxaVHZJY05LODZYcmlOb3lJTGZSSndZanJoRE5SV2JYdDh4VXA4ZlFPT25WellPWkFRenExWk1nZG5KNVpZbVhyWVh2QUNYbWctMl80SGtoTFI3SzFucFVmdUN6SWJyV0hKQ2s5NEtKRlduU3ZhWGtEcTNON1JoZTRzN0NFYXZvLTNfOVRVQmZsUQ",
-        "title": "Com retorno incerto ao governo, Marina apresenta projeto que abre portas para criação da autoridade climática por Lula",
-        "title_pt": "Com retorno incerto ao governo, Marina apresenta projeto que abre portas para criação da autoridade climática por Lula",
-        "summary_raw": "",
-        "summary_pt": "Com retorno incerto ao governo, Marina apresenta projeto que abre portas para criação da autoridade climática por Lula",
-        "source": "O GLOBO",
-        "source_domain": "oglobo.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Política",
-        "published_at": "2026-12-21T14:48:51-03:00",
-        "fetched_at": "2026-12-21T19:30:35-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "a359b8a7e2d872ad",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNalczRHRSejM3R3R4OGxDU3V3TWZXdzB5VVczUnNFSXFhR1ZNeDRMbERDUnZvMEE0czFTTmw3SGpmV0oyWEVoY1BoVFAybHhBS0lTRVlFaHUxb3otYWVHV2toMlRxZEx4T2hneE9HUHlaRS1TSmRxdy1Xc1VkUVFLQ2N1SDFhbkl5ZEZWMVJrMU1QSDdCRXJhU0VmTC1VZlpzMWRzZnBMTnd4aks3TFN4M0ZTV3VHTVVXeWZjMk15aEJpVm8",
-        "title": "O mistério dos esqueletos de mais de 600 anos achados na Torre de Londres",
-        "title_pt": "O mistério dos esqueletos de mais de 600 anos achados na Torre de Londres",
-        "summary_raw": "",
-        "summary_pt": "O mistério dos esqueletos de mais de 600 anos achados na Torre de Londres",
-        "source": "Folha de S.Paulo",
-        "source_domain": "www1.folha.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-21T13:41:00-03:00",
-        "fetched_at": "2026-12-21T21:30:35-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "b38873523b671b4c",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMGZqa05Ob3NoSnlMcUp3eWl2elRDaDNhS2xHcllnbjRjVnJJanNRdXZDbDA3WktTRnFVRWZvMUJ6NjVmeVZZZVlRX044cjIwWjRzUDNXY2pVYXItN0h6bmNKclRsd0gwY1JXb3NSRFI1ajRTam5WaW15eF9CR0FTbnFDbU94SnhpTVB6ekdmaUNkc0ZweUp2cTJTMnlGUk15RVlfTDM0NzFIb2I3QU4zZTc3OGJoRi1QWF9rVVY1VnhnTk03Wnk3RlpYY1VWUC1HVlR2cFh3",
-        "title": "Inauguração de supercomputador pelo governo pode ficar para 2028, diz ministra",
-        "title_pt": "Inauguração de supercomputador pelo governo pode ficar para 2028, diz ministra",
-        "summary_raw": "",
-        "summary_pt": "Inauguração de supercomputador pelo governo pode ficar para 2028, diz ministra",
-        "source": "c-level.folha.uol.com.br",
-        "source_domain": "c-level.folha.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-21T13:40:00-03:00",
-        "fetched_at": "2026-12-21T15:30:47-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "14bd8a07aee8e06f",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYVJuV2Y4TEJfMXNrdXg0Um02VzdvUlBOeGEwU081N1NYWl9xZXNWdTM1UUUzR0lhMHRpT1VTV3ZyREZNSDc4aG5td2pHcm9NWWhXc2sxUERNdkdQTWlWelJNTXhleGZEZ0lEa2ppZGhtQURuQXZselhGSGoyLW1DY29aVHpyTGVYZXJVS0d5NlZJMnE3RURkeTdSTUJtc3JhNkVBdXNveDFsOXh1TlFZQ1hDVy1rVXhDbXJVaVdMeVFZV2xPbXBrR0JacU13SlRWcWhaQ3ZvNTI",
-        "title": "Verão começa com previsão de calor acima da média por influência do El Niño",
-        "title_pt": "Verão começa com previsão de calor acima da média por influência do El Niño",
-        "summary_raw": "",
-        "summary_pt": "Verão começa com previsão de calor acima da média por influência do El Niño",
-        "source": "Agência Gov",
-        "source_domain": "agenciagov.ebc.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-21T13:07:00-03:00",
-        "fetched_at": "2026-12-21T19:30:35-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "8036b0c48164ce00",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeHhGUTNTeFo4WXpvaERJYmZXU0RxR3VLcEV3cC1fYm5jc0FUNG5IUDRiM2xmeG13MVQ5TnpMczVsclRWSC1zeXN0ZXBlWmk1Mjd3T2w0Y1hwU05PaE9UeFZ3Wjk2RmlvT05mdlNMMjFCa21sNDAxdDl1SkI5TWp6Z1ZkZzhJNS1jM0h4T0R6LTdKeHB0RFEtVHVmVjd5TXlMQ3dydmJ6Mmdva0huRjJsMzZMbXpBa0xuZkdvU0F2SHNjbExKZGlXbDVEUE3SAdsBQVVfeXFMT1d5UUlGVHFWWTVoUWxZdmpEWDVBc1k1S3ZIYlA0SEstSXgyY0o0RzNjeUVFaTZSMmVEU2tpaHNhZ3RSMmNRdHhBWHpGX3gyc3BQOFZlUVRORm85Rlg5MDh6YzY0SWhUREplUW02RndRdHFqR190djJEcWFnLWtDLXd6dl92U041QXJERlJIbWZRLXJLU0FZWU1QRTZRekpIZHIzR0VVUTdnZy1aNTlUTDU0VWR4bFYwSy00M2NRaFVDYW5Ccy1FTmdoeVVkZWgwajNDUjhVa0VrTHJv",
-        "title": "Lula 4: veja os ministros anunciados e os nomes cotados para o próximo governo",
-        "title_pt": "Lula 4: veja os ministros anunciados e os nomes cotados para o próximo governo",
-        "summary_raw": "",
-        "summary_pt": "Lula 4: veja os ministros anunciados e os nomes cotados para o próximo governo",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Política",
-        "published_at": "2026-12-21T12:19:08-03:00",
-        "fetched_at": "2026-12-21T19:30:35-03:00",
-        "boosted": false,
         "ai_processed": false
       }
     ]
