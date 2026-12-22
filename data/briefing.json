@@ -1,47 +1,70 @@
 {
-  "edition_id": "2026-12-22-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-22-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-22",
-  "updated_at": "2026-12-22T11:30:39-03:00",
+  "updated_at": "2026-12-22T17:30:38-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "As discussões em torno da regulamentação da Inteligência Artificial, as novas diretrizes econômicas para o comércio exterior brasileiro e os debates sobre limites para decisões individuais no Supremo Tribunal Federal concentram as atenções desta edição.",
+  "lead": "A indicação do economista Samuel Pessôa para integrar a equipe da Fazenda e o avanço nas negociações sobre o foro privilegiado de Flávio Rodrigues concentram as atenções desta noite.",
   "epigraph": {
     "text": "Conhece o terreno, conhece o tempo e a vitória não estará em risco.",
     "author": "Sun Tzu"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "STF debate regras para decisões individuais enquanto governo revisa tarifas de importação",
-      "body": "O Supremo Tribunal Federal avança na discussão de propostas para restringir decisões monocráticas e impedir que ministros derrubem julgamentos de colegas, buscando consensos na Corte. Paralelamente, o Ministério do Desenvolvimento, Indústria, Comércio e Serviços planeja atualizar as regras de defesa comercial em vigor desde 1995 para reavaliar tarifas e limitar importações.",
+      "kicker": "POLÍTICA & ECONOMIA",
+      "headline": "Samuel Pessôa é cotado para a Fazenda enquanto debate sobre foro avança",
+      "body": "O pesquisador Samuel Pessôa foi convidado para integrar a equipe econômica, trazendo propostas voltadas ao ajuste de despesas públicas e revisão de pisos obrigatórios. Em outra frente, juristas avaliam que investigações contra o senador Flávio Rodrigues devem manter o foro privilegiado no STF mesmo após o término do mandato. Paralelamente, o PT definiu Rubens Pereira como o nome da ala majoritária para a liderança na Câmara dos Deputados.",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZGFyY0g4UXlwQXpHbVF0MFkzVW9oWlAzSDJvSEcwRFJRX3E4M2s0WWE5Z21wVXpMYzRjeTZ2U3ZBdFF1cnNxQndVZFZBZ1hhcFUyQ21yYUhKVVZqZjZGenk1R3hiQVhzYjg4ckJEbzJwTDJNaGRkLUVWajBqRlNwZk0teWh6N1hUTy1xSGNYWWNPRk9tQlNSbXg3UWNxc3EyRmtsa3JVdFlWb0RCV1ZDUlFNeVBIOERrb1V1TEhYeTVoeUhqWkE"
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ck5yyj34wl58o"
         },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/fachin-diz-que-buscara-consensos-sobre-proposta-para-restringir-decisoes-individuais"
+          "url": "https://www.infomoney.com.br/politica/quem-e-samuel-pessoa-economista-convidado-por-trabuco-para-integrar-a-fazenda"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/governo-lula-vai-rever-regras-para-elevar-tarifas-e-limitar-importacoes"
+          "url": "https://www.poder360.com.br/poder-partidos-politicos/ala-majoritaria-do-pt-fecha-nome-de-rubens-pereira-para-lideranca-na-camara"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & NEGÓCIOS",
-      "headline": "Entidades apontam entraves no marco legal da IA e startups captam investimentos",
-      "body": "A Federação do Comércio de São Paulo destacou que multas e prazos rigorosos para situações de alto risco continuam sendo os principais entraves no projeto de lei que regulamenta a Inteligência Artificial no país. Em outra frente do mercado de tecnologia, a startup Norma, focada em gestão tributária por inteligência artificial, concluiu uma rodada de captação de recursos no valor de dois milhões de dólares.",
+      "kicker": "MERCADOS & NEGÓCIOS",
+      "headline": "Magazine Luiza alonga dívida bilionária com o Banco do Brasil",
+      "body": "O Magazine Luiza fechou um acordo com o Banco do Brasil para alongar o pagamento de debêntures no valor de R$ 2 bilhões, buscando liberar capital para ampliar sua participação no setor varejista. Em outra frente, a sanção da Lei nº 15.588 permitiu que os bancos utilizem créditos compensáveis baseados em ativos fiscais para impulsionar a concessão de novos empréstimos. Enquanto isso, o mercado monitora a repercussão financeira dos processos de recuperação judicial no setor de varejo.",
       "sources": [
         {
-          "name": "Startups",
-          "url": "https://startups.com.br/negocios/norma-de-ia-para-gestao-tributaria-capta-us-2m"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/apos-rj-da-casas-bahia-bhia3-como-fica-a-situacao-para-credores-e-trabalhadores"
         },
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/22/12/2026/tecnologia/fecomerciosp-cita-multas-e-prazos-para-situacoes-de-alto-risco-como-entraves-do-pl-da-ia"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/insiders/credito-compensavel-bancos-ganham-folego-para-emprestar"
+        },
+        {
+          "name": "Brazil Journal",
+          "url": "https://braziljournal.com/magalu-alonga-divida-de-r-2-bi-com-bb-e-mira-maior-share-no-varejo"
+        }
+      ]
+    },
+    {
+      "kicker": "CIÊNCIA & ESPAÇO",
+      "headline": "Satélite da NASA encerra operação após quase três décadas",
+      "body": "A agência espacial americana confirmou o encerramento das atividades de um satélite de observação terrestre que operou por quase 27 anos. Paralelamente, astrônomos brasileiros reforçaram alertas sobre os impactos luminosos e operacionais gerados pela expansão de megaconstelações comerciais em órbita baixa. Em outra frente, a NASA abriu inscrições públicas para o envio de nomes rumo a uma missão científica planejada para uma das luas de Saturno.",
+      "sources": [
+        {
+          "name": "Superinteressante",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZENMN0Y0dGh5V0c5cFgzeTRTMEM2N1pUb1A5ejdKQWZFZS1VVE9MZndaSzI1M1RzVGgyNVhWNTVhSi1HOVhfN05SYnNWUDMzNDRhQlQxUU1DX1dEeTZ3VnRaZDQwaF9aMjB2cS1ZNzcxaVI5SUI1U3BGUGdNUFVYd1FSMm44alo1VTVsNk5uMW4wQ0I0dkpIV2Jnc2puUUNJeG9KZkk5QlktRUhNSEkzQW9TQXdrZElQY05rRw"
+        },
+        {
+          "name": "Space Today",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVjk4RGd3TjJEaGZDaGVYN3NuckJWYlB0emNKQ0p3WUZDRU90ZUx6OFZjQk5KRl9vbzhUUWlTWE5MazlWZTVyOXV3QkV4XzdIc1gwNGxFRWFvV3hUSk1Zai1kZmRpZ2dVejNsMkVUbS1iWWJPSFVuVXNvb25WWVBRRkZqaFdldw"
+        },
+        {
+          "name": "Correio da Lavoura",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1dJRDFVZlNHcHNIMzVHOWZRbVlhWUt0QXR2emxSQk5iMDhFRVBZWm9rN1F3ZFJuTXAxZ00wLV9rQlFpb1hPQlo5N1hyTFNuazdEWUJhVWhvcm8xRU4wbEdCUHFIQ3MtWnZCQ3BCU09PeXp5cU5NcVFKREliM2xSMWVVX3V6RnBDeXJIaQ"
         }
       ]
     }
