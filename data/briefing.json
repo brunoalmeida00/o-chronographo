@@ -1,70 +1,54 @@
 {
-  "edition_id": "2026-12-22-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-22",
-  "updated_at": "2026-12-22T17:30:38-03:00",
+  "edition_id": "2026-12-23-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-23",
+  "updated_at": "2026-12-23T05:30:37-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A indicação do economista Samuel Pessôa para integrar a equipe da Fazenda e o avanço nas negociações sobre o foro privilegiado de Flávio Rodrigues concentram as atenções desta noite.",
+  "lead": "O avanço das negociações diplomáticas intermediadas pelo Itamaraty, a transição da reforma tributária para o caixa das empresas em 2027 e o crescimento expressivo do e-commerce nacional concentram as atenções desta edição.",
   "epigraph": {
-    "text": "Conhece o terreno, conhece o tempo e a vitória não estará em risco.",
-    "author": "Sun Tzu"
+    "text": "A simplicidade é a sofisticação máxima.",
+    "author": "Leonardo da Vinci"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & ECONOMIA",
-      "headline": "Samuel Pessôa é cotado para a Fazenda enquanto debate sobre foro avança",
-      "body": "O pesquisador Samuel Pessôa foi convidado para integrar a equipe econômica, trazendo propostas voltadas ao ajuste de despesas públicas e revisão de pisos obrigatórios. Em outra frente, juristas avaliam que investigações contra o senador Flávio Rodrigues devem manter o foro privilegiado no STF mesmo após o término do mandato. Paralelamente, o PT definiu Rubens Pereira como o nome da ala majoritária para a liderança na Câmara dos Deputados.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "Itamaraty aponta avanço em acordo sobre embaixadores e comércio",
+      "body": "O Ministério das Relações Exteriores informou que um novo entendimento sobre embaixadores abriu caminho para a retomada de conversas bilaterais focadas em comércio e no combate ao crime organizado transnacional. Paralelamente, o Congresso promulgou a lei que institui o Plano Nacional de Cultura, definindo diretrizes e prevendo a integração de ações do poder público com vigência decenal. Em outra frente institucional, o governo da Costa Rica enfrenta desgaste com o corte de orçamento do Judiciário e restrições aos poderes da Suprema Corte.",
       "sources": [
         {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ck5yyj34wl58o"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/acordo-sobre-embaixadores-abre-caminho-para-negociacoes-diz-itamaraty"
         },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/quem-e-samuel-pessoa-economista-convidado-por-trabuco-para-integrar-a-fazenda"
+          "url": "https://www.infomoney.com.br/business/global/costa-rica-democracia-mais-antiga-da-a-latina-enfrenta-teste-de-resistencia"
+        }
+      ]
+    },
+    {
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Reforma tributária e Cide-Digital pressionam custos em 2027",
+      "body": "A saída da reforma tributária da fase de testes exigirá revisão de contratos e preços pelas empresas a partir de 2027, com o início da cobrança efetiva da CBS desafiando o caixa corporativo. Em outra frente, a aprovação da Cide-Digital somada aos novos reajustes fiscais sinaliza para uma alta generalizada nos custos de anúncios em mídias digitais no próximo ano. Paralelamente, a Bolsa e os bancos ajustam seus calendários de funcionamento devido ao feriado de Natal, com a B3 suspendendo as negociações nos dias 24 e 25.",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-partidos-politicos/ala-majoritaria-do-pt-fecha-nome-de-rubens-pereira-para-lideranca-na-camara"
+          "url": "https://www.poder360.com.br/poder-brasil/saiba-o-que-abre-e-o-que-fecha-no-feriado-de-natal"
         }
       ]
     },
     {
-      "kicker": "MERCADOS & NEGÓCIOS",
-      "headline": "Magazine Luiza alonga dívida bilionária com o Banco do Brasil",
-      "body": "O Magazine Luiza fechou um acordo com o Banco do Brasil para alongar o pagamento de debêntures no valor de R$ 2 bilhões, buscando liberar capital para ampliar sua participação no setor varejista. Em outra frente, a sanção da Lei nº 15.588 permitiu que os bancos utilizem créditos compensáveis baseados em ativos fiscais para impulsionar a concessão de novos empréstimos. Enquanto isso, o mercado monitora a repercussão financeira dos processos de recuperação judicial no setor de varejo.",
+      "kicker": "NEGÓCIOS & CONSUMO",
+      "headline": "E-commerce brasileiro cresce 21,2% e registra alta no fim de ano",
+      "body": "Os gastos dos consumidores no comércio eletrônico brasileiro registraram alta de 21,2% durante o período de festas de fim de ano, alcançando o segundo maior índice de crescimento global na comparação anual. Paralelamente, redes varejistas e de serviços ajustam suas operações para o período festivo, incluindo ações pontuais como a venda de pães avulsos por redes de fast-food e a renovação de conceitos arquitetônicos em lojas físicas.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/apos-rj-da-casas-bahia-bhia3-como-fica-a-situacao-para-credores-e-trabalhadores"
-        },
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/insiders/credito-compensavel-bancos-ganham-folego-para-emprestar"
-        },
-        {
-          "name": "Brazil Journal",
-          "url": "https://braziljournal.com/magalu-alonga-divida-de-r-2-bi-com-bb-e-mira-maior-share-no-varejo"
-        }
-      ]
-    },
-    {
-      "kicker": "CIÊNCIA & ESPAÇO",
-      "headline": "Satélite da NASA encerra operação após quase três décadas",
-      "body": "A agência espacial americana confirmou o encerramento das atividades de um satélite de observação terrestre que operou por quase 27 anos. Paralelamente, astrônomos brasileiros reforçaram alertas sobre os impactos luminosos e operacionais gerados pela expansão de megaconstelações comerciais em órbita baixa. Em outra frente, a NASA abriu inscrições públicas para o envio de nomes rumo a uma missão científica planejada para uma das luas de Saturno.",
-      "sources": [
-        {
-          "name": "Superinteressante",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZENMN0Y0dGh5V0c5cFgzeTRTMEM2N1pUb1A5ejdKQWZFZS1VVE9MZndaSzI1M1RzVGgyNVhWNTVhSi1HOVhfN05SYnNWUDMzNDRhQlQxUU1DX1dEeTZ3VnRaZDQwaF9aMjB2cS1ZNzcxaVI5SUI1U3BGUGdNUFVYd1FSMm44alo1VTVsNk5uMW4wQ0I0dkpIV2Jnc2puUUNJeG9KZkk5QlktRUhNSEkzQW9TQXdrZElQY05rRw"
-        },
-        {
-          "name": "Space Today",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVjk4RGd3TjJEaGZDaGVYN3NuckJWYlB0emNKQ0p3WUZDRU90ZUx6OFZjQk5KRl9vbzhUUWlTWE5MazlWZTVyOXV3QkV4XzdIc1gwNGxFRWFvV3hUSk1Zai1kZmRpZ2dVejNsMkVUbS1iWWJPSFVuVXNvb25WWVBRRkZqaFdldw"
-        },
-        {
-          "name": "Correio da Lavoura",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1dJRDFVZlNHcHNIMzVHOWZRbVlhWUt0QXR2emxSQk5iMDhFRVBZWm9rN1F3ZFJuTXAxZ00wLV9rQlFpb1hPQlo5N1hyTFNuazdEWUJhVWhvcm8xRU4wbEdCUHFIQ3MtWnZCQ3BCU09PeXp5cU5NcVFKREliM2xSMWVVX3V6RnBDeXJIaQ"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/22/12/2026/ecommerce/e-commerce-cresce-212-no-brasil-e-registra-segunda-maior-alta-entre-paises-neste-fim-de-ano"
         }
       ]
     }
