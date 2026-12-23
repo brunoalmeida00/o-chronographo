@@ -1,54 +1,58 @@
 {
-  "edition_id": "2026-12-23-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-23-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-23",
-  "updated_at": "2026-12-23T11:30:37-03:00",
+  "updated_at": "2026-12-23T17:30:38-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A transição na equipe econômica do próximo governo e as projeções para a taxa Selic em 2027 concentram as atenções desta edição.",
+  "lead": "O anúncio da nova configuração ministerial do governo Lula para 2027 e a divulgação da prévia da inflação oficial concentram as atenções desta noite.",
   "epigraph": {
     "text": "A simplicidade é a sofisticação máxima.",
     "author": "Leonardo da Vinci"
   },
   "sections": [
     {
+      "kicker": "POLÍTICA & GOVERNO",
+      "headline": "Lula anuncia novos ministros e define estrutura para o quarto mandato",
+      "body": "O presidente Luiz Inácio Lula da Silva confirmou novos nomes para a composição ministerial de seu quarto mandato presidencial. Entre os anúncios, Camilo Santana assumirá a Casa Civil, enquanto Gleisi Hoffmann ficará à frente do Desenvolvimento Social e Miriam Belchior comandará uma nova secretaria com status de ministério. Paralelamente, a deputada federal Benedita da Silva foi confirmada no comando da pasta voltada para a Pessoa Idosa.",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/lula-mantem-boulos-jorge-messias-e-vinicius-carvalho-no-4o-mandato"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/politica/quem-entra-quem-sai-e-quem-fica-veja-como-esta-o-time-de-ministros-de-lula-para-2027"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/lula-confirma-camilo-santana-na-casa-civil-e-anuncia-mais-nove-ministros-veja-lista"
+        }
+      ]
+    },
+    {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Projeções para os juros e mudanças na política de combustíveis da Petrobras",
-      "body": "Analistas avaliam que uma atividade econômica mais fraca abre espaço para cortes na taxa Selic em 2027, embora pressões de salários e contas públicas mantenham a cautela do mercado. Paralelamente, a Petrobras estendeu o prazo de avaliação de sua política de preços de combustíveis, decisão que recebeu sinalização positiva de instituições financeiras.",
+      "headline": "IPCA-15 dita rumo dos DIs e cotação do petróleo recua",
+      "body": "As taxas curtas dos DIs registraram queda e as longas subiram após a divulgação do IPCA-15, considerado a prévia da inflação oficial, que subiu 0,67% em dezembro em linha com as expectativas do mercado. No cenário internacional, os contratos de petróleo fecharam em baixa de 3% em uma sessão de ajuste pós-reunião entre autoridades dos Estados Unidos e de Israel.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/petrobras-muda-prazo-da-politica-de-precos-por-que-bancos-aprovam-decisao"
+          "url": "https://www.infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco"
         }
       ]
     },
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Configuração da futura equipe econômica e os impactos globais da diplomacia",
-      "body": "As articulações para a montagem da equipe econômica do próximo mandato indicam novos nomes para cargos estratégicos na administração federal. Em outra frente, autoridades ucranianas apontam a posse presidencial brasileira como uma oportunidade diplomática para estreitar laços com nações fora do eixo europeu.",
+      "kicker": "NEGÓCIOS & INVESTIMENTOS",
+      "headline": "Inpasa investe em expansão e companhias aéreas buscam crédito",
+      "body": "A Inpasa aprovou um aporte de R$ 800 milhões para a expansão de sua usina de biocombustíveis localizada no município de Luís Eduardo Magalhães, na Bahia. Na mesma linha corporativa, as companhias aéreas Azul, Gol e Latam obtiveram fôlego recente em demandas ligadas a crédito e tributos, embora analistas apontem que o setor continuará enfrentando desafios operacionais ao longo de 2027.",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFg0MkFvaWg5cGtIWEJaSnE5dHhGOEFfYTBJN2pPNENpTGdlbW5hR1J4ODVIQ1Z5TTVOWWNDWlk1eVhRVzREdHBtV3lqMGlvMXNyU2ZqWmxUdHBFUW5UeTJEMnpVY2w1al80V2d0T2otMFVNc0dKbEdfSV9ZV0hIcWpuVXNuQUgtZXVLRGxCQm80YUhOTXFfM3B6TEJlSy1ob2R3UkRMcFV4NEdZMmxDRTJza25nRzNUaWctaTF6RGIzM0JNdnc"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/azul-gol-e-latam-ganham-folego-no-credito-e-no-imposto-mas-devem-enfrentar-turbulencias-em-2027"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/saiba-quem-deve-estar-na-equipe-economica-de-trabuco-no-lula-4"
-        }
-      ]
-    },
-    {
-      "kicker": "CIÊNCIA & ESPAÇO",
-      "headline": "Revisão no cronograma da Nasa para o retorno lunar e impasses em negociações climáticas",
-      "body": "A Nasa reprogramou seu cronograma oficial e adiou o pouso de astronautas na superfície da Lua, motivada por atrasos técnicos e cortes orçamentários. Separadamente, divergências em torno da adoção de tecnologias controversas de remoção de carbono complicaram as negociações internacionais e impactaram a articulação da COP31.",
-      "sources": [
-        {
-          "name": "Pesquisa FAPESP",
-          "url": "https://revistapesquisa.fapesp.br/como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31"
-        },
-        {
-          "name": "VEJA",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQW9nbFBMMDcxbldnd000eDNEamZ4cmxyRkctNF9yVkxZS0JicHRPTkxwVjlva1Y5YmhETXd6TkJUOXVBazJHbElOSWJCNGloa3VUWTZ0NGRlam5ldW1BcnBQUmlFY2ZtMG4yR0phVThPQ3RtWlpvYjd3bHktbnJhVElwUnZQWFYyeXpjSVF5SmdSQmZRZUVfWlUxWVZqZ0hqd0FJQ2ZPMnA2Z2poZXA4ZF91RTE"
+          "name": "Brazil Journal",
+          "url": "https://braziljournal.com/exclusivo-inpasa-vai-investir-r-800-milhoes-em-expansao-de-usina-da-bahia"
         }
       ]
     }
