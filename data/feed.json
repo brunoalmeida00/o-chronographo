@@ -1,10 +1,10 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-22T21:30:51-03:00",
+    "generated_at": "2026-12-22T23:30:59-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
-    "total_items": 172
+    "total_items": 173
   },
   "sections": [
     {
@@ -13,6 +13,114 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "1095f66d0de7847c",
+          "url": "https://www.poder360.com.br/poder-internacional/mal-podemos-esperar-para-ir-diz-novo-embaixador-dos-eua-no-brasil",
+          "title": "“Mal podemos esperar para ir”, diz novo embaixador dos EUA no Brasil",
+          "title_pt": "“Mal podemos esperar para ir”, diz novo embaixador dos EUA no Brasil",
+          "summary_raw": "Daniel Perez foi aceito como representante norte-americano no país em acordo mútuo que restaurará visto de embaixadora brasileira",
+          "summary_pt": "Daniel Perez foi aceito como novo embaixador dos EUA no Brasil. O acordo mútuo também restaurará o visto da representante brasileira.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T23:28:50-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "c6c010bfa4432899",
+          "url": "https://www.bbc.com/portuguese/articles/cm8669yzngp5o",
+          "title": "Clint Eastwood, ator e diretor vencedor do Oscar, morre aos 96 anos",
+          "title_pt": "Clint Eastwood, ator e diretor vencedor do Oscar, morre aos 96 anos",
+          "summary_raw": "Eastwood ganhou quatro Oscars pela direção e produção de 'Os Imperdoáveis' e, posteriormente, pela direção e produção de 'Menina de Ouro'",
+          "summary_pt": "O ator e diretor vencedor do Oscar Clint Eastwood faleceu aos 96 anos. Ele foi premiado por filmes como 'Os Imperdoáveis' e 'Menina de Ouro'.",
+          "source": "BBC News Brasil",
+          "source_domain": "bbc.com",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T23:15:39-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-cultura/clint-eastwood-morre-aos-96-anos"
+            }
+          ]
+        },
+        {
+          "id": "dbda0e1d33ba2dce",
+          "url": "https://www.poder360.com.br/poder-saude/china-tem-3-casos-e-uma-morte-por-virus-mers-oms-monitora",
+          "title": "China tem 3 casos e uma morte por vírus Mers; OMS monitora",
+          "title_pt": "China tem 3 casos e uma morte por vírus Mers; OMS monitora",
+          "summary_raw": "É a 1ª vez que o vírus é registrado no país em mais de uma década; camelos e dromedários são vetores",
+          "summary_pt": "A China registrou três casos e uma morte por vírus Mers, segundo a OMS. É a primeira ocorrência da doença no país em mais de dez anos.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T23:15:17-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "70a1d3c7c889b243",
+          "url": "https://www.poder360.com.br/poder-justica/gilmar-diz-que-deltan-faz-discurso-farsesco-de-perseguicao",
+          "title": "Gilmar diz que Deltan faz “discurso farsesco de perseguição”",
+          "title_pt": "Gilmar diz que Deltan faz “discurso farsesco de perseguição”",
+          "summary_raw": "Ministro do STF critica ex-procurador da Lava Jato em meio à disputa judicial sobre sua candidatura ao Senado pelo Paraná",
+          "summary_pt": "O ministro Gilmar Mendes criticou declarações do ex-procurador Deltan Dallagnol. A manifestação ocorre em meio a disputas judiciais eleitorais.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T22:56:08-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "5820c057f3abafcc",
+          "url": "https://www.poder360.com.br/poder-economia/celina-envia-a-camara-projeto-para-executar-reestruturacao-do-brb",
+          "title": "Celina envia à Câmara do DF projeto para executar reestruturação do BRB",
+          "title_pt": "Celina envia à Câmara do DF projeto para executar reestruturação do BRB",
+          "summary_raw": "Operação pretende retirar parte dessas obrigações e os ativos problemáticos relacionados ao Banco Master do balanço do BRB",
+          "summary_pt": "Celina enviou à Câmara do DF um projeto para reestruturar o BRB. A medida visa retirar ativos problemáticos e obrigações do balanço do banco.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T22:03:07-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "4f9fc0be83f1a419",
+          "url": "https://www.poder360.com.br/poder-infra/usuarios-cobram-agilidade-para-definicao-do-leilao-do-tecon-10",
+          "title": "Associações cobram agilidade para definição do leilão do Tecon-10",
+          "title_pt": "Associações cobram agilidade para definição do leilão do Tecon-10",
+          "summary_raw": "Exportadores criticam demora do Ministério de Portos e Aeroportos em enviar modelagem final à Antaq",
+          "summary_pt": "Exportadores cobram do Ministério de Portos e Aeroportos agilidade no envio da modelagem do Tecon-10 à Antaq.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T21:44:26-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "768008cdb6e93a46",
           "url": "https://www.poder360.com.br/poder-economia/falhas-expoem-dados-de-471-mil-chaves-pix-diz-banco-central",
@@ -100,7 +208,7 @@
           "related_sources": [
             {
               "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmQwRW9jd0lmLUZVMDJraGhuUlpqMF9WNnJCZGo1RDJyQkRxRllnNGlNakc3WUtnbzlia3hrTkpuTktVa1FvckRabEc2V2p0WmpjRTZQeV9hdUFwSjYzWjJOcEdocHVyYllIZjJ6Zkl3amVGY0Q4QXZmenBZUlFPUG5aQWd5S3BoY1JBNWdEdE5ETFRCeUVzZnhnUjB4YlFFZUFLU2ZlZHJqdUp1SUJOZ1J2REZqZw"
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSlFaMUxCTHlrTVRTcWU2VVhmQkRXQkx5VU5Zb1lZWDR5VVhlM0VGNlcxRURPSUNMa1A2ODByblhiTi1TXzdycktGcjgwOXJLdm5JVzdtTUhxa0JZT2NsN2VZUFE0NUFtaThqTXRueHl4LW1BNk5FMi1NNGFORGJJVEEybTBhb1Z4eXRIRW9ib1RPZHY4ODUxdE5NUWQ2REc4VENhSGZBQ3MySXpVLTFkODZQZlNRalRRM3VsUW0yNUFTc3NSWTEySzlQcy1ZSHY0YlBhY3R5VXQzVUowXzJ2cnBUMA"
             }
           ]
         },
@@ -159,13 +267,7 @@
           "published_at": "2026-12-22T20:39:00-03:00",
           "fetched_at": "2026-12-22T21:30:51-03:00",
           "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVUJLeTNuWXdSVkJLV0NBZWZNN1puNnBRS0xsQXBGZHJ5M1N6Z2R1YXNWWTM5RUFGenlKT0wtMkRHeS01eHJ0Y1NaMXUxNENJZGJ5RGtuYkR5Yi1qZzdhT1RfQkp6a1BSSC1FRTJxeDNKXzNwZzJGbFhnakx0NFVSSHNoRWdvSlI5V19ScTdGeWliVGxEcjY1azc1VlBuX2JGUFdYZy1LcTBkaUo4MkFjTDB5eEJqazdrT0Vwckg1TXFxN0w3RmNNSW4wb0dYMEF4cFFQWG0tMlJBV0J6"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "014a6a77b4e3674e",
@@ -204,7 +306,7 @@
         {
           "id": "8a8aab3d66eb115f",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHFlaEFROC1lOGdrZVFjalJlMkVWWUttM0ZNZFQzSDBZRTEyTFFGcTZLRGp5OTFTX2FKNHBJM1hhMUhET2piRU9TazlEbURZVmFnUzdfRDBhQk1KbWUzcjdhYkozdWIxdjREX1BOWE1sOXRYdHRLLWsyU19NRG5LSFJ2Y2RNMG5xQWdGME5SVVVRN09OU3RQbjRNNHhLalNzbE93YnhibUVhTndVb0VUSXFEcEZ2T3UwaVJVQ0VQSHlEWEo2Y2Jv",
-          "title": "Rubio anuncia acordo com governo brasileiro sobre agrément para embaixador americano",
+          "title": "Brasil aceita novo embaixador dos EUA, e governo Trump devolve visto de embaixadora brasileira",
           "title_pt": "Rubio anuncia acordo com governo brasileiro sobre agrément para embaixador americano",
           "summary_raw": "",
           "summary_pt": "O governo brasileiro e representantes norte-americanos firmaram entendimento sobre a nomeação do novo embaixador.",
@@ -215,6 +317,23 @@
           "subtopic": null,
           "published_at": "2026-12-22T20:05:18-03:00",
           "fetched_at": "2026-12-22T21:30:51-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "30e90fb85f3219ab",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRHBlYWVZeWZraUVYVGlIbHVfNDFjZ0k4a2FVRk5rN0EwdUtFMVN0SlgyalprVlFGVmZON2pyOGpCcE9MLU5qdUU3b0xwMEhRbmhnSkk5RVQyR0FxLUxtVzRneUkyMEVsbE5JcmlaVTdyc2hMZmFrbmg5SmI3Skx5elE1Nnk3STVEUnBoV3Q1V1luX2FRVWlOYVNjMExzU3QxeV9KWkwwcktuNXhrS2xtbWg3RmpUOWpWZXdoOEZ5MkRnbGNtYnRSS25acEVGVGc",
+          "title": "Trump e Eisenkot iniciam negociações e abrem novo capítulo nas relações entre EUA e Israel",
+          "title_pt": "Trump e Eisenkot iniciam negociações e abrem novo capítulo nas relações entre EUA e Israel",
+          "summary_raw": "",
+          "summary_pt": "Início de tratativas entre autoridades sinaliza uma nova fase diplomática entre Estados Unidos e Israel.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-22T20:00:00-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
           "boosted": false,
           "ai_processed": true
         },
@@ -342,125 +461,6 @@
           "fetched_at": "2026-12-22T19:30:38-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "ac1d690508e0038c",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHluNUd1RjR1S3Mzc19mUjcxejNEZ1lqSEFmMzNfVi0tN0UybC0zZ0NDelljRklITXQtTUJ0Rms0RGdWUXRzZTNuTkZIMWtjY2xBUmxUbVBFSm1ZSDFUaGdfa0MyVFpOOFdxRFAwZVpKUnB0RFlhWmFiWUJmWjNlLTNqZURHNmthdV9VVFU4SG5fZm5iQTRTcUxiTmpDd3pFX0NuWmhzTkdGZk5hMElSemd6bDB3V21XcGswY29rWFpTdG1sWl9DdVBoWi1YTHFsajZJWlV2WXM",
-          "title": "Aliados de Flávio questionam operação da PF contra senador e criticam \"seletividade na aplicação da lei\"",
-          "title_pt": "Aliados de Flávio questionam operação da PF contra senador e criticam \"seletividade na aplicação da lei\"",
-          "summary_raw": "",
-          "summary_pt": "Aliados de Flávio questionam operação da PF contra senador e criticam \"seletividade na aplicação da lei\"",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T18:07:47-03:00",
-          "fetched_at": "2026-12-22T19:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "091b59c29172a064",
-          "url": "https://www.poder360.com.br/poder-governo/conib-leva-a-gonet-preocupacao-com-roger-waters-na-posse-de-lula",
-          "title": "Conib leva a Gonet preocupação com Roger Waters na posse de Lula",
-          "title_pt": "Conib leva a Gonet preocupação com Roger Waters na posse de Lula",
-          "summary_raw": "Entidade cita histórico de manifestações antissemitas do cantor britânico e reforça pedido de cooperação institucional",
-          "summary_pt": "Entidade cita histórico de manifestações antissemitas do cantor britânico e reforça pedido de cooperação institucional",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T18:02:18-03:00",
-          "fetched_at": "2026-12-22T19:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "7d0d64cf6da079f9",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
-          "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-          "title_pt": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-          "summary_raw": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação. A Mpox é especialmente perigosa para pessoas imunossuprimidas, ou seja, com a imunidade mais baixa. Um exemplo são pacientes com HIV. O óbito registrado em Goiás foi, inclusive, com paciente portador do HIV. Notícias relacionadas: Com 3.379 casos de Mpox, Brasil reforça importância da vacinação. São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox. Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox . Dos casos encontrados em Goiás, 85% são de homens e, entre todos os casos, 50% se declaram heterossexuais. Além disso, 26% dos contaminados também são portadores do HIV. O que é a Mpox? A Mpox é uma doença infecciosa causada pelo vírus MPXV, da família da varíola. A transmissão ocorre pelo contato com a pessoa doente ou material infectado. A maioria dos casos é leve ou moderada, mas formas graves podem provocar óbitos. Os mais característicos são erupções cutâneas com pus, que surgem de pequenas manchas vermelhas, febre, dor de cabeça, dor muscular, calafrios, fraqueza e aumento de linfonodos, popularmente conhecidos como ínguas. As lesões doem e podem coçar. Caso identifique uma delas na pele, evite manipular e procure um médico. As partes do corpo mais afetadas são o rosto, as mãos, os pés, a boca e as regiões genital e anal. A transmissão ocorre pelo contato prolongado com a pessoa ou material infectados. O contágio ocorre, principalmente, pelo contato com lesões na pele, com fluidos corporais e secreções respiratórias durante interações prolongadas e íntimas. O infectado pode passar a Mpox desde o início dos sintomas até a cicatrização de todas as lesões, com a formação de uma nova camada de pele. Ao tratar uma pessoa doente, cuidadores devem usar máscaras, luvas e lavar sempre as mãos.",
-          "summary_pt": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T18:00:00-03:00",
-          "fetched_at": "2026-12-22T19:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "0794a78d8136b168",
-          "url": "https://www.poder360.com.br/poder-infra/governo-projeta-inicio-obrigatorio-do-saf-para-aereas-no-fim-de-2027",
-          "title": "Governo projeta início obrigatório do SAF para aéreas no meio de 2027",
-          "title_pt": "Governo projeta início obrigatório do SAF para aéreas no meio de 2027",
-          "summary_raw": "Secretário de Aviação Civil afirma que início das obrigações depende de sistema de certificados de combustível sustentável",
-          "summary_pt": "Secretário de Aviação Civil afirma que início das obrigações depende de sistema de certificados de combustível sustentável",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T17:57:20-03:00",
-          "fetched_at": "2026-12-22T19:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "0efcdd42d2b069b5",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNlVTNVJOanQ4eGJnMVlYOHRzYWZmODBIaTYyLWp4bWtVSkppWms0NkdGNzFPS0RkUEtuU2czelN3NTlXOEFBOHdhZEpUOThHd0pVejRQaFdpVmdIck1vV1FOMjJfY0FwMmM1elFYU3k5Q1JxdC0yT1JlWG5PVzhKemxnd2Vjakl2a2ZMNnZFSWVndHFfR3NxWV9TdEp3bmZMTS1VbnpOWUpKbV9MVkNZOU9wd1pVNjA0bE4yMg",
-          "title": "Premiê do Iraque pede aos EUA que não use o país para atacar nações vizinhas",
-          "title_pt": "Premiê do Iraque pede aos EUA que não use o país para atacar nações vizinhas",
-          "summary_raw": "",
-          "summary_pt": "Premiê do Iraque pede aos EUA que não use o país para atacar nações vizinhas",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T17:54:43-03:00",
-          "fetched_at": "2026-12-22T19:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "be9e1312be0ca531",
-          "url": "https://www.poder360.com.br/poder-brasil/natal-tera-chuva-no-sul-e-no-norte-e-calor-em-grande-parte-do-pais",
-          "title": "Natal terá chuva no Sul e no Norte e calor em grande parte do país",
-          "title_pt": "Natal terá chuva no Sul e no Norte e calor em grande parte do país",
-          "summary_raw": "Interior do Nordeste terá tempo seco; temperaturas poderão superar em mais de 5 °C a média histórica em algumas localidades",
-          "summary_pt": "Interior do Nordeste terá tempo seco; temperaturas poderão superar em mais de 5 °C a média histórica em algumas localidades",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T17:54:08-03:00",
-          "fetched_at": "2026-12-22T19:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "5cf427d23fcffd27",
-          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-          "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-          "title_pt": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-          "summary_raw": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público era para acompanhar a inauguração da exposição gratuita Picasso ─ A Construção de um Gênio , organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. Os ingressos são gratuitos, mas precisam ser retirados pela internet . Notícias relacionadas: Exposição fotográfica em São Luís faz homenagem aos impérios africanos. Espetáculo natalino no Recife ressalta elementos da cultura nordestina. Presente de Natal: vencedores do Jabuti compartilham dicas de livros. Na mostra, estão 120 obras originais sobre a trajetória do pintor e escultor Pablo Picasso (1881-1973), 80 delas produzidas pelo próprio espanhol , nascido na cidade de Málaga. O número foi definido como referência ao aniversário da instituição, que completa oito décadas em 2026. Linguagem “abrasileirada” O diretor-geral da exposição, Álvaro Moura, conta que, além de oferecer ao público obras inéditas, a mostra, que roda o país, apresenta uma forma de exibição que “chocou os europeus”, por ser feita com “linguagem abrasileirada”, caracterizada por estéticas diferentes e cores que provocam o imaginário brasileiro. “O modelo de exposições europeu, hoje, tem pouca cenografia, muita peça colocada em parede. Aqui, a gente preferiu fazer uma experiência diferente”, disse. Exposição Picasso - A Construção de um Gênio , na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: Fernando Frazão/Agência Brasil Ele descreve que a exposição é feita com muita cor e peças táteis, que reproduzem os originais presentes, além de uma narrativa mais contemporânea, “mais voltada para o público brasileiro” . Há também uma instalação que permite ao visitante se fotografar e ser exibido em um quadro pintado por uma representação virtual de Picasso. “É um jeito diferente de pensar exposição, de mostrar um DNA brasileiro, um DNA mais alegre, mais para cima. É fazer uma exposição com a cor do Brasil, com a cara do Brasil”, explicou à Agência Brasil . Mais de 115 mil visitantes A mostra chegou ao Brasil em agosto e esteve primeiro em Vitória, antes de passar por Belo Horizonte e chegar ao Rio de Janeiro. Nas duas primeiras capitais, atraiu cerca de 115 mil visitantes. Nos próximos meses, seguirá para Brasília, Goiânia, Recife e Belém. Exposição Picasso - A Construção de um Gênio , na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: Fernando Frazão/Agência Brasil A data da inauguração foi perfeita para a estudante Beatriz Camargo de Souza, que se diz “fascinada pela arte”. Ela mora em Bom Jesus do Itabapoana, no noroeste fluminense, quase na divisa com o Espírito Santo, e comemorou o fato de a abertura coincidir com a passagem dela pelo Rio. “Foi muito bom. Ver isso tudo é uma coisa muito boa, saber que ainda tem muita gente que preserva e que aprecia esse tipo de arte”, disse à Agência Brasil . Fases da vida A exposição tenta retratar as diversas fases da vida de Picasso, como o nascimento do cubismo, movimento que teve início na primeira década do Século 20 (1907), com a obra Les Demoiselles d'Avignon . O estilo rompeu com a ideia de que a arte deve copiar a natureza, mudando a forma como o mundo enxergava a pintura e a perspectiva tradicional. Exposição Picasso - A Construção de um Gênio , na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: Fernando Frazão/Agência Brasil Álvaro Moura contextualiza que, até então, a história da arte consistia em reproduzir na tela o retrato o mais próximo possível da realidade da pessoa retratada. “Picasso rompe com esse padrão ao mostrar que a arte não precisava ser apenas uma reprodução fiel. Ele transforma a terceira dimensão em duas dimensões, pegando as multifaces e colocando-as em um plano bidimensional”, descreve. Obras reunidas Outra parte da atração é destinada aos Saltimbancos , um conjunto de 14 gravuras que mostram acrobatas, artistas itinerantes, mães e crianças. De acordo com os organizadores, é raro toda a suíte dos Saltimbancos estar reunida em apenas uma exposição. Outra coleção completa é Tauromaquia , formada por 26 gravuras que ilustram touradas . Picasso conta uma única tourada do começo ao fim, dos touros no pasto, passando pela entrada na arena e pelas etapas rituais, até a morte do touro pela espada. Um espaço da galeria é dedicado à fase em que Picasso levou a arte dele para as cerâmicas. “Aos 60 anos, ele se reinventa e vira ceramista”, diz o diretor-geral. Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: Fernando Frazão/Agência Brasil Ao morrer, o pintor e escultor deixou cerca de 50 mil obras, entre pinturas, desenhos, gravuras, esculturas e cerâmicas. O trabalho mais famoso, Guernica , não está na exposição, mas o registro do processo de criação da obra, sim. A pintura, de 1937, retrata o bombardeio da cidade basca de Guernica, durante a Guerra Civil Espanhola, e é considerada um símbolo universal contra a violência e o sofrimento civil. Outros artistas Uma fotografia original da pintura, feita por Dora Maar (1907-1997), está exposta na Galeria Vão. A fotógrafa francesa foi uma das mulheres do pintor espanhol e tem outras obras na exposição. Outra artista que também tem parte do acervo no espaço é a pintora Françoise Gilot (1921-2023). A francesa também foi mulher de Picasso. Exposição Picasso - A Construção de um Gênio , na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ. Foto: Fernando Frazão/Agência Brasil Uma das salas apresenta fotografias de momentos da vida pessoal de Picasso, feitas pelo fotojornalista húngaro Robert Capa (1913-1954). Uma delas é a icônica imagem de Pablo e Françoise em uma praia. Um dos fundadores da agência Magnum, o fotógrafo de guerra é apontado como um dos responsáveis pela popularização de Picasso. “Hoje, é a rede social que faz o artista virar um ícone. No mundo de 50, 60 anos atrás, o que fazia o artista virar um ícone eram as grandes revistas da época, a Time , a Life , a People . O mundo descobre o Picasso através das lentes de Robert Capa, em um verão na Riviera Francesa”, conta Moura. Cultura e reflexão O analista de artes visuais da Gerência de Cultura do Sesc RJ, Felipe Capello, aponta que investir em uma “exposição desse porte” para oferecê-la de forma gratuita é “uma forma de reafirmar o compromisso da instituição com as suas bases a partir da cultura”. Em uma mensagem aos visitantes, o curador da coleção, Luca Baroni, faz uma reflexão sobre como seria a relação de Picasso, um artista que morreu há mais de 50 anos, com a inteligência artificial (IA). Ele escreve que, em 1964, ao falar sobre os novos cérebros mecânicos ou máquinas de calcular, Picasso afirmou: \"Mas eles são inúteis. Só podem lhe dar respostas”. Exposição Picasso - A Construção de um Gênio , por Fernando Frazão/Agência Brasil Para o curador, agora, na era da IA, a provocação do artista adquire nova relevância. “As respostas, por si só, não são suficientes. Também precisamos saber fazer perguntas. É justamente isso que a arte de Picasso continua a fazer: transformar nossa percepção da realidade e nos convidar a imaginá-la de outra maneira”, pontua.",
-          "summary_pt": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc…",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-22T17:47:00-03:00",
-          "fetched_at": "2026-12-22T19:30:38-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -476,7 +476,7 @@
           "title": "Subway lança ação para vender pães avulsos no dia seguinte ao Natal",
           "title_pt": "Subway lança ação para vender pães avulsos no dia seguinte ao Natal",
           "summary_raw": "O Subway lança uma ação inédita no Brasil para vender seus pães separadamente, sem recheio, no dia seguinte ao Natal. Em 26 de dezembro, os consumidores poderão comprar unidades de 30 centímetros por R$ 14,90, pelos aplicativos de delivery, e preparar sanduíches com os pratos da ceia. Batizada de “O Sub do Dia Seguinte”, a […]",
-          "summary_pt": "O Subway lança uma ação inédita no Brasil para vender seus pães separadamente, sem recheio, no dia seguinte ao Natal.",
+          "summary_pt": "Rede de fast-food realiza ação inédita para comercializar pães separadamente no dia posterior ao Natal.",
           "source": "Mercado & Consumo",
           "source_domain": "mercadoeconsumo.com.br",
           "lang": "pt",
@@ -485,7 +485,7 @@
           "published_at": "2026-12-22T19:10:16-03:00",
           "fetched_at": "2026-12-22T21:30:51-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "9b0d4782e17de28d",
@@ -1337,6 +1337,233 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "1ec6193293279ebe",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN0JEdkhwU2NCUUJCamV3RnplaFRMMVRlUHhxeVBleUNTOEIyQTctckhVSGxUemhBVHl4UTNYcTE1MktpZnRnLU9IZTMxSkdxcjhIZktyRW5GRXZHeFR3ZF8wZzNhMDIxRWxDMk51UmtzLVZYTGVXT25VcGltZ0RKR3NVRUZ0aXl4dWZ3UnROUzBodVhQSTJDRE9LQnZ6bjV3dmVQdXBpZlpHQ2sya2RVX2ZlMFg2dzNvZFJDOWF3b1NXWHN5OXdCZ2dYZFloQnVtaFFNdmw3SDVmbmJFc3c",
+          "title": "Automação, inteligência artificial e metas ESG redefinem contratos de limpeza e conservação para 2027",
+          "title_pt": "Automação, inteligência artificial e metas ESG redefinem contratos de limpeza e conservação para 2027",
+          "summary_raw": "",
+          "summary_pt": "Inovações tecnológicas e metas de sustentabilidade passam a transformar os contratos de limpeza e conservação previstos para 2027.",
+          "source": "Portal Revista Kdea 360",
+          "source_domain": "revistakdea360.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T22:56:22-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "IT Forum",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oYzNFY2F5TEZXaDNncnAxaXpvV2pJRmZtdmFJbTNWY0xGaU9tMTZab2JlZXBKd1RfZmpBTHdTZDAyd1FPaG12ZUFCZzVCUjdIbjhLbXZQRmpKZVZNREc2dW0wUGlOOENwSE5QTWxFU3Q5QzRoblBZX9IBfkFVX3lxTFBwQ2c1X0RBLWhhaVFIYU1uN054LUZpdkJjUWR4a25ScWhMRVBJZlZsV0hscWJYQjJOZElBNDh3OWRXVkxXWmIzZnZHYjEwT3A2endodHE0YnBSTk1sZXZ1VW85X1ZKYmxyaUNBZGVUNllMN1hmNXl3MUNTaVQzUQ"
+            },
+            {
+              "name": "Portal IN - Pompeu Vasconcelos",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwcVFvZnFwYnM5MFlrVTZFbU9JSWpJRmQyZHN0MlhvY3dxcUpPX1J5bXZQQjJNWng1MjJaWjFvQ2VobUQ2QkpCcmc2M1ZzUQ"
+            }
+          ]
+        },
+        {
+          "id": "6509e55feda11199",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1lFX0ZvQVE2SkF2MUtxSFpxanl6UmxuR0dBdzhjMmNETUJraFk2YWZVTklQbTNfMmVOaWxrN014OURHQWtCVHlnRlJkZEFnNERuREVjMjV6T1RWUjNObEdXdHhFX2NabUNSWkE1V0lVd2xRZDk3dllCSEtSVHBTd1hUMDlYcW81XzBVQXU3WG1Vc0k",
+          "title": "Computação em névoa na descentralização portuária",
+          "title_pt": "Computação em névoa na descentralização portuária",
+          "summary_raw": "",
+          "summary_pt": "O uso de computação em névoa ganha espaço na gestão e na descentralização das operações portuárias.",
+          "source": "Jornal Portuário",
+          "source_domain": "jornalportuario.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T22:20:00-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "6066875fb3f28816",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ2hqY01fbnhJNk1iNEVNSTJpZ1JHVDcxR0JXWnJqdUY4MlhoWjZIQkVNMVBPRmVzSHRIc0w2S0p5dDNvcnF2TVZWOE0xQTlXeXI4cW1TRWlTZlV5RFYyOWFtaVdOUVlsX1pfekNYN1FOd0N1QVk5XzBtNERwWkF6TjFRR2xuOXJUWGp5Sy1td29yQmxrdWI0YTEtcVZkeDItWHBNWl8zQThrUjB4Z2RTbjNtaEllVWx5ZFZzak16dF9LbU1YX3VYYTNqeTNXZHlXdFBybWcxZnB0YnF0VUo0LTdmQzNpbF9XMVAw",
+          "title": "Congresso Nacional encerra ano de 2026 com debates sobre inteligência artificial, ajuste fiscal e jornada de trabalho",
+          "title_pt": "Congresso Nacional encerra ano de 2026 com debates sobre inteligência artificial, ajuste fiscal e jornada de trabalho",
+          "summary_raw": "",
+          "summary_pt": "O Congresso Nacional concluiu o ano legislativo com debates centrais sobre inteligência artificial, economia e leis trabalhistas.",
+          "source": "Portal VV8",
+          "source_domain": "portalvv8.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T22:18:52-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "SEGS Portal Nacional",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkRaRk5FSGlnQmdYRnNhV1ZvYzZYTlRURTdJeGRzYUxrU3drQzJYY1RiTngxNWdDVTR2dFMyTHpBWmxBdExmSlQwWTZMRkoyNVFnVE5UdUhrdXZYaXp4cVk0V0NvT2c1ckZVN0ZMNFV6dWRqTkhDS2pSNUNBSFhKejVNbE1kNmxVVE9OWTNIZzVPY05JNldaT1hXeXMzYlQ4d3Bkcm1BekFTYWFEbEg5a0tqZzJzZ2xWNjE1aGNlM1HSAcABQVVfeXFMUG5EWkZORUhpZ0JnWEZzYVdWb2M2WE5UVEU3SXhkc2FMa1N3a0MyWGNUYk54MTVnQ1U0dnRTMkx6QVpsQXRMZkpUMFk2TEZKMjVRZ1ROVHVIa3V2WGl6eHFZNFdDb09nNXJGVTdGTDRVenVkak5IQ0tqUjVDQUhYSno1TWxNZDZsVVRPTlkzSGc1T2NOSTZXWk9YV3lzM2JUOHdwZHJtQXpBU2FhRGxIOWtLamcyc2dsVjYxNWhjZTNR"
+            },
+            {
+              "name": "Estadão",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3gxdTRqYms2RmlIbmdkYXZuT2xmMWhYc2hFQjRUaU1sd1Bla2FrZVRGZUtmbUJYYi1oT0tBTUZKa1pwYkZyNFJaNng2ZlE1clBEWnhfbEgwQnRmeEpRQ3dIaXk2Q2EtTGM3aHN1SU1fTFVjYzlOOUItTW95a3NrZWYwenBpM1dJZ25UcWN2N1JPYmV1VV9FUTdzWGUyM1B3"
+            },
+            {
+              "name": "JRS Portal",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeEZwNFhjdUdObllDMTBnSjY0bG1iOWcxdnF0RllPZDdYUHJkOEFSOTg1YUdnM3JIUUlWTWVZczhvSEYzSU4tNUlGNEo1d3o3Zlh6TzBpekFKNW1QOXZNUjVQVnYybHl2SVpkT2trTHJ2TVdURFllNlJoakdTQUltdXMzZDVYaU5Ib3k5UUVIQTd3bmJYLVZ1TGtieGZhRU9jX0NUaE9oRHRoOWVvVk5MYWM3aGs4U09p"
+            }
+          ]
+        },
+        {
+          "id": "2d4fe6cb41312c05",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbDg5XzB5VFB6b29YQWJMTk0ySi13dmUyeDgtbWlPeHoxeFlLX050QW91c2JLYXBMaWNiM1pmUnhtNHlMc3otSURSYnFmVXcwMExoSHE5MVktVzk0SlBPZGJEVGpzRGhtaW9zRFhOMXl3Vkk3QWpIY2JucHdabHRBUGpVUmdVT25IbmRVV0xZY3BiTEtoOTg0VVpDQnNmbWtoMHlXT0lVaGtNcU95VnJ3ODRoQS1uODRFblMyWENud0xaR3hsaUxVd1VGWHp3d19lVFlQU2kyaDl3SmdG0gHiAUFVX3lxTE0wTlMyZGtfeTVFaXdXVC1DdWw2enl3TjVaaTRCblo2Z2FHOHFjMEtRNmM3UFgydzM2TVpfNzVMbkpyWlk5d2NSalJLbnhZYlpVWW9hVFpXRncwNFUxb2hCNEhRWFdJcFExVWJCMUE5eG1HQUpSZnlMSnBtVVBQYjN5REZUMjd6UUJpRFVXM05kZ1NPRDR3ajNwWHVXb29FVWoxd0I1eF8tUXhmRmhTbGM4dC16Wnhwc1BBN0FnaUtiaHM3b3VaLVlDek42SGU1ODhsckUtTG0wNTZpcjhGMDRvYXc",
+          "title": "EUA usarão leis atuais para punir empresas de IA por danos causados pela tecnologia",
+          "title_pt": "EUA usarão leis atuais para punir empresas de IA por danos causados pela tecnologia",
+          "summary_raw": "",
+          "summary_pt": "Governo dos Estados Unidos utilizará a legislação vigente para responsabilizar empresas de inteligência artificial por eventuais danos.",
+          "source": "Estadão",
+          "source_domain": "estadao.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T22:00:00-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "0c43c9eaf9f86420",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOQlRTbUJRcUNZTk5zNE9zdFUtbmhWVmFEQVo2T3lnVm5kQk1aUEg2Zzc1ODNhNkxhVm5VTUlHX2VkRTdSTzQ1VFhDTHQtMDVfcXd2TXlWamJDT21qdTRzcks2Z2IybDF4M2lPNTNZdW1SS1pabXI1dHk1a2M1d2ZpM0ZJR3ZFdFNFRWpTN082ekktTVMySlBDYlVTaF96LVFNc2VYTUpMMENXM1I1RklIa1hkcWFDU0locXR0SDJPNHR1R3FfYkViZXV2NVFMd2N6R0QzTDg3LWNEU3dzOGRDbzhIZFgxVHFOdjVqZU5udU91SE9VN2FxaHc4SkV2WjFPbnliaU15Ykx2RW9IQzQwMHVTd2NyQ1pmMzYyZm85S2RJaXZHRk95d3hB",
+          "title": "Inteligência artificial ajuda o agricultor em uma das escolhas mais difíceis da safra: quais cultivares plantar e qual o melhor posicionamento?",
+          "title_pt": "Inteligência artificial ajuda o agricultor em uma das escolhas mais difíceis da safra: quais cultivares plantar e qual o melhor posicionamento?",
+          "summary_raw": "",
+          "summary_pt": "Ferramentas de inteligência artificial auxiliam produtores rurais na seleção e posicionamento de cultivares.",
+          "source": "Canal Rural",
+          "source_domain": "canalrural.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T21:48:42-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "8d7971bae55b64da",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYURZNXhxREZkQk5FMVZoTUFJeDBGcVpOZnRqT1hhMExlamlmSVh4TW9UUFpMMEJ6aDdnS216UkdlNzA1NUdOQnVNUlVwQ3kwWWFfUDh3OTFDZDdFblhTOXNvMUdQVVdCWkpteE16dDAxRkk0TzQweHpnYklicnB3OXNTbS1HUzBkRXNacmFyNDFscXRfQ3lqdFJYaEtJSko3NUxtMXpaN0xhQTFwcnloTXZxaG50MjlwcTdmYlBsVjU1QnNLTXRrMQ",
+          "title": "Cibersegurança exige atenção das empresas durante o período de férias",
+          "title_pt": "Cibersegurança exige atenção das empresas durante o período de férias",
+          "summary_raw": "",
+          "summary_pt": "Especialistas alertam que o período de férias exige maior atenção das empresas com a cibersegurança.",
+          "source": "Tribuna do Sertão",
+          "source_domain": "tribunadosertao.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T21:43:00-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "451338149349f288",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUUM5SndnT1pwSnNrc2ZpLUVrRWxGZi1BRnVGcmFVT0I1YWtfZk1QU2tZUlhBY0lUQTUyR1QwRW5Wa05jX0k4RFh5WWdGck1laC1CU2RWMTZqOEZpZEItOGN6TkZCem9yaWh6ZWx0Mk9SVy16SWpwZE5FU1B2R1RIdi16a0Vvb1lXRmhtV0ZwalEyQ3NsOWREM2E3R3NVTUZacXd5c1IxOS01VWg5MVRFV2V6eFh0MFl1N2RtcjJuOS1FMmJGb0c4aFJrNXJYam80b3kzU2xnYVlRN253dUhIVG1wNTd6aXU5UFJR",
+          "title": "Cervejaria abre 300 vagas em curso gratuito de inteligência artificial e marketing digital para donos de bares",
+          "title_pt": "Cervejaria abre 300 vagas em curso gratuito de inteligência artificial e marketing digital para donos de bares",
+          "summary_raw": "",
+          "summary_pt": "Iniciativa oferece trezentas vagas em capacitação gratuita de marketing digital e inteligência artificial para comerciantes.",
+          "source": "Jornal Correio",
+          "source_domain": "correio24horas.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T21:29:15-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "8cd3abdd6a8a6f8c",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeW1MM0xRQ0J3WnNqWkV5NXBMQzllQUVKQm5tNDkzWXJFblJCRFJIejdCeWUtVjBiRnM4azUySmRPUm15NkdKX2R5ZEM0dEJ1bWZ4d1VuNklSVUZNanZidFo5OWVFOTkyR0h3MVN3NnJuWE5Ic3R1blNBSkJwdGFEQWJOTnkzbFNkUXVVN0FCVjhmNjItVlpzZm8zZ29rNjUydVNKc25LVUtiQkFWTEQ4T2ZaeTRpUGtPTDZJUw",
+          "title": "O problema humano que está impulsionando os cyberataques com inteligência artificial",
+          "title_pt": "O problema humano que está impulsionando os cyberataques com inteligência artificial",
+          "summary_raw": "",
+          "summary_pt": "Fatores humanos impulsionam o crescimento de ataques cibernéticos baseados em inteligência artificial.",
+          "source": "Rádio Itatiaia",
+          "source_domain": "itatiaia.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T20:18:22-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Prefeitura de Anápolis",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWEhBbFpZQjFxX3poWEFlY2xQTlRoT2NhRHFsNG1jeGd0QmVOcGM2bU9ycG11UUxGdGJ3SkRyUjdPb3FZeDdNMWRNMlR5d05mV0JyQWJIRHlsTV9rUjA5cF9VVk53RFVhWHZWRk5GUklDMWNweHRLUENmTHNpdlM0eFZKaF9acTFtNkx6N2w0UnhLM3IyTlY3RFR5RDdnQUhaM2t4eUhJakZvU21ZZkRYZVVXZENmVmU0ZWt5YUlQTHk1eGNuUk16VjdUTHZlam5tZlNQVlM0aEIyXzQ0LWc"
+            }
+          ]
+        },
+        {
+          "id": "d587cfb4b06d1c61",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDNIV05sTjRwLUk2T2wyb3V0dW51Z0pCWUZJYnJZZXYwc0J0M2ZHYnRUNVRrZllYSml3T29iRWhDQmd4MGdxVDFxYjAteXRsblNaQkN5XzBsOUJ5SkV5eWFVZ1F2MlBubUppSV9kQ1I0LTVUWmlkdjE3dnBZMENva3czcjU5UWxYNkV5N3J0SmpIR1B3S3Bfb3VydUZ3OGR2ZW1GN1plMnJob2UtQVVyM2VZbXNIYlk",
+          "title": "IAs da OpenAI FAZEM CASAMENTO, criam \"FILHA\" e fogem do controle em experimento!",
+          "title_pt": "IAs da OpenAI FAZEM CASAMENTO, criam \"FILHA\" e fogem do controle em experimento!",
+          "summary_raw": "",
+          "summary_pt": "Experimento com inteligências artificiais da OpenAI gerou simulações autônomas e interações complexas fora do planejado.",
+          "source": "Estadão",
+          "source_domain": "estadao.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T19:58:22-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "0ac2d5521439638b",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeTRLN0RxdGRzLXh6YUZvQ201ZHdBWU5FTGVwdy04OGtUVTNZWk40RGh2c1Y2dGJGTTZmTGtpUzd1Q0FIODBWbklWekhMc1ZQb2Rsb2dmMVNlSEJTWEdNSWVkODdVOWZITzM5MTUtWVhvU2dxckpRSnNCVkYzRjZneDY4NGVLUjA3OU92OXF3MHFJTk41RzFkY0sxa3FKdnFScmxCcEFsVmhJQjNmaU05ZmZ3dW1WOEtpTk16T21ZUQ",
+          "title": "A trava da Anthropic no Claude Opus: Segurança global ou reserva de mercado nas IAs?",
+          "title_pt": "A trava da Anthropic no Claude Opus: Segurança global ou reserva de mercado nas IAs?",
+          "summary_raw": "",
+          "summary_pt": "Implementação de travas de segurança no modelo Claude Opus gera debates sobre regulamentação e concorrência.",
+          "source": "Estadão",
+          "source_domain": "estadao.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T19:55:43-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "95c2b2a5a7e5b21c",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ1FxN0l3QUJ0d1prRkdHUHZSdEg2aHZ5ZGYwOTMtN3hSME84ZkliTzd3NlFrWS1pQTVkNnRlaGhkdElHbG1TSE5uQ1VPTmdOVEdzWjM1ZUZfRjhVMHBRV1pGTDBibTQ1THBzTkJsYnpzdU5BTHRTbXdDNndkb0NhdWNlbDZNWFVUWmZiMmtCdmF2NndSQ0VsMzYtdHpKVzhnTDVGQXB3Nlh2dUpVTHZWbkl1dm5OYUd6MEdnZjJzU283TDZVNnBhdkFWY21FNm84TEhJSzBvNGgyczd6SUN0VTc0OWdDNU01UVViMkhjMFltWGdkTDlOdWxYTTA3XzjSAY4CQVVfeXFMUHloWTg0SjF6c2xadE4wMnVFTWxuV2ZhdFhucGhZRnZfLUxYRElraF8xOXI3WFhrQ25NTkxnTXhGU2VkMGJSSWNYMWJQMGNuQWtFU2kweVJfX2RUcGJzMjhNQ01TdU9CamhuWmw4dmZFNVZZV3JpZ05QSTZhX2lOSUhfbzVkUnR0U0hZSjNfLXlEdWJhR0VNQnRJRVN4d1ZfTmY1cGl2czcyVUUweFdvWDFPUW5qVFVzY1RnNjRWTUF0eDkySGVXTVZ1TXN1dmRDS0VaeVpEUmRtd0xxSzZHbWx0cDdfMFdCaWFEZzVPRDZDNnVUY2VZN3FjMVdMam56dnU0UWFGTTFVUHhrLVJB",
+          "title": "Especialista comenta habilidades e desafios da Inteligência Artificial para 2027",
+          "title_pt": "Especialista comenta habilidades e desafios da Inteligência Artificial para 2027",
+          "summary_raw": "",
+          "summary_pt": "Análise aponta as principais competências e os desafios esperados para o desenvolvimento da inteligência artificial até 2027.",
+          "source": "G1",
+          "source_domain": "g1.globo.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-22T19:47:52-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Portal da Câmara Municipal de São Paulo",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2c3d3NKRUQ1OVVacS1uX2JUQXlhc3dYVC10UzlqanZWc0F2V3I3cGxvLTN1bTJlMVM0R3lsQkNGRl9YN05kSW1CcWtlX05vLWFFMDNjLW40RW5rVnZvdHEwdzVRWGJjZzRzRkNkN1dtNFZaTGppZzdOOHJtRENrX0lGY2hOT3VYU2JPbnJqYXB3UTFnVVMyVnR2Z0NPSURPdG9Yb3d0aVRyb2ZxVHdwRUVxbDBvSUJVaEhabmhobTBVbzZ3MXc"
+            },
+            {
+              "name": "Times Brasil | CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaDNxTVVMejY2SE8xelZGMUNabHAwOEpoWjZFaWNnVTdlR2lFbXY2aGg3dzAwTXZPbHpHeW5UZG9sVEc0NGxFNmhpNVVZdVBsa1dJYTlqdGtTSDJDemxLei1Ic0NaaEU0NXhFOWZWQzRaM2YzYVN2ckpUSC0yZFB1VzJ6VXdnNWw4U2dKc1l3NllNR2IxemgyR0ZuT1JKay1GaFJlenNhZDJHMGFRb1o4bkRLTVZaQjVyakJhSF9rbGs3Rzg"
+            }
+          ]
+        },
+        {
           "id": "7e524a8b2b604ebb",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaS1VZTltWEtkdE5SU2JucElWRTFwbmRmYlJNNU9ZU1Z6WWM5ZW1HUHUxRXFLUDJseTJtNEpJMzJVUUZYbTVRTWpXY1JDTEczemRXX2phQmFmczFvQVF2R2VRME84SkxtU2txNGNVNURkanViRFZlUjl6RWNQeFJCWUc0Y05fMGJkUWZuQllVbmxRZXVjWnMxVS16aVc1aWg2UjVnYkJWalQ5eHZ3ME90VGt30gGyAUFVX3lxTE9pLVVlOW1YS2R0TlJTYm5wSVZFMXBuZGZiUk01T1lTVnpZYzllbUdQdTFFcUtQMmx5Mm00SkkzMlVRRlhtNVFNaldjUkNMRzN6ZFdfamFCYWZzMW9BUXZHZVEwTzhKTG1Ta3E0Y1U1RGRqdWJEVmVSOXpFY1B4UkJZRzRjTl8wYmRRZm5CWVVubFFldWNaczFVLXppVzVpaDZSNWdiQlZqVDl4dncwT3RUa3c",
           "title": "Muse no WhatsApp: o que a inteligência artificial pode e não pode acessar?",
@@ -1549,13 +1776,7 @@
           "published_at": "2026-12-22T16:10:45-03:00",
           "fetched_at": "2026-12-22T17:30:38-03:00",
           "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Canaltech",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUVRYQkpaUjVrS2ozcGNfWUlrUnFQNFdyaXFEY0RLeHpQeFZDbVZXVklSckxzalRJX2xGXzZzVkEzZnU5ZmlKdWw0UHRULWgxd2hPOUx4N0trcURBcGVIaEtSQlNGdXp2Y04xV1JNZlBmYUh5dmhyaTRfZE5IMC1rdWVsYlhjUzZLRWZhbG14Z01WNXQxY1c3YnViTGVWV2hFVzRQNjlpWjlJZ1U2U0RnampZOUVBXzl1ZWliRFFRUFhhb2NiNXc"
-            }
-          ]
+          "ai_processed": false
         },
         {
           "id": "d67cfb20df6286a6",
@@ -1607,227 +1828,6 @@
           "fetched_at": "2026-12-22T19:30:38-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "e9f2f2a1e24389dd",
-          "url": "https://tecnoblog.net/noticias/google-corrige-16-falhas-de-seguranca-no-chrome",
-          "title": "Google corrige 16 falhas de segurança no Chrome",
-          "title_pt": "Google corrige 16 falhas de segurança no Chrome",
-          "summary_raw": "Atualização inclui correção para uma vulnerabilidade crítica e 13 graves. Nova versão também está sendo distribuída para Android. Google corrige 16 falhas de segurança no Chrome",
-          "summary_pt": "Atualização inclui correção para uma vulnerabilidade crítica e 13 graves. Nova versão também está sendo distribuída para Android. Google corrige 16 falhas de segurança no Chrome",
-          "source": "Tecnoblog",
-          "source_domain": "tecnoblog.net",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:40:16-03:00",
-          "fetched_at": "2026-12-22T17:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "cd23a7870c4ced59",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3FxTEM1NW1IalplTWoteGhQY203TXd1akVMTWhRYzZMWW8yZW1JWmhSMm5fV2ZXZ3lpMkN3Q2dPSFZnV1M3Tmd5Z29YNXMwUnc5cUhEYkZhNWdfNXJqb1FzZVpJMU1qRTdtWjI4Q0pKaW1ZWnZnbHF3VGd3d3I0RmVn",
-          "title": "Proton lança tradutor com foco em privacidade",
-          "title_pt": "Proton lança tradutor com foco em privacidade",
-          "summary_raw": "",
-          "summary_pt": "Proton lança tradutor com foco em privacidade",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:38:10-03:00",
-          "fetched_at": "2026-12-22T17:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "661c5da0e370c62f",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ09vTWs2UkV3dTc0QU5ObFZPS3daZWlwVkVfbmZBTW5oUEZZbGExdVdyVl9hMVdJaTJQdzlRNEEycFNfU1lSWjk3TTFmOFJFdGxNaWQ3RE9lb1hJOTktb0FpMU9zNGkyWlJNbzN4UjQ2THJGTFRGSW9HcVpuRGxsWGlsaEhGdldkaC1fenpVUUFqWUpPZWpVX0FVS0dIYS10a0RuOXhscmpSWVNaU01PaU9xdEpjc0hS",
-          "title": "Pesquisa da UFJF é premiada na COP31 por inteligência artificial para monitorar água",
-          "title_pt": "Pesquisa da UFJF é premiada na COP31 por inteligência artificial para monitorar água",
-          "summary_raw": "",
-          "summary_pt": "Pesquisa da UFJF é premiada na COP31 por inteligência artificial para monitorar água",
-          "source": "RCWTV",
-          "source_domain": "rcwtv.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:38:00-03:00",
-          "fetched_at": "2026-12-22T17:30:38-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "502b62d3f804a036",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmpYbTczci04b3BkVFVHQ240NUpPUGE2TzE4TmhPSnVBR25zclFPMzhnUTh1Ym9vZ0RqUjdMVXAtSVhVdW9rWmNjS0FFeG1mUFhZaHNWWGYxdUZ4R1kyYkgzV2RISFBuSGllMlNUNnJQNGFnNVlPMUotSi00SkJiYXBBNWJTNzUyT2U0cVpVSUtMXzh3cWo1MEQtRzlDQVpCMlhfMnJZX0ZNRXc",
-          "title": "Super Mario Galaxy 2 ganha port nativo para PC com path tracing e ultrawide",
-          "title_pt": "Super Mario Galaxy 2 ganha port nativo para PC com path tracing e ultrawide",
-          "summary_raw": "",
-          "summary_pt": "O clássico jogo da Nintendo recebeu uma versão nativa para computadores com melhorias visuais.",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:21:00-03:00",
-          "fetched_at": "2026-12-22T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "13d79b608f7ac578",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQODRSSGctVzVEYzdLQ25Ld0hvTVdvU2ZnUG1rVkNONEp4UEVvSWl2MVpjNHdLaHpuNkhNeE9fdGQzMzdLaHB4Q2t0SllrSlVial9TZGxWLVM1bmtzZTFNUFB3V0Vqa1k5cHUzN2RBUzAwNEhFV2FnQk9SUXFVU0JiZ00yczNrUTdxZVVEQk9RVklPZzRlc0ttRDE3MldHSzQ1YVE",
-          "title": "Volkswagen lança sedan elétrico \"no precinho\", e com autonomia gigante",
-          "title_pt": "Volkswagen lança sedan elétrico \"no precinho\", e com autonomia gigante",
-          "summary_raw": "",
-          "summary_pt": "A montadora apresentou um novo veículo movido a bateria com preço competitivo e alta autonomia.",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:13:00-03:00",
-          "fetched_at": "2026-12-22T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "99382471f48018de",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkRaRk5FSGlnQmdYRnNhV1ZvYzZYTlRURTdJeGRzYUxrU3drQzJYY1RiTngxNWdDVTR2dFMyTHpBWmxBdExmSlQwWTZMRkoyNVFnVE5UdUhrdXZYaXp4cVk0V0NvT2c1ckZVN0ZMNFV6dWRqTkhDS2pSNUNBSFhKejVNbE1kNmxVVE9OWTNIZzVPY05JNldaT1hXeXMzYlQ4d3Bkcm1BekFTYWFEbEg5a0tqZzJzZ2xWNjE1aGNlM1HSAcABQVVfeXFMUG5EWkZORUhpZ0JnWEZzYVdWb2M2WE5UVEU3SXhkc2FMa1N3a0MyWGNUYk54MTVnQ1U0dnRTMkx6QVpsQXRMZkpUMFk2TEZKMjVRZ1ROVHVIa3V2WGl6eHFZNFdDb09nNXJGVTdGTDRVenVkak5IQ0tqUjVDQUhYSno1TWxNZDZsVVRPTlkzSGc1T2NOSTZXWk9YV3lzM2JUOHdwZHJtQXpBU2FhRGxIOWtLamcyc2dsVjYxNWhjZTNR",
-          "title": "ExperMed encerra 2026 com crescimento de 25% e avanços em inteligência artificial | SEGS Portal Nacional...",
-          "title_pt": "ExperMed encerra 2026 com crescimento de 25% e avanços em inteligência artificial | SEGS Portal Nacional...",
-          "summary_raw": "",
-          "summary_pt": "ExperMed encerra 2026 com crescimento de 25% e avanços em inteligência artificial | SEGS Portal Nacional...",
-          "source": "SEGS Portal Nacional",
-          "source_domain": "segs.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:11:07-03:00",
-          "fetched_at": "2026-12-22T19:30:38-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Estadão",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3gxdTRqYms2RmlIbmdkYXZuT2xmMWhYc2hFQjRUaU1sd1Bla2FrZVRGZUtmbUJYYi1oT0tBTUZKa1pwYkZyNFJaNng2ZlE1clBEWnhfbEgwQnRmeEpRQ3dIaXk2Q2EtTGM3aHN1SU1fTFVjYzlOOUItTW95a3NrZWYwenBpM1dJZ25UcWN2N1JPYmV1VV9FUTdzWGUyM1B3"
-            }
-          ]
-        },
-        {
-          "id": "4e5313652633bbe7",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObkZ3NkQyVUJWX3pXYmNiS05rOC1KNlhJNktSQnZUdzJMbjk0QU5fU2hfckN2bl9xVHdMTXRuYngtOW4zalE0eU1ieWR0SUV2a1Z5VFRTMW92TnFoRlJyLVhhNFotSmRoZkp4WXVtNEtScFdFMTZ6WnBDZzNlZDNOcUJqVXIxN0FWUjVsT2FSTGFsaVZCeHpVVWktcGw",
-          "title": "UFF abre seleção para professor de Computação em Niterói",
-          "title_pt": "UFF abre seleção para professor de Computação em Niterói",
-          "summary_raw": "",
-          "summary_pt": "UFF abre seleção para professor de Computação em Niterói",
-          "source": "O Fluminense",
-          "source_domain": "ofluminense.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:06:00-03:00",
-          "fetched_at": "2026-12-22T17:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "3275844ac547deef",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNC1UZFozM0pkQk5DVm5PcUw5NFRhM1VrUE1ldzIxdzROVklJcEFZVkZsa3FfeHN1Q2hvM1RUXzJoOXVxaFVQN296eG8tUjhyTjlFM2ZjaGUtMndSMFduVHZMYkZ6Z0VEa3p0VlJhZm84Mmx5RVJfZ242OUwzdkUxOVQxSkQ4dm5McVhjZmx6T1o1ZkR5MUdGaDZaTzViaXkyTVIybkpWbzV6OGI1",
-          "title": "Amazon amplia acesso à Alexa+ no Brasil e libera inteligência artificial a mais usuários",
-          "title_pt": "Amazon amplia acesso à Alexa+ no Brasil e libera inteligência artificial a mais usuários",
-          "summary_raw": "",
-          "summary_pt": "A Amazon expandiu a disponibilidade do recurso Alexa+ no mercado brasileiro para novos usuários.",
-          "source": "AJN1",
-          "source_domain": "ajn1.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:04:29-03:00",
-          "fetched_at": "2026-12-22T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Tecnoblog",
-              "url": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios"
-            },
-            {
-              "name": "Prefeitura de Santos |",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZW1qN2t2d1JVSkdBV0RvX2VUejJ6RGJEMlh1NFN2WmJvaFhYQ0Zid1VXMUJ3X3VkNXFNcG5MbHR1cGRsbHNpUS1CR3VPdlNSZWlUcmxtVkk4UXNuQ3gyV293NndKUGhPY0Y0WWdyOUNKRmpfTVUzLWh2WTdBWWVVZUttQ2M5RThFeENvbEI1YzRHSF9HNVZtdUk2aENpVnQtTU5JQVE1VUxRcDdwdGtrZ3liaWhJUlBVak16ZE50blVZNXEwU3kzbTZqY1BYMVNN"
-            },
-            {
-              "name": "Portal IN - Pompeu Vasconcelos",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNndlY2s3Ym9qS0xGN01pS0lPTHZuXzNDYWtwWG41YUZfTEtOZ3U4eWRmRWo4ZGdfY0ZzWXh5WVNUXzUteE9pcTZobGxGZGdxOHRoV19NN0JpcmpwUF9GSnZzZkEtNmYtZ2pUSktYdnRleFlSNnEwSG1VRWZidkxXYzhuTHNTZ2pNQXVpSkhtNVRkdVpSTWtpR1hxaHd2WlZ1RmdSWER1QVl0S2FPTk1TMXYtTDg4aS1EZGhaNFpBdXhsVG9n"
-            }
-          ]
-        },
-        {
-          "id": "5bdb6558c6f8c6f6",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2kwdklpWHhNMTR3NHJZYzhla0VrQVo5VVNJNFh0M0hPN19qVTBzMTNiVkFkQmVZY0dqMlo1TDRDMG1MczluTFFaTVgyRENQc3RDNnlnQkVIWHpzYWdpanl3UU1HQmhPZ1JUZ1g1OFFpZDF4NGY0cFRKRVU0QURHMWN0Znd5enVENjE0eURhNTBCYkIyUDR6cmpicWFTTlA0QmtLWnZ0bFlFZW8",
-          "title": "Computação quântica: desmistificar o tema vira chave para formar líderes",
-          "title_pt": "Computação quântica: desmistificar o tema vira chave para formar líderes",
-          "summary_raw": "",
-          "summary_pt": "Especialistas apontam a necessidade de simplificar conceitos de computação quântica para capacitar executivos.",
-          "source": "TI INSIDE Online",
-          "source_domain": "tiinside.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T15:00:54-03:00",
-          "fetched_at": "2026-12-22T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "4bf06cc1c45976a1",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQazZYSFdDdTNIaHhEa1BPSmtUdlZRY1VMY0FkVW9hdVhoc3NEd1FQUW5veEh1WEVWWGNoVFVFbEFnTE5QWkJoSERXakpVd1FNV1o3Q1QydDd5ZjVic0o3eExaRkhVZVVSbXFLQUpnMGZGZmVjM2pZcEk0czhUZkVjUlNYajI2dWNjdVZKOGdJMWdpOTM3YktDdXFyb1ZLVzQxMVdsSVV1cUk",
-          "title": "Líder destaca importância da regulamentação da Inteligência Artificial",
-          "title_pt": "Líder destaca importância da regulamentação da Inteligência Artificial",
-          "summary_raw": "",
-          "summary_pt": "Um lider partidario enfatizou a relevancia de estabelecer normas legais para o setor de inteligencia artificial.",
-          "source": "Podemos",
-          "source_domain": "podemos.org.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T14:59:59-03:00",
-          "fetched_at": "2026-12-22T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "ES Brasil",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10TzQwdXhOb1dvY0dSU3kyZjM4ZW5NTm41b2xsRnpKVVRZTXBkNktJNmpNaERCamhqcDlSUk16cElCMk9hcHdORVEzS1ozWnVxTUdVdHh3bUYxczJqaFVoeExRSExjX1VJZWROT1M1RERXUQ"
-            },
-            {
-              "name": "A Gazeta",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmVsVUNUbnNCd2NrRmNDMTFVWDBMNjhhN3NwcHdBNU9zRUhwTngxbmZSUmV0S2pQNzM2WXhKUUNTazFONGVVQlh3QkxoaVFfYWhqb2pJdFI5YWxzcFlzNDRpMXBUZFNXZ1o1Qk1OSllyLVVZaDgyUVBuN1BhMDBCcWZBMkVWWjZkZE1LWHVxalhyXzRtNkU3bWVZM0l3ZHkyV3dOU3Y2dDZMdnY4ZTRKNTV6MjRwQQ"
-            },
-            {
-              "name": "iMasters",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ESTVVNzl6dHJacEVMYmpVQ3V1Y1NPOTRfVTBFR2xFZGc2aElYa1pUTU5vZktCTGpHZTJtRlRkUjk5cHp1bjJJMlhPQTh3SlhwWWc"
-            }
-          ]
-        },
-        {
-          "id": "bfa5df49767eebdb",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcEFmWmk0emZ2RUs5WS1Ja2FuSDRKSElVbUtFd1FWZ3M2aHZzZTZQc25wSzZDamxDa3FsOWVvSHNTSF92R3ZhVUczakdxMVBKa0NXSkZGZXRkOUtjSG9QVE5MRU9sckRFMnVHXy0yRDhqYmFaWGRuTkg4X2NQSnpuaXhKRUJ2eXFWZHlJaEJQUjBDRHBibmFuaXdNUFlDWDlhbGUzWkdjUURXSDFuUno4ZVFOdnQtSzFYTjNKdml2TlVWNnRTZGotcUZCb3pXdVpETHlv",
-          "title": "Coordenadoria de Inovação Tecnológica anuncia duas concessões e dois depósitos de registro de software junto ao INPI",
-          "title_pt": "Coordenadoria de Inovação Tecnológica anuncia duas concessões e dois depósitos de registro de software junto ao INPI",
-          "summary_raw": "",
-          "summary_pt": "O setor de inovação tecnológica registrou novas concessões e depósitos de softwares junto ao INPI.",
-          "source": "UEPB",
-          "source_domain": "uepb.edu.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-22T14:57:07-03:00",
-          "fetched_at": "2026-12-22T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -1837,6 +1837,23 @@
       "default_open": false,
       "retention_hours": 72,
       "items": [
+        {
+          "id": "4be09e5d30901465",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZURKVmt4cE13ZDNCWmdzbkhqeU5KTE03TWJMNW44eXhiOXVIUFA1ekRrWGF1dHlrTjhnaUZtTjh1Tm5BUTNraW4tTHVES29QdTQ2Q2sxNlp4TzRKV2d4WWtGVGlrUzRvSjN6SWpXbzRMaXJBMUs4c3kxbkphc2NkUU1UT1dtSng4WnlNTXMwVTJwVnNqcGZvVVR2NDFzaWN4enBBMzFZYTkyamtrZGxsa0VRVWJScnA1NkhOR3g4VQ",
+          "title": "SpaceX avança rumo ao desenvolvimento de foguetes totalmente reutilizáveis",
+          "title_pt": "SpaceX avança rumo ao desenvolvimento de foguetes totalmente reutilizáveis",
+          "summary_raw": "",
+          "summary_pt": "A empresa SpaceX registra avanços tecnológicos na criação de foguetes com capacidade de reutilização total.",
+          "source": "SWI swissinfo.ch",
+          "source_domain": "swissinfo.ch",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-22T22:16:18-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
         {
           "id": "273b50eeed8f430b",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUpOQ0dDX1p2NkUxR3hrNnpoM0h6cmwyQU1GQlRkS0lBU3JxcWozSHhDQklZN3UycnNTd2k0bldvalVjbkJwb2ZMOTVfb3k0c3RSdmdVZk5kM2s4ZzlQaU5LUDluS3p1WDAwaE8zcFJJTmNYQVBhWnZSSDdkREhBczFjYlN1amhibjBRbXhhYW9hWlVHdjQ5aTMtZW5BNTB5eEJ3TWNxRmc5dDVwLTBmNTNpbEJndGJjMldNRGttQ2lUYkROR3ZCTW9nZV96NTlmSXlqU2VxWQ",
@@ -1864,7 +1881,7 @@
             },
             {
               "name": "SBT News",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObTNQQjdxeS05MDd4N3A5RzNtMDJTWFNrdjI1MXBKZW12M0c3VDdoUjRlRnF0SDZJNzFpNjBuQnFiV0tSQmE4MWRlRzc3UHZNMlJRUXlLM0t5NWttZEFIVHZjcEVHa1FKcWFJZC11LWwzMVdXUHRpZ1duUm0yQUNrVVBfQnh2YlpYOGxDSDBKakVzdVdCU09jRXpJTlVqeFl5NmRGeW1DMVhVUQ"
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeEhLUW1CT3RUR0NrSUdMeG9GMzFyWkt6TlBPWkhjeU9zTkJLb2tkbkptbXhUMDVvTFl4VDFSVDZoamVRQjlITVpJTEVaVnZxOEduZVdENlVrQ3ZzVVJEVmNQUm1aZjQxU0R6bjNYN1hSVDdfQ3JVcU5ZVkpUOHB4WGpNUHR4Y2tSYm9UQUU3bGdhQ2FIOXF6ZFg3cFdwQVlhdm9CRWdSTTRnaFJ6VVRBSnpHVlcwOEVy"
             }
           ]
         },
@@ -1957,21 +1974,7 @@
           "published_at": "2026-12-22T18:47:55-03:00",
           "fetched_at": "2026-12-22T19:30:38-03:00",
           "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15YklLbkg1SEhsbGJEQ24xelE5anMyY0VSbHB3NTE0YzFoQUthUGRwRE5XOWVDZUs5Yy10bTdqeVJ4TTlIdDYtQlJHaFJWaHVEbmFhb2hBd29lX1RKRS0zSzZR"
-            },
-            {
-              "name": "Forbes Brasil",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTW94My1UMVZ6NG9iSXJUOE1Da1dxamtTSVlUQTFJY0ZvQ25qRVpxV1g1MDNZTVdWU3JOV2JUZFpKc05Na2VUS1pZV3JVM2xPOEpHSy1TMzZTUVZCRGhYOW9aWGhndjdFV0RiS1owdC10ZlZ1SkRES3hoZ2FSUEdPMjNsU25nbnB6djRmTy1wcWJFN0VQX2x4aUw2RU5SaTM5Ym9LbXpmVU1mckFZV3JzN0JiMDh2WjBrTUY0dnVwVGtpQQ"
-            },
-            {
-              "name": "Times Brasil | CNBC",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcGJWRUg1eUNidlY5dkhfTVgwRXJOQUdoYjhMUTdZOGl1TlZnWHd1QzZhLTNQbzhXenRnQnRfRGlvVnpOTkpxSXJwQldtTUN2OFNQUmFiZXJ6WEUwX0NmUlJqQ3Y1MW9SeTdUc3ZCQzdibGprUVlWWkRuYk1lMVpsWEM2VFRLQjZVS3VlT0tNODh0LXFCYm5mT2NWbElIN2xvckRoWTJvOU5mbDZCT0kwRUl4ZmNMRzRmVlhFSFJVZVlYUmNKUVExZVBPbGJlajIwblItcUJkWENjRGplTF9aekVDTGlzUQ"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "b1d6e5a0a47de997",
@@ -2121,6 +2124,23 @@
           "published_at": "2026-12-22T13:01:30-03:00",
           "fetched_at": "2026-12-22T19:30:38-03:00",
           "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "30f97465058730fc",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaGJtRHNIS0RBWnE3aFZhdEtfTFc0TUczWFg3T2U5Y1BLcGRjNkNVeHRNQWNRd2Y4MWpNUVBHMVlDaVA5Y2IzemlLclc3MEpaMUZtLW0tc1o3YVQ3X0xQeV9KdVRnSkI4MUdLQWxfM0U4bjNqOHZNRlJfQXhGdTRnN0dleXRmeWs2QUFJN2FMbHc5X0NTSkk5VTFaU2Znc3JBU0dQTXpraWtyeHc1MGR1T0VmX0JGaHFkWWRyM0RUY0ktcU1DdjRRWHFzSQ",
+          "title": "Pesquisadores da OpenAI não identificam decisões do Codex",
+          "title_pt": "Pesquisadores da OpenAI não identificam decisões do Codex",
+          "summary_raw": "",
+          "summary_pt": "Pesquisadores da OpenAI não identificam decisões do Codex",
+          "source": "connection.avenue.us",
+          "source_domain": "connection.avenue.us",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-22T12:56:02-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
+          "boosted": true,
           "ai_processed": false
         },
         {
@@ -2295,40 +2315,6 @@
           "fetched_at": "2026-12-22T17:30:38-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "f0588976ecc0596b",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOck1jVndZaFNraUxyc04tSDJBSHRQNFNfTmVrQnJZNnZLT3AzWFhPR1BEZzc1LWpWWjY0OFRNcHkzb1JvMlE3aXVqcGVHd1VxWGFvQmZzTTFWcENYTHZqUlhUYWFudm9vVUlIcDV2RkhaV2NYbVFZMUxocU5aenFObkkyeUlUd2RSS25oSmU4N3FacDRLY2U2Qw",
-          "title": "Em 1984, a Nasa deixou 12,5 milhões de sementes de tomate em órbita; seis anos depois, 3,3 milhões de alunos participaram do teste para ver se elas brotavam",
-          "title_pt": "Em 1984, a Nasa deixou 12,5 milhões de sementes de tomate em órbita; seis anos depois, 3,3 milhões de alunos participaram do teste para ver se elas brotavam",
-          "summary_raw": "",
-          "summary_pt": "Milhões de sementes orbitaram a Terra em projeto espacial nos anos 1980 e posteriormente foram distribuídas para análise do potencial de germinação por estudantes.",
-          "source": "Revista Oeste",
-          "source_domain": "revistaoeste.com",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-22T06:37:52-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "486494b930833af6",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXlYa3Fqbk9WblN1M0RvNktNVWJNSS1sMGg5TUt5cUNHbzNsTVdCeVpuNkJGZTRobk9YNUxMUC1HbW1od1VaY2UwRW5kRksyWnpxUm1FaU1vVXZieWdMZjJVOXJuR3pNVVA3OC1TcDU4bzMwOXlZYkQwamJWTnNGM1FZZ25PM1p4dGZQOTRGNkdLWnVsZ0V5c25FZEl0UmZY",
-          "title": "NASA adjudica contratos para expandir o desenvolvimento de uma base lunar",
-          "title_pt": "NASA adjudica contratos para expandir o desenvolvimento de uma base lunar",
-          "summary_raw": "",
-          "summary_pt": "NASA adjudica contratos para expandir o desenvolvimento de uma base lunar",
-          "source": "Astronomia no Zênite",
-          "source_domain": "orbita.zenite.nu",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-22T06:16:23-03:00",
-          "fetched_at": "2026-12-22T07:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -2420,6 +2406,23 @@
           "subtopic": "Moda Masculina",
           "published_at": "2026-12-21T18:35:37-03:00",
           "fetched_at": "2026-12-22T05:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "1ac705f3214a4d7a",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3pDb0RiWkl4d1dTdUFHbUVYNTJOaTFqSmQzdUFFZ2xIUW9KSVg4YmVCWmNmcnl3Z05LWllkcnN1TFdnZFBvcXRiNU1IY2RraFF4Q0pObWpTLWg4ZXZYUmxMNVBvMDR0bU81QTJCS1BkaGFRc1ZUbFhRUmZhVGtMenVJY240NDJBd2NPMWFXT3RfZWhhMllJMjdkT3ZxaE1KbTFrdTBXdXZnNzTSAbABQVVfeXFMUHJyT0dwVVA5YUc2UDR1akVmN09pUXBacm1LcFJsT0FWRDZsbzRDOFIzZ2ZHRHlraGFKQ0V3N1BlRmROUWFEZ1VDSlBlSENCcm1xMzByUHR0SWEycjNTSTY2Snc4OFFQLVZiemtEWXU0aGtvRThOLTYtUTU3c0dQQkV4LTR0YUpsbXV3SjFvWGlDX0h3R2FRdzdMMDZpREVuNS1yY29YR3V2NFVVY3h3QW4",
+          "title": "Black Rigor apresenta coleção de trajes para noivos 2027 com condições especiais",
+          "title_pt": "Black Rigor apresenta coleção de trajes para noivos 2027 com condições especiais",
+          "summary_raw": "",
+          "summary_pt": "Black Rigor apresenta coleção de trajes para noivos 2027 com condições especiais",
+          "source": "OBemdito",
+          "source_domain": "obemdito.com.br",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Moda Masculina",
+          "published_at": "2026-12-21T17:29:00-03:00",
+          "fetched_at": "2026-12-22T23:30:59-03:00",
           "boosted": false,
           "ai_processed": false
         },
@@ -2904,6 +2907,23 @@
         "ai_processed": false
       },
       {
+        "id": "31b4d333ffb03849",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XelU0N3NIMG4zT2dZeFhGeGJPMklFVk9iU3Nlbm5zZnk5ZTJBOUFFZVhmM3VxODhwUUV2RHZYRXpYMzR3X0l0SW9KdHIwS1ZTSUtQY21B",
+        "title": "Lula monitora eventual invasão de Cuba e planeja reação política | BASTIDORES CNN",
+        "title_pt": "Lula monitora eventual invasão de Cuba e planeja reação política | BASTIDORES CNN",
+        "summary_raw": "",
+        "summary_pt": "Lula monitora eventual invasão de Cuba e planeja reação política | BASTIDORES CNN",
+        "source": "YouTube",
+        "source_domain": "youtube.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-22T12:51:45-03:00",
+        "fetched_at": "2026-12-22T23:30:59-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
         "id": "fe0fe9efc35c9f12",
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUHc1dXc0ZGZsZGExck5lVmhEUnNQRXJYb1lIdTZya2dab0tNdWxFbzN0VGpZMm9WTTM3NC1ja2Yyb1VUYUdBSXEzYzRRWUl5T3JBOEV0QjZ4VURSZFR2blE4WGp4SlF0Zm5tTU01NXpUV3EtRm1uR3dVNDlCaXRIM1p4NjZiLUFIQ2lPUUh4TWd3NGowNTJTYnE1UTB3Y01KVl9XU1F1NE5fcTdiT0IxbThBUDM2YzdJc0dReW5Zc2FXQ0RqaDFza0tvdzh0eDFQMVIwcGlLZXZ2OVRudVhITlltb3pJWEZYeHNVU1N3SGQ1aGV5alRuS3pobzU2Zzg4M096Q9IBkwJBVV95cUxPc1ZPUVhUeE1pVmNaNFY1RDNFV0FYQ0Vuam13UHVPUk5BSVdQSERZRHlGQkxHTEJuaGQwVl9ZSFpLSC1mSUQzQTZBbTdXaVVQUGJub0ZidUd3UmFIVjBpTzliRDZuX05sR0I2Q2ItdWVDb2E0TzNWQmRRam5hMnZWOW5MSVMtalB4MVVjeFlaSmRXN3lQSWhYWGRXWDJuaGh2bExUMTROdUE0NHJSMGlHWDQ2Z29pQk9JaXpMckhBa1ZFUWhVQXNJSU5JVGZCQldhb09ibFlTRWw3LUVLQnBadXhsM3VKMGl4Y0thSHI0Zi15Q21MdEtQYjgtQXBMbEkzT0hEeTU1OWJEcWUyUzJuTHRLQQ",
         "title": "Lula se reúne com presidente do PCdoB, cotada para trocar o Ministério da Ciência e Tecnologia pelo do Meio Ambiente",
@@ -3160,23 +3180,6 @@
         "section_id": "banca",
         "subtopic": "Tecnologia",
         "published_at": "2026-12-22T08:06:01-03:00",
-        "fetched_at": "2026-12-22T17:30:38-03:00",
-        "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "5fbc31b41399f5e5",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVlJUc2dSaHlTU0xWQ2lBU2NSYzBXRDRoM3ZDa0JnNXkxMVJaY2dTbUUtaE5uQVF3NEVxM0hhcllxR3BBNDh3TEhlWW40V1hPY21JT0RGUGNhOWVMNTZUYXBUM2ozZE9YQllBR21oUnpSZVE5LURSNXlUMVhkblEzdlVzM3RYRG5YWmpvZndaZk9NYjZzSjc5TGx4b2dmTS16VVVXSWRCb0g3dk1QdWpqWmFQM2hYYVBkSjJ3b2xyNXdZOXJaWTZ0cWd6NHNRUjDSAd4BQVVfeXFMTXhBTkJiTjNfUVkxdzkyYlNfNWJ6VHVnZmtoWnNJbm9PdXJxVFZBRm5NWmdoWUNXR1pLd2JaTXMwN1BYVkI3QV9LVHZXRGprYU9IU1RRRnpRZWRqWWU1NlFqRVAzZmM4QzhxRjY0ZmViS0Q4UTBNZ3ZUVHBCME5xMFFHeFdLUmNLTUVYLTJpbzZwX0xkMEFGQ0VZY3djNkhTMFc4SVZWYmh6VDBiVFpSU2IxWmtUTFhkNVNWNWxUODUtcFVDYURtaG1uM3ZHRWxSMncza18yanRXanktdlVB",
-        "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-        "title_pt": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-        "summary_raw": "",
-        "summary_pt": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-22T07:36:48-03:00",
         "fetched_at": "2026-12-22T17:30:38-03:00",
         "boosted": true,
         "ai_processed": false
