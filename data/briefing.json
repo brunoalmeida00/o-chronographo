@@ -1,58 +1,62 @@
 {
-  "edition_id": "2026-12-24-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-24-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-24",
-  "updated_at": "2026-12-24T05:30:40-03:00",
+  "updated_at": "2026-12-24T11:30:39-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A extensão da trégua comercial entre Estados Unidos e China, a prorrogação do imposto sobre a exportação de petróleo pelo governo brasileiro e os desdobramentos sobre a dosimetria de penas no STF concentram as atenções desta edição.",
+  "lead": "O reajuste do salário mínimo para R$ 1.743 e a adoção da criptografia pós-quântica pelo WhatsApp concentram as atenções desta edição.",
   "epigraph": {
     "text": "Os livros são os mais silenciosos e constantes amigos; os mais acessíveis e sábios conselheiros.",
     "author": "Charles W. Eliot"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "Governo prorroga imposto sobre petróleo e EUA estendem trégua com a China",
-      "body": "O governo brasileiro oficializou a prorrogação por mais dois meses do imposto sobre a exportação de petróleo, criado inicialmente para conter os efeitos da alta do insumo gerada pelo conflito no Irã. Paralelamente, autoridades econômicas anunciaram que os Estados Unidos e a China concordaram em estender a trégua comercial firmada em Busan por mais seis meses. Em outra frente diplomática, o Brasil manifestou repúdio a ameaças direcionadas a Cuba.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/bessent-anuncia-que-eua-e-china-concordaram-em-estender-tregua-comercial-de-busan"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTzJzNzlZUnhzYnBZUGZJdm5sS0dzbXl0ZUlhOFk1MmFpd3hQZWhXN04xZGdzbi1nb2V1d2hmeHJiQnBEdGplLVB2NS1jY1IxZXp3cW41Zjh0VDBnZ0dfVTFXMTRwZi1OQWxaNUxSZW9aLWJxZXJha3Z4Y2hCTVk0a2R0NFNUNjRPOTVIcUZyekh6bEQ4N01RZDU2UXZPMk9ZMi1SS0p2WWhWcXd4U3JVeUhKREQ1dkhCV01WS0dHZHpORkg1ajJhN0xhakxfQ2V2SmkySVdLOA"
-        }
-      ]
-    },
-    {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Rio registra nível máximo de calor enquanto buscas por preços de alimentos sobem",
-      "body": "A cidade do Rio de Janeiro entrou pela primeira vez em seu nível máximo de calor, protocolo que prevê a suspensão de atividades ao ar livre e recomendações de trabalho remoto. No cenário global, dados de plataformas digitais mostram que buscas online por termos relacionados à incapacidade de pagar pela comida dobraram ao longo dos governos de Joe Biden e Donald Trump. Em separado, o governo da Colômbia encerrou o financiamento para o espaço de memória do conflito com as FARC.",
+      "kicker": "ECONOMIA & SOCIEDADE",
+      "headline": "Governo fixa novo salário mínimo em R$ 1.743 a partir de janeiro",
+      "body": "O piso nacional passará a ser de R$ 1.743 a partir do próximo mês, registrando uma alta de 7,52% em relação ao valor atual de R$ 1.621. Paralelamente, dados recentes do setor de varejo apontam que 71% dos consumidores buscam preços mais baixos nas festas de fim de ano devido ao endividamento elevado. Em outra frente, o Ministério da Fazenda confirmou Helena Chagas como a nova chefe de comunicação da pasta.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/rio-entra-em-nivel-5-de-calor-pela-primeira-vez-entenda-o-que-isso-significa"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & RADAR",
-      "headline": "Companhias aéreas ganham fôlego financeiro e varejo expande categorias",
-      "body": "As empresas aéreas Azul, Gol e Latam obtiveram facilidades de crédito e benefícios fiscais, embora o setor mantenha cautela diante das turbulências projetadas para o próximo ano. No setor de varejo, a rede Assaí estreou na categoria voltada ao cuidado de animais de estimação com o lançamento de uma linha própria. Além disso, marcas como Sprite, Heineken e Perdigão registraram os maiores índices de crescimento no consumo nas favelas brasileiras em 2026.",
-      "sources": [
-        {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/azul-gol-e-latam-ganham-folego-no-credito-e-no-imposto-mas-devem-enfrentar-turbulencias-em-2027"
+          "url": "https://www.infomoney.com.br/brasil/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro-com-alta-de-752"
         },
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/23/12/2026/supermercados/assai-estreia-na-categoria-pet-com-linha-dedicada-ao-cuidado-de-animais"
+          "url": "https://mercadoeconsumo.com.br/24/12/2026/noticias-varejo/com-alto-endividamento-71-dos-consumidores-procuram-precos-mais-baixos-neste-fim-de-ano"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "WhatsApp implementa criptografia pós-quântica em mensagens",
+      "body": "O aplicativo de mensagens começou a liberar gradualmente a criptografia pós-quântica para proteger dados contra futuros ataques de computadores quânticos. O recurso opera de forma automática em complemento à criptografia de ponta a ponta existente nos sistemas Android e iOS. Em outra frente municipal, a cidade de Maricá passou a entregar óculos equipados com inteligência artificial para auxiliar pessoas cegas.",
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens"
+        },
+        {
+          "name": "Jornal de Brasília",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEJ5NVdkR3JUbmpXd056NWwxVUljUW5GWVNKSUExN3hBRmlMLUkxUHVoZ0hoN2VCLWp1TjBOdURncUEyYm84NWRycWhETHBRdDVPcGU5TDMyWFV6a2RZUUpQMXNvZGI5ZFBLQ1VPYXBzVFlYWnl2TDU1eUk5QjYzTlBPdzRLM0MxanpraXNHY0VNTlZCUi0xSGQyeU5ENllUWDRoOUpQbTZ2TWhTYUhsaDljTmIxQ1JwR1VuMWpMcEdXeW9FenI1NzF3Sk0"
+        }
+      ]
+    },
+    {
+      "kicker": "GEOPOLÍTICA & ESPAÇO",
+      "headline": "SpaceX restringe velocidade de satélites ucranianos em zona de conflito",
+      "body": "A empresa espacial confirmou que limitou a velocidade de operação dos satélites Starlink na Ucrânia devido ao uso militar dos equipamentos na guerra de drones. Em desdobramento internacional no Afeganistão, o Talibã reivindicou um ataque retaliatório contra uma instalação ligada à inteligência do Paquistão. Na órbita terrestre, a Nasa transmitiu uma caminhada espacial para realizar reparos de emergência no sistema de refrigeração da Estação Espacial Internacional.",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS3plTzNfU1ZsOVlYS0txdm5iSFNaV3QzaW13MHpPSGNMc3NhOWVfc1F1TDM3SjJfcHY3MUlJSmF5MG9qbW5jLWlGemozM3pOaU5pN1RtZlRPazViRk9JMHFYN1E3NF9BTXdhY2dWZmFWbEs1UmlvSXJZNTlXaVJmeFQwVVhYUDNMM1V3WE1GczFodlNLR1dtYjBNMUtuOTR1a0pBTXVLS2hGczRiSFBMenZpalNwR2dRVTg5NTVYbHJQNEZ5cjc3WHltRGtKRkE"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/taliba-no-afeganistao-reivindica-ataque-retaliatorio-contra-inteligencia-do-paquistao"
+        },
+        {
+          "name": "Crusoé",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51VDJ2NXlZeWVWSElRQU1ETEVqZ04yb0VWTUxzXzBoWktpVjVzOEtHR0VkZWpWNDgzTmJFdWdpZXNKeHE3SFN6dzFBSEctVDJhcVd0Mmh6cWU4cTRJQ1VDOUZiTkN0X1JqZkxyVm54dmMteURVYzJaNg"
         }
       ]
     }
