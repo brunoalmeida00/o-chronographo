@@ -1,58 +1,58 @@
 {
-  "edition_id": "2026-12-23-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-23",
-  "updated_at": "2026-12-23T17:30:38-03:00",
+  "edition_id": "2026-12-24-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-24",
+  "updated_at": "2026-12-24T05:30:40-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O anúncio da nova configuração ministerial do governo Lula para 2027 e a divulgação da prévia da inflação oficial concentram as atenções desta noite.",
+  "lead": "A extensão da trégua comercial entre Estados Unidos e China, a prorrogação do imposto sobre a exportação de petróleo pelo governo brasileiro e os desdobramentos sobre a dosimetria de penas no STF concentram as atenções desta edição.",
   "epigraph": {
-    "text": "A simplicidade é a sofisticação máxima.",
-    "author": "Leonardo da Vinci"
+    "text": "Os livros são os mais silenciosos e constantes amigos; os mais acessíveis e sábios conselheiros.",
+    "author": "Charles W. Eliot"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & GOVERNO",
-      "headline": "Lula anuncia novos ministros e define estrutura para o quarto mandato",
-      "body": "O presidente Luiz Inácio Lula da Silva confirmou novos nomes para a composição ministerial de seu quarto mandato presidencial. Entre os anúncios, Camilo Santana assumirá a Casa Civil, enquanto Gleisi Hoffmann ficará à frente do Desenvolvimento Social e Miriam Belchior comandará uma nova secretaria com status de ministério. Paralelamente, a deputada federal Benedita da Silva foi confirmada no comando da pasta voltada para a Pessoa Idosa.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "Governo prorroga imposto sobre petróleo e EUA estendem trégua com a China",
+      "body": "O governo brasileiro oficializou a prorrogação por mais dois meses do imposto sobre a exportação de petróleo, criado inicialmente para conter os efeitos da alta do insumo gerada pelo conflito no Irã. Paralelamente, autoridades econômicas anunciaram que os Estados Unidos e a China concordaram em estender a trégua comercial firmada em Busan por mais seis meses. Em outra frente diplomática, o Brasil manifestou repúdio a ameaças direcionadas a Cuba.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/lula-mantem-boulos-jorge-messias-e-vinicius-carvalho-no-4o-mandato"
-        },
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/politica/quem-entra-quem-sai-e-quem-fica-veja-como-esta-o-time-de-ministros-de-lula-para-2027"
+          "url": "https://www.poder360.com.br/poder-governo/governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo"
         },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/lula-confirma-camilo-santana-na-casa-civil-e-anuncia-mais-nove-ministros-veja-lista"
+          "url": "https://www.infomoney.com.br/politica/bessent-anuncia-que-eua-e-china-concordaram-em-estender-tregua-comercial-de-busan"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTzJzNzlZUnhzYnBZUGZJdm5sS0dzbXl0ZUlhOFk1MmFpd3hQZWhXN04xZGdzbi1nb2V1d2hmeHJiQnBEdGplLVB2NS1jY1IxZXp3cW41Zjh0VDBnZ0dfVTFXMTRwZi1OQWxaNUxSZW9aLWJxZXJha3Z4Y2hCTVk0a2R0NFNUNjRPOTVIcUZyekh6bEQ4N01RZDU2UXZPMk9ZMi1SS0p2WWhWcXd4U3JVeUhKREQ1dkhCV01WS0dHZHpORkg1ajJhN0xhakxfQ2V2SmkySVdLOA"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "IPCA-15 dita rumo dos DIs e cotação do petróleo recua",
-      "body": "As taxas curtas dos DIs registraram queda e as longas subiram após a divulgação do IPCA-15, considerado a prévia da inflação oficial, que subiu 0,67% em dezembro em linha com as expectativas do mercado. No cenário internacional, os contratos de petróleo fecharam em baixa de 3% em uma sessão de ajuste pós-reunião entre autoridades dos Estados Unidos e de Israel.",
+      "headline": "Rio registra nível máximo de calor enquanto buscas por preços de alimentos sobem",
+      "body": "A cidade do Rio de Janeiro entrou pela primeira vez em seu nível máximo de calor, protocolo que prevê a suspensão de atividades ao ar livre e recomendações de trabalho remoto. No cenário global, dados de plataformas digitais mostram que buscas online por termos relacionados à incapacidade de pagar pela comida dobraram ao longo dos governos de Joe Biden e Donald Trump. Em separado, o governo da Colômbia encerrou o financiamento para o espaço de memória do conflito com as FARC.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco"
+          "url": "https://www.infomoney.com.br/brasil/rio-entra-em-nivel-5-de-calor-pela-primeira-vez-entenda-o-que-isso-significa"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & INVESTIMENTOS",
-      "headline": "Inpasa investe em expansão e companhias aéreas buscam crédito",
-      "body": "A Inpasa aprovou um aporte de R$ 800 milhões para a expansão de sua usina de biocombustíveis localizada no município de Luís Eduardo Magalhães, na Bahia. Na mesma linha corporativa, as companhias aéreas Azul, Gol e Latam obtiveram fôlego recente em demandas ligadas a crédito e tributos, embora analistas apontem que o setor continuará enfrentando desafios operacionais ao longo de 2027.",
+      "kicker": "NEGÓCIOS & RADAR",
+      "headline": "Companhias aéreas ganham fôlego financeiro e varejo expande categorias",
+      "body": "As empresas aéreas Azul, Gol e Latam obtiveram facilidades de crédito e benefícios fiscais, embora o setor mantenha cautela diante das turbulências projetadas para o próximo ano. No setor de varejo, a rede Assaí estreou na categoria voltada ao cuidado de animais de estimação com o lançamento de uma linha própria. Além disso, marcas como Sprite, Heineken e Perdigão registraram os maiores índices de crescimento no consumo nas favelas brasileiras em 2026.",
       "sources": [
         {
           "name": "NeoFeed",
           "url": "https://neofeed.com.br/negocios/azul-gol-e-latam-ganham-folego-no-credito-e-no-imposto-mas-devem-enfrentar-turbulencias-em-2027"
         },
         {
-          "name": "Brazil Journal",
-          "url": "https://braziljournal.com/exclusivo-inpasa-vai-investir-r-800-milhoes-em-expansao-de-usina-da-bahia"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/23/12/2026/supermercados/assai-estreia-na-categoria-pet-com-linha-dedicada-ao-cuidado-de-animais"
         }
       ]
     }
