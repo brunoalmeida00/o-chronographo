@@ -1,62 +1,54 @@
 {
-  "edition_id": "2026-12-24-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-24-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-24",
-  "updated_at": "2026-12-24T11:30:39-03:00",
+  "updated_at": "2026-12-24T17:30:38-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O reajuste do salário mínimo para R$ 1.743 e a adoção da criptografia pós-quântica pelo WhatsApp concentram as atenções desta edição.",
+  "lead": "A redução de penas de condenados pelo STF, a alta nos registros de temperatura em São Paulo e o reforço de segurança na França concentram as atenções desta noite.",
   "epigraph": {
     "text": "Os livros são os mais silenciosos e constantes amigos; os mais acessíveis e sábios conselheiros.",
     "author": "Charles W. Eliot"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & SOCIEDADE",
-      "headline": "Governo fixa novo salário mínimo em R$ 1.743 a partir de janeiro",
-      "body": "O piso nacional passará a ser de R$ 1.743 a partir do próximo mês, registrando uma alta de 7,52% em relação ao valor atual de R$ 1.621. Paralelamente, dados recentes do setor de varejo apontam que 71% dos consumidores buscam preços mais baixos nas festas de fim de ano devido ao endividamento elevado. Em outra frente, o Ministério da Fazenda confirmou Helena Chagas como a nova chefe de comunicação da pasta.",
+      "kicker": "JUSTIÇA & POLÍTICA",
+      "headline": "STF reduz pena de condenados pelos atos de 8 de janeiro",
+      "body": "O Supremo Tribunal Federal reduziu a pena de mais 57 condenados pelos atos de vandalismo de 8 de janeiro de 2023. Com a nova rodada de decisões, o total de réus beneficiados pelas revisões de pena chegou a 336. Paralelamente, o Conselho Nacional de Justiça aprovou uma nova estratégia de governança digital voltada para a inovação tecnológica no Poder Judiciário.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro-com-alta-de-752"
+          "url": "https://www.infomoney.com.br/brasil/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-se-beneficiaram"
         },
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/24/12/2026/noticias-varejo/com-alto-endividamento-71-dos-consumidores-procuram-precos-mais-baixos-neste-fim-de-ano"
+          "name": "Jurinews",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTY2RTVUbWd0ckoyVm44Y0VhZG9MYW0zbUx6aENfaTlzTnFKMVNTRHFwcnpRZnE0R3Y2dTh0WDJteVBrcmg3TVVKU3FNNnppTk9PX0YwSmloU25hX1dEaVFhbmxpMHBISGQ3emZQcGM3c0pQV2M2SkNZZWVCY0JGSmxnVHc5RXh3Qkd6SHNmOS1qZ19aWEMyVjBuSnBOUTJlcWZDa3Z6RmFaY3RUMTA4RXpB"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "WhatsApp implementa criptografia pós-quântica em mensagens",
-      "body": "O aplicativo de mensagens começou a liberar gradualmente a criptografia pós-quântica para proteger dados contra futuros ataques de computadores quânticos. O recurso opera de forma automática em complemento à criptografia de ponta a ponta existente nos sistemas Android e iOS. Em outra frente municipal, a cidade de Maricá passou a entregar óculos equipados com inteligência artificial para auxiliar pessoas cegas.",
+      "kicker": "CLIMA & MUNDO",
+      "headline": "São Paulo bate recorde de calor e Peru atualiza mortes por deslizamento",
+      "body": "A capital paulista registrou 36,6 °C na estação de Interlagos, alcançando a marca mais alta para o período e evidenciando a onda de calor que afeta o Sudeste. No exterior, o Ministério Público do Peru elevou para 64 o número oficial de mortos em decorrência do deslizamento de terra ocorrido na região sul do país sul-americano.",
       "sources": [
         {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe-para-64"
         },
         {
-          "name": "Jornal de Brasília",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEJ5NVdkR3JUbmpXd056NWwxVUljUW5GWVNKSUExN3hBRmlMLUkxUHVoZ0hoN2VCLWp1TjBOdURncUEyYm84NWRycWhETHBRdDVPcGU5TDMyWFV6a2RZUUpQMXNvZGI5ZFBLQ1VPYXBzVFlYWnl2TDU1eUk5QjYzTlBPdzRLM0MxanpraXNHY0VNTlZCUi0xSGQyeU5ENllUWDRoOUpQbTZ2TWhTYUhsaDljTmIxQ1JwR1VuMWpMcEdXeW9FenI1NzF3Sk0"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/sp-registra-366-c-na-estacao-de-interlagos-e-bate-novo-recorde"
         }
       ]
     },
     {
-      "kicker": "GEOPOLÍTICA & ESPAÇO",
-      "headline": "SpaceX restringe velocidade de satélites ucranianos em zona de conflito",
-      "body": "A empresa espacial confirmou que limitou a velocidade de operação dos satélites Starlink na Ucrânia devido ao uso militar dos equipamentos na guerra de drones. Em desdobramento internacional no Afeganistão, o Talibã reivindicou um ataque retaliatório contra uma instalação ligada à inteligência do Paquistão. Na órbita terrestre, a Nasa transmitiu uma caminhada espacial para realizar reparos de emergência no sistema de refrigeração da Estação Espacial Internacional.",
+      "kicker": "SEGURANÇA & GLOBAL",
+      "headline": "França reforça policiamento para festas de fim de ano",
+      "body": "O governo da França intensificou as medidas de segurança nas principais cidades durante os festejos de fim de ano devido a alertas sobre riscos de atentados. A decisão foi anunciada por autoridades do Ministério do Interior para proteger áreas de grande circulação e eventos públicos nas próximas horas.",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS3plTzNfU1ZsOVlYS0txdm5iSFNaV3QzaW13MHpPSGNMc3NhOWVfc1F1TDM3SjJfcHY3MUlJSmF5MG9qbW5jLWlGemozM3pOaU5pN1RtZlRPazViRk9JMHFYN1E3NF9BTXdhY2dWZmFWbEs1UmlvSXJZNTlXaVJmeFQwVVhYUDNMM1V3WE1GczFodlNLR1dtYjBNMUtuOTR1a0pBTXVLS2hGczRiSFBMenZpalNwR2dRVTg5NTVYbHJQNEZ5cjc3WHltRGtKRkE"
-        },
-        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/taliba-no-afeganistao-reivindica-ataque-retaliatorio-contra-inteligencia-do-paquistao"
-        },
-        {
-          "name": "Crusoé",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51VDJ2NXlZeWVWSElRQU1ETEVqZ04yb0VWTUxzXzBoWktpVjVzOEtHR0VkZWpWNDgzTmJFdWdpZXNKeHE3SFN6dzFBSEctVDJhcVd0Mmh6cWU4cTRJQ1VDOUZiTkN0X1JqZkxyVm54dmMteURVYzJaNg"
+          "url": "https://www.infomoney.com.br/mundo/franca-reforca-seguranca-durante-festas-de-fim-de-ano-com-temor-de-atos-terroristas"
         }
       ]
     }
