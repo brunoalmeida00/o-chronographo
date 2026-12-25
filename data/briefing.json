@@ -1,62 +1,54 @@
 {
-  "edition_id": "2026-12-25-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-25-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-25",
-  "updated_at": "2026-12-25T05:30:36-03:00",
+  "updated_at": "2026-12-25T11:30:47-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "As novas restrições ao transporte de gás natural russo no Ártico e o avanço de projetos de controle sobre a exportação de semicondutores nos Estados Unidos concentram as atenções desta edição.",
+  "lead": "O ataque hacker a dados na Coreia do Sul, as restrições comerciais de chips avançados e as discussões sobre o impacto da inteligência artificial concentram as atenções desta edição.",
   "epigraph": {
     "text": "A coragem não é a ausência do medo, mas o julgamento de que há algo mais importante do que ele.",
     "author": "Ambrósio de Milão"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "EUA preveem novas restrições a chips e portos europeus limitam GNL russo",
-      "body": "O governo norte-americano anunciou que sancionará projetos para restringir a exportação de semicondutores avançados, visando proteger a tecnologia nacional. Em outra frente, portos europeus se preparam para aplicar novas proibições ao transporte de GNL russo no Ártico a partir de 1º de janeiro. Paralelamente, a Procuradoria-Geral da República propôs a exclusão de quatro ministros do sorteio para a relatoria do caso Master.",
+      "kicker": "TECNOLOGIA & MUNDO",
+      "headline": "Ataque cibernético afeta dados na Coreia do Sul e EUA preparam restrições a chips",
+      "body": "A agência alfandegária da Coreia do Sul investiga um ataque hacker que expôs dados de 860 mil pessoas utilizando ferramentas de inteligência artificial. Paralelamente, o governo dos Estados Unidos anunciou que sancionará uma nova lei para restringir a exportação de chips avançados para o mercado chinês. As medidas buscam ampliar o controle sobre a segurança digital e o fluxo de tecnologias sensíveis.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-sancionara-projeto-que-restringe-exportacao-de-chips"
+          "url": "https://www.poder360.com.br/poder-internacional/ataque-hacker-expoe-dados-de-860-mil-pessoas-na-coreia-do-sul"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/novas-restricoes-ao-transporte-de-gnl-russo-no-artico-valem-em-1o-de-janeiro"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQks2aE4tSUwzYmxzU3QxQUU2VTlqaVhGRThhWVZQeUFGc0kxRXFLNDl6bURWZXNReWZ5S0Z4LXpDWE9IVVJGMVMtUnpJaENKZ0p4aVFvMExOdDJ3am5CczFBSGY1T1BrU3JMUVNuSW5EVG40VUdBREZzTjF3bVF1cUpkOGdueHh4ZmFzckMtVlR5aTFGM3FxM0NPNU5fSkg4dWpYeHZ3eUZvUHdnYUVYQ2Rjc2RVSzZSX0p2ejNYMFdTaFdpT2c"
+          "name": "Correio do Povo Penedo",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWxiZEEzc0pidVpNQ3F5TkJkMngzZWp1VUJGMWpOeGR6cXpyN3kyZnBpcGNGZjIxdUQyUGtBc2tPWjd5YmR5bXR3S05IV05tZnluWXk1V0ZhVWliV3l0YWxyWk5IUjhpUnR1NmlUVkUxc3Y3ekJIeGFFVkhjdHE3dmNJMERIRV9xMjdUYy1mdFBTQllVYW1GQmhFbDBYWjJRcl9OT3AzSVlHQWNZZ2h2blBPVHQ"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Empresas projetam restrições de crédito para 2027 enquanto petroleira planeja dividendos",
-      "body": "As empresas iniciam o próximo período com menor demanda agregada, crédito encarecido e forte pressão sobre custos operacionais. Analistas financeiros apontam um crescimento econômico contido para o próximo ciclo anual. Em outra frente, instituições avaliam que a petroleira Prio tem potencial para distribuir fatias expressivas de seu valor de mercado aos acionistas por meio de dividendos.",
+      "kicker": "ECONOMIA & SOCIEDADE",
+      "headline": "Pronunciamento presidencial aborda custo de vida e Papa alerta sobre avanços de IA",
+      "body": "Em seu pronunciamento de Natal, o presidente brasileiro reconheceu que o custo de vida continua elevado e apresentou compromissos econômicos para o próximo mandato. No exterior, o papa Leão XIV destacou os desafios éticos impostos pelo avanço tecnológico e criticou a priorização excessiva de interesses econômicos. As declarações repercutem debates globais sobre distribuição de renda e dignidade humana.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/empresas-entram-em-2027-com-menos-demanda-credito-caro-e-pressao-sobre-custos"
-        },
-        {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/prio-prio3-deve-distribuir-ate-25-do-seu-valor-de-mercado-aos-acionistas-e-dividendo-bilionario-foi-pouco-diz-btg-julw"
+          "url": "https://www.infomoney.com.br/politica/lula-promessas-2027-cesta-basica-tarifa-zero"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & FRANQUIAS",
-      "headline": "Redes de varejo expandem canais digitais e inauguram unidades logísticas",
-      "body": "Grandes redes comerciais estruturam centros de capacitação para treinar franqueados em plataformas de comércio eletrônico e redes sociais. No setor rodoviário, companhias do segmento inauguram a primeira franquia voltada ao atendimento de frotistas e caminhoneiros, com planos de expansão para diversos estados. Em outra frente, a Superlógica anunciou alterações em sua diretoria executiva para ampliar a carteira de clientes.",
+      "kicker": "CIÊNCIA & INOVAÇÃO",
+      "headline": "Telescópio da Nasa reduz brilho estelar e Países Baixos proíbem óculos inteligentes",
+      "body": "O telescópio Roman, desenvolvido pela Nasa, conseguiu reduzir o brilho de uma estrela em milhões de vezes para facilitar a detecção de novos planetas. Em outra frente, uma decisão judicial nos Países Baixos proibiu a venda de óculos inteligentes da Meta devido a falhas nos mecanismos de proteção de privacidade. Os casos ilustram os contrastes entre a exploração espacial avançada e a regulação de dados na Terra.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/25/12/2026/ecommerce/lupo-cria-estudio-para-capacitar-franquias-a-vender-pelo-tiktok-shop"
+          "name": "diariodenoticias.com.br",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmhiVkVGeUVWWVgtbnlnRmpOTzV1MWc4cDRSODdqZXM1aEgzUUR0bmdkX0RJeEcxdlk2NlI0SWJncnZaXzhGTDF4aWxfN1h6TEhtTWdDdThSU2tHd0o3T1RxbW1tMHgzWV9kNlRsVzRJa1pZaFUxUUxEcERKX2Nfbm42bGs2dGlKUGR4RHNLQUZsWTcyTzdHd2lVcjRIZ1ZMcE5UMFVndFJhMVlnNVkyQ3d3"
         },
         {
-          "name": "Startups",
-          "url": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento"
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta"
         }
       ]
     }
