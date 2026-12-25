@@ -1,54 +1,54 @@
 {
-  "edition_id": "2026-12-25-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-25-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-25",
-  "updated_at": "2026-12-25T11:30:47-03:00",
+  "updated_at": "2026-12-25T17:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O ataque hacker a dados na Coreia do Sul, as restrições comerciais de chips avançados e as discussões sobre o impacto da inteligência artificial concentram as atenções desta edição.",
+  "lead": "O recorde de calor histórico em São Paulo, o alerta sanitário para aeroportos com foco em Mpox e as novas diretrizes da Receita Federal sobre a reforma tributária concentram as atenções desta edição.",
   "epigraph": {
     "text": "A coragem não é a ausência do medo, mas o julgamento de que há algo mais importante do que ele.",
     "author": "Ambrósio de Milão"
   },
   "sections": [
     {
-      "kicker": "TECNOLOGIA & MUNDO",
-      "headline": "Ataque cibernético afeta dados na Coreia do Sul e EUA preparam restrições a chips",
-      "body": "A agência alfandegária da Coreia do Sul investiga um ataque hacker que expôs dados de 860 mil pessoas utilizando ferramentas de inteligência artificial. Paralelamente, o governo dos Estados Unidos anunciou que sancionará uma nova lei para restringir a exportação de chips avançados para o mercado chinês. As medidas buscam ampliar o controle sobre a segurança digital e o fluxo de tecnologias sensíveis.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/ataque-hacker-expoe-dados-de-860-mil-pessoas-na-coreia-do-sul"
-        },
-        {
-          "name": "Correio do Povo Penedo",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWxiZEEzc0pidVpNQ3F5TkJkMngzZWp1VUJGMWpOeGR6cXpyN3kyZnBpcGNGZjIxdUQyUGtBc2tPWjd5YmR5bXR3S05IV05tZnluWXk1V0ZhVWliV3l0YWxyWk5IUjhpUnR1NmlUVkUxc3Y3ekJIeGFFVkhjdHE3dmNJMERIRV9xMjdUYy1mdFBTQllVYW1GQmhFbDBYWjJRcl9OT3AzSVlHQWNZZ2h2blBPVHQ"
-        }
-      ]
-    },
-    {
-      "kicker": "ECONOMIA & SOCIEDADE",
-      "headline": "Pronunciamento presidencial aborda custo de vida e Papa alerta sobre avanços de IA",
-      "body": "Em seu pronunciamento de Natal, o presidente brasileiro reconheceu que o custo de vida continua elevado e apresentou compromissos econômicos para o próximo mandato. No exterior, o papa Leão XIV destacou os desafios éticos impostos pelo avanço tecnológico e criticou a priorização excessiva de interesses econômicos. As declarações repercutem debates globais sobre distribuição de renda e dignidade humana.",
+      "kicker": "CLIMA & SOCIEDADE",
+      "headline": "São Paulo registra Natal mais quente em 83 anos com termômetros na marca de 36,6°C",
+      "body": "A capital paulista alcançou a maior temperatura para a data em mais de oito décadas, impulsionada por um bloqueio atmosférico persistente e pelos efeitos do fenômeno El Niño. Em outra frente, o Rio de Janeiro atingiu o nível máximo de calor do protocolo municipal, enquanto especialistas apontam que a arborização urbana adequada pode reduzir a temperatura extrema nas cidades em até 8°C.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/lula-promessas-2027-cesta-basica-tarifa-zero"
+          "url": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc"
         }
       ]
     },
     {
-      "kicker": "CIÊNCIA & INOVAÇÃO",
-      "headline": "Telescópio da Nasa reduz brilho estelar e Países Baixos proíbem óculos inteligentes",
-      "body": "O telescópio Roman, desenvolvido pela Nasa, conseguiu reduzir o brilho de uma estrela em milhões de vezes para facilitar a detecção de novos planetas. Em outra frente, uma decisão judicial nos Países Baixos proibiu a venda de óculos inteligentes da Meta devido a falhas nos mecanismos de proteção de privacidade. Os casos ilustram os contrastes entre a exploração espacial avançada e a regulação de dados na Terra.",
+      "kicker": "SAÚDE & POLÍTICA",
+      "headline": "Ministério da Saúde intensifica alertas de Mpox nos aeroportos para o final de ano",
+      "body": "O governo federal determinou a exibição de avisos sanitários em terminais aéreos de grande circulação durante as festas de fim de ano e o Carnaval. Paralelamente, a Anvisa prepara orientações específicas para hotéis e saunas, e campanhas informativas serão veiculadas em plataformas digitais para conter a circulação do vírus.",
       "sources": [
         {
-          "name": "diariodenoticias.com.br",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmhiVkVGeUVWWVgtbnlnRmpOTzV1MWc4cDRSODdqZXM1aEgzUUR0bmdkX0RJeEcxdlk2NlI0SWJncnZaXzhGTDF4aWxfN1h6TEhtTWdDdThSU2tHd0o3T1RxbW1tMHgzWV9kNlRsVzRJa1pZaFUxUUxEcERKX2Nfbm42bGs2dGlKUGR4RHNLQUZsWTcyTzdHd2lVcjRIZ1ZMcE5UMFVndFJhMVlnNVkyQ3d3"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-saude/aeroportos-terao-alertas-sobre-mpox-neste-fim-de-ano-e-no-carnaval"
+        }
+      ]
+    },
+    {
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Receita Federal detalha novas regras fiscais para empresas após adiamento da reforma",
+      "body": "O Fisco publicou esclarecimentos sobre notas fiscais, créditos tributários e o regime do Simples Nacional em virtude do adiamento da transição tributária para março. Em outra frente, o setor de foodservice brasileiro apresentou crescimento nominal de 3,4% em novembro, embora tenha registrado uma retração real de 2,7% nas vendas na comparação anual.",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/25/12/2026/foodservice/foodservice-cresce-34-em-novembro-mas-registra-queda-real-de-27-nas-vendas"
         },
         {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta"
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov"
         }
       ]
     }
