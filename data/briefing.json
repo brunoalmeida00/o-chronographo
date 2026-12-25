@@ -1,54 +1,62 @@
 {
-  "edition_id": "2026-12-24-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-24",
-  "updated_at": "2026-12-24T17:30:38-03:00",
+  "edition_id": "2026-12-25-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-25",
+  "updated_at": "2026-12-25T05:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A redução de penas de condenados pelo STF, a alta nos registros de temperatura em São Paulo e o reforço de segurança na França concentram as atenções desta noite.",
+  "lead": "As novas restrições ao transporte de gás natural russo no Ártico e o avanço de projetos de controle sobre a exportação de semicondutores nos Estados Unidos concentram as atenções desta edição.",
   "epigraph": {
-    "text": "Os livros são os mais silenciosos e constantes amigos; os mais acessíveis e sábios conselheiros.",
-    "author": "Charles W. Eliot"
+    "text": "A coragem não é a ausência do medo, mas o julgamento de que há algo mais importante do que ele.",
+    "author": "Ambrósio de Milão"
   },
   "sections": [
     {
-      "kicker": "JUSTIÇA & POLÍTICA",
-      "headline": "STF reduz pena de condenados pelos atos de 8 de janeiro",
-      "body": "O Supremo Tribunal Federal reduziu a pena de mais 57 condenados pelos atos de vandalismo de 8 de janeiro de 2023. Com a nova rodada de decisões, o total de réus beneficiados pelas revisões de pena chegou a 336. Paralelamente, o Conselho Nacional de Justiça aprovou uma nova estratégia de governança digital voltada para a inovação tecnológica no Poder Judiciário.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "EUA preveem novas restrições a chips e portos europeus limitam GNL russo",
+      "body": "O governo norte-americano anunciou que sancionará projetos para restringir a exportação de semicondutores avançados, visando proteger a tecnologia nacional. Em outra frente, portos europeus se preparam para aplicar novas proibições ao transporte de GNL russo no Ártico a partir de 1º de janeiro. Paralelamente, a Procuradoria-Geral da República propôs a exclusão de quatro ministros do sorteio para a relatoria do caso Master.",
       "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-se-beneficiaram"
-        },
-        {
-          "name": "Jurinews",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTY2RTVUbWd0ckoyVm44Y0VhZG9MYW0zbUx6aENfaTlzTnFKMVNTRHFwcnpRZnE0R3Y2dTh0WDJteVBrcmg3TVVKU3FNNnppTk9PX0YwSmloU25hX1dEaVFhbmxpMHBISGQ3emZQcGM3c0pQV2M2SkNZZWVCY0JGSmxnVHc5RXh3Qkd6SHNmOS1qZ19aWEMyVjBuSnBOUTJlcWZDa3Z6RmFaY3RUMTA4RXpB"
-        }
-      ]
-    },
-    {
-      "kicker": "CLIMA & MUNDO",
-      "headline": "São Paulo bate recorde de calor e Peru atualiza mortes por deslizamento",
-      "body": "A capital paulista registrou 36,6 °C na estação de Interlagos, alcançando a marca mais alta para o período e evidenciando a onda de calor que afeta o Sudeste. No exterior, o Ministério Público do Peru elevou para 64 o número oficial de mortos em decorrência do deslizamento de terra ocorrido na região sul do país sul-americano.",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe-para-64"
-        },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/sp-registra-366-c-na-estacao-de-interlagos-e-bate-novo-recorde"
+          "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-sancionara-projeto-que-restringe-exportacao-de-chips"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/novas-restricoes-ao-transporte-de-gnl-russo-no-artico-valem-em-1o-de-janeiro"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQks2aE4tSUwzYmxzU3QxQUU2VTlqaVhGRThhWVZQeUFGc0kxRXFLNDl6bURWZXNReWZ5S0Z4LXpDWE9IVVJGMVMtUnpJaENKZ0p4aVFvMExOdDJ3am5CczFBSGY1T1BrU3JMUVNuSW5EVG40VUdBREZzTjF3bVF1cUpkOGdueHh4ZmFzckMtVlR5aTFGM3FxM0NPNU5fSkg4dWpYeHZ3eUZvUHdnYUVYQ2Rjc2RVSzZSX0p2ejNYMFdTaFdpT2c"
         }
       ]
     },
     {
-      "kicker": "SEGURANÇA & GLOBAL",
-      "headline": "França reforça policiamento para festas de fim de ano",
-      "body": "O governo da França intensificou as medidas de segurança nas principais cidades durante os festejos de fim de ano devido a alertas sobre riscos de atentados. A decisão foi anunciada por autoridades do Ministério do Interior para proteger áreas de grande circulação e eventos públicos nas próximas horas.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Empresas projetam restrições de crédito para 2027 enquanto petroleira planeja dividendos",
+      "body": "As empresas iniciam o próximo período com menor demanda agregada, crédito encarecido e forte pressão sobre custos operacionais. Analistas financeiros apontam um crescimento econômico contido para o próximo ciclo anual. Em outra frente, instituições avaliam que a petroleira Prio tem potencial para distribuir fatias expressivas de seu valor de mercado aos acionistas por meio de dividendos.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/franca-reforca-seguranca-durante-festas-de-fim-de-ano-com-temor-de-atos-terroristas"
+          "url": "https://www.infomoney.com.br/business/empresas-entram-em-2027-com-menos-demanda-credito-caro-e-pressao-sobre-custos"
+        },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/prio-prio3-deve-distribuir-ate-25-do-seu-valor-de-mercado-aos-acionistas-e-dividendo-bilionario-foi-pouco-diz-btg-julw"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & FRANQUIAS",
+      "headline": "Redes de varejo expandem canais digitais e inauguram unidades logísticas",
+      "body": "Grandes redes comerciais estruturam centros de capacitação para treinar franqueados em plataformas de comércio eletrônico e redes sociais. No setor rodoviário, companhias do segmento inauguram a primeira franquia voltada ao atendimento de frotistas e caminhoneiros, com planos de expansão para diversos estados. Em outra frente, a Superlógica anunciou alterações em sua diretoria executiva para ampliar a carteira de clientes.",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/25/12/2026/ecommerce/lupo-cria-estudio-para-capacitar-franquias-a-vender-pelo-tiktok-shop"
+        },
+        {
+          "name": "Startups",
+          "url": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento"
         }
       ]
     }
