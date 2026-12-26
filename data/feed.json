@@ -1,10 +1,10 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-25T21:30:32-03:00",
+    "generated_at": "2026-12-25T23:30:53-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
-    "total_items": 160
+    "total_items": 158
   },
   "sections": [
     {
@@ -13,6 +13,91 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "34d485a93b5e6097",
+          "url": "https://www.poder360.com.br/poder-brasil/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+          "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
+          "title_pt": "Saiba regras para trocar e devolver compras de Natal em lojas",
+          "summary_raw": "Prazos e condições variam conforme o local da compra e o motivo da devolução; lojas físicas não são obrigadas a trocar produtos sem defeito",
+          "summary_pt": "Prazos e regras para troca de presentes de Natal variam por estabelecimento. Lojas físicas não precisam trocar itens sem defeito.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-25T23:01:26-03:00",
+          "fetched_at": "2026-12-25T23:30:53-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "769815765f33916a",
+          "url": "https://www.poder360.com.br/poder-brasil/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo",
+          "title": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+          "title_pt": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+          "summary_raw": "Serviço oferece planos pré-pagos de 10 GB a 35 GB e dispensa chip",
+          "summary_pt": "Banco do Brasil passa a comercializar eSIM dos Correios pelo aplicativo. A oferta inclui planos pré-pagos sem necessidade de chip físico.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-25T22:41:58-03:00",
+          "fetched_at": "2026-12-25T23:30:53-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "ce6db949ec4980e8",
+          "url": "https://www.poder360.com.br/poder-brasil/incendio-em-casa-de-idosos-deixa-13-mortos-em-santa-catarina",
+          "title": "Incêndio em casa de idosos deixa 13 mortos em Santa Catarina",
+          "title_pt": "Incêndio em casa de idosos deixa 13 mortos em Santa Catarina",
+          "summary_raw": "Bombeiros controlaram as chamas e resgataram 8 pessoas com vida em Porto Belo, no litoral norte do Estado; causas ainda são apuradas",
+          "summary_pt": "Incêndio em casa de repouso em Porto Belo resulta em 13 mortes. Bombeiros resgataram oito pessoas com vida e investigam as causas.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-25T22:34:16-03:00",
+          "fetched_at": "2026-12-25T23:30:53-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "59fd334c16228f9e",
+          "url": "https://www.poder360.com.br/poder-governo/perdao-de-dividas-do-mei-comeca-em-janeiro-entenda-as-regras",
+          "title": "Perdão de dívidas do MEI começa em janeiro; entenda as regras",
+          "title_pt": "Perdão de dívidas do MEI começa em janeiro; entenda as regras",
+          "summary_raw": "Medida beneficiará cerca de 4 milhões de pagadores de impostos; cancelamento dos débitos previdenciários será automático e gratuito",
+          "summary_pt": "Perdão de débitos para MEIs começa em janeiro e abrangerá cerca de 4 milhões de contribuintes. O cancelamento previdenciário será automático.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-25T22:23:31-03:00",
+          "fetched_at": "2026-12-25T23:30:53-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "4f1f1621d61a79eb",
+          "url": "https://www.poder360.com.br/poder-internacional/otan-diz-que-reforcara-defesas-apos-finlandia-abater-objeto-aereo",
+          "title": "Otan diz que reforçará defesas após Finlândia abater objeto aéreo",
+          "title_pt": "Otan diz que reforçará defesas após Finlândia abater objeto aéreo",
+          "summary_raw": "Presidente finlandês diz ser altamente provável que o artefato derrubado seja um míssil de cruzeiro russo com explosivos",
+          "summary_pt": "Otan anuncia reforço na segurança após a Finlândia abater um objeto aéreo. Autoridades apontam alta probabilidade de ser um míssil russo.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-25T21:38:13-03:00",
+          "fetched_at": "2026-12-25T23:30:53-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "9a1dad0c027e0ce4",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3pXeXNnQl9VRjRLV0JlMkR4SHd6NnFzdjF3SGVwMFZ4NEJtUGlvZmxoSlB3NGJwQnFjVEtqZklwRjRkdGthY2dkQUxUVDBqcWlVZHkxemdHUTBsSS1nSW9vdHc0VHVsZUJrZ0Z6M2FYbG9XdnpqUjZNQnpZRGs4NmxYQjd3eHgwMmZzdURuSzJ0bm5OQ1VLRkdNY0h3Yjh4NG1YV0VRSnM3bDllWjhpZGxoSXZqSkJqMVJmNm9NNUk0YW5mZGc",
@@ -112,14 +197,8 @@
           "subtopic": null,
           "published_at": "2026-12-25T18:52:52-03:00",
           "fetched_at": "2026-12-25T19:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWTFBZlItYnZ0d2phYko5dWxDZE5Fd01oRk11eTNXeHU3RmVYeGpYZ0ZKUGtuT19KNlo4dXdKb19HUlNJU25fekdSX0s5TWotNy1ieU1ZSk5KYmxzRF9ZNGh6UmFFNWRIWnFvWEhTSmhhR05kbzJSVVhva0FraUlnTGMyVURWekh5RjBQYVBHaXpMbUg1OFcyTERaWU11LVBSNGtOeWtsTTFnem5ZMlktWU5FNGF0Q1NHRWswQzdEeG50VktON2ppejMwTlprdm5uWlE"
-            }
-          ]
+          "boosted": false,
+          "ai_processed": true
         },
         {
           "id": "ba3110a110885809",
@@ -153,13 +232,7 @@
           "published_at": "2026-12-25T18:11:24-03:00",
           "fetched_at": "2026-12-25T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3FJYm4wazQ4QXllZ3k2UU5TS2FMQUdOdUxwQjVObmlLdEJ2N1dEZmJVZmlhMVpXeVI3bkJBNnlnOXAyYnVTQjE3VlVIb0c0MHFsbmw1S2VjTDcxRzZ5UFhWcnRxbDR6S2RraEtpeENqN1JLc1RyLU5zNFRCR0haa3hmVDFtVkhLblZtZW8yQ3RTTUE4NXViRHZuUTVQN3Qxa1E"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "edecf495fc236940",
@@ -278,13 +351,7 @@
           "published_at": "2026-12-25T15:57:22-03:00",
           "fetched_at": "2026-12-25T17:30:36-03:00",
           "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORWZBUk5XaTRiaGFTT25selhOc0ZzQWhGMXl0a2dtSmVaUk9YMzNwaW50U2RGX1hWVXNRRWdyTlpWSXBaOHdieVFFaG13ZzVOYXEyT1Y3c1JRcGxXbTRfZ0FWUkZwckZ4WVZYNDVGYjRKWS1BWFBGd2VXb3pOOFB4TE1Xc3RxaWpqTkpENE5GMkNTSDFjSU02V1ROVVBzWUFKbVR3Ulh6MjB1V1RscXZ5czMwS0tsMmZEd2lHb3puWQ"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "df88c9fcb79b25d9",
@@ -376,103 +443,6 @@
           "fetched_at": "2026-12-25T15:30:38-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "55adeb99638368ad",
-          "url": "https://www.poder360.com.br/poder-internacional/rei-charles-3o-fala-em-riscos-da-ia-em-discurso-de-natal",
-          "title": "Rei Charles 3º fala em riscos da IA em discurso de Natal",
-          "title_pt": "Rei Charles 3º fala em riscos da IA em discurso de Natal",
-          "summary_raw": "Monarca britânico defendeu que avanço tecnológico não se sobreponha à \"humanidade, compaixão e altruísmo\"",
-          "summary_pt": "Em seu discurso de Natal, o rei Charles 3º alertou sobre os riscos da inteligência artificial. Ele pediu prioridade à humanidade e compaixão.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T14:39:16-03:00",
-          "fetched_at": "2026-12-25T15:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43M1JsYy1CSTloZWRFUkdSZjVnd29qQV9Pc1ZmeE9QTVhzZnRMRnVWMHN1VEJWVjU0allNS24wUklVUDFHZ0pNZUVkbFVqWDdOamlGTW5rX0pWWjVhelVaVXFKM2swMkZTZmx3WEc4UQ"
-            }
-          ]
-        },
-        {
-          "id": "2dac25d7123ffa16",
-          "url": "https://www.poder360.com.br/poder-sustentavel/onda-de-calor-no-brasil-vira-meme-nas-redes-sociais-veja",
-          "title": "Onda de calor no Brasil vira meme nas redes sociais; veja",
-          "title_pt": "Onda de calor no Brasil vira meme nas redes sociais; veja",
-          "summary_raw": "Fenômeno atinge 15 Estados e o Distrito Federal e pode provocar recordes de temperatura durante as festas de fim de ano",
-          "summary_pt": "A onda de calor que atinge 15 Estados e o Distrito Federal virou meme nas redes sociais. O fenômeno pode gerar recordes de temperatura.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T14:33:42-03:00",
-          "fetched_at": "2026-12-25T15:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "9787ab8ac78b00b5",
-          "url": "https://www.poder360.com.br/poder-brasil/justica-manda-prender-ex-vereador-apos-desabamento-que-matou-3-em-sp",
-          "title": "Justiça manda prender ex-vereador após desabamento que matou 3 em SP",
-          "title_pt": "Justiça manda prender ex-vereador após desabamento que matou 3 em SP",
-          "summary_raw": "Antônio Lopes é investigado por obra irregular em terreno vizinho a sobrado onde estavam as pessoas que morreram",
-          "summary_pt": "A Justiça decretou a prisão de ex-vereador investigado por obra irregular. O caso ocorreu após desabamento que deixou três mortos em São Paulo.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T14:30:39-03:00",
-          "fetched_at": "2026-12-25T15:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "2e8e9f3042ab5eec",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON0VlNkNTYmFuWHAxc201cGNzcGY5VS1ZWUFuNVhFd2dWbHJsaDd3dFNVRzJmZnVEV2psSUZ6aXVSRUVTcmlyQXVPVHV1b1hJWTV0N3NnZmNhVElfb0JsOHI1eENzOVpuTnFVSjdNbUN2QmJ0bmEtTXR4QzQzU2hBZ2FJTHRVY3NvSkhtaHNLWEVITnR2eU9zcUN6LVhFN01jMzViSnZMSGYtd0Z0XzJncHoyNDZGUQ",
-          "title": "Sarney apresenta melhora, está consciente, mas segue na UTI em SP",
-          "title_pt": "Sarney apresenta melhora, está consciente, mas segue na UTI em SP",
-          "summary_raw": "",
-          "summary_pt": "Ex-presidente apresenta evolução clínica positiva, mas permanece internado em unidade de terapia intensiva.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T14:07:09-03:00",
-          "fetched_at": "2026-12-25T17:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "8377e53be6599687",
-          "url": "https://www.poder360.com.br/poder-brasil/conanda-repudia-norma-que-dificulta-aborto-a-vitimas-de-abuso",
-          "title": "Conanda repudia norma que dificulta aborto a vítimas de abuso",
-          "title_pt": "Conanda repudia norma que dificulta aborto a vítimas de abuso",
-          "summary_raw": "Medida que dificulta aborto legal amplia violência institucional contra crianças e adolescentes, diz Conselho",
-          "summary_pt": "O Conanda repudiou norma que dificulta o acesso ao aborto legal. Segundo o conselho, a medida amplia a violência institucional.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T14:03:33-03:00",
-          "fetched_at": "2026-12-25T15:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFRVZkV3bVkzbmc5V0VIb0FueXBuVUZaLW5NYU1ZVEk2T2NQWWI4OC1JX2tySGQtdVg0NVp3bUZUT1FnMW94TnRiZ25UeUhPMTRQaTJZQ0ZkWmlZdlE1ZDFHalJDRnZsN0FKNFl5X1NUVGoyN3RaQmhVbW1jWWluTEpPUXdFNDV6QV9sakNEWGhyTEQwbjduNy1iRlkwd1FMMlg1VW9oRnlpc0dQcm1YZXBKdGwxajk2cU9oeS1YVzJpclcxZlVORnFGcXZ4QURlNGMxYzA4R184eXJYa3g4"
-            }
-          ]
         }
       ]
     },
@@ -505,7 +475,7 @@
           "title": "Conheça o Javits Center, principal centro de convenções de Nova York",
           "title_pt": "Conheça o Javits Center, principal centro de convenções de Nova York",
           "summary_raw": "O Jacob K. Javits Convention Center – mais conhecido simplesmente como Javits Center – é o principal e mais movimentado centro de convenções da cidade de Nova York (EUA). É lá que a NRF Retail’s Big Show é realizada desde 1997. No coração de Hudson Yards, o Javits Center é um complexo de seis quarteirões. Em […]",
-          "summary_pt": "O Jacob K. Javits Convention Center – mais conhecido simplesmente como Javits Center – é o principal e mais movimentado centro de convenções da cidade de Nova York (EUA).",
+          "summary_pt": "O Javits Center é o principal centro de convenções de Nova York e abriga a NRF Retail’s Big Show desde 1997.",
           "source": "Mercado & Consumo",
           "source_domain": "mercadoeconsumo.com.br",
           "lang": "pt",
@@ -514,7 +484,7 @@
           "published_at": "2026-12-25T13:25:32-03:00",
           "fetched_at": "2026-12-25T15:30:38-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "08ba265794ba311b",
@@ -522,7 +492,7 @@
           "title": "Toys “R” Us volta a Manhattan com loja na Estação Grand Central",
           "title_pt": "Toys “R” Us volta a Manhattan com loja na Estação Grand Central",
           "summary_raw": "Mais de uma década após o fechamento da icônica loja na Times Square, a Toys “R” Us volta a contar com espaço independente em Manhattan, coração de Nova York (EUA). Uma unidade foi aberta na Estação Grand Central bem a tempo das festas de fim de ano. A localização busca atrair tanto moradores e turistas […]",
-          "summary_pt": "Mais de uma década após o fechamento da icônica loja na Times Square, a Toys “R” Us volta a contar com espaço independente em Manhattan, coração de Nova York (EUA).",
+          "summary_pt": "A Toys “R” Us inaugurou uma nova loja independente na Estação Grand Central, retornando a Manhattan após anos.",
           "source": "Mercado & Consumo",
           "source_domain": "mercadoeconsumo.com.br",
           "lang": "pt",
@@ -531,7 +501,7 @@
           "published_at": "2026-12-25T12:50:38-03:00",
           "fetched_at": "2026-12-25T15:30:38-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "117deb707c264a38",
@@ -539,7 +509,7 @@
           "title": "Iguatemi São Paulo prepara rooftop gastronômico para celebrar 60 anos",
           "title_pt": "Iguatemi São Paulo prepara rooftop gastronômico para celebrar 60 anos",
           "summary_raw": "O Iguatemi São Paulo completa 60 anos em 2026 com novos investimentos em gastronomia e experiência. Para marcar a data, o shopping anuncia uma curadoria de restaurantes e operações gastronômicas para seu novo rooftop, cuja inauguração está prevista para setembro de 2027. O espaço reunirá nomes tradicionais da cena paulistana e marcas internacionais. Entre as […]",
-          "summary_pt": "O Iguatemi São Paulo completa 60 anos em 2026 com novos investimentos em gastronomia e experiência. Para marcar a data, o shopping anuncia uma curadoria de restaurantes e…",
+          "summary_pt": "O Shopping Iguatemi São Paulo comemora 60 anos com o anúncio de um novo rooftop gastronômico previsto para 2027.",
           "source": "Mercado & Consumo",
           "source_domain": "mercadoeconsumo.com.br",
           "lang": "pt",
@@ -548,7 +518,7 @@
           "published_at": "2026-12-25T12:00:36-03:00",
           "fetched_at": "2026-12-25T13:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "ea03302f4d772cfd",
@@ -684,40 +654,6 @@
           "published_at": "2026-12-24T11:44:15-03:00",
           "fetched_at": "2026-12-24T13:30:52-03:00",
           "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "e59617f55c685206",
-          "url": "https://mercadoeconsumo.com.br/24/12/2026/foodservice/sistema-coca-cola-investe-r-1-milhao-em-cooperativas-de-catadores",
-          "title": "Sistema Coca-Cola investe R$ 1 milhão em cooperativas de catadores",
-          "title_pt": "Sistema Coca-Cola investe R$ 1 milhão em cooperativas de catadores",
-          "summary_raw": "O Sistema Coca-Cola Brasil anunciou um investimento de R$ 1 milhão para apoiar a alimentação e melhorar a infraestrutura de quatro cooperativas de catadores de materiais recicláveis, localizadas em Pernambuco, São Paulo, Rio de Janeiro e Distrito Federal. A iniciativa prevê o fornecimento recorrente de refeições durante seis meses, a aquisição de equipamentos e reformas […]",
-          "summary_pt": "A empresa destinou recursos para fortalecer quatro cooperativas de reciclagem no país. O montante visa melhorar a infraestrutura e a segurança dos trabalhadores.",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-24T11:11:47-03:00",
-          "fetched_at": "2026-12-24T11:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "4e287ff13dae503e",
-          "url": "https://mercadoeconsumo.com.br/24/12/2026/noticias-varejo/com-alto-endividamento-71-dos-consumidores-procuram-precos-mais-baixos-neste-fim-de-ano",
-          "title": "Com alto endividamento, 71% dos consumidores procuram preços mais baixos neste fim de ano",
-          "title_pt": "Com alto endividamento, 71% dos consumidores procuram preços mais baixos neste fim de ano",
-          "summary_raw": "A busca pelos preços mais baixos possíveis orienta as compras de fim de ano para 71% dos consumidores que gostam de comemorar o Natal e o Ano Novo, segundo levantamento do Instituto Brasileiro de Opinião Pública e Estatística (Ibope). Em um cenário no qual 82% das famílias brasileiras estão endividadas, 29% têm dívidas em atraso […]",
-          "summary_pt": "A busca pelos preços mais baixos possíveis orienta as compras de fim de ano para 71% dos consumidores que gostam de comemorar o Natal e o Ano Novo, segundo levantamento do…",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-24T10:13:15-03:00",
-          "fetched_at": "2026-12-24T11:30:39-03:00",
-          "boosted": true,
           "ai_processed": false
         }
       ]
@@ -1023,7 +959,7 @@
           "title": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
           "title_pt": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
           "summary_raw": "O cessar-fogo mediado pelos Estados Unidos estava programado para ocorrer durante o Natal, das 23h01 de quarta-feira, 23, até às 23h01 de sexta-feira",
-          "summary_pt": "O cessar-fogo mediado pelos Estados Unidos estava programado para ocorrer durante o Natal, das 23h01 de quarta-feira, 23, até às 23h01 de sexta-feira",
+          "summary_pt": "Bombardeio russo deixa dois mortos durante trégua natalina mediada pelos Estados Unidos. O acordo previa cessar-fogo temporário.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -1032,7 +968,7 @@
           "published_at": "2026-12-25T13:33:00-03:00",
           "fetched_at": "2026-12-25T15:30:38-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "e1d814525943a005",
@@ -1091,7 +1027,7 @@
           "title": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
           "title_pt": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
           "summary_raw": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial",
-          "summary_pt": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial",
+          "summary_pt": "Apenas um terço dos projetos de IA gera retorno. Novas tendências corporativas buscam transformar essa realidade até 2027.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -1100,7 +1036,7 @@
           "published_at": "2026-12-25T12:27:00-03:00",
           "fetched_at": "2026-12-25T13:30:39-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "4c94c35ec5f91955",
@@ -1108,7 +1044,7 @@
           "title": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
           "title_pt": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
           "summary_raw": "Gol, Latam e Azul informaram não ter cancelamentos nesta sexta-feira; mau tempo provocou atrasos, mudanças de rotas e perda de conexões nos últimos dias",
-          "summary_pt": "Gol, Latam e Azul informaram não ter cancelamentos nesta sexta-feira; mau tempo provocou atrasos, mudanças de rotas e perda de conexões nos últimos dias",
+          "summary_pt": "O aeroporto de Guarulhos retomou as operações normais sem cancelamentos pelas principais companhias aéreas nesta manhã.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -1117,7 +1053,7 @@
           "published_at": "2026-12-25T12:05:05-03:00",
           "fetched_at": "2026-12-25T13:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "d116ec35e8a0a2ed",
@@ -1759,7 +1695,7 @@
           "title": "Peça emperrada adia conserto da estação espacial; NASA tenta de novo no domingo",
           "title_pt": "Peça emperrada adia conserto da estação espacial; NASA tenta de novo no domingo",
           "summary_raw": "",
-          "summary_pt": "Peça emperrada adia conserto da estação espacial; NASA tenta de novo no domingo",
+          "summary_pt": "Uma peça travada adiou a manutenção na estação espacial e nova tentativa ocorre no domingo.",
           "source": "EpicGeek",
           "source_domain": "epicgeek.com.br",
           "lang": "pt",
@@ -1768,7 +1704,7 @@
           "published_at": "2026-12-25T13:45:00-03:00",
           "fetched_at": "2026-12-25T15:30:38-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "ba0a935a9c21b902",
@@ -1776,7 +1712,7 @@
           "title": "Astronautas da Expedição 75 enviam mensagem de Natal da ISS",
           "title_pt": "Astronautas da Expedição 75 enviam mensagem de Natal da ISS",
           "summary_raw": "",
-          "summary_pt": "Astronautas da Expedição 75 enviam mensagem de Natal da ISS",
+          "summary_pt": "Membros da Expedição 75 gravaram um pronunciamento festivo a partir da órbita terrestre.",
           "source": "Space Today",
           "source_domain": "spacetoday.com.br",
           "lang": "pt",
@@ -1785,7 +1721,7 @@
           "published_at": "2026-12-25T13:44:31-03:00",
           "fetched_at": "2026-12-25T15:30:38-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "30eada1babd475a2",
@@ -1793,7 +1729,7 @@
           "title": "Astronautas fazem caminhada espacial para reparos em estação internacional",
           "title_pt": "Astronautas fazem caminhada espacial para reparos em estação internacional",
           "summary_raw": "",
-          "summary_pt": "Astronautas fazem caminhada espacial para reparos em estação internacional",
+          "summary_pt": "Tripulantes realizaram atividades fora da estação orbital para executar manutenções necessárias.",
           "source": "Poder360",
           "source_domain": "poder360.com.br",
           "lang": "pt",
@@ -1802,7 +1738,7 @@
           "published_at": "2026-12-25T13:31:20-03:00",
           "fetched_at": "2026-12-25T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "12f37b61919c6ae6",
@@ -1827,7 +1763,7 @@
           "title": "Newsletter das 12h: as notícias de astronomia de 25 de dezembro de 2026",
           "title_pt": "Newsletter das 12h: as notícias de astronomia de 25 de dezembro de 2026",
           "summary_raw": "",
-          "summary_pt": "Newsletter das 12h: as notícias de astronomia de 25 de dezembro de 2026",
+          "summary_pt": "Confira os principais destaques e atualizações sobre astronomia publicados na newsletter desta data.",
           "source": "Space Today",
           "source_domain": "spacetoday.com.br",
           "lang": "pt",
@@ -1836,7 +1772,7 @@
           "published_at": "2026-12-25T12:12:59-03:00",
           "fetched_at": "2026-12-25T13:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "e1444ae601a10b2e",
@@ -1844,7 +1780,7 @@
           "title": "Telescópio James Webb completa cinco anos no espaço",
           "title_pt": "Telescópio James Webb completa cinco anos no espaço",
           "summary_raw": "",
-          "summary_pt": "Telescópio James Webb completa cinco anos no espaço",
+          "summary_pt": "O Telescópio Espacial James Webb celebra seu quinto aniversário de operações no espaço.",
           "source": "Space Today",
           "source_domain": "spacetoday.com.br",
           "lang": "pt",
@@ -1853,7 +1789,7 @@
           "published_at": "2026-12-25T11:42:07-03:00",
           "fetched_at": "2026-12-25T15:30:38-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "401b7587a78b1ae9",
@@ -1861,7 +1797,7 @@
           "title": "Gemini encontra sinais de condensação de metais no exoplaneta TOI-1518 b",
           "title_pt": "Gemini encontra sinais de condensação de metais no exoplaneta TOI-1518 b",
           "summary_raw": "",
-          "summary_pt": "Gemini encontra sinais de condensação de metais no exoplaneta TOI-1518 b",
+          "summary_pt": "Observações com o telescópio Gemini detectaram indícios de condensação de metais na atmosfera do exoplaneta TOI-1518 b.",
           "source": "Space Today",
           "source_domain": "spacetoday.com.br",
           "lang": "pt",
@@ -1870,7 +1806,7 @@
           "published_at": "2026-12-25T11:41:49-03:00",
           "fetched_at": "2026-12-25T13:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "fd137d531a70c176",
@@ -2268,7 +2204,7 @@
           "subtopic": "Relojoaria",
           "published_at": "2026-12-23T22:50:22-03:00",
           "fetched_at": "2026-12-23T23:30:41-03:00",
-          "boosted": true,
+          "boosted": false,
           "ai_processed": true,
           "related_sources": [
             {
@@ -2530,7 +2466,7 @@
         "title": "Brasil atrai US$ 87 bilhões em capital estrangeiro e vira 5º maior destino mundial",
         "title_pt": "Brasil atrai US$ 87 bilhões em capital estrangeiro e vira 5º maior destino mundial",
         "summary_raw": "",
-        "summary_pt": "Brasil atrai US$ 87 bilhões em capital estrangeiro e vira 5º maior destino mundial",
+        "summary_pt": "O país captou 87 bilhões de dólares em investimentos externos e alcançou a quinta posição global no ranking.",
         "source": "Gazeta do Povo",
         "source_domain": "gazetadopovo.com.br",
         "lang": "pt",
@@ -2539,7 +2475,7 @@
         "published_at": "2026-12-25T13:27:00-03:00",
         "fetched_at": "2026-12-25T15:30:38-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "52bed4a37beb52f2",
@@ -2564,7 +2500,7 @@
         "title": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
         "title_pt": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
         "summary_raw": "",
-        "summary_pt": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
+        "summary_pt": "Pesquisa Datafolha aponta que a avaliação negativa do Congresso Nacional passou de 26% para 32%.",
         "source": "Folha de S.Paulo",
         "source_domain": "www1.folha.uol.com.br",
         "lang": "pt",
@@ -2573,7 +2509,7 @@
         "published_at": "2026-12-25T12:00:00-03:00",
         "fetched_at": "2026-12-25T13:30:39-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "872f86c126135150",
@@ -2581,7 +2517,7 @@
         "title": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
         "title_pt": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
         "summary_raw": "",
-        "summary_pt": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
+        "summary_pt": "Astrônomos destacam estrutura cósmica conhecida como árvore de Natal, formada por aglomerados estelares distantes.",
         "source": "Folha de S.Paulo",
         "source_domain": "www1.folha.uol.com.br",
         "lang": "pt",
@@ -2590,7 +2526,7 @@
         "published_at": "2026-12-25T11:41:00-03:00",
         "fetched_at": "2026-12-25T13:30:39-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "0cf1337fba505a9f",
