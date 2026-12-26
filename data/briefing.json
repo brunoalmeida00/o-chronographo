@@ -1,77 +1,54 @@
 {
-  "edition_id": "2026-12-26-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-26-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-26",
-  "updated_at": "2026-12-26T11:30:38-03:00",
+  "updated_at": "2026-12-26T17:30:52-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A queda na avaliação negativa do STF registrada pelo Datafolha, a pressão diplomática regional contra Cuba e a alta do Ibovespa na semana natalina concentram as atenções desta edição.",
+  "lead": "O recorde de calor na cidade de São Paulo e as enchentes históricas provocadas pela cheia do rio Paraguai concentram as atenções desta noite.",
   "epigraph": {
     "text": "Todo conhecimento humano começa com intuições, passa aos conceitos e termina em ideias.",
     "author": "Immanuel Kant"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & JUSTIÇA",
-      "headline": "Avaliação negativa do STF recua para 40% em dezembro, aponta Datafolha",
-      "body": "O índice de brasileiros que consideram o trabalho dos ministros do Supremo Tribunal Federal ruim ou péssimo recuou para 40% em dezembro. A taxa representa uma queda de sete pontos percentuais em relação a setembro, mês em que o patamar desfavorável havia atingido o recorde de 47% na série de pesquisas. Paralelamente, o ministro Edson Fachin estabeleceu o prazo de cinco dias para que o colega André Mendonça se manifeste sobre um pedido de mudança na relatoria de processos judiciais.",
+      "kicker": "CLIMA & INFRAESTRUTURA",
+      "headline": "Calor recorde atinge capitais e cheia histórica do rio Paraguai provoca desalojamentos",
+      "body": "A cidade de São Paulo registrou temperatura de 37,2ºC, enquanto o Rio Grande do Sul contabilizou marcas superiores a 42ºC pelo segundo dia consecutivo. Paralelamente, o nível do rio Paraguai atingiu a marca histórica de 9,09 metros em Assunção, resultando em enchentes e na decretação de estado de desastre climático no país vizinho.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha"
-        },
-        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo"
+          "url": "https://www.infomoney.com.br/brasil/cidade-de-sao-paulo-bate-recorde-de-calor-neste-sabado-com-372o"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ09tUDNER2IxR1pyRjgtcTdOTTJSckMtNXZWVlR0X2NYaS1mbGw5M0o1R2FSZFI5azJKVzE0RXhCZDBucmk3SDdncDQydUFfYlV1NFU2VWg1ajZMLWpWZ2ZVcl9jcGJiX1otS2JpeHh6Z2J5SERHWTlNWTJxSGZIRmVnODdEaHNQZVZ2NEF2VlhOcWZLN0dkamV3d0hRM2tiQVNTVnNvb3JxQ2VGVl94RzltYTlqa1daVjV1bVgxS2JpY3ZHSlRYR2dDTXJGZDg"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/rio-grande-do-sul-tem-maior-temperatura-do-pais-pelo-2o-dia-seguido"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Ibovespa encerra sequência de perdas e avança 1% na semana do Natal",
-      "body": "O principal índice da bolsa brasileira encerrou a semana com alta de 1,17%, quebrando a série de desempenhos negativos acumulados ao longo de dezembro. O movimento positivo foi acompanhado por atenções voltadas ao cenário fiscal e às discussões sobre a reforma tributária. No cenário internacional, Trinidad e Tobago iniciou a retirada de seu pessoal diplomático de Havana após a Colômbia romper relações com Cuba.",
+      "kicker": "ECONOMIA & EMPRESAS",
+      "headline": "Aperto financeiro eleva recuperação judicial de grandes empresas e Lula confirma nomes ministeriais",
+      "body": "Juros elevados e pressões sobre o consumo levaram companhias como Casas Bahia e Raízen a buscar renegociações de dívidas ao longo do ano. Em outra frente, o presidente Luiz Inácio Lula da Silva confirmou 20 nomes para compor os ministérios de 2027, com o restante do anúncio previsto para após as festividades de fim de ano.",
       "sources": [
         {
           "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-quebra-sequencia-negativa-de-dezembro-e-sobe-1-na-semana-do-natal-vamos-vamo3-e-assai-asai3-sao-destaques-ffgo"
+          "url": "https://www.seudinheiro.com/2026/empresas/o-ano-do-aperto-casas-bahia-raizen-e-outras-gigantes-que-entraram-em-recuperacao-em-2026-bdap"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/trinidad-e-tobago-e-colombia-reforcam-pressao-diplomatica-contra-cuba"
-        }
-      ]
-    },
-    {
-      "kicker": "CIÊNCIA & ESPAÇO",
-      "headline": "Telescópio James Webb mapeia aglomerados de galáxias com novo pipeline",
-      "body": "Astrônomos utilizaram o pipeline JEWELS em conjunto com dados do Telescópio Espacial James Webb para mapear com precisão a distribuição de massa em sete aglomerados de galáxias. A ferramenta computacional aprimora a análise de lentes gravitacionais obtidas pelo observatório orbital. Em outra frente científica, pesquisadores de Sorocaba avançaram para a final global da competição internacional Nasa Space Apps Challenge.",
-      "sources": [
-        {
-          "name": "Space Today",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc2NXb1dHYlhDMDdzS1pfQVdkem5YWV9TOUc2YzZUTXE3MWFlVTRFWG42cGhzM3FLanJ3SEZhYUxlV3dVQWZjOHY0MEVKN2tuWXV6T2RlcE1HOU50b3RPTHRxWlFZSUZEcmxwMDBFQ2kxbDZxRUpUQ3Z2cWNaTlhhV0tKMFVoMVNBOXc"
-        },
-        {
-          "name": "TV Sim Brasil",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV2VQYllBY1ZwYzdlRFdmek5UZ2Jlb3dIUlhtSEg1NnhRRWxjc3lJdmpVQmN0aGpabHJiN1FKbjNqOGtiZ0VoUXkwSnhtUTQwcXNWekdtMzA3R2FKT0U4cERPcVdiVTN5alVubmpMWVZUeGNNTHRObjJTaGM3NVJTYTVGMnVsM2w5YjNqc19XZE96QW9DSnk5TlhNd21TRWYwVUFGZzBzMGVETzM5bVdBRVVsWDZDcEd1MkNrUTJNNTY1TVh3"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027"
         }
       ]
     },
     {
       "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Zona Franca encerra o ano com avanço expressivo no setor de semicondutores",
-      "body": "O polo industrial da Zona Franca registrou movimentação financeira expressiva em 2026 no segmento de semicondutores, fechando o período com faturamento expressivo e geração de postos de trabalho. A expansão reforça a capacidade produtiva regional em tecnologia avançada. Em outra frente corporativa, a Cia. Müller de Bebidas anunciou a nomeação de um novo diretor-presidente para sua estrutura executiva.",
+      "headline": "Plataforma brasileira de inteligência artificial voltada ao SUS recebe premiação internacional",
+      "body": "Um sistema de inteligência artificial desenvolvido na Universidade Federal da Paraíba foi reconhecido internacionalmente pela contribuição à modernização dos serviços do Sistema Único de Saúde. A ferramenta destaca o avanço de soluções tecnológicas nacionais aplicadas à gestão pública e ao atendimento à população.",
       "sources": [
         {
-          "name": "Portal Você Online",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa2lTYUd6dXk5QnVHM2JFR1RyV083OHA1NVUzbXBjOGdleUp2ckpmSnpPU3ZxTlJVT0pWejBtSVc2cExIZjFPNzlFNzVwdnRsbEUwdTFwWU5Bek1lbEtGUDlMYjQySEgzdW5ZTzZxS3lzckFvTVV4MXh0bWl2V1hoZlhfZVFpUzZnRFVzSHJqdWxSLVRDQmhXakN2TU5DYnZIVXJHWG5rRnI"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/26/12/2026/gestao/cia-muller-de-bebidas-tem-novo-ceo-confira-outras-mudancas"
+          "name": "Poder Paraíba",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWjZhaFVSSDFPeko4UWJLQmVIcmNyeWh0VjJDTE5mc3B6Vm1TZmMydUFEQ2lKSlpLMk10TFY1bnROYk5rSTE3N3NlWm1xU1lYT2t2SXk4UzFMMGt5eDI0NnJ6SFI4WGl3UkFXOFdnWWNnT3ZSMXd5eWwwVjNVdXU4SWJGa0NrYVNVdUZnR0tOT0tDMlg3Y2lSQUZoR0xRbkxwajZYbU5RbTB2blFhUmw2RTU5UTcwZlViWEF2elNfczlDMVZBZnp1S2k1c045V3hLQkt6czBUb3NreF95OGFnVXV3"
         }
       ]
     }
