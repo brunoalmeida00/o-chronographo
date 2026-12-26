@@ -1,54 +1,50 @@
 {
-  "edition_id": "2026-12-25-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-25",
-  "updated_at": "2026-12-25T17:30:36-03:00",
+  "edition_id": "2026-12-26-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-26",
+  "updated_at": "2026-12-26T05:30:54-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O recorde de calor histórico em São Paulo, o alerta sanitário para aeroportos com foco em Mpox e as novas diretrizes da Receita Federal sobre a reforma tributária concentram as atenções desta edição.",
+  "lead": "As eleições no Congresso como teste para a coalizão do governo e o debate sobre o fim da escala 6x1 concentram as atenções desta manhã.",
   "epigraph": {
-    "text": "A coragem não é a ausência do medo, mas o julgamento de que há algo mais importante do que ele.",
-    "author": "Ambrósio de Milão"
+    "text": "Todo conhecimento humano começa com intuições, passa aos conceitos e termina em ideias.",
+    "author": "Immanuel Kant"
   },
   "sections": [
     {
-      "kicker": "CLIMA & SOCIEDADE",
-      "headline": "São Paulo registra Natal mais quente em 83 anos com termômetros na marca de 36,6°C",
-      "body": "A capital paulista alcançou a maior temperatura para a data em mais de oito décadas, impulsionada por um bloqueio atmosférico persistente e pelos efeitos do fenômeno El Niño. Em outra frente, o Rio de Janeiro atingiu o nível máximo de calor do protocolo municipal, enquanto especialistas apontam que a arborização urbana adequada pode reduzir a temperatura extrema nas cidades em até 8°C.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "Eleições no Congresso testam base do governo",
+      "body": "As negociações para as mesas diretoras da Câmara e do Senado despontam como o primeiro grande teste para a articulação da coalizão governista em 2027. Paralelamente, o debate sobre propostas de mobilidade urbana e transporte público segue travado no Legislativo federal após anos de impasses entre parlamentares e prefeituras.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc"
-        }
-      ]
-    },
-    {
-      "kicker": "SAÚDE & POLÍTICA",
-      "headline": "Ministério da Saúde intensifica alertas de Mpox nos aeroportos para o final de ano",
-      "body": "O governo federal determinou a exibição de avisos sanitários em terminais aéreos de grande circulação durante as festas de fim de ano e o Carnaval. Paralelamente, a Anvisa prepara orientações específicas para hotéis e saunas, e campanhas informativas serão veiculadas em plataformas digitais para conter a circulação do vírus.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-saude/aeroportos-terao-alertas-sobre-mpox-neste-fim-de-ano-e-no-carnaval"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHc0MzhSenVuLUpBYmhuMFl4eENTaDBHaUhfSi1rZUtVMElOby1XZHpZdm04OEtCdEJVME9VTHJVMzNSWmszSktvMHJoRmVDRGdVV2ZuTWlTSHRGQ3JDU25ScDNuMEYtdERtdFFtSGxzU3E4X2VFUFc5YXRMNnRBeEJOa05nM0VOR25HQ2t1d2QyQVBLOHlwOGpkVnBDWkFPTXE3ZTJlRVZIWE50MVNYYmpjNkdMUQ"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Receita Federal detalha novas regras fiscais para empresas após adiamento da reforma",
-      "body": "O Fisco publicou esclarecimentos sobre notas fiscais, créditos tributários e o regime do Simples Nacional em virtude do adiamento da transição tributária para março. Em outra frente, o setor de foodservice brasileiro apresentou crescimento nominal de 3,4% em novembro, embora tenha registrado uma retração real de 2,7% nas vendas na comparação anual.",
+      "headline": "Mudanças trabalhistas e crédito imobiliário no foco",
+      "body": "A discussão sobre o fim da escala 6x1 e a expansão da pejotização desafiam a gestão de custos corporativos e prometem movimentar a agenda trabalhista no próximo ano. Em outra frente, o mercado imobiliário em 2027 deve apresentar maior poder de barganha para compradores, embora os financiamentos permaneçam caros devido aos juros elevados.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/25/12/2026/foodservice/foodservice-cresce-34-em-novembro-mas-registra-queda-real-de-27-nas-vendas"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "Desafios corporativos e regulação de IA",
+      "body": "Empresas enfrentam obstáculos operacionais complexos para implementar ferramentas de inteligência artificial de forma segura e eficiente ao longo de 2027. Em paralelo, o setor financeiro adota travas de segurança em assistentes virtuais para exigir confirmação humana explícita antes de efetivar transações via Pix.",
+      "sources": [
+        {
+          "name": "Brasil 247",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWZzcGpGdURlU1J6ZVpyWkg1YzBkZkdpSVJ3cEVzSVVvVFlOcXJ5d19VOV9TNmFIbkFOQlVLcWxzd08yYlRfVDNsVWRYVFMyajFHSHpxV2gyN2ZoVXI2UkE1M2ZwNjJnN1FOcU96QVhjcXVrUm1vU29jWjhBZC1GUzhrTDNhaFFOSmp4aXFHVjh2UlRZbkd6ZWZpNFVJeDZnT1VHWHEtMGdqOTNZNUNZZWdYVWpJUQ"
         },
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov"
+          "name": "Acia Araçatuba",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVloUC1Mb1ZiRE1KaVZwY1VjWFE4cTd6UjlHczFwQ3lDQTJCbGlMcldha3FuMXdTejdqMWkzWjZmeWZRbzBKM3RkTWN3VFVDX0NwM1FzV19FLTByT3NwM25tc0t2dkM3dzdfRXNtSmlfb0RSalYxWGtQS18tTWRFQ3BoaGp4N0hyeURZbGUyVUtGR0xQdEJsem1xRmU1MnI3SkQ4"
         }
       ]
     }

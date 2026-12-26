@@ -1,10 +1,10 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-25T23:30:53-03:00",
+    "generated_at": "2026-12-26T05:30:54-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
-    "total_items": 158
+    "total_items": 155
   },
   "sections": [
     {
@@ -13,6 +13,74 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "1a2ec49c89cb91de",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYk91MEtKOVQyTzNONUFFcVlscHNFZGZzUVNCSHlCdGdqOHdqV0lPOGhIcl9BTFd0a3YwMkRwc3R6RkZ3RFdaaXlEVFF2dGNIb0pmWFQtMW9Hb3F0RThKMHh0YWZhWGlWVExGODBQOTdaZzU3MnNqZFF0VEdmUkc4YnF2eC1GRklkOWtUOWlZSWtqeTdYR3dWNkpoY3dJVUZIcnhReHJFRkpBWVJ4NWQ2OFlLQzhBbzA",
+          "title": "Grupo nigeriano Boko Haram mata 56 soldados e deixa 145 feridos no Chade",
+          "title_pt": "Grupo nigeriano Boko Haram mata 56 soldados e deixa 145 feridos no Chade",
+          "summary_raw": "",
+          "summary_pt": "Ataque do grupo Boko Haram no Chade resulta na morte de 56 militares e deixa 145 feridos.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-26T05:22:11-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "aaea25e4e630ae9b",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoSng2RlRwUVZsMlk0S3JoMjZlSzViWVBNZEN4LXpaNXNPZlJfTGxOMzJlcG1oMUIwbHN0SjBTbjgwSWRRaWZKaWZHREtHVHFvTHdGLXZKblQzR0F5UlFNUmNPMA",
+          "title": "Últimas Notícias de São Paulo",
+          "title_pt": "Últimas Notícias de São Paulo",
+          "summary_raw": "",
+          "summary_pt": "Acompanhe os principais acontecimentos e atualizações recentes da cidade de São Paulo.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-26T03:56:14-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "2db554592233abeb",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdmFScEtaQVVMY0haenJDanBPZlpXbnEzYWNNYW82RWVyRHNqUkZHM19yeDcwYmI3MEJNVTVMVk5GbjAta1Fsak1nMXR0MnJfM3hsSWhFeWhfMnZ3RTZkWkRkazZ5SkZjNzk0Q3kxNm9SZHpjYUo5ZVppb2hJZ0E3U0FWb0dHWnNzVlkzR2NwMDZEMUdsQjB6cGRzWVRtWVIzZ3hic3NLNGJNSjA",
+          "title": "Promessa de Lula, tarifa zero está travada no Congresso há cinco anos",
+          "title_pt": "Promessa de Lula, tarifa zero está travada no Congresso há cinco anos",
+          "summary_raw": "",
+          "summary_pt": "Projeto de tarifa zero defendido pelo governo federal permanece estagnado no Congresso há cinco anos.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-26T03:00:00-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "726394a1e9a7286b",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHc0MzhSenVuLUpBYmhuMFl4eENTaDBHaUhfSi1rZUtVMElOby1XZHpZdm04OEtCdEJVME9VTHJVMzNSWmszSktvMHJoRmVDRGdVV2ZuTWlTSHRGQ3JDU25ScDNuMEYtdERtdFFtSGxzU3E4X2VFUFc5YXRMNnRBeEJOa05nM0VOR25HQ2t1d2QyQVBLOHlwOGpkVnBDWkFPTXE3ZTJlRVZIWE50MVNYYmpjNkdMUQ",
+          "title": "Eleições no Congresso serão primeiro teste para coalizão idealizada por Lula",
+          "title_pt": "Eleições no Congresso serão primeiro teste para coalizão idealizada por Lula",
+          "summary_raw": "",
+          "summary_pt": "Disputas nas Casas Legislativas servirão como indicador inicial para a articulação da base governista.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-26T00:20:13-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "34d485a93b5e6097",
           "url": "https://www.poder360.com.br/poder-brasil/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
@@ -96,7 +164,13 @@
           "published_at": "2026-12-25T21:38:13-03:00",
           "fetched_at": "2026-12-25T23:30:53-03:00",
           "boosted": false,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXZRMEdQQnpZa3N6R2VsaHB3V21YSzJFazlIVGZEdFNwOU9oakRNWlVkbDBpTlFtaWo4dHk5N2pmMmV4d2NYalNNaml5eTlBc09WdHZ3WnkzMzBUS3pNOG4tZ1h1MGYtLWFLckFMRnRQd1lTc3dQZEdfdlRMRXdGX29rTVYtME1NbTYxQlZRZGhpUlBkRDFfZWdhaWFKY1EwZlFhUVQzaUhuMzdYbVFoU09yVGRFTXg0"
+            }
+          ]
         },
         {
           "id": "9a1dad0c027e0ce4",
@@ -167,6 +241,23 @@
           "ai_processed": true
         },
         {
+          "id": "4c4761d4f80877ed",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaWhOUVVwXzhTbC1XcnV5NXdaeE5lNXAtNnpudnJiTEpxNG9JVmQwY1BvUjlmZnFHd2h0bFJ5QzF2U1ZhX0hxRk83SGZMTEVZY05xWFN5aHR2U0xfUVp6UWtnbUhGSktVN3BxOVFGak5TOFhVZUxMM1RpRzN1MlljcGpNTk5yUFhYRmlKT0ZkYWdQcTZETmxzNGljMElrVXpRQTNja2N4ZWNpQzI2R3dtVWVZOW43U2NycW1sOTlDVlo2TWMxSnJDbGE4ZlNTSlN1d25nQmpCSnFtSlNCdUFpZlFoVQ",
+          "title": "Vídeo: Navio de guerra dos EUA é avistado perto de Cuba em meio a temores de possível ação militar contra a ilha",
+          "title_pt": "Vídeo: Navio de guerra dos EUA é avistado perto de Cuba em meio a temores de possível ação militar contra a ilha",
+          "summary_raw": "",
+          "summary_pt": "Um navio de guerra dos Estados Unidos foi avistado próximo ao território cubano.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-25T19:40:47-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
           "id": "71ef49dfc34abd45",
           "url": "https://www.bbc.com/portuguese/articles/c6vggpn481gpo",
           "title": "A menina que conseguiu que um jornal dos EUA afirmasse que o Papai Noel existe",
@@ -197,8 +288,14 @@
           "subtopic": null,
           "published_at": "2026-12-25T18:52:52-03:00",
           "fetched_at": "2026-12-25T19:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWTFBZlItYnZ0d2phYko5dWxDZE5Fd01oRk11eTNXeHU3RmVYeGpYZ0ZKUGtuT19KNlo4dXdKb19HUlNJU25fekdSX0s5TWotNy1ieU1ZSk5KYmxzRF9ZNGh6UmFFNWRIWnFvWEhTSmhhR05kbzJSVVhva0FraUlnTGMyVURWekh5RjBQYVBHaXpMbUg1OFcyTERaWU11LVBSNGtOeWtsTTFnem5ZMlktWU5FNGF0Q1NHRWswQzdEeG50VktON2ppejMwTlprdm5uWlE"
+            }
+          ]
         },
         {
           "id": "ba3110a110885809",
@@ -232,7 +329,13 @@
           "published_at": "2026-12-25T18:11:24-03:00",
           "fetched_at": "2026-12-25T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3FJYm4wazQ4QXllZ3k2UU5TS2FMQUdOdUxwQjVObmlLdEJ2N1dEZmJVZmlhMVpXeVI3bkJBNnlnOXAyYnVTQjE3VlVIb0c0MHFsbmw1S2VjTDcxRzZ5UFhWcnRxbDR6S2RraEtpeENqN1JLc1RyLU5zNFRCR0haa3hmVDFtVkhLblZtZW8yQ3RTTUE4NXViRHZuUTVQN3Qxa1E"
+            }
+          ]
         },
         {
           "id": "edecf495fc236940",
@@ -266,7 +369,13 @@
           "published_at": "2026-12-25T17:32:37-03:00",
           "fetched_at": "2026-12-25T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS1ExaTdSOE1wLXBrTndGaThjZWdPemxGUnhEM0JyenNTYUZKRThfa19FcW9SOHZXVFpLbWNrTTdZLUxLb2hVSFc1c0hISkk3QzlhZExLMFg0YWUteDA4elNDclUzdGlROE1EY2JEc3hyZVRSSDlLc09BZ1BCcjFfRzFzcmtuc0Rnb1djSmNfS3dFMnlpMXNnYnk4T2dXWTlucnQyUU9qbzNhM2p1NmQ5Q1pSd2YyaVBYRFp4UQ"
+            }
+          ]
         },
         {
           "id": "e7044c430eee959a",
@@ -351,98 +460,13 @@
           "published_at": "2026-12-25T15:57:22-03:00",
           "fetched_at": "2026-12-25T17:30:36-03:00",
           "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "df88c9fcb79b25d9",
-          "url": "https://www.poder360.com.br/poder-internacional/tumulto-mata-19-na-nigeria-por-noticia-falsa-de-distribuicao-de-arroz",
-          "title": "Tumulto mata 19 na Nigéria por notícia falsa de distribuição de arroz",
-          "title_pt": "Tumulto mata 19 na Nigéria por notícia falsa de distribuição de arroz",
-          "summary_raw": "A polícia investiga quem espalhou as informações falsas; ao menos outras 12 pessoas ficaram feridas",
-          "summary_pt": "Boato sobre doação de alimentos provocou tumulto generalizado e dezenas de vítimas na Nigéria.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T15:39:00-03:00",
-          "fetched_at": "2026-12-25T17:30:36-03:00",
-          "boosted": false,
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida"
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORWZBUk5XaTRiaGFTT25selhOc0ZzQWhGMXl0a2dtSmVaUk9YMzNwaW50U2RGX1hWVXNRRWdyTlpWSXBaOHdieVFFaG13ZzVOYXEyT1Y3c1JRcGxXbTRfZ0FWUkZwckZ4WVZYNDVGYjRKWS1BWFBGd2VXb3pOOFB4TE1Xc3RxaWpqTkpENE5GMkNTSDFjSU02V1ROVVBzWUFKbVR3Ulh6MjB1V1RscXZ5czMwS0tsMmZEd2lHb3puWQ"
             }
           ]
-        },
-        {
-          "id": "2e306600e68e8416",
-          "url": "https://www.poder360.com.br/poder-tech/doordash-o-ifood-dos-eua-amplia-entregas-com-robos",
-          "title": "DoorDash, o “iFood dos EUA”, amplia entregas com robôs",
-          "title_pt": "DoorDash, o “iFood dos EUA”, amplia entregas com robôs",
-          "summary_raw": "Empresa já utiliza veículos autônomos em 7 cidades norte-americanas; equipamentos elétricos podem atingir 32 km/h",
-          "summary_pt": "A empresa DoorDash expandiu o uso de veículos autônomos para entregas em sete cidades dos Estados Unidos. Os robôs elétricos atingem até 32 km/h.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T15:14:31-03:00",
-          "fetched_at": "2026-12-25T15:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "19966e3ca7a80c2c",
-          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
-          "title": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
-          "title_pt": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
-          "summary_raw": "O El Niño tem mexido com o clima em todo o país. Se em alguns estados o sol forte e o calor intenso têm predominado, como no Rio de Janeiro, Minas Gerais e Bahia, no Mato Grosso do Sul o cenário é diferente. O estado passa o Natal debaixo d’água, com inundações em pelo menos 63 dos 79 municípios. Duas mortes foram confirmadas, ambas na cidade de Fátima do Sul. “Esse é o mais grave: a perda de vidas, a perda de pessoas. Isso não tem como reconstituir. Temos um profundo pesar por essas pessoas que perderam a vida e por aquelas que perderam suas casas e agora estão sendo amparadas pelos municípios e pelo Estado”, disse o governador Eduardo Riedel. Notícias relacionadas: Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC. Santarém volta a registrar fumaça e baixa qualidade do ar. Ondas de calor são desastres silenciosos, alerta pesquisadora. Mais da metade das cidades sul-mato-grossenses estão sob decreto de situação de emergência ou calamidade pública. Entre os municípios mais atingidos, estão, além de Fátima do Sul, Bela Vista, Ponta Porã e Porto Murtinho. Aldeias indígenas na cidade de Antônio João também sofreram gravemente com as chuvas das últimas semanas. A Defesa Civil do estado tem percorrido vários municípios, entregando ajuda humanitária, como alimentos, roupas e produtos de limpeza. Várias rodovias foram obstruídas pelas enchentes. Segundo o governo do estado, em nota divulgada na última quarta-feira (23), 20 pontos em rodovias haviam sido liberados, e outras 31 ainda estavam obstruídas . Entre os pontos obstruídos, estão trechos das rodovias MS-384, MS-270, MS-382 e MS-164, entre eles a ponte sobre o Rio Dourado. O governo afirma trabalhar pela liberação. Show beneficente Duplas sertanejas se mobilizaram e organizaram um show beneficente em Campo Grande, o Sertanejo por MS, para recolher doações para as famílias atingidas. O evento ocorrerá no próximo domingo (27) e tem o apoio do governo do estado. O ingresso é 1kg de alimento ou um kit de limpeza.",
-          "summary_pt": "Fortes tempestades atingiram diversos municípios do Mato Grosso do Sul, resultando em fatalidades e danos materiais.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T15:14:00-03:00",
-          "fetched_at": "2026-12-25T17:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "c80b40b4a3317a86",
-          "url": "https://www.poder360.com.br/brasil/tarcisio-destina-r-1-bi-a-mais-a-ppps-do-que-a-obras-publicas",
-          "title": "Tarcísio destina R$ 1 bi a mais a PPPs do que a obras públicas",
-          "title_pt": "Tarcísio destina R$ 1 bi a mais a PPPs do que a obras públicas",
-          "summary_raw": "Aumento é de 33% frente a 2026; entre as obras com maior investimento estão a linha 6-Laranja e trem São Paulo-Campinas",
-          "summary_pt": "O governo paulista destinou recursos expressivos para parcerias público-privadas, superando os investimentos em obras públicas tradicionais.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T15:01:59-03:00",
-          "fetched_at": "2026-12-25T15:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "1fdde4c73414e204",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
-          "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
-          "title_pt": "Síndrome Respiratória Aguda Grave mantém aumento no país",
-          "summary_raw": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados apresentam incidência de SRAG em nível alerta, risco ou alto risco, com tendência de crescimento no longo prazo. São eles: Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Santa Catarina. Notícias relacionadas: Covid-19: nova variante já se espalhou para todas as regiões do Brasil. Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo. Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada. Conforme divulgou a Agência Fiocruz de Notícias, o aumento de SRAG no Mato Grosso do Sul, Minas Gerais e Rio de Janeiro continua sendo impulsionado pela covid-19. No Rio de Janeiro e no Pará, a influenza A também contribui para o incremento de SRAG. A análise é referente à Semana Epidemiológica (SE) 50 (13 a 19/12). Segundo o boletim, oito das 27 capitais brasileiras apresentam nível de atividade de SRAG em alerta, risco ou alto risco com sinal de crescimento na tendência de longo prazo até a SE 50. São elas: Belém (Pará), Belo Horizonte (Minas Gerais), Boa Vista (Roraima), Campo Grande (Mato Grosso do Sul), Florianópolis (Santa Catarina), João Pessoa (Paraíba), Porto Velho (Rondônia) e Rio de Janeiro (Rio de Janeiro). Com relação aos casos de SRAG por covid-19, permanece o aumento na região centro-sul e em alguns estados do Nordeste (Pernambuco, Sergipe, Paraíba e Ceará), atingindo níveis moderados a muito altos de incidência no Espírito Santo, Minas Gerais, Mato Grosso do Sul, Paraná, Santa Catarina e Rio de Janeiro. No Distrito Federal (DF) e na Bahia, os casos de SRAG por covid-19 mostram sinais de desaceleração do crescimento ou início de queda. Segundo a análise, a incidência semanal média de SRAG por covid-19 é maior entre crianças menores de dois anos, enquanto a mortalidade é mais elevada entre os idosos. Segundo o boletim, o aumento de SRAG por covid-19 coincide com a maior frequência da variante PJ.2.1 do Sars-CoV-2 no país . Levantamento do Instituto Oswaldo Cruz (IOC/Fiocruz) identificou essa variante em 17 unidades federativas. Os dados também indicam que essa se tornou a linhagem mais frequente entre as amostras de Sars-CoV-2 sequenciadas no Brasil. *Com informações da Agência Fiocruz de Notícias",
-          "summary_pt": "O boletim InfoGripe da Fiocruz aponta sinal de crescimento nos casos de Síndrome Respiratória Aguda Grave no país. Seis estados estão em alerta ou risco.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-25T14:44:00-03:00",
-          "fetched_at": "2026-12-25T15:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -604,57 +628,6 @@
           "fetched_at": "2026-12-25T05:30:36-03:00",
           "boosted": true,
           "ai_processed": true
-        },
-        {
-          "id": "1535675010b4473b",
-          "url": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento",
-          "title": "Superlógica traz novo Diretor de Relacionamento",
-          "title_pt": "Superlógica traz novo Diretor de Relacionamento",
-          "summary_raw": "José Eduardo Andrade, novo Diretor de Relacionamento (Imagem: Divulgação) Executivo chega para ampliar a base de clientes da Superlógica e fortalecer a atuação integrada nos mercados condominial e imobiliário",
-          "summary_pt": "A empresa contratou José Eduardo Andrade como novo Diretor de Relacionamento para ampliar sua base de clientes.",
-          "source": "Startups",
-          "source_domain": "startups.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-24T15:00:00-03:00",
-          "fetched_at": "2026-12-24T15:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "d5ccda009a23729f",
-          "url": "https://mercadoeconsumo.com.br/24/12/2026/produtos/funko-lanca-colecao-de-bonecos-inspirada-em-duna-parte-tres",
-          "title": "Funko lança coleção de bonecos inspirada em Duna: Parte Três",
-          "title_pt": "Funko lança coleção de bonecos inspirada em Duna: Parte Três",
-          "summary_raw": "A Funko, marca de colecionáveis distribuída pela Candide no Brasil, lança uma linha de bonecos inspirada em Duna: Parte Três, novo filme da franquia dirigida por Denis Villeneuve. A coleção reúne três personagens da saga: Paul Atreides, Chani e Alia Atreides, com preço sugerido de R$ 149,99 cada. As figuras são produzidas em vinil e […]",
-          "summary_pt": "A Funko, marca de colecionáveis distribuída pela Candide no Brasil, lança uma linha de bonecos inspirada em Duna: Parte Três, novo filme da franquia dirigida por Denis…",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-24T13:24:37-03:00",
-          "fetched_at": "2026-12-24T15:30:37-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "5bbcaa3489e38267",
-          "url": "https://mercadoeconsumo.com.br/24/12/2026/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado",
-          "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-          "title_pt": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-          "summary_raw": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira, 23. O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Segundo o […]",
-          "summary_pt": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro.",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-24T11:44:15-03:00",
-          "fetched_at": "2026-12-24T13:30:52-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -664,6 +637,74 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "ad31536fe24a40ba",
+          "url": "https://www.infomoney.com.br/onde-investir/cdb-de-100-do-cdi-vale-a-pena-em-2027-com-ir-nas-letras-papel-ganha-forca",
+          "title": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força",
+          "title_pt": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força",
+          "summary_raw": "Juro alto garante retorno de 11% líquido em um ano; analistas dizem quando faz sentido trocar por um banco médio ou aceitar menos que o CDI",
+          "summary_pt": "Juro alto atrai investidores para CDBs em 2027. Analistas avaliam quando vale a pena optar por essas aplicações.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-26T05:00:00-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "4b5de9a4105df0e0",
+          "url": "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027",
+          "title": "Fim da escala 6×1 e pejotização devem marcar agenda trabalhista de 2027",
+          "title_pt": "Fim da escala 6×1 e pejotização devem marcar agenda trabalhista de 2027",
+          "summary_raw": "Redução da jornada, ampliação de direitos e indefinições sobre modelos de contratação desafiam empresas, pressionam custos e podem ampliar disputas na Justiça do Trabalho",
+          "summary_pt": "Debates sobre a redução da jornada de trabalho e modelos de contratação devem pautar o cenário trabalhista.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-26T05:00:00-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "cd54a8d34ec0f0f8",
+          "url": "https://www.infomoney.com.br/business/grupo-pleno-demissao-origem",
+          "title": "Patrão o viu como rival e o demitiu; hoje ele fatura R$ 150 milhões com eventos",
+          "title_pt": "Patrão o viu como rival e o demitiu; hoje ele fatura R$ 150 milhões com eventos",
+          "summary_raw": "Leonardo Ferreira queria alugar o equipamento à empresa onde trabalhava, mas o chefe viu ali um concorrente; anos depois, ele comanda o Grupo Pleno",
+          "summary_pt": "Após ser demitido por conflito com o antigo patrão, empreendedor comanda hoje o Grupo Pleno.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-26T05:00:00-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "f87c30f83d25a33e",
+          "url": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros",
+          "title": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
+          "title_pt": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
+          "summary_raw": "Com estoque recorde e vendas mais fracas na classe média, comprador ganha poder de barganha; financiamento, porém, deve continuar caro",
+          "summary_pt": "Mercado imobiliário em 2027 oferece maior poder de barganha aos compradores devido ao estoque recorde.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-26T05:00:00-03:00",
+          "fetched_at": "2026-12-26T05:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "f31efa5dbe8d3bae",
           "url": "https://www.infomoney.com.br/mundo/cinco-boas-noticias-clima-2026-energia-limpa-emissoes",
@@ -1018,74 +1059,6 @@
           "subtopic": null,
           "published_at": "2026-12-25T12:30:00-03:00",
           "fetched_at": "2026-12-25T13:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "de593587092a69d4",
-          "url": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos",
-          "title": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
-          "title_pt": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
-          "summary_raw": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial",
-          "summary_pt": "Apenas um terço dos projetos de IA gera retorno. Novas tendências corporativas buscam transformar essa realidade até 2027.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-25T12:27:00-03:00",
-          "fetched_at": "2026-12-25T13:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "4c94c35ec5f91955",
-          "url": "https://www.infomoney.com.br/brasil/aeroporto-guarulhos-sem-cancelamentos-natal",
-          "title": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
-          "title_pt": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
-          "summary_raw": "Gol, Latam e Azul informaram não ter cancelamentos nesta sexta-feira; mau tempo provocou atrasos, mudanças de rotas e perda de conexões nos últimos dias",
-          "summary_pt": "O aeroporto de Guarulhos retomou as operações normais sem cancelamentos pelas principais companhias aéreas nesta manhã.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-25T12:05:05-03:00",
-          "fetched_at": "2026-12-25T13:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "d116ec35e8a0a2ed",
-          "url": "https://www.infomoney.com.br/business/por-que-geracao-spotify-esta-comprando-cds",
-          "title": "Por que a geração do Spotify está comprando CDs?",
-          "title_pt": "Por que a geração do Spotify está comprando CDs?",
-          "summary_raw": "Receita com CDs cresceu 58,6% nos EUA no primeiro semestre de 2026, impulsionada por preços acessíveis, nostalgia e álbuns colecionáveis de artistas do K-pop",
-          "summary_pt": "Receita com CDs cresceu 58,6% nos EUA no primeiro semestre de 2026, impulsionada por preços acessíveis, nostalgia e álbuns colecionáveis de artistas do K-pop",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-25T11:35:02-03:00",
-          "fetched_at": "2026-12-25T13:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "18f216c015b1bef5",
-          "url": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026",
-          "title": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
-          "title_pt": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
-          "summary_raw": "Da estreia marcada por grandes nomes do mercado à expectativa para 2027, Expert Trader XP já tem ingressos à venda para sua segunda edição",
-          "summary_pt": "O evento Expert Trader XP confirmou sua próxima edição e abriu as vendas de ingressos.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-25T11:00:00-03:00",
-          "fetched_at": "2026-12-25T11:30:47-03:00",
           "boosted": false,
           "ai_processed": true
         }
@@ -2204,7 +2177,7 @@
           "subtopic": "Relojoaria",
           "published_at": "2026-12-23T22:50:22-03:00",
           "fetched_at": "2026-12-23T23:30:41-03:00",
-          "boosted": false,
+          "boosted": true,
           "ai_processed": true,
           "related_sources": [
             {
@@ -2370,6 +2343,74 @@
     "title": "Banca",
     "items": [
       {
+        "id": "1b3d040f63404ecc",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUDNkRzlIVDZDSUVkQTVhNDVBbi11aF9XUnI4UlR1V3FfaEJ0T3F5cExneDQxb2NET1NfNElpSDIzbmotR3k4djVoWWtkWjJVRkNJX25vT2FhQ0pkNTZDUlQ4STBmbDdvdjdYc2dlQ3l2SzdQd2tPWTROZkdnUU1oUXl4RFRjLVZ0U1FCcWp0ZVBTQ2hEdEZOcnpOT2J6Q3ZGWTlxRjUzRzkzbURrRUU5bVJCQ2JSV3YycWZmQ2dYZTRKN1I4M3hMR2NwUTRkTVdJOXp0Y09pbFh1bEY2WkZHZDg5c1k4S1ZYaFhMTV9LRdIB_gFBVV95cUxOYkFrcjRabmp4cE9ueTMzbUxYdmVhck92UF9VdVJQdTJBQUIwQVNqN0JlVHVBTzR0VzNKd1hvQnlpZFRMN3FqZXZEMzRIc1ZoM0k1ZFpvMFYwc1Z2SjVETnc1UEYxUExxLUxvZmExWmh2Sjc3aFFiQWhMeXJNVGdaNXV2MEpGTDRUdkJzczBJODJaQmp2WU1Ea3k1U2VoSXJUbml4a2dKSW52WEhDVVR1QmQ0SnNQbFZjRnUyUVN5UTZDZ2FJNUUxdXV0QUZoZGNub0lTclo4VDJpOFdRNTJQY21HYVhnRHo1a0ZSS1pJZEQ4Z2hfZFE2UWxqWDZaQQ",
+        "title": "Canto de Maria Rita volta a atingir a dimensão do início da carreira da artista",
+        "title_pt": "Canto de Maria Rita volta a atingir a dimensão do início da carreira da artista",
+        "summary_raw": "",
+        "summary_pt": "Desempenho vocal da cantora Maria Rita recupera o destaque e a força do início de sua trajetória musical.",
+        "source": "G1",
+        "source_domain": "g1.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-26T04:00:01-03:00",
+        "fetched_at": "2026-12-26T05:30:54-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "8cf5143a071ee841",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmZ0ZktyVDRHQkxLRGpnaUVtSDQzeFItTXpGZEVrVTAyRTJHX1lIUDc5dlR3ZGFsLTVJUDFFZG1qX1UzNUdKLUdjTE56RXhVNy03eUFzX2Nsb0JuLWtuS0g5UTNNcVd3c1hjeXM3YkRqTXRWZ25jTTFSOHFOUlJIRHV4Z3o0YjRtOGJDTEtkWWVlOVZmbzNqRXlKZjBYVUJMNXJHdmZVeGMzZzM5UXfSAbMBQVVfeXFMTlJ2Y3gtbk0yTS1qZ2plVm1UTTdOdklWeWZUZmNPM29OTzJhT1loWmQwTV9uRnZ2c28tZ0tzZU82aUZTbU8wRTNZZkFEeVZWMWRFa0xFRGJmSVVkNDNJbDF3OFk4MmxOYlp0dk5HUUt4WHNWZXZ6OXNrV3JEZno1VXczS1FIRThxd1oyRTd5NE52bjl2WkpDYVJkUTl4MmlYYm13TVB0YXFLN2JvdUxYZ3FqUWs",
+        "title": "IA nas empresas exige processos automatizados",
+        "title_pt": "IA nas empresas exige processos automatizados",
+        "summary_raw": "",
+        "summary_pt": "A adoção de inteligência artificial pelas corporações requer a implementação de fluxos automatizados.",
+        "source": "Estado de Minas",
+        "source_domain": "em.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-26T02:00:00-03:00",
+        "fetched_at": "2026-12-26T05:30:54-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "2bf03b1471250488",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUlFkWVplMzBIUWF4RUc3Q1JzQnhXUXJRUE51WE1sYjZJUUpReDNnSkZnNmp4MUtGVTJJMHd2UjFLWGJyZ0poVlQya3dsSzQyMHdSNFp2UVNNSnYyaXlPdHhJM2tOOXliYUNKTEZ2akotRHotanMxRElmODNOSVdwUFY2UVJtWGJmMldCUHpFVWVCclpTNFNVajU4NkxFYTBvb25nN0RSVnhDdHh1MG0zcjdlWlpWRGtERW5FN0hnNnVER1FLRUpSSkFiOXo2OERHVUgzWUItSUtobmxwUnc",
+        "title": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
+        "title_pt": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
+        "summary_raw": "",
+        "summary_pt": "O adiamento da reforma tributária ocorreu como um gesto a determinados setores econômicos.",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
+        "published_at": "2026-12-25T23:00:00-03:00",
+        "fetched_at": "2026-12-26T05:30:54-03:00",
+        "boosted": true,
+        "ai_processed": true
+      },
+      {
+        "id": "147f3bdf53b5c805",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVpSeVlIcmp0LU5Wa3Fic19Ya0dxQmxUVUxQT3RJRG1GQ2RwSXd4VFBLVk9KRUZxQXdic21STlhLNlhCNi1CRkhyQVkzaWprZGZKRGdyemQ2TVROU0FtUzliaWVQQk5tQS1acmhjZUE1b1NEVV9Fd0hvYjZPdzQ5etIBhgFBVV95cUxPWmJkcU5mU3RabE1sWG1fSUlLNGdKTllFaE00OFRJSHBrak1SeGdwWmxXNE9MUWtkanRkUE40VWFqUHV4UE5rRU84QWE4cVJBZV9BdkliZWpUOWk2OXdjcWJkTkwwaERjeU1mR014MVVhVVpkWVJFa1lkSVh5Q3ExajQ1LUx5Zw",
+        "title": "Investimentos sem dinheiro: construir patrimônio deve estar a serviço de uma vida, não o contrário",
+        "title_pt": "Investimentos sem dinheiro: construir patrimônio deve estar a serviço de uma vida, não o contrário",
+        "summary_raw": "",
+        "summary_pt": "A construção de patrimônio financeiro deve servir ao bem-estar e ao propósito de vida das pessoas.",
+        "source": "Estadão",
+        "source_domain": "estadao.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
+        "published_at": "2026-12-25T22:00:00-03:00",
+        "fetched_at": "2026-12-26T05:30:54-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
         "id": "e972b2b33808fa3c",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV2NWOS1wVjMwcUg1VFliWlBqQmxEbXN6YkJBYnJBMWM4THkxZGt1RHcwaFZYV2pGOThvOVd6WU5NYVFQbFgtVXFmNjZMa1o2cVY1Wld4cV9LT0ZnRkxZbVB5WVZYdWVxek0wQ1RYOHEtV212bWRoQmM4OVNieW9UdjRYRmZJOHBpQ0ZFN2lMcnJMVTl5Wi1xZldyUUw5Q3dMZVMtNWNmMVJPQkFzWFlaalFEb1gzTWkwN2MzdHBvTQ",
         "title": "Investidores em vinhos comemoram ganhos após três anos no vermelho",
@@ -2400,6 +2441,23 @@
         "subtopic": "Negócios",
         "published_at": "2026-12-25T18:31:53-03:00",
         "fetched_at": "2026-12-25T19:30:39-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "a73b5c77f90a2b84",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUi1HSWtva0V0VVZhTy0tM3g4bVRNczhCa1hNNXhKZC1mekpiNWV3RUFkVk4zaTA1ZGFPWkxGQ0swRzNTdTJEWjNYN1p3R2s2QzlZYUR0TU9FQWU2cGxvSGw2UTJDeC1NcDZ0SWhQX1JfUDhWdWo1UUUxV0RSUE1Fd2tfQW96eGpXY2E3QTU5OTdPaktwa3ppb05OZFA1YXRLUmN4emFtMmdZRVU",
+        "title": "Governo do DF cria estatal para administrar reestruturação do BRB",
+        "title_pt": "Governo do DF cria estatal para administrar reestruturação do BRB",
+        "summary_raw": "",
+        "summary_pt": "A administração do Distrito Federal criou uma nova empresa estatal para gerir o BRB.",
+        "source": "CartaCapital",
+        "source_domain": "cartacapital.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
+        "published_at": "2026-12-25T17:17:00-03:00",
+        "fetched_at": "2026-12-26T05:30:54-03:00",
         "boosted": false,
         "ai_processed": true
       },
@@ -2457,6 +2515,23 @@
         "subtopic": "Política",
         "published_at": "2026-12-25T13:51:47-03:00",
         "fetched_at": "2026-12-25T15:30:38-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "f36a75a92468f2b2",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnSWoybEtRUHhFaUdGSEVpQVA3YW1fbUg0TmNEeFhnQmt4U19aYkw3TDA3QXJEbVpsQTd2aEdxaFJQZ3dscGRPSllES0kzRDBnRGRaR3daWGhoRzFwenY2RmJPMVNNWVA5SERzWFhoLWIzWkl1Yk9RcmxFT1YwWWs",
+        "title": "Japão Aceita Pagar Recorde de US$10 Bilhões para Hospedar Tropas dos EUA",
+        "title_pt": "Japão Aceita Pagar Recorde de US$10 Bilhões para Hospedar Tropas dos EUA",
+        "summary_raw": "",
+        "summary_pt": "O governo japonês concordou em pagar um valor recorde para manter bases militares americanas.",
+        "source": "Forbes Brasil",
+        "source_domain": "forbes.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
+        "published_at": "2026-12-25T13:27:12-03:00",
+        "fetched_at": "2026-12-26T05:30:54-03:00",
         "boosted": false,
         "ai_processed": true
       },
@@ -2534,7 +2609,7 @@
         "title": "Projeto aproxima ciência dos saberes do povo Iny-Karajá em MT",
         "title_pt": "Projeto aproxima ciência dos saberes do povo Iny-Karajá em MT",
         "summary_raw": "",
-        "summary_pt": "Projeto aproxima ciência dos saberes do povo Iny-Karajá em MT",
+        "summary_pt": "Nova iniciativa no Mato Grosso integra o conhecimento científico aos saberes tradicionais do povo Iny-Karajá.",
         "source": "MidiaNews",
         "source_domain": "midianews.com.br",
         "lang": "pt",
@@ -2543,7 +2618,7 @@
         "published_at": "2026-12-25T11:36:00-03:00",
         "fetched_at": "2026-12-25T17:30:36-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "8189764a0eddf463",
@@ -2551,7 +2626,7 @@
         "title": "Ataque cibernético com inteligência artificial atinge sistema alfandegário sul-coreano",
         "title_pt": "Ataque cibernético com inteligência artificial atinge sistema alfandegário sul-coreano",
         "summary_raw": "",
-        "summary_pt": "Ataque cibernético com inteligência artificial atinge sistema alfandegário sul-coreano",
+        "summary_pt": "O sistema alfandegário da Coreia do Sul foi alvo de um ataque cibernético baseado em inteligência artificial.",
         "source": "Brasil 247",
         "source_domain": "brasil247.com",
         "lang": "pt",
@@ -2560,7 +2635,7 @@
         "published_at": "2026-12-25T11:24:21-03:00",
         "fetched_at": "2026-12-25T21:30:32-03:00",
         "boosted": true,
-        "ai_processed": false,
+        "ai_processed": true,
         "related_sources": [
           {
             "name": "c-level.folha.uol.com.br",
@@ -2574,7 +2649,7 @@
         "title": "GRTV 1ª Edição | Fabiana Santiago fala sobre carreira, projeto social e planos para 2027",
         "title_pt": "GRTV 1ª Edição | Fabiana Santiago fala sobre carreira, projeto social e planos para 2027",
         "summary_raw": "",
-        "summary_pt": "GRTV 1ª Edição | Fabiana Santiago fala sobre carreira, projeto social e planos para 2027",
+        "summary_pt": "Fabiana Santiago discute trajetória profissional, iniciativas sociais e perspectivas futuras.",
         "source": "Globoplay",
         "source_domain": "globoplay.globo.com",
         "lang": "pt",
@@ -2583,7 +2658,7 @@
         "published_at": "2026-12-25T11:13:52-03:00",
         "fetched_at": "2026-12-25T17:30:36-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "bb117a80d4e1fb31",
@@ -2591,7 +2666,7 @@
         "title": "EUA vão avaliar restrições a empresas que transferem empregos qualificados para o exterior",
         "title_pt": "EUA vão avaliar restrições a empresas que transferem empregos qualificados para o exterior",
         "summary_raw": "",
-        "summary_pt": "EUA vão avaliar restrições a empresas que transferem empregos qualificados para o exterior",
+        "summary_pt": "O governo americano analisará novas medidas contra companhias que enviam vagas qualificadas para fora do país.",
         "source": "GZH",
         "source_domain": "gauchazh.clicrbs.com.br",
         "lang": "pt",
@@ -2600,7 +2675,7 @@
         "published_at": "2026-12-25T11:02:34-03:00",
         "fetched_at": "2026-12-25T13:30:39-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "3ac337d56b4efcb9",
@@ -2625,7 +2700,7 @@
         "title": "Governo publica decreto que regulamenta salário-paternidade",
         "title_pt": "Governo publica decreto que regulamenta salário-paternidade",
         "summary_raw": "",
-        "summary_pt": "Governo publica decreto que regulamenta salário-paternidade",
+        "summary_pt": "O governo federal oficializou as regras para a aplicação do salário-paternidade por meio de decreto.",
         "source": "Sul 21",
         "source_domain": "sul21.com.br",
         "lang": "pt",
@@ -2634,23 +2709,23 @@
         "published_at": "2026-12-25T10:34:00-03:00",
         "fetched_at": "2026-12-25T13:30:39-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
-        "id": "c6f1fcad79a6aa87",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNXhPTXZWWEVRMHc0U20zSVFxQ3d1RF9ZZzBna3N2b2pMR1hfYVVnYzZlRm9Uck9wc2pHM3piMkpSUGtmYTRuSkR2X0xaVFBmcEJoaUdTYjV5ZDR4QjUxZTNDalE2eDcwMm8yeXdIZDdDWW1nY204MlREQ1o0TXRsY1F5R3MyNHJJSUNhMlFISHpNajBxWV9MVVlJbVJIZEFOR1ZfYkRMRkM0dXQ5cnRWRll3UFZQaTVUNGtvSWJGdTROZnQ2OThOc3Vub0UzVUtKREJkUDZHZHo",
-        "title": "Mônica Scaramuzzo: Crédito deve ficar mais restrito em 2027 e pressionar caixa das empresas",
-        "title_pt": "Mônica Scaramuzzo: Crédito deve ficar mais restrito em 2027 e pressionar caixa das empresas",
+        "id": "59e031e7ec8887a1",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw",
+        "title": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+        "title_pt": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
         "summary_raw": "",
-        "summary_pt": "Especialista aponta que o crédito restrito no próximo período poderá gerar pressão sobre o caixa corporativo.",
+        "summary_pt": "Analistas discutem a viabilidade de financiamentos imobiliários diante da manutenção de juros elevados.",
         "source": "UOL Economia",
         "source_domain": "economia.uol.com.br",
         "lang": "pt",
         "section_id": "banca",
-        "subtopic": "Negócios",
+        "subtopic": "Economia",
         "published_at": "2026-12-25T10:30:00-03:00",
         "fetched_at": "2026-12-25T07:30:36-03:00",
-        "boosted": false,
+        "boosted": true,
         "ai_processed": true
       },
       {
@@ -2787,114 +2862,6 @@
         "published_at": "2026-12-25T08:00:00-03:00",
         "fetched_at": "2026-12-25T13:30:39-03:00",
         "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "f602c733f4b8ddb0",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWkxGcUFRQ1lfZ25vdGNRRDU4UWNpMDFXSEJzbmtsQTdXMjVhSlo1M3dIdDFSNnp6RE1ZS0ZRNTQ2YndlSkIyMGdVU0VQMUFVT3lQU0YzLW5pUDhmbVEzWW1zTlpXVXMxZjdHLWxmaFJDS0xmY1RkbEV0ZHNsT0ZROWNUQkVYZ2xjY2I2dDIwMHdIUUVpVjRTRHZ5TFlQZmhiN25DSGNaNGU2ZTRlbnBlTUNhR2gyM2RwckFRbFlB0gHMAUFVX3lxTE5zY2NycDltNVhSZVEySVR6dWNGaFhJOXdRMnhpNHhrajBQay14OHJZX2k4cDJadVF1MGhwWHV2TzEwdWlpNVBCSjNUY2lpTW9fblR1TDRPVk5KczdoUS1FcU5taTVZZG1LVk5ZcFRJUFgzQS11YzdySmpBZEt2N2R5M0xwQTB2TTZHWUY2UTVkTklHUEVjMkgyUjJjT2RURG0wME9QNzhObGdpdURMU3J4cElYOVQ1S25STW1KMzg2eHptNnhyXzhDTFZ2MA",
-        "title": "Como funcionários se comportam nos canais digitais das empresas",
-        "title_pt": "Como funcionários se comportam nos canais digitais das empresas",
-        "summary_raw": "",
-        "summary_pt": "Análise aborda as atitudes e posturas dos colaboradores ao utilizarem as plataformas digitais corporativas.",
-        "source": "Valor Econômico",
-        "source_domain": "valor.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Negócios",
-        "published_at": "2026-12-25T07:15:01-03:00",
-        "fetched_at": "2026-12-25T07:30:36-03:00",
-        "boosted": false,
-        "ai_processed": true
-      },
-      {
-        "id": "a1f02122b279c4fc",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZXRpYlB5MFdKblI5UGQyaHo2ZjFZREVCMVZWOE1leEZFbHBicFBQYWp1ejR1VVhpTVJkR2MxRmc3V3BvTmpCQWRfNHhTXzJvek40d1pSMjQxNExWdllhWkNBV0swcG0wZk5BRXEwRkVSVXBydTdWQld2dm5CcGFRQ3B2TVRITURwWlprN25qZGROZVBQYWR6UWdnbi04MU9FcG1QcXNDLWhvTlNjRXhjMUVDYmZaaFBNWmV4NnhHc2w3Y1QyNHlfVWhYdkZidXNRTjdXeUg0ODlnajJWcVJ3cUlHSWxSWS1jbkxLZV9QYzJjQVk",
-        "title": "Camilo prepara mudanças na Casa Civil para melhorar comunicação, fortalecer articulação política e comunicação para evitar crises",
-        "title_pt": "Camilo prepara mudanças na Casa Civil para melhorar comunicação, fortalecer articulação política e comunicação para evitar crises",
-        "summary_raw": "",
-        "summary_pt": "O ministro planeja ajustes na estrutura para aprimorar a articulação política e a divulgação de atos governamentais.",
-        "source": "Brasil 247",
-        "source_domain": "brasil247.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Política",
-        "published_at": "2026-12-25T06:41:19-03:00",
-        "fetched_at": "2026-12-25T07:30:36-03:00",
-        "boosted": false,
-        "ai_processed": true,
-        "related_sources": [
-          {
-            "name": "Estadão",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS3Z3Mnh6a0NYNjZzYUZZdzRPT0lfUFQxUjc0YXI0RlNJTHBYa2JVNnI4amhkQ2VvZGFLMkk2WVRQcUc2UDNrZjRmdFJ1LWxhUW4zRVl3U09OMjVqU2dYeXNiZGtkdXl6SEVGTllwZThfclp0anliSy1Fai1FalM1LWZXZUc2UXVzeE9GQTZZTWEwSDRKemxhVlZ1cFF1ZVZQeUIyLW02dzUzZ2VDRTJaTldhRHlKdHJxWG5uci1KWnRRaTd6Z3g3YzBONk9uRFVkLU1rbEExdW81OVdVUXZMdmYzQjhra1nSAewBQVVfeXFMTld5RW5pT0tfQmdaRU5XNVA2cE44aTJ6Q1VaVHlvT1dSSFR0VGdFNmhBeko0dDNSSzREX0VaVVRVN0w2a3hlLWJ6Z2J0MHlqSTRBZ3NBa2pIdzFVMnBuSVU3V01FVkF4TGFvWnFyZjNDQVdzQWJ0dEUzOFM0bUV0X2J2TjdTVDV1R1JySHU2UDhfODFoUXJHYnFkeVd5UC1HeVdtbjJWR19IMWxTdENFNERIQ3h0dmQ4aTR4eFhVeUE1WjE1WEJpVWd3NGkwNlZjY0NNT0wyRnFUQWRGMGtBdXp5Y0Q2bFJCbFB1U0o"
-          }
-        ]
-      },
-      {
-        "id": "684a7e3ba3c698f3",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd2EwdUpudmFKWk9FTUZRUkczN0d6Nm1kM3dtMC16ejR6V3VTc3REWlpHNnBObEpiSk9IcjFMMFRVWlZpM3Z0Q3RBb2ZUNzMxaElVVUVzcF8yMklFY1FISUxXcjVkQm5nOTB1amwzMVlMSGlRQlAwZkZISnd3aEtsQVlKd2dGVWY0cUU2dTVDMEVlSDM0Ym50YjZ2WDRiSHNZc1BRTkFuajNSLXl0QzdYbWd6d056R3lwTUY4ZXpmT29ZM01TTmMxenFKcjBWNDDSAd4BQVVfeXFMT3pCcEVjdzNmamN0Y2YxNFpCUXc1NW1oODd6dll3OGVucnQ3b2NsWkFFUFJlcGpyWWVqREVzMHk3QjQwSFJ6cTVseDZxX1lUZmVLeU9QWW5WM0hFdFVWcEJOU2JWN3p0TXRjRlA5UkZkTGNNeEllcXNkdTVQWER2YU9YN1RJMndwRElSUkcza2o1Vkd4UUpzU2FMeUQyNXZ6UUxfZHNyRzgweWlCeXcxYmVibFNDM0IwLUM5M25TYS1IMTJoc3FKMmFhNE1DQzdGTDVqS2t6YVJtT20xNUZR",
-        "title": "Resíduos da mandioca ganham novas aplicações para a indústria",
-        "title_pt": "Resíduos da mandioca ganham novas aplicações para a indústria",
-        "summary_raw": "",
-        "summary_pt": "Resíduos da mandioca ganham novas aplicações para a indústria",
-        "source": "Globo Rural",
-        "source_domain": "globorural.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-25T06:30:01-03:00",
-        "fetched_at": "2026-12-25T09:30:38-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "6f7600f37e1573b6",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONG9xb3NwUGhjM25feEVOcktReWV0NXJ0eVRFQWdoTm9KUDFMX3JzakdheHpSYVYtNzFDc014ZHFmeGpVSVZacGtuM1NiU3ljUmw0WEF3XzRuZjRSV2tfWm1nZ2pBYWNhVnNGUDRkZ1ZDdkk4MmFFaWczVW12aVhNVk1sRXRLR2pVa3lVSjlKVTY2OThUZ05ZODgyS1JQdjktRGRfeXRHQmJibG9IdThSaDlwLUw4eEloWlpkNU52LXcwT3FtM0ZtRXBpazU5TWFFbkttZW1IZkJwNVRGem9FLU9mY9IB8gFBVV95cUxObTNTcVNpMER2S3BMRzJ1cEdHQlhEMDRDdUF6LXhLS1F5cmhnNHZXYVNaOVdJWUM3eUFNeG9FRmxSUTdvYUtzc253NE14WF9qWnFHRXdJYzdfc2dEYzFOQkxPSzRIc2NDa0ZKWE5wSGdBZjJPMlZ3MkZkWGpxbWdwanFQa2tDenVkUGVIUFk4ZnB3SkZ5N0xMdGIycTZid2hpVVd4V2psMjdlbER6NTBvbXJMa3JiajJlY29iVGhxcmVCX1ktbmh1ZmxBQ1dzUzVjRzB1RDNyWFZXY2RkZi1LZFlsUXM3R1VacGtNU0o2R1dyZw",
-        "title": "Dispositivos cerebrais com IA podem abrir caminho para ‘vigilância mental’, alerta pesquisador",
-        "title_pt": "Dispositivos cerebrais com IA podem abrir caminho para ‘vigilância mental’, alerta pesquisador",
-        "summary_raw": "",
-        "summary_pt": "Dispositivos cerebrais com IA podem abrir caminho para ‘vigilância mental’, alerta pesquisador",
-        "source": "Valor Econômico",
-        "source_domain": "valor.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-25T06:00:00-03:00",
-        "fetched_at": "2026-12-25T13:30:39-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "59e031e7ec8887a1",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw",
-        "title": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
-        "title_pt": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
-        "summary_raw": "",
-        "summary_pt": "Analistas discutem a viabilidade de financiamentos imobiliários diante da manutenção de juros elevados.",
-        "source": "UOL Economia",
-        "source_domain": "economia.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Economia",
-        "published_at": "2026-12-25T05:30:00-03:00",
-        "fetched_at": "2026-12-25T07:30:36-03:00",
-        "boosted": true,
-        "ai_processed": true
-      },
-      {
-        "id": "62d87ac36c0f6402",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRmVPdWZlWjVzZHNkUVJNSVdWcXFJUlZYMGU4SEJUX1FHbTMtWjcyanFpSWl2clhWMEQzSGRTMDBxVE9DdU15WkxoN0VieXFDaHFSZWFmWi0zcWUtLVJELWNHMEs4endOM09PYVVhNTFXaGs4dzVsLXRVandHYmt4d3o4aXMwNTA5a2FKNXBJdHF1RHY0UnItZ01WeF9nTFBtOWdWWXZzU00tcTFzdi1LdjFHZU1vMGlx",
-        "title": "Bilionária da Tecnologia Cria Plataforma para Financiar Desejos de Natal",
-        "title_pt": "Bilionária da Tecnologia Cria Plataforma para Financiar Desejos de Natal",
-        "summary_raw": "",
-        "summary_pt": "Bilionária da Tecnologia Cria Plataforma para Financiar Desejos de Natal",
-        "source": "Forbes Brasil",
-        "source_domain": "forbes.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-25T05:00:00-03:00",
-        "fetched_at": "2026-12-25T11:30:47-03:00",
-        "boosted": false,
         "ai_processed": false
       }
     ]
