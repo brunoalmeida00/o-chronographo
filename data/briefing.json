@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-27-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-27-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-27",
-  "updated_at": "2026-12-27T05:30:41-03:00",
+  "updated_at": "2026-12-27T11:30:37-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A concentração de decisões individuais no Supremo Tribunal Federal e as discussões sobre a prioridade de agendas legislativas para 2027 dominam o cenário político. Paralelamente, o avanço da demanda energética por data centers impulsiona investimentos e debates estruturais.",
+  "lead": "As declarações do ministro Luís Roberto Barroso sobre a crise institucional no Supremo Tribunal Federal e o inédito ataque ucraniano com mísseis balísticos contra uma fábrica russa concentram as atenções desta edição.",
   "epigraph": {
     "text": "Mais vale uma cabeça bem feita do que uma cabeça bem cheia.",
     "author": "Michel de Montaigne"
@@ -13,38 +13,42 @@
   "sections": [
     {
       "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Balanço do STF aponta alta de decisões individuais e governo define agenda no Congresso",
-      "body": "Balanço institucional revelou que o Supremo Tribunal Federal concentrou o volume de suas resoluções em decisões individuais ao longo do ano. Em outra frente, o Executivo federal estruturou as prioridades legislativas para o próximo ano, focando em pautas fiscais e institucionais prioritárias. As tratativas ocorrem enquanto o Palácio do Planalto busca consolidar alianças partidárias para garantir governabilidade.",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblNYU0FEWW5vOVp0ZFBsVU5zbXJkU2M2NGhRTHJveG1sZE8zaUp3T0ppTTIzdDVaazdObFowV1ZscmxaUzY0Z1ZQWlRpQnpQX3ROSk82cW5VN25YRzNtOGdYWVVaaFlnVlN4aGNWdUJtVkg4Mm1oYlp6Z1UxVHl0ZmVna3otWks3ZHVlRERQaU13UG9FMS0xLU5kb3VhMjFGdE5TeFI5RzVtMHdscE5vUmRNZjFmOXU5cnZtYzJOSGFIeWc"
-        }
-      ]
-    },
-    {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Corrida por energia para inteligência artificial redefine investimentos e regras de aposentadoria mudam",
-      "body": "A escassez de eletricidade para suprir a demanda de data centers tornou-se o principal gargalo tecnológico, redirecionando aportes para o setor elétrico e matérias-primas industriais. Paralelamente, trabalhadores que planejam a aposentadoria no próximo ano enfrentarão novas exigências de idade mínima e pontuação. Especialistas recomendam a revisão detalhada do histórico de contribuições para mitigar impactos financeiros.",
+      "headline": "Fachin descarta acordão e Datafolha aponta queda na satisfação popular",
+      "body": "O ministro Luís Roberto Barroso afirmou que a crise na Corte será resolvida internamente, descartando qualquer negociação nos bastidores com o Congresso Nacional. Em outra frente, pesquisa do Datafolha revelou que o índice de satisfação dos brasileiros em relação ao país caiu para o menor patamar registrado desde 2018.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/eletricidade-e-o-novo-ouro-da-ia-como-investir-na-corrida-por-energia-em-2027"
+          "url": "https://www.infomoney.com.br/politica/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-pesquisas/satisfacao-em-viver-no-brasil-e-a-pior-desde-2018-diz-datafolha"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Ataques cibernéticos impulsionados por inteligência artificial afetam empresas e avanço espacial ganha destaque",
-      "body": "Ciberataques sofisticados baseados em inteligência artificial comprometeram dezenas de empresas no exterior, evidenciando vulnerabilidades em redes corporativas globais. Em outra frente, pesquisadores brasileiros alcançaram reconhecimento internacional após mapearem falhas críticas em sistemas de agências espaciais. Os episódios reforçam a urgência de protocolos mais rígidos de segurança da informação.",
+      "kicker": "INTERNACIONAL & CONFLITOS",
+      "headline": "Ucrânia atinge instalação industrial russa e protestos agitam Tel-Aviv",
+      "body": "Forças ucranianas atingiram pela primeira vez uma instalação industrial russa com o uso de mísseis balísticos, mirando a fábrica Elektrodetal. Paralelamente, a cidade de Tel-Aviv registrou uma noite de intensos protestos populares contra o governo, exigindo a mobilização de milhares de policiais para conter os manifestantes.",
       "sources": [
         {
-          "name": "TV Sim Brasil",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVJMQzJaR2FSOFJ3RFRIVWNlQUNGN0Vjb0x4OGc4a0l6SGZvYXNYTjFMdHZ0VVB4ZVVQV01JLThMM1NLOFZhVVVfaDhYOWthcjZtN3IwTzZGQUZLZ2NDY29EU0xHdnNqQmZRZ2dlSHlRSkNOWmg1elZpcElNV0RQZy12N3laSlcwWFlOYkhPZjJ1cUl1bENpenVYemJIU2EwbDJZTHNJbnlnd1NUaWktQ0c1Mk1kMnJ4R2xzTTJVN0Jtd0xMNWc"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/ucrania-atinge-fabrica-russa-com-misseis-balisticos-pela-1a-vez"
+        }
+      ]
+    },
+    {
+      "kicker": "CIÊNCIA & TECNOLOGIA",
+      "headline": "SpaceX recupera dois estágios da Starship e laboratório celebra década",
+      "body": "A empresa aeroespacial SpaceX conseguiu recuperar com sucesso ambos os estágios do foguete Starship em um mesmo voo, marcando um avanço tecnológico histórico para a exploração espacial. Em outra frente, o laboratório de microeletrônica da UFCG completou dez anos de pesquisas avançadas na área de semicondutores na Paraíba.",
+      "sources": [
+        {
+          "name": "83 Agora",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1hncGJIS3IzM04tTkdnV1VTMEphVzVRNXFRNDhtcXlXYmFKS2ZCNTBCVEE4bDNnS29iVXhEazhHdmxadkZwekVqdmZJTGFyX1doWWt3SUkycVNXT1lIWXVReHhHU3RiY0V5aGpTWmE1bFlYZ0M5cWY2UWd4LThBVUd1SnJOTnRvTDhEcm9kazRGWm81SXdmd0k4dEZBaVRzdEZSaFN6TGI4cnBpbHZN"
         },
         {
-          "name": "Demócrata",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc1BSYTA0WFl0WGJ1VnFadEFIbGpEZlFSYVFKcEVTWVplRUlMU01aaDBQN29jVWhZTGprZWpnclcyX1lzS3ZtbFBPMXJhRTY4UEp3TV9hWnJzZWZDTzBxdmYzZW1NazczbGZZdjVmQU4tM3BkdnFlWHYwTXNfb29PaG9SYk8tc2xJYnR2dHRhSU1Ed24taXFQRU5SU3dDS3kzdUtkRlBsS2hnSWZPZWt5dTNFVDNZSk0tbWJfLUJfWEphcDA4am85ZVFyTkZvb3dpeVJiVFA4VHZ5QkswTXdSRlBoak42TFXSAewBQVVfeXFMTnNuVE1lT2stek96TGVCS0w2dXRwV0ZwVVV3U1ZGOGJWQkwxcFdjM1N0VGkwZ2NpbWoyZFY4RDlZTTlubVVpT0tUcVJLS3hXVjM1Z2tCc2djOTFjTFQ1Q2hBTmM2NGNyUUl4QzVpU2IzZTdyQmlnQl9KVklVckFHTXpkb2tFM3JOSjUtc2xZT0tFNWhwblRBblVDWElrV1J2MGJjeS1ob2cxM3dBWV92dXV1Wi1tWGYxNkNHMld4T2dJQ1lUbmJnRkRPSmlTUU9hYkF5cGM5bXNsSzk1eHYtcnJSaTlqNE9fUlVRM2k"
+          "name": "Xataka Brasil",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2l1S3h4cExfYW5xb3JFZ1R2UUZYbHdtN0tfZzhUYVA2UDhScnhlSVRWZl9odWgwZmxubzJzN1FYal9UYmswYUpKbUZCb25FeVY1QVVxMzlFdnk0SW1yM3JKZ1pJemhQcE1JUTlFUm9Ba1VFYzhxTDlGWUpNeUlGU1hYdXNzWTB6V1hCeEFLcVhzU1ZiRGlEVUNFRU9IaG0tcTF6MUNxT3ZONVVLSTdyWDZqSlhqUmxJQ0Z0YWdLcVpILXllZmVz"
         }
       ]
     }
