@@ -1,54 +1,65 @@
 {
-  "edition_id": "2026-12-27-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-27-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-27",
-  "updated_at": "2026-12-27T11:30:37-03:00",
+  "updated_at": "2026-12-27T17:30:38-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "As declarações do ministro Luís Roberto Barroso sobre a crise institucional no Supremo Tribunal Federal e o inédito ataque ucraniano com mísseis balísticos contra uma fábrica russa concentram as atenções desta edição.",
+  "lead": "A onda global de ataques cibernéticos a instituições financeiras e a decisão judicial que proíbe óculos da Meta na Holanda concentram as atenções desta edição.",
   "epigraph": {
     "text": "Mais vale uma cabeça bem feita do que uma cabeça bem cheia.",
     "author": "Michel de Montaigne"
   },
   "sections": [
     {
-      "kicker": "BRASÍLIA & POLÍTICA",
-      "headline": "Fachin descarta acordão e Datafolha aponta queda na satisfação popular",
-      "body": "O ministro Luís Roberto Barroso afirmou que a crise na Corte será resolvida internamente, descartando qualquer negociação nos bastidores com o Congresso Nacional. Em outra frente, pesquisa do Datafolha revelou que o índice de satisfação dos brasileiros em relação ao país caiu para o menor patamar registrado desde 2018.",
+      "kicker": "ECONOMIA & SEGURANÇA",
+      "headline": "Ataques cibernéticos globais com IA colocam bancos e autoridades em alerta",
+      "body": "Invasões cibernéticas impulsionadas por inteligência artificial atingiram instituições financeiras em diferentes continentes, elevando custos operacionais de segurança e preocupando bancos centrais. Paralelamente, o Axis Bank, na Índia, detectou um incidente de segurança em sua rede, embora tenha afirmado que as operações regulares não foram afetadas.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-pesquisas/satisfacao-em-viver-no-brasil-e-a-pior-desde-2018-diz-datafolha"
+          "url": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta"
         }
       ]
     },
     {
-      "kicker": "INTERNACIONAL & CONFLITOS",
-      "headline": "Ucrânia atinge instalação industrial russa e protestos agitam Tel-Aviv",
-      "body": "Forças ucranianas atingiram pela primeira vez uma instalação industrial russa com o uso de mísseis balísticos, mirando a fábrica Elektrodetal. Paralelamente, a cidade de Tel-Aviv registrou uma noite de intensos protestos populares contra o governo, exigindo a mobilização de milhares de policiais para conter os manifestantes.",
+      "kicker": "TECNOLOGIA & REGULAÇÃO",
+      "headline": "Justiça holandesa proíbe venda de óculos da Meta por violação de privacidade",
+      "body": "A Justiça da Holanda determinou a proibição da comercialização de óculos inteligentes fabricados pela Meta devido a infrações às normas de privacidade locais. Em outra frente, o Detran do Paraná passou a empregar ferramentas de inteligência artificial para identificar fraudes em processos de vistorias veiculares.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/ucrania-atinge-fabrica-russa-com-misseis-balisticos-pela-1a-vez"
+          "name": "Metrópoles",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOFdnbjFiX3U5UlRFa1h1eE9IMXlIZ05oZXVvRVJ3dWJtTjYzU0NGMUlqU1kxMDA2LW9JRHNuNXkyV24xS0YxUHJYX2VOenhGRFFSU1pCbThCUkl4Yk5lZTRhXzQyTzNfTTBjUllnNy04YVY5UGR6OFpnTHRycWRSMHVYLVU2ejJ1MWFsYURuSDFLUDJmeGd1UllkTlVkRjY3SmkyZ2U0eTdscmJ4X0ZqNUcyX1hLTlYyZFBsSnhjLVhKTmRoMlE"
+        },
+        {
+          "name": "Gazeta do Paraná",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjRMVGV4Y2xnTFIwZndzaW14bHRlWHo4b0puNzhKbGFMWFl6WUsxWV84MDAxNkVqSjlzaWdMSTRuZjlNSWVGWEpBZDV5Vzg5cTRfTDloWGxLd3BWMWx0SngzWUJYZjlUQjdocDcxdjREVlRPTUg4bHRrb2FuRHhoQjdMR2hVTkxtSWlYSHVkNmVEODB4b3RiQWtzOXBmSVNSZGVhU2JiNFVHLUpuRjln"
         }
       ]
     },
     {
-      "kicker": "CIÊNCIA & TECNOLOGIA",
-      "headline": "SpaceX recupera dois estágios da Starship e laboratório celebra década",
-      "body": "A empresa aeroespacial SpaceX conseguiu recuperar com sucesso ambos os estágios do foguete Starship em um mesmo voo, marcando um avanço tecnológico histórico para a exploração espacial. Em outra frente, o laboratório de microeletrônica da UFCG completou dez anos de pesquisas avançadas na área de semicondutores na Paraíba.",
+      "kicker": "GEOPOLÍTICA & MUNDO",
+      "headline": "Parlamentares americanos alertam contra investida militar unilateral em Cuba",
+      "body": "Legisladores democratas e republicanos nos Estados Unidos manifestaram oposição a eventuais ações militares contra Cuba sem a autorização do Congresso, classificando a medida como ilegal. No Caribe, governos locais ofereceram-se para atuar como mediadores nas negociações diplomáticas para arrefecer a tensão bilateral.",
       "sources": [
         {
-          "name": "83 Agora",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1hncGJIS3IzM04tTkdnV1VTMEphVzVRNXFRNDhtcXlXYmFKS2ZCNTBCVEE4bDNnS29iVXhEazhHdmxadkZwekVqdmZJTGFyX1doWWt3SUkycVNXT1lIWXVReHhHU3RiY0V5aGpTWmE1bFlYZ0M5cWY2UWd4LThBVUd1SnJOTnRvTDhEcm9kazRGWm81SXdmd0k4dEZBaVRzdEZSaFN6TGI4cnBpbHZN"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkRnVEVfaHU3c2dMWXBnVUgzTWk3dko3WVlUcjlNaDlRX3NOemFscVp4RFFiTm9BUVdSS2haS1ZHLWhIalVyQjgzQ01tUnlKRGtOdDkycDVhRTFENWpUQk9wTDExQlh2VU04MjRCVmdyeHNxaFJleWRzVjJQbzF4bFlQTUdZWTJHWHMwT1hRS1VLVk1fN0F0N2FTVmNiM1kzSWFPRGkxRXlqcjE0VEpIRHZCelN5SEwxRGkzY2tMcTMzdmM"
         },
         {
-          "name": "Xataka Brasil",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2l1S3h4cExfYW5xb3JFZ1R2UUZYbHdtN0tfZzhUYVA2UDhScnhlSVRWZl9odWgwZmxubzJzN1FYal9UYmswYUpKbUZCb25FeVY1QVVxMzlFdnk0SW1yM3JKZ1pJemhQcE1JUTlFUm9Ba1VFYzhxTDlGWUpNeUlGU1hYdXNzWTB6V1hCeEFLcVhzU1ZiRGlEVUNFRU9IaG0tcTF6MUNxT3ZONVVLSTdyWDZqSlhqUmxJQ0Z0YWdLcVpILXllZmVz"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/democratas-dos-eua-e-alguns-republicanos-alertam-contra-ataque-de-trump-a-cuba"
+        }
+      ]
+    },
+    {
+      "kicker": "CIÊNCIA & ESPAÇO",
+      "headline": "Astronautas realizam manutenção em equipamento de resfriamento na ISS",
+      "body": "Os astronautas Menon e Kutryk iniciaram sua segunda atividade extraveicular consecutiva dedicada à substituição de uma bomba de resfriamento na Estação Espacial Internacional. A operação visa garantir a estabilidade térmica dos sistemas operacionais do laboratório orbital.",
+      "sources": [
+        {
+          "name": "Space Today",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnFWN3RYUm9FalZJLWxTOHFZTE5EMF9GbzlRTW5oX2M1ZVl5UmxQSmJoQjhkMDYxX2l2S2RWUHAtNkV0S0ZoT3dKbWhMSzRJVkVoTDltSjJ1bklDdjY0TkxGcFpjaXg3bjMzSTdTQU1tMURlSXJRSzVXcVFOaXhfZ2lWS3JYdUhHWVFOUTdsaHVTRjhQeEZF"
         }
       ]
     }
