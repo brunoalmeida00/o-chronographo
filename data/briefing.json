@@ -1,54 +1,50 @@
 {
-  "edition_id": "2026-12-26-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-26",
-  "updated_at": "2026-12-26T17:30:52-03:00",
+  "edition_id": "2026-12-27-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-27",
+  "updated_at": "2026-12-27T05:30:41-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O recorde de calor na cidade de São Paulo e as enchentes históricas provocadas pela cheia do rio Paraguai concentram as atenções desta noite.",
+  "lead": "A concentração de decisões individuais no Supremo Tribunal Federal e as discussões sobre a prioridade de agendas legislativas para 2027 dominam o cenário político. Paralelamente, o avanço da demanda energética por data centers impulsiona investimentos e debates estruturais.",
   "epigraph": {
-    "text": "Todo conhecimento humano começa com intuições, passa aos conceitos e termina em ideias.",
-    "author": "Immanuel Kant"
+    "text": "Mais vale uma cabeça bem feita do que uma cabeça bem cheia.",
+    "author": "Michel de Montaigne"
   },
   "sections": [
     {
-      "kicker": "CLIMA & INFRAESTRUTURA",
-      "headline": "Calor recorde atinge capitais e cheia histórica do rio Paraguai provoca desalojamentos",
-      "body": "A cidade de São Paulo registrou temperatura de 37,2ºC, enquanto o Rio Grande do Sul contabilizou marcas superiores a 42ºC pelo segundo dia consecutivo. Paralelamente, o nível do rio Paraguai atingiu a marca histórica de 9,09 metros em Assunção, resultando em enchentes e na decretação de estado de desastre climático no país vizinho.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Balanço do STF aponta alta de decisões individuais e governo define agenda no Congresso",
+      "body": "Balanço institucional revelou que o Supremo Tribunal Federal concentrou o volume de suas resoluções em decisões individuais ao longo do ano. Em outra frente, o Executivo federal estruturou as prioridades legislativas para o próximo ano, focando em pautas fiscais e institucionais prioritárias. As tratativas ocorrem enquanto o Palácio do Planalto busca consolidar alianças partidárias para garantir governabilidade.",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblNYU0FEWW5vOVp0ZFBsVU5zbXJkU2M2NGhRTHJveG1sZE8zaUp3T0ppTTIzdDVaazdObFowV1ZscmxaUzY0Z1ZQWlRpQnpQX3ROSk82cW5VN25YRzNtOGdYWVVaaFlnVlN4aGNWdUJtVkg4Mm1oYlp6Z1UxVHl0ZmVna3otWks3ZHVlRERQaU13UG9FMS0xLU5kb3VhMjFGdE5TeFI5RzVtMHdscE5vUmRNZjFmOXU5cnZtYzJOSGFIeWc"
+        }
+      ]
+    },
+    {
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Corrida por energia para inteligência artificial redefine investimentos e regras de aposentadoria mudam",
+      "body": "A escassez de eletricidade para suprir a demanda de data centers tornou-se o principal gargalo tecnológico, redirecionando aportes para o setor elétrico e matérias-primas industriais. Paralelamente, trabalhadores que planejam a aposentadoria no próximo ano enfrentarão novas exigências de idade mínima e pontuação. Especialistas recomendam a revisão detalhada do histórico de contribuições para mitigar impactos financeiros.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/cidade-de-sao-paulo-bate-recorde-de-calor-neste-sabado-com-372o"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/rio-grande-do-sul-tem-maior-temperatura-do-pais-pelo-2o-dia-seguido"
+          "url": "https://www.infomoney.com.br/onde-investir/eletricidade-e-o-novo-ouro-da-ia-como-investir-na-corrida-por-energia-em-2027"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & EMPRESAS",
-      "headline": "Aperto financeiro eleva recuperação judicial de grandes empresas e Lula confirma nomes ministeriais",
-      "body": "Juros elevados e pressões sobre o consumo levaram companhias como Casas Bahia e Raízen a buscar renegociações de dívidas ao longo do ano. Em outra frente, o presidente Luiz Inácio Lula da Silva confirmou 20 nomes para compor os ministérios de 2027, com o restante do anúncio previsto para após as festividades de fim de ano.",
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Ataques cibernéticos impulsionados por inteligência artificial afetam empresas e avanço espacial ganha destaque",
+      "body": "Ciberataques sofisticados baseados em inteligência artificial comprometeram dezenas de empresas no exterior, evidenciando vulnerabilidades em redes corporativas globais. Em outra frente, pesquisadores brasileiros alcançaram reconhecimento internacional após mapearem falhas críticas em sistemas de agências espaciais. Os episódios reforçam a urgência de protocolos mais rígidos de segurança da informação.",
       "sources": [
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/o-ano-do-aperto-casas-bahia-raizen-e-outras-gigantes-que-entraram-em-recuperacao-em-2026-bdap"
+          "name": "TV Sim Brasil",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVJMQzJaR2FSOFJ3RFRIVWNlQUNGN0Vjb0x4OGc4a0l6SGZvYXNYTjFMdHZ0VVB4ZVVQV01JLThMM1NLOFZhVVVfaDhYOWthcjZtN3IwTzZGQUZLZ2NDY29EU0xHdnNqQmZRZ2dlSHlRSkNOWmg1elZpcElNV0RQZy12N3laSlcwWFlOYkhPZjJ1cUl1bENpenVYemJIU2EwbDJZTHNJbnlnd1NUaWktQ0c1Mk1kMnJ4R2xzTTJVN0Jtd0xMNWc"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Plataforma brasileira de inteligência artificial voltada ao SUS recebe premiação internacional",
-      "body": "Um sistema de inteligência artificial desenvolvido na Universidade Federal da Paraíba foi reconhecido internacionalmente pela contribuição à modernização dos serviços do Sistema Único de Saúde. A ferramenta destaca o avanço de soluções tecnológicas nacionais aplicadas à gestão pública e ao atendimento à população.",
-      "sources": [
-        {
-          "name": "Poder Paraíba",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWjZhaFVSSDFPeko4UWJLQmVIcmNyeWh0VjJDTE5mc3B6Vm1TZmMydUFEQ2lKSlpLMk10TFY1bnROYk5rSTE3N3NlWm1xU1lYT2t2SXk4UzFMMGt5eDI0NnJ6SFI4WGl3UkFXOFdnWWNnT3ZSMXd5eWwwVjNVdXU4SWJGa0NrYVNVdUZnR0tOT0tDMlg3Y2lSQUZoR0xRbkxwajZYbU5RbTB2blFhUmw2RTU5UTcwZlViWEF2elNfczlDMVZBZnp1S2k1c045V3hLQkt6czBUb3NreF95OGFnVXV3"
+          "name": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc1BSYTA0WFl0WGJ1VnFadEFIbGpEZlFSYVFKcEVTWVplRUlMU01aaDBQN29jVWhZTGprZWpnclcyX1lzS3ZtbFBPMXJhRTY4UEp3TV9hWnJzZWZDTzBxdmYzZW1NazczbGZZdjVmQU4tM3BkdnFlWHYwTXNfb29PaG9SYk8tc2xJYnR2dHRhSU1Ed24taXFQRU5SU3dDS3kzdUtkRlBsS2hnSWZPZWt5dTNFVDNZSk0tbWJfLUJfWEphcDA4am85ZVFyTkZvb3dpeVJiVFA4VHZ5QkswTXdSRlBoak42TFXSAewBQVVfeXFMTnNuVE1lT2stek96TGVCS0w2dXRwV0ZwVVV3U1ZGOGJWQkwxcFdjM1N0VGkwZ2NpbWoyZFY4RDlZTTlubVVpT0tUcVJLS3hXVjM1Z2tCc2djOTFjTFQ1Q2hBTmM2NGNyUUl4QzVpU2IzZTdyQmlnQl9KVklVckFHTXpkb2tFM3JOSjUtc2xZT0tFNWhwblRBblVDWElrV1J2MGJjeS1ob2cxM3dBWV92dXV1Wi1tWGYxNkNHMld4T2dJQ1lUbmJnRkRPSmlTUU9hYkF5cGM5bXNsSzk1eHYtcnJSaTlqNE9fUlVRM2k"
         }
       ]
     }
