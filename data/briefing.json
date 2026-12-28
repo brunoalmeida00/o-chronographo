@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-28-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-28-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-28",
-  "updated_at": "2026-12-28T05:30:38-03:00",
+  "updated_at": "2026-12-28T11:30:42-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O ataque militar dos Estados Unidos contra instalações em Cuba e a decisão do presidente Donald Trump de não assinar a lei de controle de exportação de chips concentram as atenções desta manhã.",
+  "lead": "O ataque militar dos Estados Unidos contra instalações navais em Cuba, a alta na concessão de crédito com recorde de inadimplência e a onda de calor no Brasil definem o cenário desta edição.",
   "epigraph": {
     "text": "As grandes obras são realizadas não pela força, mas pela perseverança.",
     "author": "Samuel Johnson"
@@ -13,42 +13,54 @@
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "EUA realizam ataque de precisão contra Cuba",
-      "body": "O presidente dos Estados Unidos declarou que forças norte-americanas lançaram um ataque de precisão contra o estaleiro naval e instalações militares no porto de Havana. Paralelamente, no Brasil, o ministro Luís Roberto Fachin inicia seu último ano à frente do Supremo Tribunal Federal sob forte pressão institucional.",
+      "headline": "EUA realizam ataque de precisão contra instalações militares em Havana",
+      "body": "O presidente dos Estados Unidos, Donald Trump, confirmou a realização de um ataque de precisão contra instalações militares e o estaleiro naval em Havana. O governo norte-americano justificou a operação com base no programa de mísseis da ilha. Em resposta, o Ministério das Relações Exteriores do Brasil condenou a ação militar e diplomatas sinalizaram disposição para mediar o diálogo.",
       "sources": [
         {
           "name": "BBC News Brasil",
           "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt"
         },
         {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/nao-esta-claro-se-programa-de-drones-de-cuba-ameaca-os-eua-dizem-especialistas"
+        },
+        {
           "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXZ1dzNESlFyX1RObWU4Vk9CbUl4blJZTmpOTEZKWkFzcnIyQmVLZlFWaDFRWkVTcHFZRWR2dS1ReXRzTUUyUXl2bGJLR0ltQXRoOEhTbUowX2JIUlVGYmtkaUNHMDFleEFjQ2Q0ZnVhNlRGMFZDX0gyTjhSM1o0Nm5ncnk4NUlTc2FzcVJaQm94YzhsZzNGb1R0MklYd2tVckJpM2IxemwzX2ViTVA3dE1HQjNGU3ZyV0ZSV3l6X0JwVl9DTEFkaURlMnl3cGwta1BlYkN5aS14NEhnSFdiUWp3"
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTkVMdnBMbkdDcUphRjhLRW4wdFhDMW1YdTVqQVRpcDFnNFB0U3k3V0JFWnZ5X043Q28tOUJSNV85a2hwamxLdWdEMEt1SWo4eVdCM0hDRmxLRTdBYlkwZ2xZRkhseG9QRTdrODU0c3B6U1JaaXV0M1prMlc5ckJBanlnVGQzRkU2U25JeVhhelc5RWZURkF0aE1PdUxUXzI3VjlublMzQ2Q5c1Bhb3VzWjRtTUZMMERCLUtaRGYxUFlYVS10eW5QSTA1ZlJVVXNualNpS1dQZlhwM2dxQXMxVw"
+        },
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/28/12/2026/noticias/brasil-condena-ataque-dos-eua-a-cuba"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Trump barra lei de chips e agro registra alta em recuperações judiciais",
-      "body": "O governo americano optou por não sancionar a legislação de controle de exportação de chips para preservar as relações diplomáticas com a China. Em outra frente, os pedidos de recuperação judicial no setor agropecuário brasileiro cresceram 57,5% em um ano, impulsionados por restrições de crédito.",
+      "headline": "Concessão de crédito cresce e inadimplência atinge novo recorde",
+      "body": "Dados divulgados pelo Banco Central indicam que o volume total de empréstimos e financiamentos concedidos no país chegou a R$ 7,8 trilhões, acompanhado por alta na inadimplência em novembro. Paralelamente, as taxas dos DIs subiram em sintonia com a valorização do dólar ante o real. No cenário climático, o Instituto Nacional de Meteorologia emitiu alertas de onda de calor e baixa umidade em várias regiões.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china"
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-sobem-em-sintonia-com-avanco-do-dolar-ante-o-real"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/concessao-de-credito-cresce-98-e-inadimplencia-bate-recorde-em-novembro"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & TECNOLOGIA",
-      "headline": "Assaí expande retail media enquanto lucros industriais da China sobem",
-      "body": "A rede de atacarejos Assaí registrou um aumento de 96% no número de marcas anunciantes em suas telas digitais entre outubro de 2025 e 2026. No cenário internacional, os lucros industriais da China avançaram 14,8%, sustentados pela expansão de tecnologias de inteligência artificial.",
+      "kicker": "NEGÓCIOS & EMPRESAS",
+      "headline": "Governo programa perdão de dívidas do MEI e SumUp anuncia novo CFO",
+      "body": "O governo federal planeja um perdão automático e gratuito para débitos previdenciários de microempreendedores individuais com vigência prevista para o próximo ano. Em outra frente corporativa, a fintech SumUp nomeou Gabriel Nóbrega como novo diretor financeiro para liderar a expansão nas Américas. As autoridades também investigam indícios de crime em incêndio recente em loja comercial no Rio de Janeiro.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/28/12/2026/retail-media/assai-avanca-no-retail-media-e-cresce-96-em-marcas-anunciantes-em-suas-telas"
+          "name": "Startups",
+          "url": "https://startups.com.br/danca-das-cadeiras/sumup-nomeia-gabriel-nobrega-como-novo-cfo-para-as-americas"
         },
         {
-          "name": "Tribuna do Sertão",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOREtOVldEVU9FeWoyTUlVX2djLUxlaU80eElUMFY2dHNjdmpTOUdEX0RsSkFBbW1iNHg0UTI5ZmFWd3N5eVhEUmQ3QS1KcDRmQVhhZm9MVFVfVW5IQ1V0M2NQTjk4djluVTgwNFhqVDFfSm5XLVhpUzRtV3VRaGZxckh1SUNmdHJFWXBSX1ZtWnpfN0NHMC1kN01XaldBa1Z4RndILUhtZHROOXVIaUJiS193VDlwQm1Jc3c"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/28/12/2026/economia/filmagens-indicam-que-incendio-em-loja-da-casa-lazer-no-rio-foi-criminoso"
         }
       ]
     }
