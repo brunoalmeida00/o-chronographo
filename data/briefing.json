@@ -1,65 +1,54 @@
 {
-  "edition_id": "2026-12-27-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-27",
-  "updated_at": "2026-12-27T17:30:38-03:00",
+  "edition_id": "2026-12-28-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-28",
+  "updated_at": "2026-12-28T05:30:38-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A onda global de ataques cibernéticos a instituições financeiras e a decisão judicial que proíbe óculos da Meta na Holanda concentram as atenções desta edição.",
+  "lead": "O ataque militar dos Estados Unidos contra instalações em Cuba e a decisão do presidente Donald Trump de não assinar a lei de controle de exportação de chips concentram as atenções desta manhã.",
   "epigraph": {
-    "text": "Mais vale uma cabeça bem feita do que uma cabeça bem cheia.",
-    "author": "Michel de Montaigne"
+    "text": "As grandes obras são realizadas não pela força, mas pela perseverança.",
+    "author": "Samuel Johnson"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & SEGURANÇA",
-      "headline": "Ataques cibernéticos globais com IA colocam bancos e autoridades em alerta",
-      "body": "Invasões cibernéticas impulsionadas por inteligência artificial atingiram instituições financeiras em diferentes continentes, elevando custos operacionais de segurança e preocupando bancos centrais. Paralelamente, o Axis Bank, na Índia, detectou um incidente de segurança em sua rede, embora tenha afirmado que as operações regulares não foram afetadas.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "EUA realizam ataque de precisão contra Cuba",
+      "body": "O presidente dos Estados Unidos declarou que forças norte-americanas lançaram um ataque de precisão contra o estaleiro naval e instalações militares no porto de Havana. Paralelamente, no Brasil, o ministro Luís Roberto Fachin inicia seu último ano à frente do Supremo Tribunal Federal sob forte pressão institucional.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & REGULAÇÃO",
-      "headline": "Justiça holandesa proíbe venda de óculos da Meta por violação de privacidade",
-      "body": "A Justiça da Holanda determinou a proibição da comercialização de óculos inteligentes fabricados pela Meta devido a infrações às normas de privacidade locais. Em outra frente, o Detran do Paraná passou a empregar ferramentas de inteligência artificial para identificar fraudes em processos de vistorias veiculares.",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOFdnbjFiX3U5UlRFa1h1eE9IMXlIZ05oZXVvRVJ3dWJtTjYzU0NGMUlqU1kxMDA2LW9JRHNuNXkyV24xS0YxUHJYX2VOenhGRFFSU1pCbThCUkl4Yk5lZTRhXzQyTzNfTTBjUllnNy04YVY5UGR6OFpnTHRycWRSMHVYLVU2ejJ1MWFsYURuSDFLUDJmeGd1UllkTlVkRjY3SmkyZ2U0eTdscmJ4X0ZqNUcyX1hLTlYyZFBsSnhjLVhKTmRoMlE"
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt"
         },
-        {
-          "name": "Gazeta do Paraná",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjRMVGV4Y2xnTFIwZndzaW14bHRlWHo4b0puNzhKbGFMWFl6WUsxWV84MDAxNkVqSjlzaWdMSTRuZjlNSWVGWEpBZDV5Vzg5cTRfTDloWGxLd3BWMWx0SngzWUJYZjlUQjdocDcxdjREVlRPTUg4bHRrb2FuRHhoQjdMR2hVTkxtSWlYSHVkNmVEODB4b3RiQWtzOXBmSVNSZGVhU2JiNFVHLUpuRjln"
-        }
-      ]
-    },
-    {
-      "kicker": "GEOPOLÍTICA & MUNDO",
-      "headline": "Parlamentares americanos alertam contra investida militar unilateral em Cuba",
-      "body": "Legisladores democratas e republicanos nos Estados Unidos manifestaram oposição a eventuais ações militares contra Cuba sem a autorização do Congresso, classificando a medida como ilegal. No Caribe, governos locais ofereceram-se para atuar como mediadores nas negociações diplomáticas para arrefecer a tensão bilateral.",
-      "sources": [
         {
           "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkRnVEVfaHU3c2dMWXBnVUgzTWk3dko3WVlUcjlNaDlRX3NOemFscVp4RFFiTm9BUVdSS2haS1ZHLWhIalVyQjgzQ01tUnlKRGtOdDkycDVhRTFENWpUQk9wTDExQlh2VU04MjRCVmdyeHNxaFJleWRzVjJQbzF4bFlQTUdZWTJHWHMwT1hRS1VLVk1fN0F0N2FTVmNiM1kzSWFPRGkxRXlqcjE0VEpIRHZCelN5SEwxRGkzY2tMcTMzdmM"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/democratas-dos-eua-e-alguns-republicanos-alertam-contra-ataque-de-trump-a-cuba"
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXZ1dzNESlFyX1RObWU4Vk9CbUl4blJZTmpOTEZKWkFzcnIyQmVLZlFWaDFRWkVTcHFZRWR2dS1ReXRzTUUyUXl2bGJLR0ltQXRoOEhTbUowX2JIUlVGYmtkaUNHMDFleEFjQ2Q0ZnVhNlRGMFZDX0gyTjhSM1o0Nm5ncnk4NUlTc2FzcVJaQm94YzhsZzNGb1R0MklYd2tVckJpM2IxemwzX2ViTVA3dE1HQjNGU3ZyV0ZSV3l6X0JwVl9DTEFkaURlMnl3cGwta1BlYkN5aS14NEhnSFdiUWp3"
         }
       ]
     },
     {
-      "kicker": "CIÊNCIA & ESPAÇO",
-      "headline": "Astronautas realizam manutenção em equipamento de resfriamento na ISS",
-      "body": "Os astronautas Menon e Kutryk iniciaram sua segunda atividade extraveicular consecutiva dedicada à substituição de uma bomba de resfriamento na Estação Espacial Internacional. A operação visa garantir a estabilidade térmica dos sistemas operacionais do laboratório orbital.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Trump barra lei de chips e agro registra alta em recuperações judiciais",
+      "body": "O governo americano optou por não sancionar a legislação de controle de exportação de chips para preservar as relações diplomáticas com a China. Em outra frente, os pedidos de recuperação judicial no setor agropecuário brasileiro cresceram 57,5% em um ano, impulsionados por restrições de crédito.",
       "sources": [
         {
-          "name": "Space Today",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnFWN3RYUm9FalZJLWxTOHFZTE5EMF9GbzlRTW5oX2M1ZVl5UmxQSmJoQjhkMDYxX2l2S2RWUHAtNkV0S0ZoT3dKbWhMSzRJVkVoTDltSjJ1bklDdjY0TkxGcFpjaXg3bjMzSTdTQU1tMURlSXJRSzVXcVFOaXhfZ2lWS3JYdUhHWVFOUTdsaHVTRjhQeEZF"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & TECNOLOGIA",
+      "headline": "Assaí expande retail media enquanto lucros industriais da China sobem",
+      "body": "A rede de atacarejos Assaí registrou um aumento de 96% no número de marcas anunciantes em suas telas digitais entre outubro de 2025 e 2026. No cenário internacional, os lucros industriais da China avançaram 14,8%, sustentados pela expansão de tecnologias de inteligência artificial.",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/28/12/2026/retail-media/assai-avanca-no-retail-media-e-cresce-96-em-marcas-anunciantes-em-suas-telas"
+        },
+        {
+          "name": "Tribuna do Sertão",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOREtOVldEVU9FeWoyTUlVX2djLUxlaU80eElUMFY2dHNjdmpTOUdEX0RsSkFBbW1iNHg0UTI5ZmFWd3N5eVhEUmQ3QS1KcDRmQVhhZm9MVFVfVW5IQ1V0M2NQTjk4djluVTgwNFhqVDFfSm5XLVhpUzRtV3VRaGZxckh1SUNmdHJFWXBSX1ZtWnpfN0NHMC1kN01XaldBa1Z4RndILUhtZHROOXVIaUJiS193VDlwQm1Jc3c"
         }
       ]
     }
