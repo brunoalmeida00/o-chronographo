@@ -1,10 +1,10 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-27T21:30:59-03:00",
+    "generated_at": "2026-12-27T23:31:00-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
-    "total_items": 153
+    "total_items": 152
   },
   "sections": [
     {
@@ -13,6 +13,74 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "c7c806a30188599e",
+          "url": "https://www.poder360.com.br/poder-internacional/trump-violara-lei-se-atacar-cuba-sem-aval-dizem-congressistas-dos-eua",
+          "title": "Trump violará lei se atacar Cuba sem aval, dizem congressistas dos EUA",
+          "title_pt": "Trump violará lei se atacar Cuba sem aval, dizem congressistas dos EUA",
+          "summary_raw": "Democratas e republicanos dizem nas redes sociais temer que um ataque à ilha arraste o país para outra guerra de alto custo",
+          "summary_pt": "Parlamentares norte-americanos afirmam que uma ação militar contra Cuba sem autorização legislativa violaria a lei.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-27T22:54:02-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "619a06a4438fef8b",
+          "url": "https://www.poder360.com.br/poder-internacional/astronautas-instalam-bomba-reserva-na-estacao-espacial-internacional",
+          "title": "Astronautas instalam bomba reserva na Estação Espacial Internacional",
+          "title_pt": "Astronautas instalam bomba reserva na Estação Espacial Internacional",
+          "summary_raw": "Anil Menon e Joshua Kutryk concluíram etapa em 6 horas e 9 minutos; conserto do sistema de refrigeração exige nova saída",
+          "summary_pt": "Astronautas realizaram uma caminhada espacial de mais de seis horas para instalar um equipamento reserva na ISS.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-27T22:46:24-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "5f9ca28c06b4294b",
+          "url": "https://www.poder360.com.br/poder-congresso/flavio-critica-projeto-de-petista-para-tirar-notas-de-r-50-a-r-200",
+          "title": "Flávio critica projeto de petista para tirar notas de R$ 50 a R$ 200",
+          "title_pt": "Flávio critica projeto de petista para tirar notas de R$ 50 a R$ 200",
+          "summary_raw": "Senador vê tentativa de controlar finanças da população; proposta de Paulo Teixeira mantém cédulas de até R$ 20",
+          "summary_pt": "Senador criticou proposta para retirar de circulação cédulas de valor mais alto, apontando risco de controle financeiro.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-27T21:57:03-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "98fecede527d3e7a",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oaTlPRzR1UUpNUkgyUUVPZDRwNlBWV21yQl9xTHlNTGUwYXlxdUhCWGpKZlR0dnZFU1NCeXNBb2Q3dWlINF91emhwSldSVVE3bTFWZ3RhYUtqVENPemVBWGRsOA",
+          "title": "Últimas Notícias de São Paulo",
+          "title_pt": "Últimas Notícias de São Paulo",
+          "summary_raw": "",
+          "summary_pt": "Acompanhe as principais informações e atualizações recentes sobre a cidade de São Paulo.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-27T21:45:29-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "5e98d110d3019f88",
           "url": "https://www.poder360.com.br/poder-internacional/trump-deixara-restricoes-a-exportacao-de-chips-a-china-virarem-lei",
@@ -79,13 +147,7 @@
           "published_at": "2026-12-27T20:42:05-03:00",
           "fetched_at": "2026-12-27T21:30:59-03:00",
           "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0tpRldMOE9IN2o0dnFsYTI3d1dWUG5iNmZqRmllWUItM2wyRWZjdjJmQjVFVkMxOU0tX0pBd3BCNmdLUXpfWGNubzBlMUp4bG5ZUHBFZnF4NDczcFczdzRGSlhtOWU2ZmVtRjAzYzc1TllnQVZ1TTRRUlFDSUZzSzB1cE5RN3d6U2tJa1hGZDdJMmhpaXY1aFNvckplbDdPTms3cmdZOGl3NG04cUtXMWZrX2xvV0ozN1VVUEFkYjlPRXFlRHc"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "00a3157fb2aabf7e",
@@ -354,7 +416,7 @@
           "title": "Agência da ONU propõe seguro contra efeitos do El Niño",
           "title_pt": "Agência da ONU propõe seguro contra efeitos do El Niño",
           "summary_raw": "Iniciativa destina US$ 4,24 milhões a 116 mil pessoas na Guatemala, no Haiti e em Honduras",
-          "summary_pt": "Iniciativa destina US$ 4,24 milhões a 116 mil pessoas na Guatemala, no Haiti e em Honduras",
+          "summary_pt": "Agência da ONU destina milhões de dólares para proteger populações vulneráveis na América Central e Caribe.",
           "source": "Poder360",
           "source_domain": "poder360.com.br",
           "lang": "pt",
@@ -363,7 +425,7 @@
           "published_at": "2026-12-27T17:59:12-03:00",
           "fetched_at": "2026-12-27T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "5e66a634e23d4756",
@@ -371,7 +433,7 @@
           "title": "Incêndio em casa de repouso mata idosa e deixa 4 feridas em SP",
           "title_pt": "Incêndio em casa de repouso mata idosa e deixa 4 feridas em SP",
           "summary_raw": "Estabelecimento abrigava 14 idosos e não tinha auto de vistoria do Corpo de Bombeiros; Polícia Civil investiga o caso",
-          "summary_pt": "Estabelecimento abrigava 14 idosos e não tinha auto de vistoria do Corpo de Bombeiros; Polícia Civil investiga o caso",
+          "summary_pt": "Incêndio em instituição sem vistoria regularizada deixa vítimas no interior paulista.",
           "source": "Poder360",
           "source_domain": "poder360.com.br",
           "lang": "pt",
@@ -380,81 +442,13 @@
           "published_at": "2026-12-27T17:50:04-03:00",
           "fetched_at": "2026-12-27T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "Agência Brasil",
               "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp"
             }
           ]
-        },
-        {
-          "id": "dff502e175a0b85b",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFJ1emU4MUVJcG1HaE1BTjlQUFlLekh3LVk4dVFWamo3dmZBN2Nmei1hZER1S1dTNXphZjlQUW1YRm1XMG5tWDBISVBNU0FQQ01BQjhZT3M1cWUyTHZXbm9YX1hXdTlrb2RUXzJfcGM3YVd5UDJ2T2VPcnV2ai1Jdm5oeWhnbTNlclE2Um5vNlpwWU15NWtoNmVOV0FGTzBsSUFaVHZpbHNBQ3dUNWk4RWZiVk9KYjg2",
-          "title": "Acadêmicos se opõem a intervenção dos EUA em Cuba e pedem fim do bloqueio",
-          "title_pt": "Acadêmicos se opõem a intervenção dos EUA em Cuba e pedem fim do bloqueio",
-          "summary_raw": "",
-          "summary_pt": "Acadêmicos se opõem a intervenção dos EUA em Cuba e pedem fim do bloqueio",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-27T17:36:38-03:00",
-          "fetched_at": "2026-12-27T19:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "5ff62a6965073fc1",
-          "url": "https://www.poder360.com.br/poder-midia/norte-americanos-acompanham-menos-as-noticias-do-que-ha-10-anos",
-          "title": "Norte-americanos acompanham menos as notícias do que há 10 anos",
-          "title_pt": "Norte-americanos acompanham menos as notícias do que há 10 anos",
-          "summary_raw": "Pesquisa do Pew Research Center mostra queda de 20 pontos percentuais na parcela que se informa com frequência",
-          "summary_pt": "Pesquisa do Pew Research Center aponta queda expressiva no consumo de notícias nos EUA.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-27T17:26:08-03:00",
-          "fetched_at": "2026-12-27T17:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "5c7d172800e46895",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQkN1ajJjZU0yd0l6MnBaaDdzVDVfekVxbTZTcjdQdFR4cFpjNjllRkdCeVV5emZfS1FHR3puZGphcjlBWGhKaFlTYzlLcEhpU3F0SzZwSmZPUEJadjZ5WDB0YjlrOGlHMnpseHo2b0V3Q09QRXBhZmJwMmdncl9SbDNwSklpN2V4MjJSU1FCNk9IaEFZZmRTczdkX0EzNTBhc09BMzFIdUpwTlFUY0pLVnFnR0xVdDl3X1lTX0VuOEVmUQ",
-          "title": "Israel realiza novos ataques no Líbano um dia após matar comandante do Hezbollah",
-          "title_pt": "Israel realiza novos ataques no Líbano um dia após matar comandante do Hezbollah",
-          "summary_raw": "",
-          "summary_pt": "As forças militares israelenses conduziram novas operações no território libanesso na sequência de ofensivas recentes.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-27T17:23:38-03:00",
-          "fetched_at": "2026-12-27T19:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "71e7aeec7de90036",
-          "url": "https://www.poder360.com.br/poder-economia/dona-do-claude-tem-7-dos-10-bilionarios-que-mais-enriquecem-em-2026",
-          "title": "Dona do Claude tem 7 dos 10 bilionários que mais enriqueceram em 2026",
-          "title_pt": "Dona do Claude tem 7 dos 10 bilionários que mais enriqueceram em 2026",
-          "summary_raw": "Musk lidera lista da Forbes pelo 4º ano; integrantes do ranking somam US$ 572 bilhões em ganhos de patrimônio",
-          "summary_pt": "Lista da Forbes mostra bilionários com grandes ganhos patrimoniais liderados por Musk.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-27T17:20:45-03:00",
-          "fetched_at": "2026-12-27T17:30:38-03:00",
-          "boosted": true,
-          "ai_processed": true
         }
       ]
     },
@@ -582,23 +576,6 @@
           "fetched_at": "2026-12-26T15:30:40-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "474caff8be817907",
-          "url": "https://mercadoeconsumo.com.br/26/12/2026/ecommerce/netshoes-lanca-colecao-licenciada-da-sao-silvestre-e-tera-loja-na-expo",
-          "title": "Netshoes lança coleção licenciada da São Silvestre e terá loja na Expo",
-          "title_pt": "Netshoes lança coleção licenciada da São Silvestre e terá loja na Expo",
-          "summary_raw": "A Netshoes iniciou a venda de uma coleção de produtos licenciados da Corrida Internacional de São Silvestre. Disponível no site e no aplicativo da companhia, a linha reúne camisetas, acessórios e tênis de corrida com a identidade visual da prova, além de peças desenvolvidas em parceria com a Osklen. Os produtos serão comercializados enquanto durarem […]",
-          "summary_pt": "A Netshoes iniciou a venda de uma coleção de produtos licenciados da Corrida Internacional de São Silvestre.",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-26T10:00:19-03:00",
-          "fetched_at": "2026-12-26T11:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -716,7 +693,7 @@
           "title": "Quanto falta para Elon Musk se tornar o primeiro trilionário do mundo?",
           "title_pt": "Quanto falta para Elon Musk se tornar o primeiro trilionário do mundo?",
           "summary_raw": "Empresário lidera ranking mundial de bilionários com patrimônio de US$ 969 bilhões",
-          "summary_pt": "Empresário lidera ranking mundial de bilionários com patrimônio de US$ 969 bilhões",
+          "summary_pt": "Empresário lidera a lista global de bilionários e se aproxima da marca inédita de um trilhão de dólares.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -725,7 +702,7 @@
           "published_at": "2026-12-27T17:39:01-03:00",
           "fetched_at": "2026-12-27T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "9373ca8eb6dcb6fe",
@@ -1042,6 +1019,37 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "1ac907caca61f710",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTMzWjhFZzJQX215SUhQOXd5NVBzNElGMVA2c0lQUjdNdjA2eVNVb2ZrdlZnYTN4Wl9jTTUtWmw1TkQwV1JuN1hYOXJDQWFtZ0stM2Q3V191VWVwUU4zSnY3Qy10T2ZDdWNZRlQycjV1azNvOTZ1cG1Yb3I0VjhBTHdtTFBkNFJxVVg3NW5vd2RmRG92bXI3amlOeGZOaUdWYk84am1Qdm9KbDFVbEpuOWZiZHdiTWMy",
+          "title": "Fundos de inteligência artificial lideram ganhos em 2026 e criptoativos despencam",
+          "title_pt": "Fundos de inteligência artificial lideram ganhos em 2026 e criptoativos despencam",
+          "summary_raw": "",
+          "summary_pt": "O mercado financeiro registra alta nos investimentos voltados para inteligência artificial, enquanto o setor de criptoativos sofre quedas.",
+          "source": "Brasil 247",
+          "source_domain": "brasil247.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-27T21:12:00-03:00",
+          "fetched_at": "2026-12-27T21:30:59-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Repórter PB",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN1IwZWV3cERtZEhPLXl5RHp0ZW9uczQwY21tTUZmWGxSaE9pM0otTGtoSkVucEd6Ml96bmY5UGlSekJFQmJwdFZpbzBQMHFoX2tQZE84c290X3pHOEVWdzBtcUpZSVR4cWxoWGVIZThvNnU2bzNJTUVEOUt4aGgwUmRjMFhWQWd1Tjg2WDJTSHRqY19UYkdhWlVfM1FLdGpfOERQX09MSVp6aDFXaGt6aFB5MFV0WlFIbWsxenVPanhSdmc2MlVkMEFPLUdGd0tjQU03eVAwdDhWdEQ2M045eUF6TE9QSWw5bVdFcFpiMl9aTGVl"
+            },
+            {
+              "name": "Vero Notícias",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlRIRzJYZ1RGdEo2Ti1aaEZGVnBBaElHSTdxRTJ0SnI4dXdiYklOa25jajNqTlNIazMzTzJoV1d5alJDVFpFcUpBNVZjSFVNdjVKX3RpLUo1U2lCeExjaC1aOGJkM25HdWNWazk0VV9zTkdMQWIyT2F5cXhtY1BSbFNkSWJzT1Y2a2FDc0pZWUZ0bVFXd2VvS3FUd0h0aERBMWZoSlZJWXZSV0hCbUJtUFh2a21KOXdOb3c"
+            },
+            {
+              "name": "cadernomercado.com.br",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTB4NXBoNTBXbjY0bnJXSjJFS3NqZTdJQ2RoV0E4WHJBVVJ3cW5Sa1g4UXVXNW1QdHA1NmlUSFk1MmZWdG9fdlZWOWstMDBVMk1EdEFGbldhbENJS3NKdEE1UjlyWEc2WGVRRWRVTGNKSjVtcEdERnBjdjZRclpMZ2hfZGUzS0MtNUc4c3BEem5ONXB2SU9kUlJyajd6RjZoMXF6ZmtWdGxlSjBfaFhLZEoxRF9vRlkzQmxsRXVkakhhYzAyZDBmVl9uZmY"
+            }
+          ]
+        },
+        {
           "id": "90a796557a669e79",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2hrMWVtWDVtd1lpeTBVcEROXzR4M1EtVHZjRzlZeXFZRk1PZ3dVR0k2d2tPUUJtZGxvYkstVDNWemxoYmEtUkNBSG5sM3FhbERsY19HaV95cUVFTFBuMExmMzhYX0poc05Zd3FHMlJIR0l0RkNfbDVYMzdTTDd0bEdvMVVUUHZ4el9GdVdpbkRQd3F2VDJ4bFZ6OXEwWUROQ2lnTDBYQ3NPTld1dzlEWkFKcTh2ekJLbHNlZXY5b2Fvd29nakVtUDUtSHFGZw",
           "title": "Trump recua e não vai promulgar lei sobre exportações de semicondutores",
@@ -1133,18 +1141,69 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "Diário Goianiense",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNak0zRTVRazhzcE1DVEVSWTNPRkxtbmM2b3R1TVFwMXBrTUZGazRaR0FJY3AtVXJrMHpVRmV1amtmN245OHJmTHNydzRZei1mdURUQndWQ0x1NFlHMVAtRUZHS0xHX0wwa21QZnNuTlowSm80Mmg4ODV5RGJPRXlHOGp5MFpTU09jNUFWR1lJNG4tSGcyVEdtelVpazA1U2VRX0o1bWE3MmdEVmh3amtoeVVpNVYxOUVX"
-            },
-            {
               "name": "Gazeta do Paraná",
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjRMVGV4Y2xnTFIwZndzaW14bHRlWHo4b0puNzhKbGFMWFl6WUsxWV84MDAxNkVqSjlzaWdMSTRuZjlNSWVGWEpBZDV5Vzg5cTRfTDloWGxLd3BWMWx0SngzWUJYZjlUQjdocDcxdjREVlRPTUg4bHRrb2FuRHhoQjdMR2hVTkxtSWlYSHVkNmVEODB4b3RiQWtzOXBmSVNSZGVhU2JiNFVHLUpuRjln"
             },
             {
-              "name": "Podemos",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV21IaGtsVmdnZHYyMF84Q3dWTEktQVZyNzNXZWFaSXRBN0FoYnlRbDY0TkZ3ei1nODYzNzZuVTZNYTk1UFczSS1wQncwRlpJaUh4bGFSZ0RTd3ItcWRPam1rV0VZNlFzYU5vX295SXJKVjhCSWhadnViRHdZeUJSdzlIMnRFc3hHVXVwN0toU2hUczdRRF93MkRXNzhTd1pXOWRDQ3BfUmt0MW01NHp6ZQ"
+              "name": "Portal Sertão da Paraíba",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWk1RHNNbzd2aFR0QVpyMlVMak52OUZCU19HWmNuMF9oeXVCXy00bU1KLV9MUWZxVmF0blo4cXFBNzV5bWNxOEFsaHRaS1VXNWFRM0E3emQxSUlPOGF6S3Z6RFY3U1FnOVRoT0VBVEo2V2wyc3U2QVEwaW82aklSaXUwZEk3MzVNbkQwUnRkUXJ4N2s5d3MtUTZwaTVyZmtheHc0ZXFIVktQUWo2cVJmTm9fcU1RblJZS0U2MzdB"
+            },
+            {
+              "name": "Jornal Metropolitan",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qOVNqWUtNOEQxVmIwbkJabUpFZ2syRmdkV3JTUzhLUnJHRVFSankyNkFWZkYycUZqSllfRDdmRDBYNU9yS25GMU8yNzRmQWlxdW9VbllVY0RsS0RHOURWSVIzSGVfaVdoWV8tWmxDb2ZaSG9MWVZGUG9waVlaUQ"
             }
           ]
+        },
+        {
+          "id": "6ca4172e92a0bbf2",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEhILUtJVHNKVS1KNGtYbTFVT0d1S0lHOUdZNG5IWkdLazJlc1hOa0xSbkNWck5hX3piS2V6N1JqcGFZckIyT05GNnhwN2ZhbVQzMGE5Y2JiM0dqUHBqbUpSSXh0djBYbXU2NnRtcFRYa3B0S0pRQWQtWnBiWllpbGt30gGHAUFVX3lxTE14bWV6NW9yTlJRTHNuQU9Sc3NUbHNFQ20zTVpaOUtWNXBJNWNUU3RBNXAzamVtY3QwN3FYR3N6VDdsY3RSUnZZcGVERzVnOGJVR3NZVUI3SWtNTkVVMTlzVEw5ZE1zd2ZvQWRPUUtndXlIemZDM09lWnZ3RHlzSXhoZFRMRFQ4Yw",
+          "title": "Design Generativo transforma a engenharia industrial",
+          "title_pt": "Design Generativo transforma a engenharia industrial",
+          "summary_raw": "",
+          "summary_pt": "O uso de ferramentas de design gerativo impacta processos da engenharia industrial.",
+          "source": "Mundo RH",
+          "source_domain": "mundorh.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-27T18:15:51-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "a09068592cd3c62b",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02WnRqTkdJTTBaaEhrMTFrak5aLWVURFpCOHJFR3JVYTZ4d3g0SEpKYWJxZFJaS2lMMTFFeXlZd3RCa2d4bE91MmJWNVFwYTkxQVUxQ1hnMkFnTVAwbjFDZjFva3hud9IBa0FVX3lxTE9PREZLcU9rZDZndS1Pd1JFdXlRY0NNOVZFTTA4eGhLZ28zMFdtTmN6T2U4RU5QMlN3ZG8ycXBmQ3JUY2c2MHRoNFpJY0RNUkpmRlk5WmV3eDhfenUtNE11eGNFUnhIN2haNGpz",
+          "title": "Liferay projeta choque de realidade em inteligência artificial para 2027",
+          "title_pt": "Liferay projeta choque de realidade em inteligência artificial para 2027",
+          "summary_raw": "",
+          "summary_pt": "Empresa aponta novas perspectivas para o avanço da inteligência artificial até o ano de 2027.",
+          "source": "IT Forum",
+          "source_domain": "itforum.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-27T18:06:44-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "6625859a15600f9a",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wUlRCcmhqN3hXdmNCZHFVY1pCQ0JQbkRvdENKWThTSFJRZXlUclVHeXl1S0ctR0tEZDZLQVNJbTVZOXVvYlA5LVhvcWRvdndzamxad2JyS3RuNmYycEhITXVuUy1Yc1A3M001eDkzaWMxdm1kVnRtbDJpeEJRTFnSAYQBQVVfeXFMUF85OU4wbG1YdDFBNGhUOEY0R0tZLW9KazQyYVpISEYwcmVXbzRLb21hSklCRTh5MWxwNWVIYXdBcjNFYWJielBlUFIxSjM5b2lPV3JoVGdreUU1ODNsN2xSWS00U0V0OFlMRG1HdFBNNWZxekh4WXVuMkF1cmJDOGJxZ3ly",
+          "title": "Agentes de IA vão além dos chatbots no atendimento",
+          "title_pt": "Agentes de IA vão além dos chatbots no atendimento",
+          "summary_raw": "",
+          "summary_pt": "Novas ferramentas de inteligência artificial ampliam as funções no suporte ao cliente além dos tradicionais chatbots.",
+          "source": "Mundo RH",
+          "source_domain": "mundorh.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-27T18:04:21-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": true,
+          "ai_processed": true
         },
         {
           "id": "38e5cb37d6765f63",
@@ -1169,7 +1228,7 @@
           "title": "8 franquias da SEGA que fazem falta",
           "title_pt": "8 franquias da SEGA que fazem falta",
           "summary_raw": "",
-          "summary_pt": "8 franquias da SEGA que fazem falta",
+          "summary_pt": "Lista relembra marcas e títulos clássicos da desenvolvedora que deixaram de receber novos jogos.",
           "source": "Canaltech",
           "source_domain": "canaltech.com.br",
           "lang": "pt",
@@ -1178,7 +1237,7 @@
           "published_at": "2026-12-27T18:00:00-03:00",
           "fetched_at": "2026-12-27T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "e2ddedc5f133e429",
@@ -1186,7 +1245,7 @@
           "title": "A IA tornou os advogados mais produtivos. Mas estamos perdendo a capacidade de revisar?",
           "title_pt": "A IA tornou os advogados mais produtivos. Mas estamos perdendo a capacidade de revisar?",
           "summary_raw": "",
-          "summary_pt": "A IA tornou os advogados mais produtivos. Mas estamos perdendo a capacidade de revisar?",
+          "summary_pt": "Adoção de inteligência artificial acelera o trabalho jurídico, mas gera debates sobre a revisão de peças.",
           "source": "JOTA Info",
           "source_domain": "jota.info",
           "lang": "pt",
@@ -1195,7 +1254,7 @@
           "published_at": "2026-12-27T17:49:06-03:00",
           "fetched_at": "2026-12-27T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "66bf6fd95862b4ab",
@@ -1259,16 +1318,16 @@
           "ai_processed": true,
           "related_sources": [
             {
+              "name": "Portal Tempo Novo",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMl9CNWV4TjJ6WjUyV043Mm91a21ZOGtScFFLYUtZNzZCT2locXRNOUY5cnZkcTZDZ0RfRE03QVYwZUNJUUhDLXVWQlc2cmVibkRFNDFxRFZmaDJJSlVKaGxuTDZtZ2t2TEJmWE5xSWc1SnVOYjcwdUxTLXVxdDR1YjlDMGU1QndMNmpyMzNidF9walZaM3hIYnZEX3NpMmJ4aHR2ZHdRUGQtNmN3Q2ppVHpR"
+            },
+            {
               "name": "IT Forum",
               "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pNUhrQjh1ZjhEdUMzMDdiX21LQTBfM3VpR3NBcUNET0l2aFlnOFJiWE9VWVdmVnNRcTZveEg1dTIzYXlGdXhERk1SV0JJZWlKbVo0ZXdscnl5S0FvT1lpUThjclJ1OFhBZUZTUDVKbEtjSUnSAXhBVV95cUxQNW9kMDBzUEVxc1R1aWp5Y1U1Zl9ZcW83RklpUDEyWndHeUFHRHlTWFJDNjFVX3c4bnpWWXVuVjM5azh4Y29pN1M2SDhTVVhJNnNlazI0X2xwX21Xc1hVdTA5dG5EZjMySlV6RVpRQUlrYWNkY3NSQ2I"
             },
             {
               "name": "AdoroCinema",
               "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45ZmcxVjdTN0tQTzI4R0V4SVdJbHlxamd0dEV3cVJocmFwcGhWNmFMVGEwYWhMTG9mYzVuckc1cG1hbFB6V016STJvdnRCRzIzRk5xd0xVX3VEdmVfcHRva3BSaV9YUzNxNUd1Q2RtUDHSAXZBVV95cUxNZHZXZHlUdXNPR3pLVzhRcDVUa3RGS05Zai04VlFWSExpbjZnN2FHT05RQmZCWERtODdYLWg5MFZDVzh0ZGJ0NmI4a1g2c3A4azduZ01TS3hkOFprU0Jud0g0SHgzWGVYeVk2ZHc5aFhWZDFGeGtR"
-            },
-            {
-              "name": "MND Metal Never Die",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeWE0SE93ZGE2b3d3dkd0S1U3NHFfQmpKT2Y4ZzE2WGNHVWRMM2lycWE5aGpWaUdEdmtfQURXSm9LSG80UTVqR0tDUl9ZZHBCS1lzZUN1ZUZ1VmxocldZVlo2czRyQ01Mc2ZpWElKY2RyYjA0ckVURG1xTXg4NHlDTTFjYXQtUkRtWVprN1AwQ0hIc3pfY2JaS0hodTRWeld0azhmSE5USHkyZw"
             }
           ]
         },
@@ -1358,37 +1417,6 @@
           "ai_processed": true
         },
         {
-          "id": "6cdf481d53a8d368",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN1IwZWV3cERtZEhPLXl5RHp0ZW9uczQwY21tTUZmWGxSaE9pM0otTGtoSkVucEd6Ml96bmY5UGlSekJFQmJwdFZpbzBQMHFoX2tQZE84c290X3pHOEVWdzBtcUpZSVR4cWxoWGVIZThvNnU2bzNJTUVEOUt4aGgwUmRjMFhWQWd1Tjg2WDJTSHRqY19UYkdhWlVfM1FLdGpfOERQX09MSVp6aDFXaGt6aFB5MFV0WlFIbWsxenVPanhSdmc2MlVkMEFPLUdGd0tjQU03eVAwdDhWdEQ2M045eUF6TE9QSWw5bVdFcFpiMl9aTGVl",
-          "title": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
-          "title_pt": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
-          "summary_raw": "",
-          "summary_pt": "Levantamento mostra que fundos de investimentos focados em inteligência artificial lideram a rentabilidade, enquanto criptomoedas registram quedas.",
-          "source": "Repórter PB",
-          "source_domain": "reporterpb.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-27T15:00:00-03:00",
-          "fetched_at": "2026-12-27T15:30:46-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Vero Notícias",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlRIRzJYZ1RGdEo2Ti1aaEZGVnBBaElHSTdxRTJ0SnI4dXdiYklOa25jajNqTlNIazMzTzJoV1d5alJDVFpFcUpBNVZjSFVNdjVKX3RpLUo1U2lCeExjaC1aOGJkM25HdWNWazk0VV9zTkdMQWIyT2F5cXhtY1BSbFNkSWJzT1Y2a2FDc0pZWUZ0bVFXd2VvS3FUd0h0aERBMWZoSlZJWXZSV0hCbUJtUFh2a21KOXdOb3c"
-            },
-            {
-              "name": "cadernomercado.com.br",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTB4NXBoNTBXbjY0bnJXSjJFS3NqZTdJQ2RoV0E4WHJBVVJ3cW5Sa1g4UXVXNW1QdHA1NmlUSFk1MmZWdG9fdlZWOWstMDBVMk1EdEFGbldhbENJS3NKdEE1UjlyWEc2WGVRRWRVTGNKSjVtcEdERnBjdjZRclpMZ2hfZGUzS0MtNUc4c3BEem5ONXB2SU9kUlJyajd6RjZoMXF6ZmtWdGxlSjBfaFhLZEoxRF9vRlkzQmxsRXVkakhhYzAyZDBmVl9uZmY"
-            },
-            {
-              "name": "Jornal de Brasília",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRzhrODlEb01GX2dYTG9DZ0Zib3BxTVFYVkdWV3d2LVlHdWhVekJjVWcxMnRLQ3BZTkUyajhqQksyQWxDV3ZPNXh5X2kxNHBaUE9EQmtZdnpCT1VlRU94ZmJOSktZNkhMQ0lOSEZBVWxWYzBfQmI5b0F5NGtYXzYxNkIyakMtYWV0WG9NVXZnaG5kajZHWmNhZWRPYzlqWlhFWTlFVUVCVEd3ZVlmblM0ZUczcklueFk5UktrSWt6aVRHenQzZnlab3MwQmFxX2x5ZVdDRWtHQ25FUzBER0RF"
-            }
-          ]
-        },
-        {
           "id": "30e7d1622d9137f8",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wY1d4emNTaWc4MDFlaW0wYkxLT1k2bGp3RGMzdXhvUW1VQzNzSmxKeWJkVVhQZHpZQS1ES1hUZGl2M0prOHYzSkJuRFlxZkVndTRNajJfdUFMUXhFdDBGR1BPbXgyTHl3ejJmYU5xSlRvSUdTVnY0SmhEcw",
           "title": "5 dicas para evitar o golpe da hospedagem falsa",
@@ -1429,6 +1457,10 @@
             {
               "name": "Unite.AI",
               "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYS1HaWNOZU1UU3NIbW1tQWZEVDhSVUp4WFJobzBpdUs0QUExSHRGSXR6ZVlCaWp2ZmVQNFhoZnYyRWFHOGpXLVBhRFBfTFBCa3ZHc2ZJR3hfVmNoSklBSG1FZXZYcW9hcmJtSC1pdjRTRmNHMFl2Z2FUWHZuMk5vQ3YzX05xbGdZTUU2bm02ckFxVG9FVHc"
+            },
+            {
+              "name": "180graus",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbzhsbFFEOS1BV0lnZTQ0UnJpQVRKaVhxbGJlVThRekRBNGx5akRRUXhxVzZFd0lTZWRRR0FISVh4N0ZyOEszRWpEc09VT25OVFVtcXEyd21wQUdDODRmejR0aXJEUEdfNGYzNV8wQUo3UjJxUEZBYVRCaXJ4ZktoRVdEdEdsbDZ1WmJNWEVPS0d6a1NlaTlJam5OSUp6bXhnZmN5ZE5kVW9iVDE3SFRJaFlmVXp0b2JMZk5ldG9lRHlnS3JJa1VtQU8taUxNWW1kS0tBQXh3"
             }
           ]
         },
@@ -1484,67 +1516,10 @@
           "ai_processed": false,
           "related_sources": [
             {
-              "name": "LEIAGORA",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdFFUekUwd1BQNkxGb0pTbHRjY0h5QU84WXd1WmtlSnd4WG5sSVd0Zm52d2RaYkMwbkVYVGJ3cEluVUFBbHo3X0M2d0taOGNsV0tjUlp6R1ZFYnhCU21VbV9MbHEzOG14TlF3QXlrakplT0Zxd0NzT3pCX0diT3VfblItYXgwTVhKSVF0S29kZWVIM1FrTzBMVk9xZXB5RkdzOTNFLUhhRUNpeWg3QTZSV3hySWdEU3M"
+              "name": "folhaestado.com.br",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRjZNUy1fNjB1Q2N5TDVFTVRlNk1hMGg4c01VZmE0aTFhY1Rid2VpUjVYWmwtcVN2eXNfVERKR3h5YTNiaWdvQ21ObVhjVGh5LVYyUGFQcGE5R3ZpdnF6cjhTSGIwa3R3TkNfUktrMEVjR1B5aTh1YkppcDNVNms2cGFLYmp1b21taFh5SExCWXVPNm5vWXNJUVJrNXc0LWhiMVJpTDRRTzdBbnpRWnFDblpaZWNaUTFmZEw0"
             }
           ]
-        },
-        {
-          "id": "e6c7ac0f8ff1907d",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUklLUkhmVTZ5X1g5d2JSa1g1TGRiblJGSFZBalFjU0pETkRab1RuWWI4b1hEazBORGc0anVwUUJQMjlUNGJRNGNqQndMRmVnSFQwc0VyQVVIdzBNU2h2cDgwbFBKdzJKaFV6ZzFLbGNEZlYwMjFUa1A5OXBRVXFDQnNrVUU2VWUycmUtNA",
-          "title": "ESET revela que o trojan TZRat transmite ao vivo a tela do Android da vítima",
-          "title_pt": "ESET revela que o trojan TZRat transmite ao vivo a tela do Android da vítima",
-          "summary_raw": "",
-          "summary_pt": "ESET revela que o trojan TZRat transmite ao vivo a tela do Android da vítima",
-          "source": "Pasquale Pillitteri",
-          "source_domain": "pasqualepillitteri.it",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-27T12:17:34-03:00",
-          "fetched_at": "2026-12-27T17:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "004623618628d66f",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ3JXOUxYX2QtSDBYYVlSRXJ3VGJZSU1ySWctWEMycHBGeXlOSFpvVjAxV1BxVEptNmUtM3ZDS0w0NHJxVkNMREhEbHBlMlZnNjBuTUJ3WjJQZ0JmMk9rN21PSXhRMVJGNWZCbzlHUkFrb1ZldG0wUkgwVTRTdkx5bkd3VG04dw",
-          "title": "Vodafone UK confirma violação de dados de alguns clientes",
-          "title_pt": "Vodafone UK confirma violação de dados de alguns clientes",
-          "summary_raw": "",
-          "summary_pt": "Vodafone UK confirma ocorrência de violação de dados afetando alguns de seus clientes.",
-          "source": "Pasquale Pillitteri",
-          "source_domain": "pasqualepillitteri.it",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-27T12:15:11-03:00",
-          "fetched_at": "2026-12-27T13:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CEO Economy",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG9ldnF1X3RveWZCZWxIcWdPWVNLOTNySDVjX1FTU1ZMSEtXaDBneDBrUWduNTYtUU44LXJmVEkwaGZFRU1xNHFNZG5iaWk5VVQ1Qzc2NU9LUEExbU80cEc5RHg5QlZUaDBOUXNNMjlwODQyd3oxYjlSRkF5b2pfbGU3bU4taHY2a215Tkd0OXI0czUyVURfRjNXMUVOcVFSVUx3MW5B"
-            }
-          ]
-        },
-        {
-          "id": "7363bd542462d274",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEExX2VTSktiS18tQmMyblhYWGNhZm95UnItYTVRdHZBRkFWR2ljcnpVbVVQQWRGc0ljRjdqVGdXQVA3di0tVWV0Ym5kUl9nU0RIbklhQWVDcURqMmxzYjNxR3hUT1M1MFZ5WHJBdDlrVm5wRWhIOFNCV0FEQW1JWXBTblBWbE96TXVLUjBnOFU5S1psdU1FS1Bn",
-          "title": "Google DeepMind começa a limitar a ajuda do Gemini para ataques criptográficos",
-          "title_pt": "Google DeepMind começa a limitar a ajuda do Gemini para ataques criptográficos",
-          "summary_raw": "",
-          "summary_pt": "Google DeepMind começa a limitar a ajuda do Gemini para ataques criptográficos",
-          "source": "Unite.AI",
-          "source_domain": "unite.ai",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-27T12:08:03-03:00",
-          "fetched_at": "2026-12-27T13:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -1554,6 +1529,74 @@
       "default_open": false,
       "retention_hours": 72,
       "items": [
+        {
+          "id": "5c5af45c0197fca4",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vU0RZdksxZHF0REJuYjNqNWxTT2UzNGZuZzZBT3UxcWJPMW4tQTV4OXZFM2hQblZMMVoybjVVMGxfN2tSOGx1VmFOMnlOYktEVk1lcG0zM3k3Xy0tS0xqMThBZnFyVTl5TEplVWRlMzFNdw",
+          "title": "Imagens profundas do GTC revelam forte alargamento vertical no disco da galáxia NGC 5308",
+          "title_pt": "Imagens profundas do GTC revelam forte alargamento vertical no disco da galáxia NGC 5308",
+          "summary_raw": "",
+          "summary_pt": "Novas observações astronômicas detalham a estrutura e a extensão vertical do disco da galáxia NGC 5308.",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-27T22:03:45-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "c3de992a4054ebe0",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVS1TV1VDY19UR29TVVVDVjlMZUdiRS11cEJjRkMxeW51WEtKdmNYLXpnTmp1MGlPN0I0NVhCcXdpUzE2YkxVRjVsZjNrYkJMc0JiX3QtZlItcUpjT2pnaE1HTTFWWWtSbzZsUEtvUkJfRkczZm9hZ3JOSGt3RGdlZlU1aHhIQQ",
+          "title": "Roman e Euclid encontram candidata a galáxia muito brilhante em z ≈ 10",
+          "title_pt": "Roman e Euclid encontram candidata a galáxia muito brilhante em z ≈ 10",
+          "summary_raw": "",
+          "summary_pt": "Telescópios espaciais identificaram um objeto celeste com características de galáxia distante e alta luminosidade.",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-27T21:38:11-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "f3d66f9b87bac738",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxaFRRX2VNRXdSZW9wU0RNTXBHMFhMOWo3MW9xN3BMdGx2OTQ0OWNyaGNXYUw1cndCeDFPWDlrU2UydThKNGdYQWp1ZTBrV3Jia2RCNTE3YTJ6VGFBX1l3TFdvXzVfSHNlV3MyZXQwRQ",
+          "title": "Bilionário de Wall Street prevê valorização de 25 vezes para as ações da SpaceX",
+          "title_pt": "Bilionário de Wall Street prevê valorização de 25 vezes para as ações da SpaceX",
+          "summary_raw": "",
+          "summary_pt": "Investidor de Wall Street projeta um crescimento expressivo no valor de mercado das ações da empresa espacial.",
+          "source": "BeInCrypto",
+          "source_domain": "br.beincrypto.com",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-27T20:30:00-03:00",
+          "fetched_at": "2026-12-27T17:30:38-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "24f06086170086c7",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVVA1amJtZHYtVXlCOTl3X0UzOWJUbm9YeFlXeGNyOGJDczV0V0pUeVZRb0NuNndSN1pGMjRXUGpBalprNzJMcjdWU3VvMWVFV1lJcWNhR3VDXzNoLXdFdVYwc1c1NzU4YjVkQnJnV1dzWmh4TUhDblRuYTdWUmdnUmszQzR2TUV1akNaNEJCNWhucXFuaTlXblQ4QzA4VlJwal90THV1NG1ENWd2UWVkUDBCTy1MYU9tbnhHTkk5Q0d4VUlhNUVraTVJSUF2c3BoVVlseE1EMWUwLWdDUTlrRQ",
+          "title": "Astronautas instalam bomba de refrigeração na Estação Espacial Internacional",
+          "title_pt": "Astronautas instalam bomba de refrigeração na Estação Espacial Internacional",
+          "summary_raw": "",
+          "summary_pt": "Tripulantes da Estação Espacial Internacional concluíram a instalação de um novo componente no sistema térmico.",
+          "source": "Tribuna do Sertão",
+          "source_domain": "tribunadosertao.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-27T20:04:41-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "9032b393d3c7bcfc",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYXZNRnZnSXB3T1A0Z3E2OFBZSzBnd28tcjItT2g4cXZwajN1LTBKNXBtZmJQS2hfWXg4Uzdib0pFU18tWnVVYkZUSEt5eWRPbmtIZkpXN0prZ3otLUFISzlLRUptdHlOYzFyRnAyU3Q1WE0yU1NDN2R4ZDJ2eVJQTEJXS0ZXRHd2U0ZBVjBHb1R0X1FvMDdRNTBkMUtSYUVQTzJVOWhLVnBEN2xIQmRVY2M4STROLUxGZW1RRldfQUphajk3MlZzYm5sUkJJa2NoWDBOTw",
@@ -1611,7 +1654,7 @@
           "title": "Seis astrofotos de leitores e colaboradores registram o céu de 2026",
           "title_pt": "Seis astrofotos de leitores e colaboradores registram o céu de 2026",
           "summary_raw": "",
-          "summary_pt": "Seis astrofotos de leitores e colaboradores registram o céu de 2026",
+          "summary_pt": "Coletânea reúne registros astronômicos feitos por leitores e colaboradores.",
           "source": "Space Today",
           "source_domain": "spacetoday.com.br",
           "lang": "pt",
@@ -1620,7 +1663,7 @@
           "published_at": "2026-12-27T17:48:04-03:00",
           "fetched_at": "2026-12-27T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "6376641058286394",
@@ -1628,7 +1671,7 @@
           "title": "Meteorito marciano Allan Hills 84001 foi encontrado na Antártida em 27 de dezembro de 1984",
           "title_pt": "Meteorito marciano Allan Hills 84001 foi encontrado na Antártida em 27 de dezembro de 1984",
           "summary_raw": "",
-          "summary_pt": "Meteorito marciano Allan Hills 84001 foi encontrado na Antártida em 27 de dezembro de 1984",
+          "summary_pt": "Pedra espacial originada de Marte foi localizada na região antártica no final de 1984.",
           "source": "Space Today",
           "source_domain": "spacetoday.com.br",
           "lang": "pt",
@@ -1637,7 +1680,7 @@
           "published_at": "2026-12-27T17:47:50-03:00",
           "fetched_at": "2026-12-27T19:30:39-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "91db1a1315afeeb9",
@@ -1657,19 +1700,19 @@
           "ai_processed": false
         },
         {
-          "id": "f3d66f9b87bac738",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxaFRRX2VNRXdSZW9wU0RNTXBHMFhMOWo3MW9xN3BMdGx2OTQ0OWNyaGNXYUw1cndCeDFPWDlrU2UydThKNGdYQWp1ZTBrV3Jia2RCNTE3YTJ6VGFBX1l3TFdvXzVfSHNlV3MyZXQwRQ",
-          "title": "Bilionário de Wall Street prevê valorização de 25 vezes para as ações da SpaceX",
-          "title_pt": "Bilionário de Wall Street prevê valorização de 25 vezes para as ações da SpaceX",
+          "id": "aaf8c8a5d54440a9",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Nak8tSDhCb2xtdmFrWFhOcGJKcnFkbEFIeTcxcWZtblVSZGR3elpleDNxREk1ekh5Zmpnd1Nka1pvQ2FXeXZBSkpIN2dzbVYwT3ZreHNMbUl4bGM0S255SGRvbGZCTHVxNDNZRXdiWkxWWVRjLU54OTZhNEVEZw",
+          "title": "Fortunas da tecnologia, do IPO da SpaceX e de startups de IA impulsionam a demanda por jatos particulares",
+          "title_pt": "Fortunas da tecnologia, do IPO da SpaceX e de startups de IA impulsionam a demanda por jatos particulares",
           "summary_raw": "",
-          "summary_pt": "Bilionário de Wall Street prevê valorização de 25 vezes para as ações da SpaceX",
-          "source": "BeInCrypto",
-          "source_domain": "br.beincrypto.com",
+          "summary_pt": "Fortunas da tecnologia, do IPO da SpaceX e de startups de IA impulsionam a demanda por jatos particulares",
+          "source": "Avi-Go",
+          "source_domain": "avi-go.com",
           "lang": "pt",
           "section_id": "ciencia-espaco",
           "subtopic": null,
-          "published_at": "2026-12-27T16:00:00-03:00",
-          "fetched_at": "2026-12-27T17:30:38-03:00",
+          "published_at": "2026-12-27T15:14:43-03:00",
+          "fetched_at": "2026-12-27T23:31:00-03:00",
           "boosted": true,
           "ai_processed": false
         },
@@ -1688,7 +1731,17 @@
           "published_at": "2026-12-27T13:40:36-03:00",
           "fetched_at": "2026-12-27T15:30:46-03:00",
           "boosted": false,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Euronews.com",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ25fLVNlbjV1Q3JpcTRfMnpGbm8wb181NmVMY0laYUdTaWROdzlRZDFVQXYtbEk4V01ZQWFMZ3RTWnBtRjZPOW5BM2Z6V2h4eF9IY2JqM3pTQXVZeTlKak02NTVWS09ETTBHaW9sVnZ5TEdGQWdWazcxMmpfb0JtUHNnNzBfVkdWR250U2RwQkVzcmJUbmtnZk5RR1NpZUFDc2txRkpzZHlWV3djT1J3X3otbU8tVTdpOE9oaVZMZlFZdw"
+            },
+            {
+              "name": "Poder360",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHplbmhiVzFzbHp1SF93cVN3bUVyVE1DN0FpQkhYbDRzZDVHTFV0VDZraVBUcU03TmRrcDhzajFQQkEyS01Hc002R0RjQllOem43NGtVODU0NzJnd3JnZTVvcHdRTG5ycUI1eTVSaExzcUwyMXk1eEUybHRsb1F1NjloT3ZGM3c1a3Z6ZnBWNGk0QVpHc1hiQmN1MEdGZ1BsSGhOa25Bbm1EdjJUNEpraTlFLXc"
+            }
+          ]
         },
         {
           "id": "d04b9be8d896cc4e",
@@ -1916,74 +1969,6 @@
           "fetched_at": "2026-12-27T07:30:41-03:00",
           "boosted": true,
           "ai_processed": true
-        },
-        {
-          "id": "81790397104bb85a",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGR4anlPQmp3S0tDeW9fMDQzTGFLa2lJQ1A2bDZYTTNIcUg4R0dJdkFhODlsMjBHUjRRbk5NSUV2Q1BXT3hwWW9CTDBaYV9TWF8xRTJiNHFOWDQzN2QxbndtUFI2aGFMLWZkbUpQMWw5UGNpUHdjYk8yTE5sTmJkc1lCSmFYUGRzR2c",
-          "title": "Ações da SpaceX a $155: Alta de 12% em Dezembro, Faltam Quatro Sessões",
-          "title_pt": "Ações da SpaceX a $155: Alta de 12% em Dezembro, Faltam Quatro Sessões",
-          "summary_raw": "",
-          "summary_pt": "Ações da SpaceX a $155: Alta de 12% em Dezembro, Faltam Quatro Sessões",
-          "source": "FinanceFeeds",
-          "source_domain": "financefeeds.com",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-27T05:05:28-03:00",
-          "fetched_at": "2026-12-27T09:30:51-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "8cb1724b96dea395",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVJMQzJaR2FSOFJ3RFRIVWNlQUNGN0Vjb0x4OGc4a0l6SGZvYXNYTjFMdHZ0VVB4ZVVQV01JLThMM1NLOFZhVVVfaDhYOWthcjZtN3IwTzZGQUZLZ2NDY29EU0xHdnNqQmZRZ2dlSHlRSkNOWmg1elZpcElNV0RQZy12N3laSlcwWFlOYkhPZjJ1cUl1bENpenVYemJIU2EwbDJZTHNJbnlnd1NUaWktQ0c1Mk1kMnJ4R2xzTTJVN0Jtd0xMNWc",
-          "title": "Brasileiro acha 12 falhas em sistemas da Nasa, é reconhecido",
-          "title_pt": "Brasileiro acha 12 falhas em sistemas da Nasa, é reconhecido",
-          "summary_raw": "",
-          "summary_pt": "Especialista nacional identifica falhas em plataformas da agência espacial e recebe reconhecimento oficial.",
-          "source": "TV Sim Brasil",
-          "source_domain": "tvsimbrasil.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-27T04:51:48-03:00",
-          "fetched_at": "2026-12-27T05:30:41-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "55d27713f8f79d48",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YdUxlWlZEZHdBLW5jSEphYzR5SUY0Ym0tRlcyYjZXR3RtcVBoY01xRDlhSURnU0VZbGtYZFkyc2JyRGQ4bXpJWHFmWlRxOHIxTERWSEdjdmxXRmM2cjhHWWdaaTNCdXlrZHhoQ3llSFJ1bFU",
-          "title": "Newsletter do final do dia: as notícias de astronomia de 26 de dezembro de 2026",
-          "title_pt": "Newsletter do final do dia: as notícias de astronomia de 26 de dezembro de 2026",
-          "summary_raw": "",
-          "summary_pt": "Boletim diário compila as principais atualizações e descobertas da astronomia.",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-27T02:56:19-03:00",
-          "fetched_at": "2026-12-27T05:30:41-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "102b014eb747dc3a",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdHhvWHhhYVAtOUdYYWdZeEJaX1lYUjNrbDN3c09sa2J4QlZHS1VkVmtHZGpHeTVzYjBfbHRiaWk3U2lNaEh5UkIxbENrYVhYci15UGpDVFp2NmdaTk9rMFNIMzJ0YkcxaVkxQ0FzTDh4ckgxMDFSMmRKcmlZaHpHdXVTQTZhdXJuMUpoRVZldm81dF9XV1ZwWmUxS2w",
-          "title": "Plano de 1968 previa 21 missões robóticas e tripuladas a 11 corpos do Sistema Solar",
-          "title_pt": "Plano de 1968 previa 21 missões robóticas e tripuladas a 11 corpos do Sistema Solar",
-          "summary_raw": "",
-          "summary_pt": "Documento histórico de 1968 planejava dezenas de missões espaciais para vários corpos celestes.",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-27T02:08:54-03:00",
-          "fetched_at": "2026-12-27T05:30:41-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -2008,13 +1993,7 @@
           "published_at": "2026-12-27T20:48:00-03:00",
           "fetched_at": "2026-12-27T21:30:59-03:00",
           "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "ClickPB",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sVGxkTENZbjVSZE50MDI3emxHejg3bHNMUUxtTXgxZ0EwSjBJTHVoVUp0blZwVE5KRkRJaGVNdzNzSWE4Nll3SFJRVVg1N1N5dGczOGNuaDVmS0JSRndlVkNUMk83TmtoUWhqN2lJclp4QQ"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "11548809641f94fe",
@@ -2267,20 +2246,37 @@
     "title": "Banca",
     "items": [
       {
-        "id": "1ac907caca61f710",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTMzWjhFZzJQX215SUhQOXd5NVBzNElGMVA2c0lQUjdNdjA2eVNVb2ZrdlZnYTN4Wl9jTTUtWmw1TkQwV1JuN1hYOXJDQWFtZ0stM2Q3V191VWVwUU4zSnY3Qy10T2ZDdWNZRlQycjV1azNvOTZ1cG1Yb3I0VjhBTHdtTFBkNFJxVVg3NW5vd2RmRG92bXI3amlOeGZOaUdWYk84am1Qdm9KbDFVbEpuOWZiZHdiTWMy",
-        "title": "Fundos de inteligência artificial lideram ganhos em 2026 e criptoativos despencam",
-        "title_pt": "Fundos de inteligência artificial lideram ganhos em 2026 e criptoativos despencam",
+        "id": "896ce410ee44c1ed",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTndNakhLTy1JTzd2UDJfWkYtRndWM1BUTmNLVENyUzJLQTZDMDA2aWlfeFNUNDFrQ0lDV0pwTmE5QkhveGhxbU5XWXA3NnNwZ2JtallmNFI0cmtfZmpjNWdnc3RxR2g1cjdWN2NqTTRXM0RFWE50dG9NcVp0Sm94RWNKMk5Wa0tDa18tVVhBR0ZPV01rUTNfclo3amdCYnp0UElnMm1XclRRbXRwS2hEbS1NSEoza3A0R3ZHaVRiWUZfY2ZPbWgtNmFDTHJwcm5maHVQdHJfUHNndw",
+        "title": "Filha humaniza Temer em documentário laudatório sobre seu governo dirigido por Bruno Barreto",
+        "title_pt": "Filha humaniza Temer em documentário laudatório sobre seu governo dirigido por Bruno Barreto",
         "summary_raw": "",
-        "summary_pt": "O mercado financeiro registra alta nos investimentos voltados para inteligência artificial, enquanto o setor de criptoativos sofre quedas.",
-        "source": "Brasil 247",
-        "source_domain": "brasil247.com",
+        "summary_pt": "Documentário dirigido por Bruno Barreto aborda a gestão do ex-presidente Michel Temer com foco na figura pessoal.",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
         "lang": "pt",
         "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-27T21:12:00-03:00",
-        "fetched_at": "2026-12-27T21:30:59-03:00",
-        "boosted": true,
+        "subtopic": "Política",
+        "published_at": "2026-12-27T23:00:00-03:00",
+        "fetched_at": "2026-12-27T23:31:00-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "7d5ff5f229d2bb7a",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT21CRWU0S3MxZVpjQ29LVjVKTl9HWExZZ3lUclJHb2YzbkRxUkVaRFNkTGRjaW9OWThoMkFvcGZLbHl5eFRwb0FTNWY4dENjMzNCSFlZMTc0M1RxWVJEYXFzcEY2eWtGeVVSeGYtZF9pU0ViWGtOemNzT0hsSzhwTmVOQmJuOE1tNGIySFUtWWFKZHF5U1gzWFVnaFhFbUwxQTJ5cDB5Ml9TNFhfMk1wT1RyaTRQN1p4V2FoUVBoanhaMEU",
+        "title": "Advogados de longa data de Elizabeth Holmes deixarão de representá-la",
+        "title_pt": "Advogados de longa data de Elizabeth Holmes deixarão de representá-la",
+        "summary_raw": "",
+        "summary_pt": "A defesa jurídica de Elizabeth Holmes passará por mudanças após a saída de seus advogados de longa data.",
+        "source": "c-level.folha.uol.com.br",
+        "source_domain": "c-level.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-27T21:06:00-03:00",
+        "fetched_at": "2026-12-27T23:31:00-03:00",
+        "boosted": false,
         "ai_processed": true
       },
       {
@@ -2355,6 +2351,23 @@
         "published_at": "2026-12-27T15:00:00-03:00",
         "fetched_at": "2026-12-27T19:30:39-03:00",
         "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "2c23fea50d0e8aef",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUk1PbjNrRXQtWFp2MHVERnBiV1hUNWx5WFpjRmpTWXVUZ2FXQ2ZZTnhXY2dHS1puUmxlMjZaRDdPekJCNFRHeGlfWDVZMEF2elZXRkstZnVGNU5qa3M1RXNkZnRod0ZHTHNucFY4TFBuSzNZMzJPVXhSZ21yczdydFdQeXlrTFlPWG5pZEt6R0t2Y0dyX0EzTW1TcE5iS2JJSFFjQTJxUVhlMWswaEIxemxTa2NLbUc5bjJydmc2YXNIb3h2UWd5dm9oRHJtVmZTQXktT19qbzNHWEk3SnhvTA",
+        "title": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+        "title_pt": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+        "summary_raw": "",
+        "summary_pt": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
+        "published_at": "2026-12-27T15:00:00-03:00",
+        "fetched_at": "2026-12-27T23:31:00-03:00",
+        "boosted": true,
         "ai_processed": false
       },
       {
@@ -2494,23 +2507,6 @@
         "ai_processed": false
       },
       {
-        "id": "80e1507b66dedca5",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjlHRlBkYURaY1Fmc2hTUGUtRHlQSDJmdEYwLWRHUlA1MnowVFhuVTRMN0tVa3RLc192SHZ5THJfdWY4czVxYWVfd1ZoRS1fZ1J2VjZ1ZVU2QXJTUkUxQVh3eWNtOTFucUEwN0w5YjRtSEFQY21RT3QyYm1WLVNTZ1ZyTUVxOVp1elZ2ZzBfUUNkRWZRRl9fWGx2YWN6b2hXdVZfUGZFMDU1NlFtOVJYUDluUTBydmtCVVNOVnRIYUlEbFFQQ2JPSXVzSFduSzBPS3Y1N0N3",
-        "title": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
-        "title_pt": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
-        "summary_raw": "",
-        "summary_pt": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
-        "source": "Folha de S.Paulo",
-        "source_domain": "www1.folha.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Economia",
-        "published_at": "2026-12-27T12:00:00-03:00",
-        "fetched_at": "2026-12-27T13:30:39-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
         "id": "025b3437efbba665",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFBlSU1SWVFhamVpVXU1S1phcFdWNFpjMHBDajZOWnlfSzd6aWFyR0hkYnVtN1BQWUpIOERmNmg3dW5SMFpua051ekVXZ3FhZi1yeHh6MUxMbDNoa01hbGNXc1JHakhvbGI0U18ySnJINFNmMEMtb21INk1fRzhDOHFFVzhvSUJIRkE5T0lDTGIxeU1ERHFJcHY3RkZZbUZkM2U4TEpVY0JkekJBM250REFDS1JqWjBUcV9sMHlQQVhrQ3hOZFB0VFdR0gHPAUFVX3lxTE40M21DWjZSc2tVQUZoaXpTakJTZy0yMG9RNTU4Skd5cDh6RTF0dVl3S0JpTlNUUkpmcURndHNzUm5WWEhfSFNQT3pSVjZCd2RfX25QYzJnQmRXLUZFQjJmSEtwTlEzWDRDcnJQdlVrMVZKdWFCYllVdmpIb1lldUVHWENiSGZ0T2QzNkcyUVJnX3ZDSmZPcVQ4Q2hEZ0x6UGx4T0JEaXR3WDJoXzNzNDVEa3Bmb3VDQzIyWDF4TzJNUW9fbTR1RjVrbXJJTXJhSQ",
         "title": "Tesla é processada por acidente fatal envolvendo o sistema Autopilot nos EUA",
@@ -2522,6 +2518,23 @@
         "lang": "pt",
         "section_id": "banca",
         "subtopic": "Tecnologia",
+        "published_at": "2026-12-27T12:00:00-03:00",
+        "fetched_at": "2026-12-27T13:30:39-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "80e1507b66dedca5",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjlHRlBkYURaY1Fmc2hTUGUtRHlQSDJmdEYwLWRHUlA1MnowVFhuVTRMN0tVa3RLc192SHZ5THJfdWY4czVxYWVfd1ZoRS1fZ1J2VjZ1ZVU2QXJTUkUxQVh3eWNtOTFucUEwN0w5YjRtSEFQY21RT3QyYm1WLVNTZ1ZyTUVxOVp1elZ2ZzBfUUNkRWZRRl9fWGx2YWN6b2hXdVZfUGZFMDU1NlFtOVJYUDluUTBydmtCVVNOVnRIYUlEbFFQQ2JPSXVzSFduSzBPS3Y1N0N3",
+        "title": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+        "title_pt": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+        "summary_raw": "",
+        "summary_pt": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
         "published_at": "2026-12-27T12:00:00-03:00",
         "fetched_at": "2026-12-27T13:30:39-03:00",
         "boosted": false,
@@ -2559,6 +2572,23 @@
         "published_at": "2026-12-27T11:45:00-03:00",
         "fetched_at": "2026-12-27T19:30:39-03:00",
         "boosted": true,
+        "ai_processed": false
+      },
+      {
+        "id": "81dbebb6219a4a1b",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYRU1uNlN4X0dhQWlNWTRyYzdsZ1JRcVlVQkE5RlV3Q2dEUGQyR0VQelpKcE5KMnJ1Qk9yV0FOcVY4VGJBY0xDSHZ5MzhRV0tRQ2lveUJSZGNZRnlZWWR5MkRHMnNieFdLM0ZyNDdVRHd6VUgyNmhTNnZYR01XZ9IBgwFBVV95cUxNQzFKRVBGTm9rbjJBRjlVazJXYm9iWDdza2FZX3gyRkVRN1NaZWJweTRjOWhOQWszQnBlN2JVTHN6M2tJWGU3N21laGVldm9sR0s3X1g4TnlEbFQ3bmlDdEFma3YwWk9FQk4yNmI3dDdXQ0F6enNxTUtYTVUxUmE5ek1ZZw",
+        "title": "Estas são as ações mais recomendadas para 2027, segundo analistas",
+        "title_pt": "Estas são as ações mais recomendadas para 2027, segundo analistas",
+        "summary_raw": "",
+        "summary_pt": "Estas são as ações mais recomendadas para 2027, segundo analistas",
+        "source": "Suno - Investimentos Inteligentes",
+        "source_domain": "suno.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Economia",
+        "published_at": "2026-12-27T10:00:09-03:00",
+        "fetched_at": "2026-12-27T23:31:00-03:00",
+        "boosted": false,
         "ai_processed": false
       },
       {
@@ -2730,57 +2760,6 @@
         "fetched_at": "2026-12-27T07:30:41-03:00",
         "boosted": false,
         "ai_processed": true
-      },
-      {
-        "id": "f2bc8f5ebbcd0fe6",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEExS0NWQlJEcjNHdHJlbEROQkdHUGktM1NFSGVGZ05Ld3NCS1JncW5zXzlGeW9KR1FaTWhQb2w0ZGYzeEVuSXJUdTVETXFEZjQyMlJMN3NZRlEwLWswLUhPb1gyY1YwSTJ1ejlIRmppd3hLbjVDRm1vV0Q1OHpJcjZPVUwxSWRoNEhxZG53N3hlc2laREdIT19Hbjk5QmxBU2Vta3NNTmFsVFNwNkdPRkFMNFVrSGprcGItbFhBWkRkYllLOWdCZVo5NVhCLWl4NjBUaENEbU50XzYwRXN5NkI4RjdTS0NpRTduamVoOG42Z2piTS1rbGt30gGIAkFVX3lxTE05SWlvY2Zfc2FJUk43UTRpTWpVb3BkaVVFNGhaV0N3VWluM0hYbXppY3lzWWFzWGlNbEJXbzdfT05EUXJELTZ0ak5OTEw5SGJtSVZGVUhvaGU3OVdsQmJNVGljZkhzV25Wa1NKekFaWG9PbHpFT1prWUFNWHlEMnJhcGNnYUVLV2RjUlVOMFhCWUZQdzBVWlBuTUdGd0stQUZxRVkwTmI5MnFLN3Q0Q2ZVMlBybzRNU0RLNm00VmhXeWVST2V6YUVjOUFvQUZlMGREY2x6YjVObGpMeUNRV21UTTBvOURwckpkR1dfNlRkVUJPcGpJWmhCclVVWm9yRVJJcVlwU2Y1Ug",
-        "title": "Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT",
-        "title_pt": "Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT",
-        "summary_raw": "",
-        "summary_pt": "Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT",
-        "source": "O GLOBO",
-        "source_domain": "oglobo.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Política",
-        "published_at": "2026-12-27T06:30:01-03:00",
-        "fetched_at": "2026-12-27T15:30:46-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "bbea794b34cd6051",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNHlGWnVxNFh5SU9wS1M4Rk9iMzhScEFYVlROUFVYZXBTNElEdE80STZGQzBIUTdiU3MtSm9zWW9nNEtoWW0zV3VwVUM1dHRjaUw0UDhGUC16UU1GOVVTRjNXOUlpa3UtRXk3Z0E0NHpQT3JoQkt1WjdxeFotd2dVQU8wNDduczVCRm5JZHFoWFhWeFZIVGJ0b1kyWUlGRVJlTVphcWtyVmN2OVpBanJDMFNhamdXazFJSHc",
-        "title": "Lucros da indústria chinesa crescem 14,8% e setor de alta tecnologia dispara 51,3%",
-        "title_pt": "Lucros da indústria chinesa crescem 14,8% e setor de alta tecnologia dispara 51,3%",
-        "summary_raw": "",
-        "summary_pt": "O setor industrial da China registrou alta nos ganhos, impulsionado pelo forte desempenho tecnológico.",
-        "source": "Brasil 247",
-        "source_domain": "brasil247.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-27T06:29:37-03:00",
-        "fetched_at": "2026-12-27T07:30:41-03:00",
-        "boosted": false,
-        "ai_processed": true
-      },
-      {
-        "id": "235a5d6f6034ed50",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0lKSXl5S1BScVl1WEpxcjh3Y3IydVRMZ0NxVExsSG1zRXA5RFdveE9JbHZEdzIxUXRablhIbGxZbjMtMnBEMGFadUhiYnhGcjNpeE5XQmdWcHBZSDM4WGVHdkpMLVdmRzRhLXJyMlo1cDVYZTNtMFdLYWQ4aGg1eWVaN2tudUc5X0NET1piaWs3OGstVmdlV0QzT3RXcWNWaWFKVFBTZm5VV1dPeFgwdDFfNlY2WFRZdnh3dHBibFpITjhHaUNmUXVVRUo",
-        "title": "Linguagem criada por brasileiro vira peça-chave da revolução da IA na matemática",
-        "title_pt": "Linguagem criada por brasileiro vira peça-chave da revolução da IA na matemática",
-        "summary_raw": "",
-        "summary_pt": "Linguagem criada por brasileiro vira peça-chave da revolução da IA na matemática",
-        "source": "Folha de S.Paulo",
-        "source_domain": "www1.folha.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-27T06:00:00-03:00",
-        "fetched_at": "2026-12-27T09:30:51-03:00",
-        "boosted": false,
-        "ai_processed": false
       }
     ]
   }
