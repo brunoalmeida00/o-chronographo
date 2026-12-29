@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-29-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-29-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-29",
-  "updated_at": "2026-12-29T11:30:57-03:00",
+  "updated_at": "2026-12-29T17:30:36-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A convocação de reunião de emergência na ONU após ataques dos EUA a Cuba, a desaceleração do desemprego a 5% em novembro e o alerta vermelho de calor emitido pelo Inmet mobilizam o noticiário nesta terça-feira.",
+  "lead": "A convocação de reunião de emergência no Conselho de Segurança da ONU após ataque dos EUA a Cuba e a indicação de Rossano Maranhão para a presidência do Banco do Brasil concentram as atenções desta noite.",
   "epigraph": {
     "text": "É no detalhe que se reconhece o ofício; é na constância que se constrói a reputação.",
     "author": "Baltasar Gracián"
@@ -13,65 +13,46 @@
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "Conselho de Segurança da ONU debate ataques dos EUA a Cuba em sessão de emergência",
-      "body": "O Conselho de Segurança da Organização das Nações Unidas realiza uma reunião de emergência para discutir a recente ofensiva militar dos Estados Unidos contra Cuba. O governo brasileiro solicitou espaço para discursar na sessão, manifestando apoio a Havana e condenação aos ataques. Paralelamente, as Filipinas prorrogaram a suspensão de importações de carne suína, afetando o principal destino das exportações brasileiras da proteína com o objetivo de proteger a indústria local.",
+      "headline": "ONU debate ataque dos EUA a Cuba em reunião de emergência",
+      "body": "O Conselho de Segurança da Organização das Nações Unidas realiza encontro extraordinário para discutir o recente ataque militar dos Estados Unidos a Cuba. A sessão gerou divisões diplomáticas e posicionamentos divergentes entre potências globais e governos latino-americanos sobre o embargo e a soberania na região. Paralelamente, o presidente Luiz Inácio Lula da Silva confirmou a escolha de Marco Aurélio de Carvalho para comandar o Ministério da Justiça.",
       "sources": [
         {
           "name": "BBC News Brasil",
           "url": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-agro/filipinas-prorrogam-suspensao-de-importacoes-de-carne-suina"
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/internacional/cuba-brasil-e-outros-paises-defendem-fim-de-embargo-durante-reuniao-de-emergencia-da-onu-apos-ataque-norte-americano-mlem"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/brasil-pede-para-discursar-em-reuniao-de-emergencia-da-onu-sobre-cuba"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/lula-escolhe-marco-aurelio-para-assumir-o-ministerio-da-justica"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Desemprego recua a 5% em novembro enquanto governo planeja redução gradual de subsídio",
-      "body": "A taxa de desemprego do trimestre encerrado em novembro recuou para 5%, mantendo a pressão sobre o Banco Central no combate à inflação em meio à renda recorde que sustenta o consumo. Em outra frente, a equipe econômica planeja retirar gradualmente o subsídio à gasolina a partir de janeiro, reduzindo o benefício tributário por litro conforme fontes da área. Enquanto isso, a Anvisa determinou o recolhimento de um lote de água mineral da marca Indaiá.",
+      "headline": "Banco do Brasil anuncia Rossano Maranhão como novo CEO",
+      "body": "O Banco do Brasil confirmou a indicação de Rossano Maranhão para assumir a presidência da instituição financeira, substituindo Tarciana Medeiros. O anúncio impulsionou os papéis do banco negociados na B3 durante o pregão. Em outra frente, o Tesouro Nacional projetou que o governo federal deve encerrar o ano de 2026 com déficit primário de até 0,5% do Produto Interno Bruto.",
       "sources": [
-        {
-          "name": "Bloomberg Línea Brasil",
-          "url": "https://www.bloomberglinea.com.br/brasil/desemprego-recua-a-5-em-novembro-e-mantem-pressao-sobre-o-bc-no-combate-a-inflacao"
-        },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
+          "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Dispositivo com IA para gravação de conversas é homologado e supermercados adotam caixas autônomos",
-      "body": "O fone de ouvido Nothing Ear, capaz de gravar e transcrever conversas utilizando inteligência artificial mesmo sem o celular por perto, foi oficialmente homologado para comercialização no Brasil. Em outra frente, redes supermercadistas estão implementando sistemas baseados em inteligência artificial e câmeras para eliminar filas e automatizar pagamentos. A tecnologia reforça o avanço de ferramentas autônomas no varejo nacional.",
+      "kicker": "NEGÓCIOS & TECNOLOGIA",
+      "headline": "Google sofre roubo de dados de código do Gemini",
+      "body": "A Alphabet, controladora do Google, informou que invasores cibernéticos roubaram o código de software de duas divisões da plataforma de inteligência artificial Gemini. A companhia reforçou protocolos de segurança após o incidente. No setor de meios de pagamento, o Cade arquivou inquérito administrativo que investigava práticas da plataforma iFood no mercado de vale-refeição.",
       "sources": [
         {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/vitima-da-propria-criacao-google-e-alvo-de-roubo-de-dados-da-plataforma-de-ia-gemini"
         },
         {
-          "name": "Portal Juristas",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEJnSkoyb2lyLVJRTkxJNjFBLXVfVkl1Y1BKZklhS083UzVVcXFaZVBjV0hyTW1Bdy1WdEdsRTVjUWJBM2tRajBjQXROQnFvRE9EekxvYmUtWG5hN2pvY3VZNU55VnlkNUxDcVpNZFg0R3V1NW0yNmdmVFhobmNwbUhDWW9vTU13aVZ0WGNMWlhjNGRVcC1pOEMzQ09KZktxbjV4S216RQ"
-        }
-      ]
-    },
-    {
-      "kicker": "CLIMA & SOCIEDADE",
-      "headline": "Inmet emite alerta vermelho de calor extremo para quase dois mil municípios",
-      "body": "O Instituto Nacional de Meteorologia emitiu um alerta vermelho de calor extremo que abrange 1.940 municípios distribuídos por oito estados e o Distrito Federal. O aviso meteorológico permanece válido até quarta-feira, com previsão de que as temperaturas máximas superem os 38ºC em diversas regiões afetadas.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/inmet-emite-alerta-vermelho-de-calor-para-1-940-municipios"
+          "name": "Startups",
+          "url": "https://startups.com.br/negocios/cade-arquiva-inquerito-contra-ifood-sobre-vale-refeicao-em-meio-a-analise-da-caju"
         }
       ]
     }

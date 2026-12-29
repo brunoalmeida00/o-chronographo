@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-29T15:30:39-03:00",
+    "generated_at": "2026-12-29T17:30:36-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 168
@@ -16,7 +16,7 @@
         {
           "id": "50928d4bf2081fcb",
           "url": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t",
-          "title": "Ataque a Cuba: China e Rússia chamam ofensiva dos EUA de 'ilegal' e embaixador americano defende Trump na ONU",
+          "title": "Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva",
           "title_pt": "Conselho de Segurança da ONU faz reunião de emergência após ataque dos EUA a Cuba; acompanhe",
           "summary_raw": "Na reunião do Conselho de Segurança da ONU, representante dos EUA defendeu a decisão de Trump, afirmando que o presidente agiu \"corretamente\" diante de uma \"crescente ameaça militar ofensiva\". Representante de Cuba classificou a justificativa americana como \"totalmente caluniosa e falsa\".",
           "summary_pt": "O Conselho de Segurança da ONU realiza reunião de emergência após ataque dos EUA a Cuba. O grupo Escudo das Américas também se reúne nesta terça-feira.",
@@ -25,14 +25,14 @@
           "lang": "pt",
           "section_id": "politica-mundo",
           "subtopic": null,
-          "published_at": "2026-12-29T15:30:39-03:00",
+          "published_at": "2026-12-29T17:30:36-03:00",
           "fetched_at": "2026-12-29T07:30:40-03:00",
           "boosted": true,
           "ai_processed": true,
           "related_sources": [
             {
               "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-internacional/em-reuniao-da-onu-cuba-pede-reacao-do-conselho-de-seguranca"
+              "url": "https://www.poder360.com.br/poder-internacional/embaixador-dos-eua-mostra-possiveis-armamentos-de-cuba-em-reuniao-da-onu"
             },
             {
               "name": "CNN Brasil",
@@ -40,9 +40,237 @@
             },
             {
               "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba"
+              "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba"
             }
           ]
+        },
+        {
+          "id": "4bd0edcf04c8511a",
+          "url": "https://www.poder360.com.br/poder-justica/nunes-marques-libera-diplomacao-de-deputado-condenado-por-corrupcao",
+          "title": "Nunes Marques libera diplomação de deputado condenado por corrupção",
+          "title_pt": "Nunes Marques libera diplomação de deputado condenado por corrupção",
+          "summary_raw": "Presidente do TSE suspendeu decisão do TRE-RO em sentido contrário ao entendimento de André Mendonça; ministro concedeu efeito suspensivo a recurso de Jean Oliveira",
+          "summary_pt": "O TSE suspendeu decisão do TRE-RO e liberou a diplomação de deputado condenado por corrupção.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:26:43-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "2a59289056b286fa",
+          "url": "https://www.poder360.com.br/poder-governo/lula-escolhe-marco-aurelio-para-assumir-o-ministerio-da-justica",
+          "title": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+          "title_pt": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+          "summary_raw": "Advogado e coordenador de campanha do petista assumirá a pasta em substituição a Wellington César Lima e Silva",
+          "summary_pt": "O advogado e coordenador de campanha foi escolhido para assumir a pasta ministerial.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:24:20-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFBSX09XVXdQUkRsUWpRWWxrRm5fZE1iclBHcGtuMlVJTzM5ODB4eHJ3RlEtaUhvTU9vbnMyZmYxY0s5ZlNuTzhwejdYTEZiZS1JYUYzRjZJLWxVbm1FWmlWU3lvbHJua1h4dUotakZVUUZKYTF2OTZGQ043VWxjb0M3bWMwT1FRZDdBWUZNakt5bkg2cWZYS3B0RlZ1TFZjR2pwbjBSQmFGaHdHRkpV"
+            }
+          ]
+        },
+        {
+          "id": "d39048896f5cfe7a",
+          "url": "https://www.poder360.com.br/poder-internacional/bill-gates-doa-us-10-bi-a-organizacao-autorizada-a-fazer-lobby",
+          "title": "Bill Gates doa US$ 10 bi a organização autorizada a fazer lobby",
+          "title_pt": "Bill Gates doa US$ 10 bi a organização autorizada a fazer lobby",
+          "summary_raw": "Doação feita em 2025 pode tornar a Gates Global Philanthropy uma das instituições mais bem financiadas do mundo",
+          "summary_pt": "O recurso milionário pode posicionar a entidade entre as mais financiadas do mundo.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:16:02-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "11873695429994c5",
+          "url": "https://www.poder360.com.br/poder-justica/vorcaro-e-internado-em-hospital-de-brasilia-apos-passar-mal",
+          "title": "Vorcaro é internado em hospital de Brasília após passar mal",
+          "title_pt": "Vorcaro é internado em hospital de Brasília após passar mal",
+          "summary_raw": "Fundador do Banco Master deixou a Papudinha, onde está preso, para fazer exames; empresário é investigado por fraudes bancárias",
+          "summary_pt": "O fundador do Banco Master foi internado em Brasília para exames médicos. Ele estava preso e é investigado por fraudes bancárias.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:51:07-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmo3RTJZcVQ4S1FzOWhHczQxam5xMVRiaW11UnJ3MGRhUDBlU2lGTVI0STN6aXlmWHl2aTlWSGVHZ0ZYbkhEZUUxYW9IdnlvX0pPQ3dsRW03c0JUOWppWUZmRGRTRVdzd0pZVHNUMVZYUXNIMzM4U1JBS3BuWUQzdmIzQjNzUC1UYmx4N2dLRzRfUHRlWXltV05LbExMN1JyZENWRWwwcHdHb2w4VGNIQQ"
+            }
+          ]
+        },
+        {
+          "id": "beda78d20425b3b8",
+          "url": "https://www.poder360.com.br/poder-saude/com-contas-vencidas-geap-aplica-r-99-mi-em-fundos-de-baixa-liquidez",
+          "title": "Com contas vencidas, Geap aplica R$ 99 mi em fundos de baixa liquidez",
+          "title_pt": "Com contas vencidas, Geap aplica R$ 99 mi em fundos de baixa liquidez",
+          "summary_raw": "Levantamento aponta que apenas 8,95% dos investimentos estavam em títulos públicos; Gesp Saúde diz que \"números foram retirados de contexto\"",
+          "summary_pt": "A Geap aplicou R$ 99 milhões em fundos de baixa liquidez mesmo com contas vencidas. A operadora afirmou que os dados foram retirados de contexto.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:50:47-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "fb3d966e3f1b2fdf",
+          "url": "https://www.poder360.com.br/poder-congresso/alcolumbre-aumenta-valor-do-auxilio-moradia-em-89-para-r-10-400",
+          "title": "Alcolumbre aumenta valor do auxílio-moradia em 89%, para R$ 10.400",
+          "title_pt": "Alcolumbre aumenta valor do auxílio-moradia em 89%, para R$ 10.400",
+          "summary_raw": "Benefício é pago para senadores que não ocupam apartamentos funcionais do Senado; cota parlamentar também terá aumento, de 7,35%",
+          "summary_pt": "O auxílio-moradia para senadores sem apartamento funcional subiu 89%, chegando a R$ 10.400. A cota parlamentar também teve reajuste.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:41:21-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTHdxenVTNWxub21VNVJlM1BXMkZIZ19jdHhhMUZHR091ZVMxZEVqRDFESkNSbWhoZ1dUbXBvWkdzRExCZi1MOVNqNnp1Qzc3R0ZuWVh5c0N0dGZFdlFOSnJHdHYtMjV3WVJZMy0zaG9lVTJ0OFJrZHQ1Q3BjZ0NYSEcxbi1reGxXTFlIVkwzZ2ZfdjlYUko4LWs3VnNOUDAxQkVIQlZ5a3FBaXF1MnZLTURLRXA4RFpjVlZqYVlvZE5oZkhVb1pfTU1RRXdCZWFKVzM3MWEwVjcyNzFydmdaag"
+            }
+          ]
+        },
+        {
+          "id": "1e02d61a86626153",
+          "url": "https://www.bbc.com/portuguese/articles/cmp33ykr22k6o",
+          "title": "Não é impressão sua: amigos e familiares tóxicos realmente aceleram o envelhecimento",
+          "title_pt": "Não é impressão sua: amigos e familiares tóxicos realmente aceleram o envelhecimento",
+          "summary_raw": "Cada pessoa tóxica em sua vida pode acrescentar 5,7 meses à sua idade biológica. Saiba como se proteger",
+          "summary_pt": "Estudo aponta que relações tóxicas podem acelerar o envelhecimento biológico humano. Cada conviviência negativa adiciona meses à idade do organismo.",
+          "source": "BBC News Brasil",
+          "source_domain": "bbc.com",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:29:30-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "8afdb12116be16e4",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcHVRVEY4ZDlsQndVNnNQd0t3Uml0ZDBsMDlMM0NUMFVUalVPV09zczlpMkN1QUFGdDBaSG83LVRETWZGaVU2X3o2UTVZbDVzckZIWFJmWU1QcE9mQjd0djFJYWNDci1FX3Vva0pHeHJYRWxRQlJUVnB3a0c0a21TNC01aEVsWjU3bXZKdUxHOU95akRhYXctTmVNSUViZzFDY1hJSHJBNEtMS2kzeE84eWNmNmc4VW00UndN",
+          "title": "Cuba não tem mais o apoio da América Latina como há 20 anos, dizem analistas",
+          "title_pt": "Cuba não tem mais o apoio da América Latina como há 20 anos, dizem analistas",
+          "summary_raw": "",
+          "summary_pt": "Cuba não tem mais o apoio da América Latina como há 20 anos, dizem analistas",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:06:55-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "52a02e4ce6c901ae",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso",
+          "title": "Saiba como proteger a saúde dos idosos nos dias de calor intenso",
+          "title_pt": "Saiba como proteger a saúde dos idosos nos dias de calor intenso",
+          "summary_raw": "As altas temperaturas afetam mais a população idosa, especialmente pela redução da percepção da sede e pela menor capacidade do organismo de regular a temperatura do corpo. Por isso, os cuidados com exposição ao sol, consumo de líquidos e alimentação devem ser redobrados neste período de calor extremo que atinge diversos municípios brasileiros. Notícias relacionadas: País terá 953 municípios em alerta para excesso de calor nesta semana. São Silvestre antecipa largada por causa do calor; veja novos horários. Segundo o médico geriatra e presidente da Sociedade Brasileira de Geriatria e Gerontologia (SBGG) Leonardo Oliva, a presença de algumas doenças e o uso de medicações podem aumentar o risco associado às altas temperaturas. >> Siga o canal da Agência Brasil no WhatsApp Veja as principais orientações para a população idosa nos dias de calor: Insolação: evitar exposição direta ao sol, especialmente entre 10h e 16h, usar roupas leves, chapéus com proteção UV, protetor solar e permanecer em ambientes mais arejados. A insolação pode ocorrer mesmo sem a exposição direta ao sol. Desidratação: a prevenção é o consumo de líquidos, que deve ocorrer mesmo sem sentir sede. Além da água, deve ser oferecido suco, refresco, água de coco, chás gelados. Há que se considerar que em algumas doenças cardíacas ou renais não se pode ter ingestão excessiva de líquidos. Micose: a infecção por fungo ocorre principalmente nas regiões do corpo mais úmidas, especialmente entre as dobras, como na barriga, na virilha, embaixo das mamas. Essas regiões precisam ter a pele sempre limpa, seca e hidratada, sem suor. Evitar ficar com roupas molhadas, e ter calçados que possam deixar os pés ventilados. Intoxicação alimentar: para evitar a intoxicação, é preciso se atentar à procedência do alimento, e as condições de conservação e refrigeração, evitar alimentos perecíveis expostos ao calor, como a salada de maionese. Também é preciso lembrar da higiene das mãos. Sinais de alerta: confusão mental, sonolência excessiva, alterações de comportamento podem estar associadas à desidratação grave assim como fraqueza intensa, tontura, desmaio, queda. É importante estar atento à urina, tanto ao volume quanto à cor. Náusea, vômito e diarreia podem estar associados à insolação. Se há desmaio, alteração do nível de consciência, a pessoa idosa dever ser levada de imediato para atendimento médico de emergência. Saúde da pele Pequenas alterações na pele, mesmo quando não provocam dor ou coceira, podem indicar problemas que precisam de avaliação médica. Na população idosa, essa atenção é ainda mais importante, já que os danos provocados pela radiação ultravioleta se acumulam ao longo da vida e podem favorecer o desenvolvimento do câncer de pele. Durante o Dezembro Laranja, campanha de conscientização sobre a doença, a Sociedade Brasileira de Geriatria e Gerontologia alerta para a importância da prevenção, especialmente no verão, quando viagens e atividades ao ar livre se tornam mais frequentes e a previsão de temperaturas elevadas, sob influência do El Niño, reforça os cuidados com a saúde. “As barreiras físicas, como chapéus, óculos escuros e roupas com proteção UV, associadas ao uso de protetor solar diário, com no mínimo FPS 30, devem ser usadas mesmo nos dias nublados”, diz a médica geriatra Ana Lumi Kanaji, membro da Comissão de Oncogeriatria da SBGG. A especialista recomenda reforçar a proteção nos horários de pico da radiação solar, entre 10h e 16h, e procurar locais com sombra. Para quem pratica atividades físicas ao ar livre, a orientação é priorizar o início da manhã ou o fim da tarde, quando a temperatura é mais amena e a intensidade do sol, menor. O protetor solar deve ser reaplicado a cada duas horas ou em intervalos menores quando houver transpiração. Segundo Ana Lumi Kanaji, a radiação ultravioleta provoca danos cumulativos no DNA das células da pele e também pode atravessar o vidro comum das janelas. Por isso, mesmo quem passa mais tempo em ambientes fechados deve observar o surgimento de novas manchas, feridas ou alterações em lesões já existentes. Algumas regiões merecem atenção especial por ficarem mais expostas e nem sempre receberem proteção adequada: orelhas, nuca, couro cabeludo, principalmente em pessoas com calvície, dorso das mãos e antebraços. Entre os sinais que precisam ser investigados estão lesões que não cicatrizam, feridas com crostas persistentes por semanas, pintas ou manchas que mudam de aspecto ou crescem rapidamente, além de alterações com bordas irregulares ou que sangram com facilidade. Pequenas elevações com aspecto perolado ou rosado e áreas ásperas, com ou sem descamação ou coceira, também merecem avaliação médica. Os tipos mais frequentes de câncer de pele são o carcinoma basocelular, o carcinoma espinocelular e o melanoma.",
+          "summary_pt": "As altas temperaturas afetam mais a população idosa, especialmente pela redução da percepção da sede e pela menor capacidade do organismo de regular a temperatura do corpo.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:02:00-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "19ec84c2fc143ed5",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb29SdGlONUg3bHhpcVd3Sk5MZXBMWG1QTnVuNnkteXpQeHZiREdiSTlFdWotU0o1ZTBwNlBJajVGbmp3LXZiWWNiMGJVb2l1ZlY3dUNGWl9SZjhTUmQ4d3J1cHlZTVhjOTBFQ0dTZXItVDhHTW5oTHRXM01lN0RJdjNEUW11NGM0bHVWdXhacm1aY0xNT1hXZnY1WXB2SXgyRXlzTENaWG5VNXZ3Tnh6MUN0ems4dWx6UVE3U1NDVjJ1NHBBX0gzNFdkUUE",
+          "title": "Futuro ministro de Lula, Kassab defende \"esforço\" do PSD para apoiar governo em grandes votações",
+          "title_pt": "Futuro ministro de Lula, Kassab defende \"esforço\" do PSD para apoiar governo em grandes votações",
+          "summary_raw": "",
+          "summary_pt": "Futuro ministro de Lula, Kassab defende \"esforço\" do PSD para apoiar governo em grandes votações",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:00:11-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "b119bcf96b0ee2e3",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+          "title": "Déficit do Governo Central cai 55% em novembro",
+          "title_pt": "Déficit do Governo Central cai 55% em novembro",
+          "summary_raw": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação ao mesmo mês de 2025, quando o déficit foi de R$ 20,1 bilhões. Os números foram divulgados nesta terça-feira (29) pelo Tesouro Nacional. Notícias relacionadas: IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%. Desemprego cai para 5%, menor taxa desde 2012. O resultado ficou melhor que a mediana das expectativas reunidas pelo Prisma Fiscal, do Ministério da Fazenda, que apontava déficit de R$ 11,9 bilhões. A melhora ocorreu porque as receitas cresceram mais que as despesas. >> Siga o canal da Agência Brasil no WhatsApp De janeiro a novembro, o Governo Central acumulou déficit de R$ 47 bilhões, contra R$ 83,8 bilhões no mesmo período de 2025. A redução foi de 43,9%, em valores nominais. Em 12 meses, o déficit chegou a R$ 23,8 bilhões, equivalente a 0,18% do Produto Interno Bruto (PIB). O resultado primário representa a diferença entre as receitas e despesas do governo, sem considerar os juros da dívida pública. Meta fiscal Apesar do déficit, o resultado acumulado até novembro ficou dentro do limite inferior da meta fiscal de 2026, consideradas as despesas que podem ser excluídas do cálculo. A meta central é de superávit de R$ 34,3 bilhões, com limite inferior de resultado zero. Até novembro, essas despesas somavam R$ 60,9 bilhões, deixando margem de R$ 13,8 bilhões em relação ao limite inferior. Para o encerramento do ano, o Tesouro prevê déficit de R$ 77 bilhões, considerada a limitação de empenho e movimentação financeira de R$ 12,3 bilhões. Receitas A receita líquida do Governo Central somou R$ 193,3 bilhões em novembro, crescimento real de 10,5% em relação ao mesmo mês de 2025. O aumento foi impulsionado principalmente pelas receitas de exploração de recursos naturais, que cresceram R$ 9,2 bilhões, descontada a inflação, devido à arrecadação de royalties e à comercialização de petróleo e gás natural da União. Também contribuíram os aumentos reais de R$ 2,9 bilhões na arrecadação do Imposto de Renda das Pessoas Jurídicas (IRPJ) e de R$ 1,8 bilhão na Contribuição Social sobre o Lucro Líquido (CSLL). O imposto sobre a exportação de petróleo bruto arrecadou R$ 3,6 bilhões no mês. Em contrapartida, a Cofins registrou queda real de R$ 5,9 bilhões. De janeiro a novembro, a receita líquida chegou a R$ 2,321 trilhões, crescimento real de 6,7%, impulsionado principalmente pela arrecadação relacionada ao petróleo, ao Imposto de Renda e às contribuições previdenciárias. Despesas As despesas do Governo Central somaram R$ 202,4 bilhões em novembro, crescimento real de 3,2%. Os principais aumentos, descontada a inflação, ocorreram nos benefícios previdenciários e nos créditos extraordinários, ambos com alta de R$ 2,2 bilhões, além do abono salarial e seguro-desemprego, com R$ 1,3 bilhão. O crescimento dos gastos previdenciários foi explicado pelo aumento do número de beneficiários e pela política de valorização real do salário mínimo. Já os créditos extraordinários financiaram principalmente medidas para reduzir os efeitos econômicos do conflito no Oriente Médio. No acumulado do ano, as despesas chegaram a R$ 2,368 trilhões, alta real de 4,7%. Os principais aumentos, também descontada a inflação, ocorreram nos benefícios previdenciários (R$ 37 bilhões), créditos extraordinários (R$ 25,3 bilhões), despesas discricionárias (R$ 20,1 bilhões) e gastos com pessoal (R$ 15,8 bilhões). Previdência e investimentos Em novembro, a Previdência Social registrou déficit de R$ 22 bilhões, enquanto o Tesouro Nacional e o Banco Central apresentaram superávit conjunto de R$ 12,95 bilhões. De janeiro a novembro, o déficit previdenciário chegou a R$ 346,7 bilhões, contra superávit de R$ 299,6 bilhões do Tesouro e Banco Central. Os investimentos públicos federais somaram R$ 8,7 bilhões em novembro, crescimento real de 40,6%. No acumulado do ano, chegaram a R$ 86,3 bilhões, alta de 20% acima da inflação.",
+          "summary_pt": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:00:00-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-governo/governo-central-registra-deficit-primario-de-r-91-bi-em-novembro"
+            }
+          ]
+        },
+        {
+          "id": "a326085bdae43080",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial",
+          "title": "EBC esclarece Justiça sobre a transmissão da posse presidencial",
+          "title_pt": "EBC esclarece Justiça sobre a transmissão da posse presidencial",
+          "summary_raw": "A Empresa Brasil de Comunicação (EBC) apresentou nesta terça-feira (29), dentro do prazo legal, os esclarecimentos solicitados pela Justiça Federal em São Paulo sobre sua atuação na posse presidencial de 5 de janeiro de 2027. A solicitação ocorreu em ação civil pública movida pela Associação Aviva18. Na manifestação, a EBC informou que é responsável pela geração e distribuição do sinal do pool de transmissão da cerimônia oficial de posse. Essa responsabilidade não inclui os shows do festival cultural. A empresa não integra a organização do festival, não escolhe nem convida as atrações e não participa da captação ou da direção de imagens. Notícias relacionadas: EBC esclarece atuação na cobertura da posse. Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro. O sinal do festival será produzido pela organização do evento e entregue à EBC nas mesmas condições oferecidas às demais emissoras interessadas. A eventual exibição do festival na TV Brasil e em seus perfis oficiais depende de deliberação do Comitê de Programação e Rede da EBC , que ainda não se manifestou sobre o tema. >> Siga o canal da Agência Brasil no WhatsApp A emissora exibe regularmente eventos culturais, como o Carnaval e os festejos juninos, e ainda analisará a possibilidade. “A valorização e a difusão da cultura integram a missão institucional da comunicação pública”, afirma nota da empresa divulgada no último domingo (27). A EBC esclarece que não integra o polo passivo da ação e permanece à disposição da Justiça para prestar eventuais informações complementares.",
+          "summary_pt": "A Empresa Brasil de Comunicação (EBC) apresentou nesta terça-feira (29), dentro do prazo legal, os esclarecimentos solicitados pela Justiça Federal em São Paulo sobre sua atuação…",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:45:00-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
         },
         {
           "id": "a585736a5341fbaa",
@@ -146,21 +374,21 @@
           "ai_processed": true
         },
         {
-          "id": "e635afa4fba54f62",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTHdxenVTNWxub21VNVJlM1BXMkZIZ19jdHhhMUZHR091ZVMxZEVqRDFESkNSbWhoZ1dUbXBvWkdzRExCZi1MOVNqNnp1Qzc3R0ZuWVh5c0N0dGZFdlFOSnJHdHYtMjV3WVJZMy0zaG9lVTJ0OFJrZHQ1Q3BjZ0NYSEcxbi1reGxXTFlIVkwzZ2ZfdjlYUko4LWs3VnNOUDAxQkVIQlZ5a3FBaXF1MnZLTURLRXA4RFpjVlZqYVlvZE5oZkhVb1pfTU1RRXdCZWFKVzM3MWEwVjcyNzFydmdaag",
-          "title": "Alcolumbre eleva valor do auxílio-moradia e da cota parlamentar de senadores; mudanças valem a partir de 2027",
-          "title_pt": "Alcolumbre eleva valor do auxílio-moradia e da cota parlamentar de senadores; mudanças valem a partir de 2027",
-          "summary_raw": "",
-          "summary_pt": "Decisão da Mesa Diretora altera benefícios financeiros concedidos aos parlamentares a partir de 2027.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
+          "id": "0610ba4f80a469cb",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro",
+          "title": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
+          "title_pt": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
+          "summary_raw": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, o GDF informou que o objetivo é reforçar a segurança durante o Réveillon e o período de preparação para a posse presidencial. A decisão foi tomada após a identificação de uma mochila aparentemente abandonada no local, na última segunda-feira (28). A operação, coordenada pela Secretaria de Segurança Pública, reúne forças de segurança e órgãos de mobilidade, saúde e fiscalização. O esquema prevê monitoramento permanente pelo Centro Integrado de Operações de Brasília, com apoio do programa DF 360, que integra imagens de câmeras e permite acompanhar a movimentação de pessoas e veículos, além de orientar a atuação das equipes em campo. Notícias relacionadas: EBC esclarece atuação na cobertura da posse. Planalto afirma que segurança para a posse de Lula está garantida. Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula. Ainda de acordo com o comunicado, a área será cercada por gradis e tapumes, com controle de acesso e revista pessoal obrigatória pela Polícia Militar do Distrito Federal (PMDF). A entrada principal será pelo gramado central, na altura do Museu Nacional da República. Pessoas com deficiência terão acesso específico pela calçada próxima à Via N1. O GDF recomenda que o público chegue com antecedência para evitar filas. >> Siga o canal da Agência Brasil no WhatsApp Programação A programação para celebrar a chegada do novo ano no Distrito Federal inclui atrações musicais na Esplanada dos Ministérios nos dias 31 de dezembro e 1º de janeiro, além das festividades na Prainha nos dias 30 e 31 de dezembro, com evento organizado pela comunidade de religiões de matriz africana. Na Esplanada dos Ministérios, os shows dos dias 31 de dezembro e 1º de janeiro começam às 15h e reúnem artistas locais e nacionais. O acesso será gratuito, mediante retirada antecipada de ingressos pela plataforma Sympla. Já a programação cultural da posse presidencial vai reunir mais de 80 artistas. A iniciativa, segundo o GDF, representa “uma vitrine para a diversidade artística brasileira e uma oportunidade de colocar Brasília em evidência no cenário nacional”. Cultura e a economia Diante do período de grande movimentação, com Réveillon na Esplanada dos Ministérios e programação cultural da posse, a expectativa do GDF é que os eventos representem uma oportunidade para fortalecer a economia, estimular o turismo, gerar empregos e ampliar a renda de trabalhadores do Distrito Federal. “A movimentação não ficará restrita aos espaços dos eventos. Hotéis, bares, restaurantes, comerciantes, taxistas, motoristas de aplicativos, produtores culturais e profissionais de montagem, segurança, alimentação e serviços estão entre os setores que podem ser beneficiados pela chegada de visitantes e pelo aumento da circulação de pessoas na capital”, informou o Executivo local.",
+          "summary_pt": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
           "lang": "pt",
           "section_id": "politica-mundo",
           "subtopic": null,
-          "published_at": "2026-12-29T15:02:20-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
+          "published_at": "2026-12-29T15:02:00-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false
         },
         {
           "id": "a4cf24bfab33ae52",
@@ -192,23 +420,6 @@
           "section_id": "politica-mundo",
           "subtopic": null,
           "published_at": "2026-12-29T14:52:52-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "cbc544c31d39282a",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFBSX09XVXdQUkRsUWpRWWxrRm5fZE1iclBHcGtuMlVJTzM5ODB4eHJ3RlEtaUhvTU9vbnMyZmYxY0s5ZlNuTzhwejdYTEZiZS1JYUYzRjZJLWxVbm1FWmlWU3lvbHJua1h4dUotakZVUUZKYTF2OTZGQ043VWxjb0M3bWMwT1FRZDdBWUZNakt5bkg2cWZYS3B0RlZ1TFZjR2pwbjBSQmFGaHdHRkpV",
-          "title": "Lula convida Luciana Santos para assumir Ministério do Empreendedorismo",
-          "title_pt": "Lula convida Luciana Santos para assumir Ministério do Empreendedorismo",
-          "summary_raw": "",
-          "summary_pt": "Lula convida Luciana Santos para assumir Ministério do Empreendedorismo",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T14:48:18-03:00",
           "fetched_at": "2026-12-29T15:30:39-03:00",
           "boosted": false,
           "ai_processed": false
@@ -298,209 +509,6 @@
           "fetched_at": "2026-12-29T15:30:39-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "07ea8edc63a02760",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar",
-          "title": "Jovens que completam 18 anos em 2027 devem fazer o alistamento militar",
-          "title_pt": "Jovens que completam 18 anos em 2027 devem fazer o alistamento militar",
-          "summary_raw": "O alistamento militar para os jovens brasileiros que completam 18 anos em 2027 começa em 1º de janeiro. O calendário do Serviço Militar segue até 30 de junho. O processo de inscrição é gratuito e obrigatório para pessoas do sexo masculino e voluntário para as mulheres. Notícias relacionadas: Lula destaca papel das Forças Armadas na defesa da democracia. Quem não realizar o alistamento obrigatório até 30 de junho deverá procurar uma Junta de Serviço Militar para regularizar a situação, mediante pagamento de multa. A incorporação está prevista para 2028. >> Siga o canal da Agência Brasil no WhatsApp Como se alistar Para se alistar pela internet, os jovens devem acessar o Sistema de Alistamento Militar , com acesso pela conta da plataforma Gov.br. O brasileiro deverá preencher seus dados pessoais, de endereço e escolaridade. Outra modalidade de alistamento é presencial em uma Junta de Serviço Militar (JSM) do município, no local mais próximo de sua residência. Neste caso, é necessário apresentar certidão de nascimento (ou prova de naturalização), um comprovante de residência e um documento de identificação oficial com foto, como carteira de identidade, carteira de trabalho, passaporte ou carteira profissional. Já os brasileiros residentes no exterior podem fazer o alistamento online ou devem procurar o consulado ou embaixada do Brasil no país onde moram, com a documentação exigida. As pessoas com deficiência (PCD) devem solicitar a isenção do serviço militar diretamente em uma junta de serviço militar e levar os seguintes documentos: Requerimento preenchido, conforme modelo Atestado médico , preferencialmente emitido em um posto de saúde público, com o diagnóstico da incapacidade por extenso e a respectiva a Classificação Internacional de Doenças (CID), bem como assinatura do médico sobre o carimbo que contenha o nome do profissional e número do Conselho Regional de Medicina (CRM); · o cidadão que, por incapacidade absoluta, estiver impossibilitado de comparecer à uma junta de serviço militar, poderá ser representado pelo seu tutor ou curador, legalmente instituído, mediante apresentação do documento comprobatório. Alistamento feminino Em 2027, poderão participar do Serviço Militar Inicial Feminino (SMIF) as jovens nascidas em 2009 e residentes nos municípios contemplados pelo Plano Geral de Convocação para 2028. O período de inscrição também será entre 1º de janeiro e 30 de junho. A implantação do serviço ocorre de forma gradual, com 120 municípios disponíveis para o alistamento feminino. Regulamentado em 2024, o primeiro alistamento feminino ocorreu em 2025, quando quase 34 mil mulheres se alistaram para concorrer a 1.467 vagas nas Forças Armadas, sendo 1.010 no Exército Brasileiro, 300 na Força Aérea e 157 na Marinha do Brasil. As primeiras incorporações ocorreram em 2026. Embora a inscrição seja voluntária, após a incorporação o serviço torna-se obrigatório pelo período de um ano. Para o próximo ano, a estimativa do alistamento militar é de aproximadamente 13 mil mulheres. Etapas da seleção Ao se inscrever, o cidadão recebe o Certificado de Alistamento Militar (CAM) e deve acompanhar pelo site a data e o local de apresentação. Após o alistamento, começa a segunda etapa, que é a Seleção Geral, incluindo avaliações médica, física e entrevista. Nesta etapa, são verificadas as condições dos candidatos e suas aptidões para o serviço militar. Quem for dispensado (por excesso de contingente, questões de saúde ou por ser arrimo de família) participa da cerimônia de Juramento à Bandeira, paga a taxa militar e recebe o Certificado de Dispensa de Incorporação (CDI). Mas quem for considerado apto é designado para uma organização militar e serão distribuídos entre Marinha, Exército e Aeronáutica, conforme as necessidades das três Forças. Na última etapa, eles passam pela seleção complementar, realizada na organização militar de destino. A partir de 1º de janeiro de 2028, poderão consultar se foram convocados para o serviço militar. A incorporação está prevista para o primeiro ou o segundo semestre de 2028, conforme o calendário de cada Força Armada. Formação e permanência O serviço militar inicial tem duração normal de 12 meses. Neste período, os recrutas recebem instruções militares e participam de atividades de formação, desenvolvendo conhecimentos relacionados à disciplina e ao trabalho em equipe. Ao término dos 12 meses, o militar pode solicitar a prorrogação do tempo de serviço, a critério da administração militar. As prorrogações podem chegar a oito anos, conforme as normas do serviço militar temporário. A permanência não é automática nem garante ingresso na carreira militar. No fim do período, os jovens passarão a compor a reserva das Forças Armadas.",
-          "summary_pt": "O alistamento militar para os jovens brasileiros que completam 18 anos em 2027 começa em 1º de janeiro. O calendário do Serviço Militar segue até 30 de junho.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T14:06:00-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "6e01ae8409d4ed73",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMWJBUkxhaWo3eWVEYi1XNVNYOGJ2SGYzWlFSQ1M3aEtLZmZmajc3Vzc0WVJvMHVYRWl5YmI0WnN6RU1UWEVUMS1Zd1JJNENwNU4weVBDQ0Y0djdmdk5XVU1XUktzUHJLbF9sb0NJdWc0TW42Ym5ZN0tkai15TnE4Q2FMSTRscXFZWjFwQjFsTTVDaExfdFNvMWhkQWotX21PaVVFYVlCb2ZzNkVidko0SmloSTVTRm94Q1ljNWs1OA",
-          "title": "Nunes assina orçamento de R$ 147,2 bilhões para 2027 e veta secretaria do idoso em SP",
-          "title_pt": "Nunes assina orçamento de R$ 147,2 bilhões para 2027 e veta secretaria do idoso em SP",
-          "summary_raw": "",
-          "summary_pt": "Nunes assina orçamento de R$ 147,2 bilhões para 2027 e veta secretaria do idoso em SP",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T14:04:26-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "57f0eb5388fec913",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
-          "title": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
-          "title_pt": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
-          "summary_raw": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses. Em relação ao índice de 1,24% apurado em novembro, houve desaceleração no mês. Em 2025, o IGP-M teve deflação de 1,05%. O indicador é usado para reajustar contratos de aluguel. “A desaceleração do IGP-M em dezembro refletiu principalmente a queda nos preços das matérias-primas brutas, com destaque para suínos, leite in natura e laranja. O alívio ao produtor, entretanto, não foi generalizado, uma vez que os preços dos bens intermediários e finais registraram aceleração, tendo como principal fonte de pressão no ano os preços ao produtor.”, afirmou em nota o economista André Braz, do FGV IBRE, instituto responsável pelo levantamento. Notícias relacionadas: Mercado eleva previsão de inflação e reduz a de crescimento econômico. Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%. O IGP-M é composto por três índices e sintetiza o impacto deles na inflação. O Índice de Preços ao Produtor Amplo (IPA), voltado para as cadeias produtivas, teve queda de 1,62%, em novembro, para 0,37%, em dezembro. Quando analisado somente o grupo de bens intermediários, que são produtos que empresas produzem para outras empresas, como componentes eletrônicos, autopeças ou produtos químicos, houve aumento de 0,85%, em novembro, para 1,77%, em dezembro. A queda mais significativa ao analisar o setor produtivo foi registrada nas matérias-primas brutas (-0,94%). Em novembro, a oscilação de preços nesse item registrou aumento de 2,82%. >> Siga o canal da Agência Brasil no WhatsApp O segundo indicador utilizado é o Índice de Preços ao Consumidor (IPC), que teve alta de 0,74% em dezembro. Em novembro, havia ficado em 0,39%. O item que variou mais dentro das despesas avaliadas foi a habitação, que passou de -0,09%, em novembro, para 1,31%, em dezembro. Também houve aumento em alimentação (de 1,39% para 1,63%), educação, leitura e recreação (de 0,58% para 0,83%), despesas diversas (de 0,01% para 0,05%) e transportes (de ‑0,02% para 0,01%). Em outras três classes, a variação foi menor em dezembro. Os preços em itens de saúde e cuidados pessoais passaram de aumento de 0,28%, em novembro, para alta de 0,10%, em dezembro. Para itens de vestuário, o índice passou de 0,43% para 0,22% e de comunicação, de 0,04% para 0,01%. O terceiro levantamento considerado, o Índice Nacional de Custo da Construção (INCC), subiu 0,22% em dezembro, ante 0,30%, em novembro. Enquanto os preços em materiais e equipamentos recuaram de 0,39% para 0,28%, os valores apurados para serviços tiveram alta, passando de uma queda de 0,03%, em novembro, para um aumento de 0,35%, em dezembro.",
-          "summary_pt": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T13:25:00-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-economia/igp-m-desacelera-em-dezembro-mas-fecha-2026-com-alta-de-673"
-            }
-          ]
-        },
-        {
-          "id": "855c52958bd8c93c",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONXpRWmMxQlQ1YjhQTGtoa3E4QklLUW9WVllOMVFGRU01dHlFb085YjlHXzFxQ29BNWRjeXdISE1BN3I1V1FoVl96MDA1Y0phN1I0eTZ4eEU3dW5qb2NSTmh2VzgzNFoxTkFQcDUwQ3ZFQ2JYeElpWXd6TGpPT3d1YlJKWER5dkIwcXJ3eFpfWUxOaE9mbm8zWEdnT0JjblEtNmZobGlmRQ",
-          "title": "Lula escolhe Joenia Wapichana para Ministério dos Povos Indígenas",
-          "title_pt": "Lula escolhe Joenia Wapichana para Ministério dos Povos Indígenas",
-          "summary_raw": "",
-          "summary_pt": "Lula escolhe Joenia Wapichana para Ministério dos Povos Indígenas",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T13:21:09-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "5b85f4622ad494d0",
-          "url": "https://www.poder360.com.br/poder-brasil/rio-tem-37-208-clientes-sem-luz-em-dia-de-calor-de-ate-37-c",
-          "title": "Rio tem 37.208 clientes sem luz em dia de calor de até 37 °C",
-          "title_pt": "Rio tem 37.208 clientes sem luz em dia de calor de até 37 °C",
-          "summary_raw": "Estado soma 50.500 unidades consumidoras sem energia nas áreas atendidas pela Light e pela Enel",
-          "summary_pt": "Dezenas de milhares de imóveis enfrentam interrupções no fornecimento de energia elétrica durante um período de altas temperaturas no estado.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:47:07-03:00",
-          "fetched_at": "2026-12-29T13:31:01-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "579d06995469b2f0",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MYnUxR2o0SGJIMW15UFFSYUMzVVlfY2Y5NjE2aFBLVGFTMlRVNmw4d3VFVUNNSGJ2RWUxM3I4b1J6U3RTT1pUNWRwNWpZcGcxLXZfMDBvR09IZkhUd2JxdjlrVQ",
-          "title": "Últimas Notícias de São Paulo",
-          "title_pt": "Últimas Notícias de São Paulo",
-          "summary_raw": "",
-          "summary_pt": "Últimas Notícias de São Paulo",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:43:00-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "84ffb9b54a26d2f7",
-          "url": "https://www.poder360.com.br/poder-justica/gilmar-mendes-da-15-dias-para-tc-df-justificar-penduricalhos",
-          "title": "Gilmar Mendes dá 15 dias para TC-DF justificar penduricalhos",
-          "title_pt": "Gilmar Mendes dá 15 dias para TC-DF justificar penduricalhos",
-          "summary_raw": "Ministro pediu contracheques dos últimos 3 meses e esclarecimentos sobre gratificações pagas pelo órgão e pelo MPCDF",
-          "summary_pt": "O ministro estabeleceu prazo para que o Tribunal de Contas distrital preste esclarecimentos sobre pagamentos adicionais a servidores.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:38:01-03:00",
-          "fetched_at": "2026-12-29T13:31:01-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDY1N0dBWXBVSEhtRTRrc1IzSE1WclhJb0lWeUZkVGRNdlpnLVItN3p5MjNGc3hhNFFXOUVXMVZoajlWdktFcEQwRlBCWVZNY0pLaUhreVpiVThxa3lyQU9TdzU5dXdUMHo1ZzgxYXZkVDNpRTVRcWNjdTRHYnd0OXZFN1QtWUF2TVpsZVlwTW5yR0s3UU9UN1RoeVkzUHY0TW1wNy11WjZLLVliX2JjU3hpb0VZOGFqcWktR01KSQ"
-            },
-            {
-              "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos"
-            }
-          ]
-        },
-        {
-          "id": "437884a5d908500d",
-          "url": "https://www.poder360.com.br/poder-internacional/mais-de-90-da-perda-economica-de-cuba-veio-do-proprio-regime-diz-estudo",
-          "title": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
-          "title_pt": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
-          "summary_raw": "Pesquisa analisou a situação econômica da ilha de 1959 a 1989; embargo dos EUA causou de 3,1% a 8% da diferença de renda",
-          "summary_pt": "Estudo aponta que mais de 90% das perdas econômicas de Cuba entre 1959 e 1989 decorreram de políticas internas do próprio regime.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:32:55-03:00",
-          "fetched_at": "2026-12-29T13:31:01-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "9aaa5fb09724f4c4",
-          "url": "https://www.poder360.com.br/poder-infra/veja-video-de-como-sera-construido-o-tunel-santos-guaruja-em-2027",
-          "title": "Veja vídeo de como será construído o túnel Santos-Guarujá em 2027",
-          "title_pt": "Veja vídeo de como será construído o túnel Santos-Guarujá em 2027",
-          "summary_raw": "Tarcísio de Freitas mostra animação de sistema que levará blocos prontos para o canal e fará a ligação seca entra as duas cidades paulistas",
-          "summary_pt": "Um vídeo divulgado apresenta a animação do projeto de construção do túnel imerso que fará a ligação seca entre Santos e Guarujá.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:20:22-03:00",
-          "fetched_at": "2026-12-29T13:31:01-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "7e2e2fe1fb991394",
-          "url": "https://www.bbc.com/portuguese/articles/cwe99gjpx0p3o",
-          "title": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos até 2026",
-          "title_pt": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos até 2026",
-          "summary_raw": "Todos os anos, cientistas ao redor do mundo descobrem novas espécies animais e vegetais. Quais procedimentos são necessários para determinar a identidade dos habitantes recém-descobertos do planeta Terra?",
-          "summary_pt": "Cientistas descreveram diversas novas espécies de animais e plantas ao longo do último ano, incluindo um inseto com características peculiares.",
-          "source": "BBC News Brasil",
-          "source_domain": "bbc.com",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:13:06-03:00",
-          "fetched_at": "2026-12-29T13:31:01-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "7939cfd22224eb81",
-          "url": "https://www.poder360.com.br/poder-internacional/sem-verificacao-independente-hamas-fala-em-75-000-mortos-em-gaza",
-          "title": "Sem verificação independente, Hamas fala em 75.000 mortos em Gaza",
-          "title_pt": "Sem verificação independente, Hamas fala em 75.000 mortos em Gaza",
-          "summary_raw": "Grupo extremista informa que estatística se refere a mortes causadas por operações militares; ONU diz considerar dados confiáveis",
-          "summary_pt": "Grupo extremista informa que estatística se refere a mortes causadas por operações militares; ONU diz considerar dados confiáveis",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T11:32:02-03:00",
-          "fetched_at": "2026-12-29T13:31:01-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -510,6 +518,91 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "1f666f3afdbc03ab",
+          "url": "https://startups.com.br/coluna/construi-meu-proprio-trello-com-ia-e-dai",
+          "title": "Construí meu próprio Trello com IA. E daí?",
+          "title_pt": "Construí meu próprio Trello com IA. E daí?",
+          "summary_raw": "Construir ficou barato. Ser escolhido ficou caro | Foto: divulgação A barreira de língua entre o founder e a máquina caiu. O que ficou escasso foi outra coisa. Leia mais na coluna de João Gonçalves.",
+          "summary_pt": "A queda nas barreiras técnicas facilitou a criação de softwares, mas aumentou a competição no mercado.",
+          "source": "Startups",
+          "source_domain": "startups.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:25:00-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "4b9fe486967d753e",
+          "url": "https://neofeed.com.br/negocios/diesel-subsidiado-estica-por-enquanto-o-ganho-de-petrobras-e-distribuidoras",
+          "title": "Diesel subsidiado estica (por enquanto) o ganho de Petrobras e distribuidoras",
+          "title_pt": "Diesel subsidiado estica (por enquanto) o ganho de Petrobras e distribuidoras",
+          "summary_raw": "A prorrogação do subsídio ao diesel pelo governo federal pode prolongar o ciclo de margens elevadas das distribuidoras de combustíveis e favorecer a rentabilidade das operações de refino da Petrobras no início de 2027. A perspectiva de retirada gradual do benefício, contudo, traz novos desafios para o setor, segundo análises do BTG Pactual, da XP […]",
+          "summary_pt": "A prorrogação do subsídio ao combustível favorece a rentabilidade de refinarias e distribuidoras.",
+          "source": "NeoFeed",
+          "source_domain": "neofeed.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:13:10-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "447cdc261ec80d37",
+          "url": "https://neofeed.com.br/negocios/vitima-da-propria-criacao-google-e-alvo-de-roubo-de-dados-da-plataforma-de-ia-gemini",
+          "title": "Vítima da própria criação: Google é alvo de roubo de dados da plataforma de IA Gemini",
+          "title_pt": "Vítima da própria criação: Google é alvo de roubo de dados da plataforma de IA Gemini",
+          "summary_raw": "A gigante americana de tecnologia Alphabet, dona do Google, revelou, na terça-feira, 29 de dezembro, que um hacker roubou o código de software de dois dos modelos de inteligência artificial (IA) disponíveis pela plataforma, o Gemini 4 Hydrogen e o Gemini 4 Carbon. Segundo especialistas, é o primeiro roubo de tecnologia de IA de uma […]",
+          "summary_pt": "A Alphabet informou que códigos de software de modelos da plataforma de IA Gemini foram roubados por um hacker.",
+          "source": "NeoFeed",
+          "source_domain": "neofeed.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:44:08-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "dc8ceff276f39893",
+          "url": "https://startups.com.br/negocios/cade-arquiva-inquerito-contra-ifood-sobre-vale-refeicao-em-meio-a-analise-da-caju",
+          "title": "Cade arquiva inquérito contra iFood sobre vale-refeição em meio à análise da Caju",
+          "title_pt": "Cade arquiva inquérito contra iFood sobre vale-refeição em meio à análise da Caju",
+          "summary_raw": "iFood (Crédito: Miguel Lagoa / Shutterstock.com) Superintendência-Geral não viu indícios suficientes de infração em caso aberto em 2022 a partir de denúncia da ABBT, que reúne Ticket, Alelo, VR e Pluxee",
+          "summary_pt": "O Cade arquivou inquérito contra o iFood sobre vale-refeição aberto em 2022. A superintendência não encontrou indícios suficientes de infração.",
+          "source": "Startups",
+          "source_domain": "startups.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:43:06-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "a2777aa4d167fc29",
+          "url": "https://mercadoeconsumo.com.br/29/12/2026/meios-de-pagamento/transacoes-no-natal-de-2026-avancam-5-e-movimentam-r-515-bilhoes",
+          "title": "Transações no Natal de 2026 avançam 5% e movimentam R$ 51,5 bilhões",
+          "title_pt": "Transações no Natal de 2026 avançam 5% e movimentam R$ 51,5 bilhões",
+          "summary_raw": "As vendas no Natal de 2026 movimentaram R$ 51,5 bilhões, alta de 6%, segundo dados da Fiserv Index. Entre 19 e 27 de dezembro, foram registradas 453,6 milhões de transações, 5% a mais que no mesmo período de 2025. Os dados foram colhidos a partir das movimentações registradas em 86% dos Top 100 varejistas do […]",
+          "summary_pt": "As vendas no Natal de 2026 movimentaram R$ 51,5 bilhões, alta de 6%, segundo dados da Fiserv Index. Entre 19 e 27 de dezembro, foram registradas 453,6 milhões de transações, 5% a…",
+          "source": "Mercado & Consumo",
+          "source_domain": "mercadoeconsumo.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:58:34-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
         {
           "id": "3d88e705c3dadf3f",
           "url": "https://startups.com.br/pesquisas/85-das-startups-brasileiras-usam-ia-e-76-querem-vender-para-setor-publico",
@@ -849,91 +942,6 @@
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "547828390db836b4",
-          "url": "https://mercadoeconsumo.com.br/28/12/2026/tecnologia/assistentes-de-ia-ja-auxiliam-mais-de-20-dos-brasileiros-na-compra-de-produtos-de-beleza",
-          "title": "Assistentes de IA já auxiliam mais de 20% dos brasileiros na compra de produtos de beleza",
-          "title_pt": "Assistentes de IA já auxiliam mais de 20% dos brasileiros na compra de produtos de beleza",
-          "summary_raw": "A Inteligência Artificial (IA) já influencia a jornada de compra no setor de beleza, com mais de 20% dos brasileiros recorrendo a assistentes virtuais para pesquisar ou escolher produtos, segundo o estudo Branding Brasil Segmentos Beleza e Cuidados Pessoais, do Valometry em parceria com o Brazil Panels. A pesquisa também aponta que 61% dos brasileiros […]",
-          "summary_pt": "A Inteligência Artificial (IA) já influencia a jornada de compra no setor de beleza, com mais de 20% dos brasileiros recorrendo a assistentes virtuais para pesquisar ou escolher…",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:20:23-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "3865dc8e891e896f",
-          "url": "https://startups.com.br/coluna/maldades-tributarias-de-fim-de-ano-o-amargo-presente-de-natal-ao-empresariado",
-          "title": "Maldades tributárias de fim de ano: o amargo presente de Natal ao empresariado",
-          "title_pt": "Maldades tributárias de fim de ano: o amargo presente de Natal ao empresariado",
-          "summary_raw": "Fim do ano chega com presentes indesejados para o empresariado | Foto: divulgação Novo aumento do lucro presumido, Cide-Digital sobre marketplaces, adiamento da reforma tributária e a disputa sobre o “imposto sobre imposto”",
-          "summary_pt": "O final do ano traz novas medidas fiscais e tributárias que geram preocupações e críticas do setor empresarial.",
-          "source": "Startups",
-          "source_domain": "startups.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:09:00-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "f1d4b40623de6033",
-          "url": "https://mercadoeconsumo.com.br/28/12/2026/ecommerce/vendas-do-e-commerce-devem-crescer-145-em-dezembro-e-atingir-r-398-bilhoes",
-          "title": "Vendas do e-commerce devem crescer 14,5% em dezembro e atingir R$ 39,8 bilhões",
-          "title_pt": "Vendas do e-commerce devem crescer 14,5% em dezembro e atingir R$ 39,8 bilhões",
-          "summary_raw": "O e-commerce brasileiro deve movimentar R$ 39,8 bilhões em dezembro, segundo maior faturamento mensal do setor em 2026, com crescimento de 14,5% em relação ao mesmo mês de 2025. Os números fazem parte de uma projeção da Confi com base na plataforma Neotrust, em parceria com o E-Commerce Brasil. O resultado fica atrás apenas do […]",
-          "summary_pt": "O e-commerce brasileiro deve movimentar R$ 39,8 bilhões em dezembro, segundo maior faturamento mensal do setor em 2026, com crescimento de 14,5% em relação ao mesmo mês de 2025.",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:59:40-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "c6ed8a3fdae50b50",
-          "url": "https://mercadoeconsumo.com.br/28/12/2026/noticias/magalu-negocia-venda-de-participacao-minoritaria-a-grupo-chines-diz-jornal-acoes-sobem",
-          "title": "Magalu negocia venda de participação minoritária a grupo chinês, diz jornal; ações sobem",
-          "title_pt": "Magalu negocia venda de participação minoritária a grupo chinês, diz jornal; ações sobem",
-          "summary_raw": "O Magazine Luiza (MGLU3) estaria negociando a entrada da gigante chinesa do comércio eletrônico JD.com em sua estrutura acionária, por meio da venda de uma participação minoritária. A informação foi divulgada nesta segunda-feira, 28, no portal do jornal Valor Econômico, com exclusividade. O site traz a notícia citando fontes próximas às negociações. Até o momento, […]",
-          "summary_pt": "Empresa brasileira negocia a venda de fatia minoritária para grupo asiático, segundo reportagem.",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:42:38-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "4004a5ca8f42309e",
-          "url": "https://neofeed.com.br/negocios/bancos-estatais-da-china-elevam-muralha-contra-ataques-ciberneticos",
-          "title": "Bancos estatais da China elevam “muralha” contra ataques cibernéticos",
-          "title_pt": "Bancos estatais da China elevam “muralha” contra ataques cibernéticos",
-          "summary_raw": "Segurança cibernética será o termo-chave para o setor financeiro chinês em 2027. Banco Industrial e Comercial da China, Banco Agrícola da China e Banco de Construção da China, três dos principais bancos estatais do país, vão aumentar seus orçamentos para ações de defesa contra os ataques virtuais assistidos por inteligência artificial (IA). Os planos, revelados […]",
-          "summary_pt": "Principais instituições financeiras estatais da China planejam ampliar orçamentos para cibersegurança.",
-          "source": "NeoFeed",
-          "source_domain": "neofeed.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-28T15:17:25-03:00",
-          "fetched_at": "2026-12-28T15:30:35-03:00",
-          "boosted": true,
-          "ai_processed": true
         }
       ]
     },
@@ -943,6 +951,175 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "e8821464d23a167e",
+          "url": "https://www.infomoney.com.br/politica/lula-escolhe-marco-aurelio-de-carvalho-para-o-ministerio-da-justica-dizem-jornais",
+          "title": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça, dizem jornais",
+          "title_pt": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça, dizem jornais",
+          "summary_raw": "Advogado defende reforma do Judiciário e mandatos de 12 anos para ministros do STF e do STJ",
+          "summary_pt": "O advogado cotado para o ministério defende mudanças estruturais e mandatos fixos nos tribunais superiores.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:16:39-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "d97d368ed4a97cb6",
+          "url": "https://www.seudinheiro.com/2026/internacional/cuba-brasil-e-outros-paises-defendem-fim-de-embargo-durante-reuniao-de-emergencia-da-onu-apos-ataque-norte-americano-mlem",
+          "title": "A posição de Brasil, China, Argentina e de outros países na reunião de emergência da ONU após ataque dos EUA a Cuba",
+          "title_pt": "A posição de Brasil, China, Argentina e de outros países na reunião de emergência da ONU após ataque dos EUA a Cuba",
+          "summary_raw": "O encontro foi marcado por uma divisão clara entre os líderes que estiveram no encontro; confira o posicionamento de cada um deles",
+          "summary_pt": "A reunião extraordinária evidenciou divergências entre as nações presentes diante da situação em Cuba.",
+          "source": "Seu Dinheiro",
+          "source_domain": "seudinheiro.com",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:53:24-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "InfoMoney",
+              "url": "https://www.infomoney.com.br/mundo/ficcao-brasil-contesta-na-onu-justificativa-dos-eua-para-ataque-a-cuba"
+            },
+            {
+              "name": "Bloomberg Línea Brasil",
+              "url": "https://www.bloomberglinea.com.br/internacional/o-que-esperar-da-china-e-da-russia-apos-o-ataque-aereo-dos-eua-a-cuba"
+            }
+          ]
+        },
+        {
+          "id": "d3091228dc4e9fbd",
+          "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo",
+          "title": "Banco do Brasil (BBAS3): ações sobem mais de 3% com anúncio de novo CEO",
+          "title_pt": "Banco do Brasil (BBAS3): ações sobem mais de 3% com anúncio de novo CEO",
+          "summary_raw": "O banco confirmou a indicação de Rossano Maranhão para ocupar o cargo de presidente",
+          "summary_pt": "As ações do Banco do Brasil subiram mais de 3% após a confirmação da indicação de Rossano Maranhão para a presidência da instituição.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:39:37-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "8da2129c7808a03e",
+          "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo",
+          "title": "Lula indica Rossano Maranhão para presidir o BB (BBAS3) no lugar de Tarciana Medeiros",
+          "title_pt": "Lula indica Rossano Maranhão para presidir o BB (BBAS3) no lugar de Tarciana Medeiros",
+          "summary_raw": "Executivo já comandou o banco no primeiro mandato do petista; indicação ainda passará pelos órgãos de governança",
+          "summary_pt": "Executivo já comandou o banco no primeiro mandato do petista; indicação ainda passará pelos órgãos de governança",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:17:56-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Seu Dinheiro",
+              "url": "https://www.seudinheiro.com/2026/empresas/acao-do-banco-do-brasil-bbas3-sobe-com-noticia-sobre-troca-no-comando-mas-ainda-tem-um-longo-caminho-pela-frente-mazv"
+            }
+          ]
+        },
+        {
+          "id": "bba56755caa00c5d",
+          "url": "https://www.infomoney.com.br/economia/governo-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-tesouro",
+          "title": "Governo deve fechar 2026 com déficit primário de até 0,5% do PIB, diz Tesouro",
+          "title_pt": "Governo deve fechar 2026 com déficit primário de até 0,5% do PIB, diz Tesouro",
+          "summary_raw": "Daniel Leal afirma que a meta fiscal será cumprida mesmo com rombo projetado, já que algumas despesas ficam fora do cálculo",
+          "summary_pt": "Daniel Leal afirma que a meta fiscal será cumprida mesmo com rombo projetado, já que algumas despesas ficam fora do cálculo",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:57:37-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "d2cda02439b23e71",
+          "url": "https://www.infomoney.com.br/brasil/quatro-caixas-sem-identificacao-surgem-em-praia-de-natal-e-intrigam-moradores",
+          "title": "Quatro caixas sem identificação surgem em praia de Natal e intrigam moradores",
+          "title_pt": "Quatro caixas sem identificação surgem em praia de Natal e intrigam moradores",
+          "summary_raw": "Capitania dos Portos afirma que os objetos são partes de embarcação encalhada que se desprenderam; estrutura servia para armazenar pescado",
+          "summary_pt": "Capitania dos Portos afirma que os objetos são partes de embarcação encalhada que se desprenderam; estrutura servia para armazenar pescado",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:46:19-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "645e9d86433adbd3",
+          "url": "https://www.infomoney.com.br/politica/alcolumbre-aprova-alta-de-quase-90-no-auxilio-moradia-dos-senadores-a-partir-de-2027",
+          "title": "Alcolumbre aprova alta de quase 90% no auxílio-moradia dos senadores a partir de 2027",
+          "title_pt": "Alcolumbre aprova alta de quase 90% no auxílio-moradia dos senadores a partir de 2027",
+          "summary_raw": "Cota parlamentar também sobe 7,35%; medidas devem gerar gasto extra de R$ 3,2 milhões no ano que vem, segundo estimativa",
+          "summary_pt": "Cota parlamentar também sobe 7,35%; medidas devem gerar gasto extra de R$ 3,2 milhões no ano que vem, segundo estimativa",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:42:56-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "a0155454a4acf366",
+          "url": "https://www.infomoney.com.br/politica/ex-presidente-jose-sarney-se-mantem-estavel-e-pode-deixar-a-uti-diz-assessoria",
+          "title": "Ex-presidente José Sarney se mantém estável e pode deixar a UTI, diz assessoria",
+          "title_pt": "Ex-presidente José Sarney se mantém estável e pode deixar a UTI, diz assessoria",
+          "summary_raw": "Ex-presidente, de 96 anos, conversa, faz fisioterapia e se alimenta bem; ele foi transferido de São Luís para São Paulo por UTI aérea",
+          "summary_pt": "Ex-presidente, de 96 anos, conversa, faz fisioterapia e se alimenta bem; ele foi transferido de São Luís para São Paulo por UTI aérea",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:40:53-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "96bf5e44b9a76340",
+          "url": "https://www.infomoney.com.br/politica/oab-apoia-proposta-de-fachin-para-limitar-decisoes-monocraticas-no-stf",
+          "title": "OAB apoia proposta de Fachin para limitar decisões monocráticas no STF",
+          "title_pt": "OAB apoia proposta de Fachin para limitar decisões monocráticas no STF",
+          "summary_raw": "Ordem cita reforma do Judiciário e projeto aprovado pelo Senado; Gilmar Mendes também propôs restrição após embate entre Dino e Fux",
+          "summary_pt": "Ordem cita reforma do Judiciário e projeto aprovado pelo Senado; Gilmar Mendes também propôs restrição após embate entre Dino e Fux",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:39:36-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
         {
           "id": "4c1006943bbc207d",
           "url": "https://www.infomoney.com.br/brasil/mpf-ve-riscos-em-pl-que-pune-bancos-por-discriminar-politicos",
@@ -959,33 +1136,6 @@
           "fetched_at": "2026-12-29T15:30:39-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "31b8894f4c6f6001",
-          "url": "https://www.infomoney.com.br/mundo/ficcao-brasil-contesta-na-onu-justificativa-dos-eua-para-ataque-a-cuba",
-          "title": "“Ficção”: Brasil contesta na ONU justificativa dos EUA para ataque a Cuba",
-          "title_pt": "“Ficção”: Brasil contesta na ONU justificativa dos EUA para ataque a Cuba",
-          "summary_raw": "Reunião de emergência foi pedida por Cuba após bombardeio de instalação militar em Havana ordenado por Donald Trump",
-          "summary_pt": "O Brasil criticou na ONU os argumentos norte-americanos para o bombardeio em Havana. A reunião de emergência ocorreu após ordem de ataque emitida por Donald Trump.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T15:14:39-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Bloomberg Línea Brasil",
-              "url": "https://www.bloomberglinea.com.br/internacional/o-que-esperar-da-china-e-da-russia-apos-o-ataque-aereo-dos-eua-a-cuba"
-            },
-            {
-              "name": "Seu Dinheiro",
-              "url": "https://www.seudinheiro.com/2026/internacional/reacao-em-duas-frentes-as-cartas-do-brasil-e-de-lula-sobre-o-ataque-dos-eua-a-cuba-ccgg"
-            }
-          ]
         },
         {
           "id": "60b94539edb21fb8",
@@ -1056,23 +1206,6 @@
           "ai_processed": false
         },
         {
-          "id": "eef60bf5372b8bda",
-          "url": "https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro",
-          "title": "Governo central tem déficit primário de R$ 9,06 bilhões em novembro",
-          "title_pt": "Governo central tem déficit primário de R$ 9,06 bilhões em novembro",
-          "summary_raw": "Resultado ficou próximo do esperado pelo mercado e é menor que o rombo de R$ 20,15 bilhões registrado em novembro de 2025, informou o Tesouro",
-          "summary_pt": "Resultado ficou próximo do esperado pelo mercado e é menor que o rombo de R$ 20,15 bilhões registrado em novembro de 2025, informou o Tesouro",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T14:48:41-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
           "id": "7f01060529c69fa1",
           "url": "https://www.infomoney.com.br/mundo/russia-e-ucrania-trocarao-mais-1-400-prisioneiros-de-guerra-em-30-e-31-de-dezembro",
           "title": "Rússia e Ucrânia trocarão mais 1.400 prisioneiros de guerra em 30 e 31 de dezembro",
@@ -1105,29 +1238,6 @@
           "fetched_at": "2026-12-29T15:30:39-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "e1b000b6b3a150de",
-          "url": "https://www.seudinheiro.com/2026/empresas/acao-do-banco-do-brasil-bbas3-sobe-com-noticia-sobre-troca-no-comando-mas-ainda-tem-um-longo-caminho-pela-frente-mazv",
-          "title": "Ação do Banco do Brasil (BBAS3) ganha tração após notícia da saída de Tarciana Medeiros do comando",
-          "title_pt": "Ação do Banco do Brasil (BBAS3) ganha tração após notícia da saída de Tarciana Medeiros do comando",
-          "summary_raw": "Segundo a Folha de S.Paulo, Lula já comunicou a mudança de comando a Tarciana Medeiros; papel sobe nesta terça, mas segue longe da máxima do último ano",
-          "summary_pt": "Segundo a Folha de S.Paulo, Lula já comunicou a mudança de comando a Tarciana Medeiros; papel sobe nesta terça, mas segue longe da máxima do último ano",
-          "source": "Seu Dinheiro",
-          "source_domain": "seudinheiro.com",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T13:36:37-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "InfoMoney",
-              "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo"
-            }
-          ]
         },
         {
           "id": "c4077ac12af4ef20",
@@ -1281,108 +1391,6 @@
           "fetched_at": "2026-12-29T13:31:01-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "ed31af5b6fe43e5b",
-          "url": "https://www.infomoney.com.br/brasil/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim-no-rj",
-          "title": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim no RJ",
-          "title_pt": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim no RJ",
-          "summary_raw": "Vendedor foi acusado de tentar enganar turista filipino na Praia de Copacabana",
-          "summary_pt": "A Justiça decretou a prisão de um vendedor acusado de tentar cobrar R$ 80 mil por amendoim de um turista filipino na Praia de Copacabana, no Rio de Janeiro.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T11:25:24-03:00",
-          "fetched_at": "2026-12-29T11:30:57-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "57bf4e3d37acd965",
-          "url": "https://www.bloomberglinea.com.br/brasil/desemprego-recua-a-5-em-novembro-e-mantem-pressao-sobre-o-bc-no-combate-a-inflacao",
-          "title": "Desemprego recua a 5% em novembro e mantém pressão sobre o BC no combate à inflação",
-          "title_pt": "Desemprego recua a 5% em novembro e mantém pressão sobre o BC no combate à inflação",
-          "summary_raw": "Taxa do trimestre encerrado em novembro ficou em linha com o consenso da Bloomberg; renda recorde sustenta o consumo e pressiona os preços de serviços, enquanto economistas preveem alta do desemprego em 2027",
-          "summary_pt": "A taxa de desemprego recuou para 5% em novembro, mantendo pressão sobre o Banco Central no combate à inflação devido ao consumo sustentado pela renda recorde.",
-          "source": "Bloomberg Línea Brasil",
-          "source_domain": "bloomberglinea.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T11:23:22-03:00",
-          "fetched_at": "2026-12-29T11:30:57-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "51461f1397a694a1",
-          "url": "https://www.infomoney.com.br/brasil/anvisa-determina-recolhimento-de-lote-de-agua-indaia",
-          "title": "Anvisa determina recolhimento de lote de água Indaiá",
-          "title_pt": "Anvisa determina recolhimento de lote de água Indaiá",
-          "summary_raw": "A medida está publicada no Diário Oficial da União desta terça-feira",
-          "summary_pt": "A Anvisa determinou o recolhimento de um lote específico da água Indaiá. A medida foi publicada no Diário Oficial da União.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T11:23:00-03:00",
-          "fetched_at": "2026-12-29T11:30:57-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "9e89db2313c29a48",
-          "url": "https://www.infomoney.com.br/economia/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro",
-          "title": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
-          "title_pt": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
-          "summary_raw": "Benefício tributário deve cair de R$ 0,89 para R$ 0,79 por litro, segundo fonte da área econômica ouvida pela Reuters",
-          "summary_pt": "O governo planeja retirar gradualmente o subsídio à gasolina a partir de janeiro. O benefício tributário deve sofrer redução por litro, segundo fontes.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T11:18:31-03:00",
-          "fetched_at": "2026-12-29T11:30:57-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "acd94f65568e0a9f",
-          "url": "https://www.infomoney.com.br/business/global/conheca-o-imperio-secreto-dos-militares-que-controla-ate-70-da-economia-de-cuba",
-          "title": "Conheça o império secreto dos militares que controla até 70% da economia de Cuba",
-          "title_pt": "Conheça o império secreto dos militares que controla até 70% da economia de Cuba",
-          "summary_raw": "Conglomerado controla hotéis, bancos, portos e supermercados e pode ter papel decisivo no futuro da ilha em meio à pressão dos Estados Unidos",
-          "summary_pt": "Conglomerado militar em Cuba controla hotéis, bancos, portos e supermercados, detendo grande parte da economia da ilha em meio à pressão dos Estados Unidos.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T11:10:17-03:00",
-          "fetched_at": "2026-12-29T11:30:57-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "87ace91194c75210",
-          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-sobem-em-sintonia-com-alta-dos-rendimentos-dos-treasuries",
-          "title": "Taxas dos DIs sobem em sintonia com alta dos rendimentos dos Treasuries",
-          "title_pt": "Taxas dos DIs sobem em sintonia com alta dos rendimentos dos Treasuries",
-          "summary_raw": "Investidores globais demonstraram aversão a ativos de maior ​risco após os EUA atingirem alvos militares em Havana",
-          "summary_pt": "As taxas dos DIs avançaram acompanhando o exterior. O movimento ocorreu após investidores reduzirem exposição a risco após ações militares nos EUA.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T10:52:49-03:00",
-          "fetched_at": "2026-12-29T11:30:57-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -1392,6 +1400,125 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "7864d94a60e47af6",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcVR4RDNkZENsLXVjNEgyTVZXaE4wR2JWZ2VaSGxDcmZ4TEEwb085d2N3Z2swb3dGTk9NNHkyUlBWZ0hlRndFR0p5eU0xSXhPeDF3ZlNNdjBRbTRwRVlsSUtvai1SS1oyUGI5bmxra2g4c2p3c1p3aGZzWkRKa3NvdjdLUDFpWUVuTHVzaUhuODFETnlodHBWV29lSQ",
+          "title": "TCL lança TV gigante de 115 polegadas com brilho de 10.000 nits",
+          "title_pt": "TCL lança TV gigante de 115 polegadas com brilho de 10.000 nits",
+          "summary_raw": "",
+          "summary_pt": "A nova televisão de grandes dimensões apresenta alta potência de brilho.",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:20:07-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "7fa201769c60e771",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0MxZGFITkZDUkN2c3JWVG1CQ1RXaUt3UHlpdkVycDgtdnRkalNidmo1UTRsQ2o0ZmlpYm45c01wWVdzbkVuekk1NWxvME1qV1pUUXZrNXBpTVY3UFZGRklMc1BDYTRrR2ZtYkVTa0lMNDZ5SkpZMXZSaENLMzBxcXF2dVZSbHhwc1YzTXVHcmNKTGYzQ1lJbDMwRXo0cFU4VFVUVTdfclNHQzNGOVpFVTVOeEhsSzhYR0dKeg",
+          "title": "Google testa modo offline no Gemini para conversar com IA sem internet",
+          "title_pt": "Google testa modo offline no Gemini para conversar com IA sem internet",
+          "summary_raw": "",
+          "summary_pt": "A ferramenta de inteligência artificial passa a ser testada sem a necessidade de conexão com a internet.",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:03:00-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "922ca8bc650ffa93",
+          "url": "https://tecnoblog.net/guias/melhor-monitor-alienware",
+          "title": "Melhor monitor Alienware em 2027: qual modelo escolher?",
+          "title_pt": "Melhor monitor Alienware em 2027: qual modelo escolher?",
+          "summary_raw": "Guia reúne monitores Alienware do Full HD ao 4K, com painel IPS, VA ou OLED; descubra qual é o modelo ideal para você Melhor monitor Alienware em 2027: qual modelo escolher?",
+          "summary_pt": "Guia compara monitores Alienware disponíveis em resoluções de Full HD a 4K. O material auxilia na escolha do modelo ideal com painéis variados.",
+          "source": "Tecnoblog",
+          "source_domain": "tecnoblog.net",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:47:47-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "b5e0513bb757814a",
+          "url": "https://tecnoblog.net/noticias/onda-de-golpes-usa-o-nome-da-nio-e-vivo-para-cobrar-dividas-falsas",
+          "title": "Onda de golpes usa nome da Nio e Vivo para cobrar “dívidas” falsas",
+          "title_pt": "Onda de golpes usa nome da Nio e Vivo para cobrar “dívidas” falsas",
+          "summary_raw": "Mensagens ameaçam cortar serviço e até bloquear o CPF. Clientes da TIM também tiveram problemas no começo do mês. Onda de golpes usa nome da Nio e Vivo para cobrar “dívidas” falsas",
+          "summary_pt": "Criminosos usam nomes de empresas de telecomunicação para aplicar golpes de cobrança falsa. As mensagens ameaçam corte de serviços e bloqueio de CPF.",
+          "source": "Tecnoblog",
+          "source_domain": "tecnoblog.net",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:33:22-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "fc5ecba955fc2fcc",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORUNGeUxsWkNuQlNhZk5yT1pSQ3hVWlN0dXFUYW5FWWVPNU5Nd2QwdkttN3VwUF9iRmgtNktsSTFUOGJHdFZ2YWl5T3VHeWRKWjg0Z3NfS1ZaVkJsNlJoYl8tUGVWVHgweENreHRrVDkzYlRxUkNnd3o4ZS1xd3RCcmdRdjRDUHU1UmNR",
+          "title": "6G avança com novo teste de internet ultrarrápida",
+          "title_pt": "6G avança com novo teste de internet ultrarrápida",
+          "summary_raw": "",
+          "summary_pt": "A tecnologia de rede 6G registrou novos avanços após testes bem-sucedidos de conexão ultrarrápida.",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:32:20-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "b69331f16027bca1",
+          "url": "https://tecnoblog.net/noticias/arte-com-ia-e-onda-de-calor-afinal-o-que-uma-coisa-tem-a-ver-com-a-outra",
+          "title": "Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
+          "title_pt": "Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
+          "summary_raw": "Popularização da inteligência artificial aumenta demanda por processamento. Brasil tem 535 data centers em operação. Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
+          "summary_pt": "Popularização da inteligência artificial aumenta demanda por processamento. Brasil tem 535 data centers em operação.",
+          "source": "Tecnoblog",
+          "source_domain": "tecnoblog.net",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T16:27:48-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "27e4ed42ccaa5859",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmxYbFN0NC1iaC10c25MbGE3clRpWWdfRDd1ejg4WnhuM3FhdHIzRHlNQmVJUEZGeUtIZ3BpX3BIRmh4U3RTSEtSaGpJNGpESk92ajJtNXRDeFB3eU5Wb25aWHJTbU11Y2ZuU29VbFAzUS15WXVYSHYwQjhDbzZMQXlnM3VyWks3SnBDN3N4amZFVVBaM2xIWUplbDExMUk",
+          "title": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
+          "title_pt": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
+          "summary_raw": "",
+          "summary_pt": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:32:00-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
         {
           "id": "c9021afd68f575c5",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVZQLUttYUxULTVaZ3ctODVKZHJoRWM0ZzI5ck45ZExoRUFFRWJlNEw5WkotRWswQlFoaThGZ2JrWHlkYkotRzROa0hHUGFkeEx2SDFMeGZQUUZnQ2czZkRMbEx2LThFUmdWdDEtTGtrbzZnZTFTRG56cTFNTVRjbWlsY3RoYzZ2MGNJWEYwdHk1RjZvWXYzZ08talo2S0ZBS19oTFV0VWhDc0VH",
@@ -1511,6 +1638,14 @@
             {
               "name": "Estado de Minas",
               "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNRlE1aURTcThjdS1DeWV1ZURmSDliTTc3THpJczFNVG9kUnY0SkxzMnJMYXpiWkJCc0ZYbWMtSnVUbUNSZjZXaElpZUFvdld0bWRqc09kMFUtU3FGS1MtaC1DS2h1SjZrSXBuVzF2QkhfLUpZb2RUYUlxR25BbmdCY1FPellVWk5BVnA5TWV6V3ZpLU9RcWZiRG0yVjQ1U2hCZF8tYzhkdGhORzduUW5iUmVZbDlvc1d3RU4zNUNGb2VSSWRmQnNfT0lyeDZ5QkRaSVZBSm9jeF84ZEZzTEV3RVJ2SU11S1dLckprVFhYVjk3UllEbmswWnM1ZDJJQ09KZnA4MFdYdXJHYlJtc0FOMkVNZXgyNmMwak5LTHpUX2RIMzVpTER5MnJfQkRJUdIBswJBVV95cUxNY05xeWpiX3NHQnJmS1VDMkczMVJ6dGcxaFRheDFWMDQ4Y1VjbDhaOXloUEM4a3czWktMU2V2TmFvcGVLazBrOHF4ZmNEeFUyRVUxVXAxMTFpX081LXJQM0hBd1pmc3ZITHZlcVNyRHBFM19WLTZTcUZ4a0tnOTBpSXZaRDJPd21RQlBSSWVhT2FGbGtKVHBKSWVGV3hSV3Zyc091M0pyWFl0a0Q3c0NpNmVoZFgxWmwyVm5TNFQ1UUJfVUdnNktmTTRLVHk5YUlXRjEza08wZ3Z1NkowM19aaHNBYi1RWmU5MjlJLU5OZDhmTm1OY2padnRCUndxMkFGSWxod3JuNVNVQ0VyVUJiRnh6WUUxeVF4alg2UUI1R19RTmNGaXF3WFZyUG1Ya0Y2eFdJ"
+            },
+            {
+              "name": "Vero Notícias",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHJfd2NleXNvYWdRVVlXRVFic1JrT1VGYnI4ZWttWWR1UUpEYy1IczdSMGowYnZDeTJqWldYdnBVVXJuXzJKaVlEZ2xuNjYwdzd4bklRNHNtcEV5LVVGMnFkRFc2c2g3ay1FXzdqcjJNRVlTaUFlOF9TMVNSbVlBOVpjM19Tb09uTG5KaTdiUHhZYlhSd0pLSkh2VUg3YVYySzFfa3FR"
+            },
+            {
+              "name": "G1",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQVdQME9WcTA0YXloUS1IUHRyalNtQl81eDFqbEFndWRpYVFCZnF1VlF6MW5WaUc3N3JvUXY5MFVGZWUwd3E1WjRyczFNSk9vTHpkWmJQZXNxcUxfdklYRlFtUVM3eTkzTEt6bl80ZUxmUEg1TFBKdmhyYzBvTzV4bHJrak9XWldIcEt0NEc0UkxUOEc2aDRwLWE0THY1ODQ1WVg4Z3BDYmdsdS1jSV82TWJTcUNzWUx5QU5PVGZLTmIweXNkQ1NyZFNuTDlBQzhwcERMOUM0Snk2NUlrQWhMVmRxOUfSAfMBQVVfeXFMUEZjaTVOMWM0dlpyRk5MYzhaNEVOam9tV2lKOEdRODV0cUl4UEVYVWtTaTNseUtfVzRKcGprR0Y1dzZyOEJPNmo5MG52SWNaU2psLVg2NW5BanE4VjZkMjA0dDhKWFhKUEc3WHU0WlA1UzE5OGJTX25QVm45cmRVVURsdkZjM2ZILWNLcFdaR21KN21STGQ5b3VmYXV6cUtiVWJsNHo3Zi12UnA5WnZGRmhqMzhpcTVfNmRJc3dyS3UxS3dIZXpNR3I0UHBGQUx0dTNSVDNUR0w0UEJIamswVi1YRFktdHRCXzNyYmRKUjJNbG9R"
             }
           ]
         },
@@ -1590,7 +1725,7 @@
           "related_sources": [
             {
               "name": "Canaltech",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVGllNjMtLWNMVm85RENRTTc3anpicVZLN09fMDhRZk5JeUZnNkttdE5YWmw4N1BDZEdpQmdXUXhtRldCaHZJYm0zNFlCUjZiUU5WUEpxVDYtNmNNS3hGeWRkbTNvd0NPNlh6VEhwcFVEcTFYWGRpdzNJeEhEX2FlS3Jidjkzd1pDZlBIOUkyYzFfT2dLSGhQYktyN3dWVjVlVHRyUzdNOXhOQlhXdDdGXw"
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFNNT3ExRmlLQzM1ZmNLZXVJaDQxamhzNjBaeEJZay12UHNONk5tNm5BcWtORnVDYW5RdEV5bVhQYld6QWFDYzNYLTFocXVKcEJ3OElYaVYxNDBDeVRZUGU4b0Qwbl9DSTNjMEthTXJ3NEdUc2VCdHo1WjJhbUFsMHFHOXhwc0RnQWJSWjdDQjdaRDVYVHh3aG1kNURRUlJsSjNiMGs3YnhPSWhHVlFiZVJrYzFaWDFVbEo4Vg"
             }
           ]
         },
@@ -1644,37 +1779,6 @@
           "fetched_at": "2026-12-29T15:30:39-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "f441c17f54fdc273",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHJfd2NleXNvYWdRVVlXRVFic1JrT1VGYnI4ZWttWWR1UUpEYy1IczdSMGowYnZDeTJqWldYdnBVVXJuXzJKaVlEZ2xuNjYwdzd4bklRNHNtcEV5LVVGMnFkRFc2c2g3ay1FXzdqcjJNRVlTaUFlOF9TMVNSbVlBOVpjM19Tb09uTG5KaTdiUHhZYlhSd0pLSkh2VUg3YVYySzFfa3FR",
-          "title": "Senado autoriza uso do “cotão” para gastos com inteligência artificial",
-          "title_pt": "Senado autoriza uso do “cotão” para gastos com inteligência artificial",
-          "summary_raw": "",
-          "summary_pt": "Senado autoriza uso do “cotão” para gastos com inteligência artificial",
-          "source": "Vero Notícias",
-          "source_domain": "veronoticias.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T13:36:20-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "G1",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQVdQME9WcTA0YXloUS1IUHRyalNtQl81eDFqbEFndWRpYVFCZnF1VlF6MW5WaUc3N3JvUXY5MFVGZWUwd3E1WjRyczFNSk9vTHpkWmJQZXNxcUxfdklYRlFtUVM3eTkzTEt6bl80ZUxmUEg1TFBKdmhyYzBvTzV4bHJrak9XWldIcEt0NEc0UkxUOEc2aDRwLWE0THY1ODQ1WVg4Z3BDYmdsdS1jSV82TWJTcUNzWUx5QU5PVGZLTmIweXNkQ1NyZFNuTDlBQzhwcERMOUM0Snk2NUlrQWhMVmRxOUfSAfMBQVVfeXFMUEZjaTVOMWM0dlpyRk5MYzhaNEVOam9tV2lKOEdRODV0cUl4UEVYVWtTaTNseUtfVzRKcGprR0Y1dzZyOEJPNmo5MG52SWNaU2psLVg2NW5BanE4VjZkMjA0dDhKWFhKUEc3WHU0WlA1UzE5OGJTX25QVm45cmRVVURsdkZjM2ZILWNLcFdaR21KN21STGQ5b3VmYXV6cUtiVWJsNHo3Zi12UnA5WnZGRmhqMzhpcTVfNmRJc3dyS3UxS3dIZXpNR3I0UHBGQUx0dTNSVDNUR0w0UEJIamswVi1YRFktdHRCXzNyYmRKUjJNbG9R"
-            },
-            {
-              "name": "Metrópoles",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXBhY0VGVW50TVJfTzgyaVN5ZFJROWdQV1dqYWlNamN5VHVDYnViaXEzU3FVRzBiTXg3N3NOdUtzR29talpFUTBZSGNwUS1wN3oyd1ZpRFptQlFBTnRfWGFOVVQ0eHN1czkxVWpMZ0RWU3dYdjZHM1hXbTFYWmZvVWtycjVaOUdxNXVfQVBpeC10YllMYnhtTFRVYWJWbEYxS3c"
-            },
-            {
-              "name": "viva.com.br",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVlpeFk0MWk4ajV6VmlPOWtYdDdFSG5NYlFDVHdDcGVxcWF0Z1RIb1kxdzQ4V2Z5eGcyeXJTajBENEdRZ0dCZXBqYmY2dk9LaTkyeHhSNUxrZnZaU1kxaHpkd293WDU0ZDJPdjRva3BKR2ZtOUx2b0dXWE9JZC04YkgyUEdvN0szQXdwd2ZaQ2Fmb2VsTHpBay1rb0pXczRMSTM2b3NHYy1LcmEwQ1lPNw"
-            }
-          ]
         },
         {
           "id": "546ba95de8ab7764",
@@ -1760,108 +1864,6 @@
           "fetched_at": "2026-12-29T13:31:01-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "573f6e9e394a129e",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDF3ams2RTFabndGQWFkbXdVeXRSQ01oQzRxNmppNmFCdzc4NWcxcTlGTUlKUjRRbm5Xd1VJQlVFbk5rR2pYUFZ6VjNQUFg1dWluenJHdnd0My1JZXpJRlo3QmJCbDRJdHg2SzM2UHpHSzdacHUxWGFHLUZYUzFEYUlxNUNWRUFVTERTd1BPZkZQVWc5dFNNWA",
-          "title": "Entrust compra a PlainID para impor limites em tempo real aos agentes de IA corporativos",
-          "title_pt": "Entrust compra a PlainID para impor limites em tempo real aos agentes de IA corporativos",
-          "summary_raw": "",
-          "summary_pt": "Entrust compra a PlainID para impor limites em tempo real aos agentes de IA corporativos",
-          "source": "Unite.AI",
-          "source_domain": "unite.ai",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:29:05-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "0eb2b3d38e46a17d",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qV2NrSWhCUmpIYnRUaDFxRUhPVUdjajdIWW52Qk5QRFhzVUhBNE0tdW8yYkx5a1lnN2RxdWdmbHU4TFV2VXF6YjAzcTZiN3hCZGxIdW14Z2Y2MmU4aVFCNVF5S3VKc3lvbVB0eVdUYWlrMWxyZGlFajJRODZKcDA",
-          "title": "liberado uso de verba senadores contratarem serviços de IA",
-          "title_pt": "liberado uso de verba senadores contratarem serviços de IA",
-          "summary_raw": "",
-          "summary_pt": "liberado uso de verba senadores contratarem serviços de IA",
-          "source": "Claudio Dantas",
-          "source_domain": "claudiodantas.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:24:22-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "38dfaf56ad7fc4e4",
-          "url": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac",
-          "title": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
-          "title_pt": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
-          "summary_raw": "Codex Cloud passa a oferecer prévias interativas de aplicativos para iPhone e iPad. ChatGPT permite testar apps para iPhone sem precisar de um Mac",
-          "summary_pt": "A ferramenta Codex Cloud, integrada ao ChatGPT, passa a permitir a visualização de prévias interativas de aplicativos móveis sem exigir um computador Mac.",
-          "source": "Tecnoblog",
-          "source_domain": "tecnoblog.net",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:19:32-03:00",
-          "fetched_at": "2026-12-29T13:31:01-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "abd27f9c161195c2",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGV6UU54YzIyY2FZWHc4bWNmd0pLQmJXMjFPOG43X1JJSzBvUDViZ0F2a2F0UVUyYjhvNUctY1VGT3R2SVRDZ002QnJ4b0g2WDBfUXhEMTgwZDlueElaX2s0R3RtNmhGT2tIWXlBbVg1Vl9rQ01aYmtBY3ppUzE3Z0lkTTZidWhoekNnQUJLNUhMR0k2al9iME9vV18tNmdLdzU4aFFJUVRael9TcEJCYXktWi1fSGtmUDNOU1FvVmdPMzB4bE1TdmRNSjhiUkhOZXdwcA",
-          "title": "Retrospectiva: confira os melhores momentos do programa Saúde em Dia em 2026",
-          "title_pt": "Retrospectiva: confira os melhores momentos do programa Saúde em Dia em 2026",
-          "summary_raw": "",
-          "summary_pt": "Retrospectiva: confira os melhores momentos do programa Saúde em Dia em 2026",
-          "source": "RFI",
-          "source_domain": "rfi.fr",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:08:20-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "4f0979301d74334a",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNXFPazJwQVJPWmYwWDlLTUdPd0VyUzhaYWc0cUY2YjVpUlAyQVRKOHVVMjNCeTBiOFgzOUViWEZBcWRGd2lnSnZyQ2o2R3h1MU5sMm9YR1J5eWp5N2FQOTdEM2pibHo3UGlrRlI5ejdTZWpJNXdwS2VjTWs4TVYyOElrZGdwTmY0d2dSRUNaYU5YcHhIc3FV",
-          "title": "Google revela roubo de código do Gemini 4 em ambiente de testes na nuvem",
-          "title_pt": "Google revela roubo de código do Gemini 4 em ambiente de testes na nuvem",
-          "summary_raw": "",
-          "summary_pt": "Google revela roubo de código do Gemini 4 em ambiente de testes na nuvem",
-          "source": "Unite.AI",
-          "source_domain": "unite.ai",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:07:04-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "8f7a81e32e19100b",
-          "url": "https://tecnoblog.net/noticias/motorola-provoca-apple-em-teaser-de-novo-celular-dobravel",
-          "title": "Motorola provoca Apple em teaser de novo celular dobrável",
-          "title_pt": "Motorola provoca Apple em teaser de novo celular dobrável",
-          "summary_raw": "Moto Razr Flex 27 é quase 8 mm mais estreito que iPhone Duo. Já homologado pela Anatel, aparelho será lançado em janeiro. Motorola provoca Apple em teaser de novo celular dobrável",
-          "summary_pt": "Moto Razr Flex 27 é quase 8 mm mais estreito que iPhone Duo. Já homologado pela Anatel, aparelho será lançado em janeiro. Motorola provoca Apple em teaser de novo celular dobrável",
-          "source": "Tecnoblog",
-          "source_domain": "tecnoblog.net",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T11:53:44-03:00",
-          "fetched_at": "2026-12-29T13:31:01-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -1871,6 +1873,71 @@
       "default_open": false,
       "retention_hours": 72,
       "items": [
+        {
+          "id": "fa1ca5ea4b514212",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakNBMV9WSmk4TS1ibm1Wb20wbEVRaHlFbUxqMWd5M3pCV0o1RTJMQjNkV2dqM1pYTnlvb1AzSWdxWFhOZ3pteFl5cUlRN3EtY2ttZUxjRnA2WDRnS2dVRkk5LWN0dU5vYzRpazJxU1BiMDJvUEpWUGhuWUQ5Z0U5b0VCalBnRWxPMTQ1cTFic2E",
+          "title": "Cálculos indicam como o telescópio Roman poderia detectar a formação de estrelas-fantasma",
+          "title_pt": "Cálculos indicam como o telescópio Roman poderia detectar a formação de estrelas-fantasma",
+          "summary_raw": "",
+          "summary_pt": "Cálculos indicam como o telescópio Roman poderia detectar a formação de estrelas-fantasma",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:50:51-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "b3ceaebfc5d1b539",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2lWWEZKN1U4aVBTWTJabU14SFo2YTgtcHZtMlU0NVdlNGVxb1BwampOS002YVBaT2ZaM3RaUEQ4cWNYSDZWN1RHeml3YVpMSkgyOHl3dmNBTzlLa2lsSzRQZldNQVRDa2ZOMmhEeUF6a1RaMjROQUV2dHYxY3ZiOEYtWE1XeGcz",
+          "title": "Chandra, XMM-Newton e Webb mostram estrelas jovens na nuvem Órion A",
+          "title_pt": "Chandra, XMM-Newton e Webb mostram estrelas jovens na nuvem Órion A",
+          "summary_raw": "",
+          "summary_pt": "Chandra, XMM-Newton e Webb mostram estrelas jovens na nuvem Órion A",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:48:00-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "d5f53f5f5cf23c06",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWM4c1QwbEtkMXhGNGhZSWc5ajNmVlVjNVRzLTlDNWYxZ3B0dmxwdW0xdXRPOWZ5cEdpdDdZVTh0WTcwOVhBM3JGRUU2STltbU1WY3BnbGpXQjBwN216YmczejdBdllDLTl5N25QMUI5UUtMNFczaE9IWGVLUTMyZm13WjZHcVdZ",
+          "title": "NASA fabrica escudo térmico da missão SkyFall, que levará três helicópteros a Marte",
+          "title_pt": "NASA fabrica escudo térmico da missão SkyFall, que levará três helicópteros a Marte",
+          "summary_raw": "",
+          "summary_pt": "NASA fabrica escudo térmico da missão SkyFall, que levará três helicópteros a Marte",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-29T15:47:27-03:00",
+          "fetched_at": "2026-12-29T17:30:36-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "AcheiUSA",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakZSS0lVVXllRVhWTDJvY2o2QTM1MXhKdWgwUlA3cm9TM1kwVUtvMWtCNHlhQmlmNFBFZkptSEgzRG0zNVZENnhyR01oVGVfa19aZzFwWVc0YmhvVkZaX2p4cVltUFNKVWZNZGpCWF90aVNNU0F0VFg3T3RueXV2QnhuM1E4QU5aRTRtN1dwX2NpOUtpckRUeGtteWs4MTN2ZnJWcW5zYTVpdw"
+            },
+            {
+              "name": "Portal Revista Kdea 360",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWZHZmdxZEF2OWs1alZYYnpoNXFONDhYcFZWSURVOHprY1MwdmIwT3ZtNmR5VzE1VnhwS3RyUXllTWhZaGN1Rlg4aXRMY05KelpHczRPd3lmVWxHUmZ1MmdNczk4S282azlCYmUxSUJfNG1EOUhRbG9NbG53eTB5UVdLYXExeW15S1lEZHVIMlZQS0xZUkZYeXc0Mnpqc0pCbEFwVGtqUmlwZw"
+            },
+            {
+              "name": "Defesa em Foco",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3RhS3JRVnpzeDc1djQyRFctN1VQOWRNMHo5SG1nVTl4M1N5Z2ZMejBXMnFxVllWNDk4TFZjV3p1dmI5WmJ5dm9QYnBRbDR6cFlrUjRCWFZWZE1aM2NGdkt5djVmdkFrMFBCUDNxNmozNzZyVjdzYXlNZ1hiRDlSR2dXX21NdGU4R1JrOS1JUmtCaW5DaVpEUUpGcUp3UWlDUURIWktfX3dQLTV0SnZvZi12cw"
+            }
+          ]
+        },
         {
           "id": "c8de073bbed1d778",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdHV1ODFUTndJQ0t3OUZ0OVZWU0dUQldtSEQxZUdDX1RuVWl2ZWpSWVlOTzN5MTNVWEVQcExOdmZZVUFhaVZ3SkhBZ2x1dzlXQ2Q1MmV4ZWpzN2Vrek1lWENpYUFhdmVPZXQxeEk5d2NlMDJIa2gzRlFsenp0QUh5Z19ocWdERU5yazFNbVE5aEJkYnppdEh3MWFOb0N2WlhQTk5YeHlGYVBiQVYwdXhoeVN6MTA1R3VYSkhoU2RQemoyYVJYLUZUcU5pX04tS1otYTBZMWVBR3A",
@@ -2081,29 +2148,6 @@
           "ai_processed": false
         },
         {
-          "id": "3f3c6e2a0b09efac",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakZSS0lVVXllRVhWTDJvY2o2QTM1MXhKdWgwUlA3cm9TM1kwVUtvMWtCNHlhQmlmNFBFZkptSEgzRG0zNVZENnhyR01oVGVfa19aZzFwWVc0YmhvVkZaX2p4cVltUFNKVWZNZGpCWF90aVNNU0F0VFg3T3RueXV2QnhuM1E4QU5aRTRtN1dwX2NpOUtpckRUeGtteWs4MTN2ZnJWcW5zYTVpdw",
-          "title": "NASA diz que futuras missões à Lua precisarão de proteção militar",
-          "title_pt": "NASA diz que futuras missões à Lua precisarão de proteção militar",
-          "summary_raw": "",
-          "summary_pt": "NASA diz que futuras missões à Lua precisarão de proteção militar",
-          "source": "AcheiUSA",
-          "source_domain": "acheiusa.com",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-29T12:12:41-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Defesa em Foco",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3RhS3JRVnpzeDc1djQyRFctN1VQOWRNMHo5SG1nVTl4M1N5Z2ZMejBXMnFxVllWNDk4TFZjV3p1dmI5WmJ5dm9QYnBRbDR6cFlrUjRCWFZWZE1aM2NGdkt5djVmdkFrMFBCUDNxNmozNzZyVjdzYXlNZ1hiRDlSR2dXX21NdGU4R1JrOS1JUmtCaW5DaVpEUUpGcUp3UWlDUURIWktfX3dQLTV0SnZvZi12cw"
-            }
-          ]
-        },
-        {
           "id": "98685e06447dfaf7",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3g1R1E4c0R5MUdGZ19XeWc2QzY1NUFZYjV4YmptSFZoejVJQ1pYS0RVV0VKTjVHRjJhOE9LMVc2TmM1ZXhBTGpEX2ktRXJURGtZTjFieXVueVBIb0FZSjV0Tlg0R3pLcjdwRGpnOW91bzBXMUctaWRJOXdZQTBtVnBWU0FVaEUxNHJCWlhZT05Xcl9saFBvdEFZdU12NkRJVjhVNQ",
           "title": "SpaceX quer até 1 milhão de satélites em órbita e astrônomos brasileiros alertam para riscos",
@@ -2206,29 +2250,6 @@
           "ai_processed": false
         },
         {
-          "id": "426415d55df60c93",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUVJpVVIyWUhvanZRNTgwSTJ1V014Y2dIRGNlSFBSTDJpbkU0c1l1SXYyZzFPR3lCNUV2emRrelBhZEd5QXJmNGw3cFFhRjI2MmJVcTdRM1l5bFotYzJRWTRiNUVKTHpWQnBWMllCSnNmcDdNalNwUU91aHZkZ3FET3lYNkNGSG5Kbmh3UFROSUY1clJU",
-          "title": "NASA planeja drones e helicópteros para preparar missões à Lua e a Marte",
-          "title_pt": "NASA planeja drones e helicópteros para preparar missões à Lua e a Marte",
-          "summary_raw": "",
-          "summary_pt": "NASA planeja drones e helicópteros para preparar missões à Lua e a Marte",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-29T11:36:52-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Portal Revista Kdea 360",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWZHZmdxZEF2OWs1alZYYnpoNXFONDhYcFZWSURVOHprY1MwdmIwT3ZtNmR5VzE1VnhwS3RyUXllTWhZaGN1Rlg4aXRMY05KelpHczRPd3lmVWxHUmZ1MmdNczk4S282azlCYmUxSUJfNG1EOUhRbG9NbG53eTB5UVdLYXExeW15S1lEZHVIMlZQS0xZUkZYeXc0Mnpqc0pCbEFwVGtqUmlwZw"
-            }
-          ]
-        },
-        {
           "id": "e56d6c9ca4478cce",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9hS0Z2Y0xTaXcwaEh0eDNJa0lvdXkzOHFtNWRSZzd3RERuRmlScGxsZlFNYzI0dTVndi1SX3hNWGdRSnpuVzdJT3NvdTZBX2JpUmlwMy10TXZZd1c0RGZ4LXIzOFFkMlN6OWwyVHJfTXZaQWhOQjJKQlhEdV9pNU1R",
           "title": "Civilização extraterrestre poderia usar estrela como farol, diz estudo",
@@ -2318,23 +2339,6 @@
               "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTGZWbGhJcFNrZUdzaUFvRlZWZzdyeF9MU3FPYmRkY0xXYnVUZnBWVjY3WlFWX1ladTl3QzFuWmxCM1JFTTNfRXpLQjcyWEV5UnBqUGpCcEZxQVhsSU1XYkgtakNGbnZQYmg5YTBJV0NjWElKczRnNEp0eDVlckxvblNYVzNlWTNMNFZVLVprTDUtTXY3bC1BUnJVTXNwbGxMLVJCV2RoVmQ0WVJEOUp4WmpncUdwNldBZ0VGNmhTMlgya050Z3dHX05zS19Jdks2WUVkYmw4MkxpLXd1bXlRTGtiX3RJLXg0bFE2Y2J1d2VCdw"
             }
           ]
-        },
-        {
-          "id": "25b6ea93cf3667d1",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RS296MTVIM3hJVFk1VzV6OEQtd1JUVURldTAzeVIyM0RtbVp5WWltb2FHX3dSbG9wbWZxUnRKUnZtbDI1T0hUY1VLWUZFb1ZEVmtoZTlPRFRvaTBJR3l6bHlaVkFObUZP",
-          "title": "Base na Lua: NASA paga até US$ 45,8 milhões para conferir naves de carga",
-          "title_pt": "Base na Lua: NASA paga até US$ 45,8 milhões para conferir naves de carga",
-          "summary_raw": "",
-          "summary_pt": "A NASA investe milhões em naves de carga visando o futuro estabelecimento de uma base lunar.",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-29T09:16:29-03:00",
-          "fetched_at": "2026-12-29T09:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true
         }
       ]
     },
@@ -2606,6 +2610,29 @@
     "title": "Banca",
     "items": [
       {
+        "id": "4ff691da575f1074",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOXhJNlhDeXQ5VE5QMDRlekJzVWJuMWcxZkpBeXJSVVZzZVNsRXoxNi1HTTVzclI4Sl91c0ZrVFJIUWlKMF9IRmxSbDRkSUFTbDZvNFROR1FCWDBGaFB0UVN4bWExWnFvVW8zN1FYOGljcE9WSWEtcUg1eFN5Mnlod2plNV9WYjMyckxEU2Rib1R1Rjd3VHgwenhOUDVXRkROODMxS2d4VVhhVVZpMVJMOFVGeXRPQ3QtV3NMdzh5SWdNR2h0b0thZHoyRU1xOUtLU1hV",
+        "title": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos da ciência até 2026",
+        "title_pt": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos da ciência até 2026",
+        "summary_raw": "",
+        "summary_pt": "Espécies recém-descobertas incluem um inseto com características peculiares registradas recentemente.",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Ciência",
+        "published_at": "2026-12-29T17:03:00-03:00",
+        "fetched_at": "2026-12-29T17:30:36-03:00",
+        "boosted": false,
+        "ai_processed": true,
+        "related_sources": [
+          {
+            "name": "G1",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOGJ4cVRhbGZUazR6dDN2ejJhTWFuX3czM0w4NFptdllGMlBDd1owRW1EZ0l4SjMwTkhTRm8tc0JQc2J1ajRUM2NLdlAtTDA2ZndmWnRvMHNtMWRjellzVzBwUHQyVGVKcmxCRXpDYmJSOTQzT3lYLUh3Tk5YVjlkX18yM1BrUWVQRGtqdlNZRmQ5SGR5RTZKS0NCSnBWb1JqVWVpaEdQSTBhcmlMTF9XQmEyZWtYcWZEaFBOVjNXclpoakJIMnBzc1UzWl9faVEzX3BZRWJLNFhPMUtub1HSAewBQVVfeXFMTi1FcGdaMWw5MDlGd0pJd2NwYThOTE1VdHJqZ243YzVGMmY3ekltSHc5S2U3N25YeG9nOWpzQ29HUEhMR0w5OF9NZU5YX25Jb29Cc3ltRTJuYUZUcVFmZ1JmYXRVV0ptT3FiZFI2OHNqaU9BUmVvZ2twbnlnU1FjTUhCa2xBaml4eE1YTDRfOTdZYXFLeXJQZHJnUS1IWklBekRoN0JMdUJ4N0tBY3FxNWlLcnJwV2N6dVF2Tm9CT05LcE1lVTBpVVJTN0VLUVloMHEyLXBrMVg5T2VJMkNNYnQzbW1mbmJEaUFHb00"
+          }
+        ]
+      },
+      {
         "id": "45cd4cf159b88ad2",
         "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcVJoQU0wel9NUHlqTDAtOGNjZTI3bnMtQWR3WjRxeVNpYWdBTzhXRE5ld25kSFdRNFFEVXhBYjdkNVVCUDdxa3RuSmltbzVZd0xaVTZOdm5xSW9HV0w0WTAyOXhPdE5yWldYX1Jxd2E2aUFQd1l4SXRmZnU3UTBoeE5fMGZyaG1pTlNiSllERzZ4WGc1SGh5RVlJN0JBZ2M0RFpvcHF1TFBnWWs1cmVKdnZhSk1maVpVMjFJeVF1MDdVRndqOG5CM3NHc2pTSnJ2dHdSUkU4Uk5IN3hoSVFyNHZOdzl1VjF3ODJQWFJPeks4LWJqVFpmcmtBT25KOXJCZFpkTExnTGo5UdIBmAJBVV95cUxOWU1hTU9Ca2gtb0xab3NwdzlZclgxTkNnQ1JsMDBzQ05rMmVBZ3piR1FIQzg5RWNVTlI4ZW9qYmNhMms2US11ekkzWDRENVRET1VDS1VtaXZNWHhkUXh2czhqNzdRWVZCTGhEZG5haHBSWTdLWlhXSnNjZ0JkcXE0Tk9WOXRkLW5uTThhbWdMQjlrbGhjbUtabW5KTHo3Xzdwc1pZYkRDUHU2MHhmb01va3lmSFNyQUVWMTZreW9Sc2ZPa3FBWEhFNTYza3I5UmZpZ1VtUW9teTJWaVczM3dnYVlRVVVRMXVsaFZEdHEwTmNzVi1JWWF4LTRYcVlPOE5QeEJTWkdValQxU0F1T25DdGt4S2l0QU5J",
         "title": "Lula convida Luciana Santos, atual ministra da Ciência e Tecnologia, para assumir Ministério do Empreendedorismo",
@@ -2657,21 +2684,27 @@
         "ai_processed": false
       },
       {
-        "id": "94ec29c45099bc81",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOGJ4cVRhbGZUazR6dDN2ejJhTWFuX3czM0w4NFptdllGMlBDd1owRW1EZ0l4SjMwTkhTRm8tc0JQc2J1ajRUM2NLdlAtTDA2ZndmWnRvMHNtMWRjellzVzBwUHQyVGVKcmxCRXpDYmJSOTQzT3lYLUh3Tk5YVjlkX18yM1BrUWVQRGtqdlNZRmQ5SGR5RTZKS0NCSnBWb1JqVWVpaEdQSTBhcmlMTF9XQmEyZWtYcWZEaFBOVjNXclpoakJIMnBzc1UzWl9faVEzX3BZRWJLNFhPMUtub1HSAewBQVVfeXFMTi1FcGdaMWw5MDlGd0pJd2NwYThOTE1VdHJqZ243YzVGMmY3ekltSHc5S2U3N25YeG9nOWpzQ29HUEhMR0w5OF9NZU5YX25Jb29Cc3ltRTJuYUZUcVFmZ1JmYXRVV0ptT3FiZFI2OHNqaU9BUmVvZ2twbnlnU1FjTUhCa2xBaml4eE1YTDRfOTdZYXFLeXJQZHJnUS1IWklBekRoN0JMdUJ4N0tBY3FxNWlLcnJwV2N6dVF2Tm9CT05LcE1lVTBpVVJTN0VLUVloMHEyLXBrMVg5T2VJMkNNYnQzbW1mbmJEaUFHb00",
-        "title": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos da ciência até 2026",
-        "title_pt": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos da ciência até 2026",
+        "id": "f7ff73de0b99c69c",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRWRqTjJCU0tTRUVVVlo2bmdiQ1oxS2hQTkJjazE5anhzTUM2VHB1ekRnbGh5eEg4bWRhbmJwdXpmVjJtUGNJbm9PdjBOV1dTa0tBa2pZODdKWUtfRWFwTXZmNGNlMUF6UDI4VFpZQnM3cFZmQVJyeHVCRUJEbWNrUGxraWx4S3Nyb0JGaWltV1lRWU1kaTFCX1lxX2VBVEMzTE5PWHdWMW9RR1ZRRWxMd2F2T0U5N2g3TmhoS01DVW5VMDV2Nko2c3hPTmx1cmx0NExnSFdtZlkxZVc0Qnc",
+        "title": "Janaína Figueiredo: Temor de empresas de sofrer retaliação dos EUA trava ajuda do Brasil a Cuba",
+        "title_pt": "Janaína Figueiredo: Temor de empresas de sofrer retaliação dos EUA trava ajuda do Brasil a Cuba",
         "summary_raw": "",
-        "summary_pt": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos da ciência até 2026",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
+        "summary_pt": "Janaína Figueiredo: Temor de empresas de sofrer retaliação dos EUA trava ajuda do Brasil a Cuba",
+        "source": "UOL Notícias",
+        "source_domain": "noticias.uol.com.br",
         "lang": "pt",
         "section_id": "banca",
-        "subtopic": "Ciência",
-        "published_at": "2026-12-29T14:13:25-03:00",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-29T14:36:00-03:00",
         "fetched_at": "2026-12-29T15:30:39-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": false,
+        "related_sources": [
+          {
+            "name": "SBT News",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVUyZExvS3dOX00zaE1PQzVIYXVxdC12ai03U3Y5bVYzc0FlQm9ZcVc5Sm1NSHU5LV9VR05jajlqb1VOazFMX3BDM19YVFlHNXpPemtFQVNfWFBMZmgtSmRRVTJjMThFV3pUZjVxak5fakIxSlBjM0M3bzBZQkt0X0U1RUJZUHRlb3BDMmNydjZwYmEtNWwxNURPU3hCWVNsbERweXhwSmhmSUtHcGwtRmdVcw"
+          }
+        ]
       },
       {
         "id": "adce2813b0e73584",
@@ -2776,19 +2809,19 @@
         "ai_processed": false
       },
       {
-        "id": "f7ff73de0b99c69c",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRWRqTjJCU0tTRUVVVlo2bmdiQ1oxS2hQTkJjazE5anhzTUM2VHB1ekRnbGh5eEg4bWRhbmJwdXpmVjJtUGNJbm9PdjBOV1dTa0tBa2pZODdKWUtfRWFwTXZmNGNlMUF6UDI4VFpZQnM3cFZmQVJyeHVCRUJEbWNrUGxraWx4S3Nyb0JGaWltV1lRWU1kaTFCX1lxX2VBVEMzTE5PWHdWMW9RR1ZRRWxMd2F2T0U5N2g3TmhoS01DVW5VMDV2Nko2c3hPTmx1cmx0NExnSFdtZlkxZVc0Qnc",
-        "title": "Janaína Figueiredo: Temor de empresas de sofrer retaliação dos EUA trava ajuda do Brasil a Cuba",
-        "title_pt": "Janaína Figueiredo: Temor de empresas de sofrer retaliação dos EUA trava ajuda do Brasil a Cuba",
+        "id": "f7566e3376e59fa4",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16REMtdElCM2lQdU5CY0d1dmlKelN5Q1VNeHFQVUNNRkJYZ1FfVWUzOHlkYkJ1Ymk0RTl1eEFJOU14Mk00UnpObXFUcFYtaDBC",
+        "title": "Edição de 29/12/2026 | Bom Dia Brasil",
+        "title_pt": "Edição de 29/12/2026 | Bom Dia Brasil",
         "summary_raw": "",
-        "summary_pt": "Janaína Figueiredo: Temor de empresas de sofrer retaliação dos EUA trava ajuda do Brasil a Cuba",
-        "source": "UOL Notícias",
-        "source_domain": "noticias.uol.com.br",
+        "summary_pt": "Edição de 29/12/2026 | Bom Dia Brasil",
+        "source": "Globoplay",
+        "source_domain": "globoplay.globo.com",
         "lang": "pt",
         "section_id": "banca",
-        "subtopic": "Negócios",
-        "published_at": "2026-12-29T09:36:00-03:00",
-        "fetched_at": "2026-12-29T15:30:39-03:00",
+        "subtopic": "Política",
+        "published_at": "2026-12-29T09:57:21-03:00",
+        "fetched_at": "2026-12-29T17:30:36-03:00",
         "boosted": false,
         "ai_processed": false
       },
@@ -2844,7 +2877,7 @@
         "lang": "pt",
         "section_id": "banca",
         "subtopic": "Negócios",
-        "published_at": "2026-12-29T08:48:00-03:00",
+        "published_at": "2026-12-29T08:51:31-03:00",
         "fetched_at": "2026-12-29T11:30:57-03:00",
         "boosted": false,
         "ai_processed": false
@@ -3102,23 +3135,6 @@
         "published_at": "2026-12-28T19:15:54-03:00",
         "fetched_at": "2026-12-29T15:30:39-03:00",
         "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "2eed23e9eb8a83b6",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTENxZ29za1BEOUp3dV93NlRwcTV6Z0s1R2VkdUpkS0RvSTJpd2h3SGdOei0zSlU0b0czRWV5TURfYWhzTWFNX25PTDBfUHl6eGNld0J0RnRMN1pQRHhITnU2Yk85NGRiT1R4SGZ4WFZ2eVg4MFA1ZmI4Qml5RnhXc1ZFbjZ5clQxYndpMHpBa1VpSk5xVmQ0OHo4bjgtS3RBTFA4",
-        "title": "Fechamento do mercado financeiro",
-        "title_pt": "Fechamento do mercado financeiro",
-        "summary_raw": "",
-        "summary_pt": "Fechamento do mercado financeiro",
-        "source": "UOL Economia",
-        "source_domain": "economia.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Economia",
-        "published_at": "2026-12-28T18:54:00-03:00",
-        "fetched_at": "2026-12-29T05:30:59-03:00",
-        "boosted": false,
         "ai_processed": false
       }
     ]
