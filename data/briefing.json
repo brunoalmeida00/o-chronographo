@@ -1,58 +1,54 @@
 {
-  "edition_id": "2026-12-28-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-28",
-  "updated_at": "2026-12-28T17:30:56-03:00",
+  "edition_id": "2026-12-29-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-29",
+  "updated_at": "2026-12-29T05:30:59-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O ataque militar dos Estados Unidos contra instalações em Cuba, a proposta do STF para conter conflitos de liminares e a onda de calor extremo no Brasil concentram as atenções desta noite.",
+  "lead": "O ataque militar dos Estados Unidos contra instalações em Cuba e as projeções econômicas para o Ibovespa e carteiras de investimento em 2027 concentram as atenções desta edição.",
   "epigraph": {
-    "text": "As grandes obras são realizadas não pela força, mas pela perseverança.",
-    "author": "Samuel Johnson"
+    "text": "É no detalhe que se reconhece o ofício; é na constância que se constrói a reputação.",
+    "author": "Baltasar Gracián"
   },
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "EUA realizam ataque militar em Cuba e geram reação diplomática",
-      "body": "O governo norte-americano confirmou a realização de um ataque de precisão contra instalações militares e o estaleiro naval em Havana. Em resposta, o presidente cubano Díaz-Canel sinalizou abertura para diálogo, mas defendeu o direito de defesa do país. Paralelamente, em Brasília, partidos políticos convocaram atos públicos em solidariedade ao governo cubano em frente à embaixada.",
+      "headline": "EUA realizam ataque de precisão em Cuba e governo reforça alerta sobre segurança",
+      "body": "As forças norte-americanas conduziram um ataque de precisão contra instalações militares e o estaleiro naval em Havana. O presidente dos Estados Unidos confirmou a operação militar no território cubano. Em outra frente, o secretário de Estado classificou como intolerável a presença de armamentos que representem ameaças diretas ao país.",
       "sources": [
         {
           "name": "BBC News Brasil",
           "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/diaz-canel-sinaliza-dialogo-com-eua-mas-diz-que-cuba-tem-direito-de-se-defender"
-        },
-        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/pt-convoca-ato-em-solidariedade-a-cuba-em-brasilia"
+          "url": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua"
         }
       ]
     },
     {
-      "kicker": "BRASÍLIA & JUSTIÇA",
-      "headline": "STF articula novas regras para barrar conflitos entre liminares",
-      "body": "O ministro Luís Roberto Fachin apresentou uma minuta para conter divergências e conflitos gerados por decisões individuais na corte. A proposta proíbe que magistrados anulem ordens emitidas por colegas em processos paralelos e estabelece prazos rígidos para a análise colegiada desses casos. A medida busca trazer previsibilidade jurídica e evitar impasses processuais na mais alta instância do Judiciário brasileiro.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Estrategistas projetam rumos da Bolsa e da renda fixa para o próximo ano",
+      "body": "Analistas financeiros divergem sobre o patamar do Ibovespa para 2027, com estimativas que oscilam entre 160 mil e 210 mil pontos. Com o juro real próximo de 8%, especialistas recomendam manter a maior parte do capital alocada na renda fixa. Paralelamente, o mercado acompanha o avanço das recuperações judiciais e renegociações de dívidas corporativas.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/fachin-propoe-regras-para-conter-conflito-de-liminares-no-stf"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/como-montar-uma-carteira-moderada-em-2027-renda-fixa-na-base-bolsa-com-cautela"
         }
       ]
     },
     {
-      "kicker": "INFRAESTRUTURA & CLIMA",
-      "headline": "Inmet mantém alerta vermelho para onda de calor no país",
-      "body": "O Instituto Nacional de Meteorologia estendeu o alerta de grande perigo devido a uma intensa onda de calor que atinge quase 2.400 municípios em 15 estados e no Distrito Federal. Em outra frente, o litoral paulista enfrenta riscos de desabastecimento de água, levando a concessionária local a mobilizar dezenas de caminhões-pipa para atendimento emergencial nas cidades afetadas.",
+      "kicker": "NEGÓCIOS & VAREJO",
+      "headline": "Setor de franquias e varejo farmacêutico registram expansão no encerramento de 2026",
+      "body": "As redes associativistas do varejo farmacêutico brasileiro registraram faturamento expressivo e ganho de participação de mercado ao longo do ano. No setor de alimentos, a rede colombiana Juan Valdez estreou seu e-commerce próprio no país. Enquanto isso, companhias do varejo tradicional enfrentam dificuldades financeiras e retração nas receitas operacionais.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/onda-de-calor-deve-durar-ate-o-dia-30-de-dezembro-diz-inmet"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/29/12/2026/foodservice/juan-valdez-estreia-e-commerce-no-brasil-apos-entrada-no-tiktok-shop"
         },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/o-que-se-sabe-sobre-o-risco-de-desabastecimento-de-agua-em-areas-do-litoral-paulista"
+          "url": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu"
         }
       ]
     }
