@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-28T19:30:36-03:00",
+    "generated_at": "2026-12-28T21:30:43-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 165
@@ -16,29 +16,297 @@
         {
           "id": "74f50bc6c882ba63",
           "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt",
-          "title": "'Podemos ir até o fim': Trump pressiona Cuba a dar 'respostas certas' após ataques dos EUA",
+          "title": "Conselho de Segurança da ONU fará reunião de emergência sobre ataque a Cuba nesta terça",
           "title_pt": "Trump afirma que EUA lançaram 'ataque de precisão' contra Cuba; acompanhe",
-          "summary_raw": "Republicano diz que ilha enfrentará ataque 'devastador' caso decida retaliar; presidente de Cuba afirma que seu país nunca atacará os Estados Unidos ou qualquer outra nação, mas não renunciará ao 'direito soberano de se defender'.",
+          "summary_raw": "Trump diz que ilha enfrentará ataque 'devastador' caso decida retaliar e pressiona Havana a negociar; presidente de Cuba afirma que seu país nunca atacará os Estados Unidos, mas se não renunciará ao 'direito soberano de se defender'.",
           "summary_pt": "EUA realizam ataque de precisão contra instalações militares e o estaleiro naval em Havana. O presidente norte-americano confirmou a operação.",
           "source": "BBC News Brasil",
           "source_domain": "bbc.com",
           "lang": "pt",
           "section_id": "politica-mundo",
           "subtopic": null,
-          "published_at": "2026-12-28T19:30:36-03:00",
+          "published_at": "2026-12-28T21:30:43-03:00",
           "fetched_at": "2026-12-28T05:30:38-03:00",
           "boosted": true,
           "ai_processed": true,
           "related_sources": [
             {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-governo/lula-diz-que-trump-afronta-paz-na-regiao-com-ataque-a-cuba"
+            },
+            {
               "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbVUwRmcyZlNzWW8xbmtCM1ZweUM4VWFHTVpybGZmM2x1R0t4d0Iycmk1cWdMa0JNNFBYdHlnSC1Kd19zNVlhRlZMM2lZblA5QjloODVTVV9USnFwYVhtZGh4Tm5tUWRZSlFMVFhVNV9YZmNBUGdXVDh5ZGstTjVpRGIyUjZqRVVrWF80WVA1NVhqRF92Vmt5NVJmMERMQ0tISWVqeDRRRWc5OVBQcERfQQ"
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2o1R1RGWENTZFBiSVZUbE9fODM1b08xWTA1VHhJT1ZYN0FEWDNDVnJKX29NZV9FTWdlUzFoX0h1aVI1Mi1sS3lDRXJOblViYlNUanVmNHJPQnpKZUVIMm9qNUdPZHVwUTVlN0QxMkhBLXMzSkJhQlhmZTFOb2hDZi1HdEdfSUg5S3c0ZFpzRzBUeHN3ejBOalFIbkdiVXEwN09BVEhLR0JrTkZPb1ljWTh2SjNad0Z6bUp0R054LXZEdXBPMXRWbm16LWQzREVIU2dnZg"
             },
             {
               "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba"
+              "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba"
             }
           ]
+        },
+        {
+          "id": "233b062cd8353922",
+          "url": "https://www.poder360.com.br/poder-economia/casas-bahia-acumula-prejuizo-de-r-162-bilhoes-ate-outubro",
+          "title": "Casas Bahia acumula prejuízo de R$ 16,2 bilhões até outubro",
+          "title_pt": "Casas Bahia acumula prejuízo de R$ 16,2 bilhões até outubro",
+          "summary_raw": "Em recuperação judicial, varejista registra perda de R$ 661,2 milhões no mês, 63,6% menor que em setembro",
+          "summary_pt": "Em recuperação judicial, a varejista Casas Bahia registrou prejuízo acumulado de R$ 16,2 bilhões até outubro, com perda mensal de R$ 661,2 milhões.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:27:25-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "e5c3572422af6a21",
+          "url": "https://www.poder360.com.br/poder-internacional/cuba-ja-vive-uma-guerra-diz-embaixador-cubano-sobre-embargo-dos-eua",
+          "title": "Cuba já vive uma guerra, diz embaixador cubano sobre embargo dos EUA",
+          "title_pt": "Cuba já vive uma guerra, diz embaixador cubano sobre embargo dos EUA",
+          "summary_raw": "País foi atacado pelos Estados Unidos na madrugada desta 2ª feira (28.dez); medidas econômicas foram impostas há 64 anos",
+          "summary_pt": "O embaixador cubano afirmou que Cuba já vive uma guerra devido ao embargo imposto pelos Estados Unidos há 64 anos.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:24:26-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "4d3121c589f1d728",
+          "url": "https://www.poder360.com.br/poder-governo/brasil-pede-participacao-em-reuniao-sobre-ofensiva-dos-eua-em-cuba",
+          "title": "Brasil pede participação em reunião sobre ofensiva dos EUA em Cuba",
+          "title_pt": "Brasil pede participação em reunião sobre ofensiva dos EUA em Cuba",
+          "summary_raw": "Carta de Sérgio França Danese apoia convocação do Conselho de Segurança; sessão será na 3ª feira, às 12h de Brasília",
+          "summary_pt": "O Brasil pediu participação na reunião do Conselho de Segurança da ONU sobre a ofensiva dos Estados Unidos em Cuba.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:14:20-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDJ1cTZyUFNqY19MM3dYZEhwMHR2Y0I3dmNFZFlVNWtTLUQzMzR4dVJINkJ1SUJOLVdYMENTSnFFVFMxZDlLeTZSRmttWnlKQWtNRjh0YXdIb3NqWDE2Q2NFYXRLcjZSZ2p0LXZ2U2R5aUVLVHRSMjltRFFMTEpWRDBUVVlISkJrUDBNZkhCY1UzZnE5TWlueUliUm1VQXBQQm1oSWVHNEtUNUNNcDRUREhWZTMtRjVMcWgzbUdycWU4cUh2bmVqZGp4NjZzUQ"
+            }
+          ]
+        },
+        {
+          "id": "48fbe933a93ef3df",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTlzWERHcnNkb0puenNkUHhzMzJvb2kzZEtjTFRkclBCUUQ1SWVmWVpVelI5QUdKYU0zT3VLN0UyUmVTYjV1ejNkWjZEazRrQjJ0YUVyOEVIQ0s3ZS15dkRUUW1XS01oMUg5OTBfMzJWNi1QamhxSDkxUDZKMXg0YWM3NUd6MTN4Ynl6U1VHTkJCa2dZeWNxSQ",
+          "title": "Foro de SP e deputados articulam ações de apoio a Cuba",
+          "title_pt": "Foro de SP e deputados articulam ações de apoio a Cuba",
+          "summary_raw": "",
+          "summary_pt": "O Foro de São Paulo e parlamentares articulam iniciativas conjuntas para prestar apoio a Cuba após os recentes eventos.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:55:40-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "15cb35df15d8b1d3",
+          "url": "https://www.poder360.com.br/poder-saude/anvisa-manda-apreender-bioestimuladores-de-colageno-falsificados",
+          "title": "Anvisa manda apreender bioestimuladores de colágeno falsificados",
+          "title_pt": "Anvisa manda apreender bioestimuladores de colágeno falsificados",
+          "summary_raw": "Agência proibiu a venda e o uso de unidades dos produtos Sculptra e Radiesse; medidas atingem 7 lotes",
+          "summary_pt": "A Anvisa determinou a apreensão e a proibição da venda e do uso de lotes de bioestimuladores de colágeno falsificados.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:47:27-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "a1cc0285beb19c0a",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdGVqWE9MaGRGX2dMMk5NRVlQUWRkWFh1TTFUWHF6WmNBVnU0eDU5TWl5MHVTRTNGSEd5OHJUVC1VeFFDZnpHN0ozZkp0c045M3hqUDhsN0tlZkp5MUU0MmM0M2pVZFV4SzBlQkY0blg4dTNyZDZKd1pialVLOHNxVlhfRU91QjBaRFh2Vnk0eE0tTGtGRmVrRC1LVGs0WEJ6Z0FEdDd0UlJOcFRkQlA2eUl4bHMycTVwbGhibHkxVVZDOWtqa0Q0N2hSYWQ",
+          "title": "Cuba consegue resistir a um ataque dos EUA? O que se sabe sobre as Forças Armadas da ilha",
+          "title_pt": "Cuba consegue resistir a um ataque dos EUA? O que se sabe sobre as Forças Armadas da ilha",
+          "summary_raw": "",
+          "summary_pt": "Especialistas avaliam a capacidade de resistência das Forças Armadas de Cuba diante de um eventual conflito militar com os Estados Unidos.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:41:53-03:00",
+          "fetched_at": "2026-12-28T11:30:42-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "f1977de4392f0124",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
+          "title": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
+          "title_pt": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
+          "summary_raw": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta segunda-feira (28) pedido do pastor Silas Malafaia (foto) para visitar o ex-presidente Jair Bolsonaro na prisão domiciliar. O ministro decidiu vetar a visita por entender que o encontro teria “finalidade política”. Notícias relacionadas: Moraes nega redução de pena ao ex-deputado Daniel Silveira. Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro. Fachin propõe mudar regimento para conter guerra de liminares no STF. Moraes explicou que Bolsonaro está com os direitos políticos suspensos em virtude da condenação definitiva na ação penal da trama golpista e não pode realizar atividade político-partidária. “Na presente hipótese, a defesa não apresentou fundamentos específicos para as visitas. Contudo, é fato notório que a reunião com Silas Malafaia envolve disputa no âmbito do espectro político vinculado ao sentenciado, conforme fartamente noticiado pela imprensa”, justificou. No ano passado, Bolsonaro foi condenado pelo Supremo a 27 anos e três meses de prisão pelos crimes de organização criminosa armada, tentativa de abolição violenta do Estado Democrático de Direito, golpe de Estado, dano qualificado pela violência e grave ameaça e deterioração de patrimônio tombado. >> Siga o canal da Agência Brasil no WhatsApp Atualmente, o ex-presidente cumpre prisão domiciliar por razões de saúde. Outro lado Pelas redes sociais, Silas Malafaia criticou a decisão de Moraes e reiterou apoio ao ex-presidente. “Meu amigo Bolsonaro, conte sempre com as minhas orações e o meu apoio, independente se posso ou não visitá-lo”, afirmou.",
+          "summary_pt": "O ministro Alexandre de Moraes negou o pedido do pastor Silas Malafaia para visitar o ex-presidente Jair Bolsonaro, alegando finalidade política.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:32:00-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-gente/malafaia-rebate-criticas-apos-veto-de-moraes-a-visita-a-bolsonaro"
+            },
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNFMxby0zR2h2YzVjWVh0c1ZETFdWR3FKZkFXUFNqUGU5Y2l2Vl9vQUxET0xmYmtPWGFiS2ZEY1lGWlAtUlBBdHUwZW9fOUlaWkZxWDMyU292UGx5UDVnZkkyQ0twdXhDWW1MeTRDcmZFak0wN3kzQ2lvY3pQWjFGVm5ndXlIamNjUzVXWHU4NTdhZzRfcGItX3dKeFhZbndpR2pHSXg0Z1FkajlialBkcHltNEo3WkxMOW91YjBlR2dCaUdCczhxYg"
+            }
+          ]
+        },
+        {
+          "id": "98b4b81d733fa3b5",
+          "url": "https://www.poder360.com.br/poder-internacional/presidente-cubano-rejeita-dialogo-sob-ameaca-e-convoca-populacao",
+          "title": "Presidente cubano rejeita diálogo sob ameaça e convoca população",
+          "title_pt": "Presidente cubano rejeita diálogo sob ameaça e convoca população",
+          "summary_raw": "Líder pediu que cidadãos na ilha e no exterior se mobilizem para defender a soberania do país depois da ofensiva norte-americana em Havana",
+          "summary_pt": "O líder cubano rejeitou conversas sob coação e apelou à mobilização popular em defesa da soberania nacional após ações dos EUA.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:04:15-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "ea56bafff755ee33",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+          "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+          "title_pt": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+          "summary_raw": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por um grupo de trabalho dos ministérios da Fazenda e do Planejamento e Orçamento. Em 2024, esses benefícios representaram R$ 547 bilhões em renúncias fiscais, segundo a Receita Federal. Notícias relacionadas: Banco Central amplia proteção ao consumidor em empréstimos pelo Pix. Mercado eleva previsão de inflação e reduz a de crescimento econômico. O documento identificou falhas na gestão dos incentivos, que permitem a empresas e outros contribuintes pagar menos impostos. Dos 138 benefícios analisados, 83 estavam vinculados a ministérios extintos na reorganização administrativa de 2023, representando R$ 255,4 bilhões em renúncias fiscais. >> Siga o canal da Agência Brasil no WhatsApp Outros 39 benefícios, equivalentes a R$ 196,2 bilhões, não tinham órgão gestor definido. O levantamento também identificou divergências entre a designação administrativa e o Plano Plurianual (PPA) em 47 benefícios, que somavam R$ 140,5 bilhões. Apenas 11, correspondentes a R$ 88,9 bilhões, apresentavam alinhamento completo com o PPA, que estabelece as prioridades do governo federal para quatro anos. Segundo o relatório, a gestão dos benefícios é fragmentada e não conta com mecanismos adequados para avaliar se as renúncias fiscais produzem os resultados econômicos e sociais esperados. Coordenado pela Secretaria de Política Econômica (SPE), o grupo de trabalho propõe que os incentivos sigam critérios semelhantes aos de outras políticas públicas, com objetivos, metas, prazos e responsáveis definidos. A intenção é avaliar os resultados e orientar decisões sobre a manutenção, reformulação ou extinção dos benefícios. Novas regras A proposta servirá de base para um decreto que regulamentará dispositivos da Lei Complementar nº 224/2025, que estabeleceu novas exigências para a concessão e a manutenção de benefícios tributários federais. A legislação fixa um limite global de 2% do Produto Interno Bruto (PIB) para determinados incentivos. Segundo o relatório, esse percentual chegou a 2,32% em 2026, considerando as inclusões e exclusões previstas na lei. Para esse cálculo, a Receita Federal estimou cerca de R$ 321 bilhões em benefícios. O valor difere dos R$ 547 bilhões de 2024 por considerar outro período e um conjunto específico de incentivos. Com a superação do limite, novas concessões, ampliações ou prorrogações dos benefícios abrangidos pela regra exigem medidas que compensem integralmente a perda de arrecadação durante sua vigência. A lei também estabelece prazo máximo de cinco anos para os benefícios sujeitos às novas exigências, com exceções para investimentos de longo prazo. Além disso, exige metas mensuráveis e condiciona a prorrogação à avaliação dos resultados. Implementação O processo será acompanhado por um comitê técnico coordenado pela SPE, com participação dos ministérios da Fazenda e do Planejamento e apoio do Instituto de Pesquisa Econômica Aplicada (Ipea) e de pesquisadores vinculados ao Conselho de Monitoramento e Avaliação de Políticas Públicas (CMAP). Segundo a secretária de Política Econômica, Débora Freire, a intenção é avaliar gradualmente os benefícios existentes, conforme seus prazos de vigência se encerrem.",
+          "summary_pt": "O governo federal planeja implementar monitoramento e avaliação periódica de R$ 547 bilhões em subsídios e incentivos fiscais.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:58:00-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "b46854e357dc61cc",
+          "url": "https://www.poder360.com.br/poder-economia/maioria-ve-fim-da-6-x-1-como-positivo-aos-trabalhadores-diz-datafolha",
+          "title": "Maioria vê fim da 6 X 1 como positivo aos trabalhadores, diz Datafolha",
+          "title_pt": "Maioria vê fim da 6 X 1 como positivo aos trabalhadores, diz Datafolha",
+          "summary_raw": "Para 46%, mudança terá impacto negativo nas empresas; percepção sobre os efeitos também varia conforme o voto no 2º turno",
+          "summary_pt": "Pesquisa aponta que a maioria considera a extinção da escala 6x1 benéfica para empregados, mas há divisão sobre o impacto empresarial.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:51:00-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "bd457e68c730d3df",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
+          "title": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
+          "title_pt": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
+          "summary_raw": "Milhares de cubanos se reuniram na noite desta segunda-feira (28) na praça da Dignidade, em Havana, em protesto contra os ataques dos Estados Unidos à ilha. Durante o ato, grupos de trabalhadores, estudantes e aposentados levantaram a bandeira do país e cartazes com frases como “Aqui ninguém se rende”. E caminharam em direção à embaixada dos Estados Unidos na capital cubana. Segundo o Canal Latino-americano e Caribenho (Telesur), também houve manifestações em cidades do interior do país. Notícias relacionadas: Oposição quer restringir poder de guerra de Trump após agressão a Cuba. Cubanos tentam manter rotina após ataque dos Estados Unidos. Cuba rompe relações diplomáticas com os EUA e pede ação da ONU. Falando aos manifestantes da tribuna antiimperialista José Martí, em Havana, o presidente cubano Diáz-Canel acusou os Estados Unidos de violarem o direito internacional e negou que tivesse tentado negociar com Washington após os ataques. >> Siga o canal da Agência Brasil no WhatsApp “Não entramos em diálogo sob pressão, coação ou intimidação”, disse. Díaz-Canel também afirmou que Cuba não fabrica armas nem representa ameaça a nenhum país. E comparou a agressão contra a ilha aos ataques dos Estados Unidos contra o Iraque em 2003, quando o Pentágono alegou que o país do Golfo Pérsico tinha armas de destruição em massa. Esse arsenal nunca foi encontrado. Atos pelo mundo Manifestantes em diversas partes do mundo também se reuniram em apoio à Cuba. No Brasil, manifestantes queimaram uma bandeira norte-americana em frente à Embaixada dos Estados Unidos em Brasília . Também houve um ato pacífico em frente ao Consulado dos Estados Unidos na capital paulista . Em Bogotá, na Colômbia, os manifestantes também se reuniram em frente à Embaixada estadunidense. Eles carregavam bandeiras cubanas e cartazes com imagens do ex-presidente do país, Fidel Castro. Em Santiago, no Chile, grupos que condenavam o ataque contra Cuba se encontraram em frente à embaixada com manifestantes favoráveis à agressão dos Estados Unidos. E em Caracas, na Venezuela, os manifestantes lembraram os ataques ao próprio país há um ano, em 3 de janeiro deste ano. A agência de notícias Reuters também registrou atos de apoio à Cuba na Alemanha, Espanha, Grécia, Itália, Inglaterra e Turquia. Na França, os manifestantes queimaram a bandeira dos Estados Unidos na Praça da República, em Paris, e levantaram cartazes com frases como “Queremos viver em um mundo sem guerras”. Entenda Os Estados Unidos bombardearam a capital cubana nesta segunda-feira (28). Os ataques começaram às 3h no horário de Cuba, 4h no horário de Brasília. O presidente Donald Trump afirmou que o alvo eram instalações militares e que “todas as armas ofensivas foram eliminadas e destruídas”. Cuba nega que tenha armas ofensivas e que ofereça perigo ao país vizinho. Desde o início do ano, Washington ameaça invadir Cuba e derrubar o governo de Díaz-Canel. Trump também intensificou o bloqueio econômico que a ilha sofre há mais de seis décadas ao cortar o fornecimento de combustível. O bloqueio levou o país a uma crise econômica e humanitária sem precedentes. *Com informações da Telesur e Reuters",
+          "summary_pt": "Manifestantes reuniram-se em Havana para protestar contra ações norte-americanas, exibindo bandeiras e faixas em defesa do país.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:50:00-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-internacional/cubanos-expatriados-vao-as-ruas-em-miami-comemorar-ataque-dos-eua"
+            },
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUlGSFJHNTB3R0tTRmsyeVJSaUhnQVZvRlp4YlZDUWtENDdBd18za3VBajB6MDNGOTYwWF9jN1BTM28xajdPZ1pVQ0diTG40YVpocmU1TnJZYVNsYmNaNTJEUmxqOEhMYTRPRXNld1REU0VZZzcxVlVEbGM0MGVKV0U5clhiTkpQUjNqaXI1VFNSbUE4STF4cE1Tc0dRMDhaMVRBN3lzc1RybGNsWVI1alZyS1JUeWJnclN4NGdLWjhpX3Q5aFlrckhNWDNLekJnT04xR0hrWFFBMGwwbDRuejdRWUgyZw"
+            }
+          ]
+        },
+        {
+          "id": "0dc1c9a8f5dab71f",
+          "url": "https://www.poder360.com.br/poder-justica/moraes-nega-reducao-de-pena-a-daniel-silveira",
+          "title": "Moraes nega redução de pena a Daniel Silveira",
+          "title_pt": "Moraes nega redução de pena a Daniel Silveira",
+          "summary_raw": "Ministro do STF entendeu que a Lei da Dosimetria não se aplica ao caso do ex-deputado, que cumpre sentença em regime aberto",
+          "summary_pt": "O magistrado do STF avaliou que a legislação específica não se aplica à situação jurídica do ex-parlamentar.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:37:04-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "d56a3800bf18736a",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMkZTRzNndnh2eE5Bd2dUd085elktdGYxY1l1U0pOd1lFckw0SXYzeVVhSm9xOU9RdGdKVXIwQ0g5U0x5SDA3YnNXeTlUZ3ozLXJaa25IR0dJejN5UVBxeDJXNF9YM1BrSDZhU3J5T1dWaHFielJwNUIxZTdER0d1MnBiNmMySWg3c2tWQ0lMd1hGcXFlSWZMZ0o0cGtqVGlvNXA1ZDdzUXBjOU1iUHItLUxMVW9ScUtoNmxDc1dLU2Q2ZHd2TF9fNnpaSWo5SmZfSV81YmlHVnd5QlBybDBF",
+          "title": "China e Rússia vão defender Cuba? O que os aliados da ilha podem ou não fazer em meio à pressão dos EUA",
+          "title_pt": "China e Rússia vão defender Cuba? O que os aliados da ilha podem ou não fazer em meio à pressão dos EUA",
+          "summary_raw": "",
+          "summary_pt": "Especialistas analisam o alcance e os limites do apoio diplomático e estratégico que potências aliadas podem oferecer à ilha.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:34:10-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "bce88715e77deb01",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xb0wyLW5BUnhHaUVlODB6d0dXR0hNSnZESlJoSkFlMWQ2ak5Kb1h6eXdHRmxCSmpkcGFibzY4Y19UeGk4S2NrRHRPM1NSRmp3djAzNlVXeXdtWWppUDd4eDY1UQ",
+          "title": "Últimas Notícias de São Paulo",
+          "title_pt": "Últimas Notícias de São Paulo",
+          "summary_raw": "",
+          "summary_pt": "Últimas Notícias de São Paulo",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:28:29-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
         },
         {
           "id": "4f02c03a40c07d57",
@@ -111,7 +379,7 @@
           "subtopic": null,
           "published_at": "2026-12-28T19:13:53-03:00",
           "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": true,
+          "boosted": false,
           "ai_processed": true,
           "related_sources": [
             {
@@ -121,27 +389,38 @@
           ]
         },
         {
-          "id": "6448f97cf8bb09cb",
-          "url": "https://www.poder360.com.br/poder-gente/malafaia-rebate-criticas-apos-veto-de-moraes-a-visita-a-bolsonaro",
-          "title": "Malafaia rebate críticas após veto de Moraes a visita a Bolsonaro",
-          "title_pt": "Malafaia rebate críticas após veto de Moraes a visita a Bolsonaro",
-          "summary_raw": "Pastor reafirma amizade com ex-presidente e promete vídeo sobre impedimento; pedido provocou atrito com Carlos",
-          "summary_pt": "O pastor Silas Malafaia criticou a decisão judicial que proibiu sua visita ao ex-presidente Jair Bolsonaro.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
+          "id": "1b594c413feeef65",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmNLTkJGODRxWE1qRWFMeFFFWXA4ZW1aVHA2SFIycnVfSXpWRV8tR1lWMHJJZEt4YldBV3preUxpVVN4aFVsbU5Fbk40QmRFSWNkRWxxY2Zfd201ZXJCbWtiRWxGQkUwR09tTkdfNkRyM2h2aE9odExXMnJBckdpcTV2dE1hSlpKRENIaFl5b2xtaVg2RE9lcmpDcF9ENHZuRGJybEpvbXp5LXpjeUJXM3E3Z3hyNWJlWEdhMUt5anBsbTkxcnNr",
+          "title": "Fontes afirmam que drones caseiros de Cuba são sistemas rudimentares, de nível amador",
+          "title_pt": "Fontes afirmam que drones caseiros de Cuba são sistemas rudimentares, de nível amador",
+          "summary_raw": "",
+          "summary_pt": "Fontes afirmam que drones caseiros de Cuba são sistemas rudimentares, de nível amador",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
           "section_id": "politica-mundo",
           "subtopic": null,
-          "published_at": "2026-12-28T18:58:37-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
+          "published_at": "2026-12-28T19:10:29-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
           "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNFMxby0zR2h2YzVjWVh0c1ZETFdWR3FKZkFXUFNqUGU5Y2l2Vl9vQUxET0xmYmtPWGFiS2ZEY1lGWlAtUlBBdHUwZW9fOUlaWkZxWDMyU292UGx5UDVnZkkyQ0twdXhDWW1MeTRDcmZFak0wN3kzQ2lvY3pQWjFGVm5ndXlIamNjUzVXWHU4NTdhZzRfcGItX3dKeFhZbndpR2pHSXg0Z1FkajlialBkcHltNEo3WkxMOW91YjBlR2dCaUdCczhxYg"
-            }
-          ]
+          "ai_processed": false
+        },
+        {
+          "id": "2e4eb6e7e5118d33",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
+          "title": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
+          "title_pt": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
+          "summary_raw": "A presença de praticantes de religiões de matriz africana vestindo branco e de oferendas a Iemanjá faz parte da história do Réveillon de Copacabana, no Rio de Janeiro. A tradição ganhou força a partir da década de 1950, com a mobilização de terreiros liderada pelo sacerdote umbandista Tatá Tancredo, nome religioso de Tancredo da Silva. Para reconhecer a contribuição das religiões de matriz africana à festa, religiosos dessas tradições pedem que a prefeitura do Rio de Janeiro instale um busto de Tatá Tancredo na Praia de Copacabana. Notícias relacionadas: Réveillon em Copacabana terá show de drones e 12 minutos de fogos. Na tarde desta segunda-feira (28), eles percorreram a orla com uma imagem do líder, instalada em um tripé de quase três metros, e recolheram assinaturas em apoio à iniciativa. >> Siga o canal da Agência Brasil no WhatsApp De acordo com o interlocutor da Comissão de Combate à Intolerância Religiosa (CCIR), Ivanir dos Santos, a ideia é transformar a Avenida Atlântica, em Copacabana, em um espaço de memória, com informação sobre as próprias tradições brasileiras, destacando, no caso, o protagonismo de um intelectual negro, sacerdote, artista e articulador social na identidade carioca. Rio de Janeiro (RJ), 28/12/2026 - O babalawô Ivanir dos Santos participa de ato que pede homenagem a Tatá Tancredo. Foto: Tânia Rêgo/Agência Brasil Ivanir dos Santos lembrou que, quando Tatá Tancredo começou a organizar os festejos na orla, as religiões afro sofriam repressão policial. Terreiros e praticantes eram alvos de apreensão de objetos sagrados. Fazer a festa de Iemanjá na praia era, segundo ele, um ato de resistência, de afirmação de liberdade religiosa. \"Reconhecer as origens da festa de Copacabana é também reconhecer aqueles que ajudaram a construí-la\", afirmou Ivanir dos Santos, que é babalawô, na tradição do candomblé, e pós-doutor em história comparada pela Universidade Federal do Rio de Janeiro (UFRJ), onde atua como professor e orientador na pós-graduação. Segundo ele, a prefeitura, em 2025, assumiu o compromisso de instalar o busto, como uma contrapartida, depois das críticas por contratar para o réveillon shows de música gospel, evangélica. A medida desagradou praticantes de outras religiões, principalmente, os afro, que reivindicam o reconhecimento de seu protagonismo na história da festa. O compromisso, no entanto, não saiu do papel e, às vésperas de uma nova noite de réveillon, os religiosos decidiram retomar a cobrança. \"Nós defendemos o respeito aos saberes afro-brasileiros e a pluralidade\", disse, defendendo também um palco para essa matriz religiosa na noite da festa, quando uma variedade de artistas se apresenta pela orla da cidade. Procurada, a prefeitura do Rio de Janeiro não se manifestou sobre o compromisso com a instalação da estátua. Entre as pessoas que passavam pela praia, a proposta recebeu apoio. Luis Eduardo da Silva, servidor público de 60 anos, considerou o busto um ato de justiça e reconhecimento. \"Antes, Copacabana, não tinha nada, os umbandistas que trouxeram essa tradição de axé para cá\". A publicitária Natália de Deus, de 32 anos, disse que Tatá Tancredo deixou um legado e, por isso, merece ser lembrado. \"O ano novo da cidade do Rio não nasceu de um dia para o outro, antes de palco, de fogos, existiu uma estrutura, existiram pessoas que construíram esse caminho\". Rio de Janeiro (RJ), 28/12/2026 - Ato em homenagem a Tatá Tancredo. Foto: Tânia Rêgo/Agência Brasil Religioso e pesquisador da história de Tatá Tancredo, Caio César Bayma recorda que, antes dos grandes shows na praia, havia atabaques, velas, passes e oferendas entregues no mar. Depois, os hotéis iniciaram a queima de fogos. Quem era Tatá Tancredo Nascido em Cantagalo, no interior fluminense, a cerca de 200 quilômetros da capital, Tatá Tancredo foi sacerdote da umbanda omolocô. Ele foi iniciado por familiares, na Baixada Fluminense. Tatá dedicou a vida à organização da umbanda, valorizando suas raízes negras e indígenas.Também atuou contra a perseguição aos terreiros. Em resposta à repressão, incentivava celebrações públicas como forma de resistir à intolerância. Ao final dos anos 1960, junto com o intelectual Abdias Nascimento, que vivia no exílio, o religioso também escreveu à Organização das Nações Unidas (ONU) denunciando o racismo no Brasil. Caio César lembra que, no período, em plena ditadura militar no Brasil, Tatá ajudou a organizar a fundação de diversos terreiros. \"Ele entendia que para que as nossas tradições tivessem futuro, os nossos corpos e nossos terreiros precisavam estar de pé e abertos\", explicou. No início de 2026, Tatá Tancredo foi homenageado pela escola de samba Estácio de Sá com o enredo Tatá Tancredo – o Papa Negro no Terreiro do Estácio , que destacou sua contribuição à cultura e à história do carnaval carioca.",
+          "summary_pt": "A presença de praticantes de religiões de matriz africana vestindo branco e de oferendas a Iemanjá faz parte da história do Réveillon de Copacabana, no Rio de Janeiro.",
+          "source": "Agência Brasil",
+          "source_domain": "agenciabrasil.ebc.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:04:00-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
         },
         {
           "id": "f162593756919e8f",
@@ -157,23 +436,6 @@
           "subtopic": null,
           "published_at": "2026-12-28T18:44:00-03:00",
           "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "a1cc0285beb19c0a",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdGVqWE9MaGRGX2dMMk5NRVlQUWRkWFh1TTFUWHF6WmNBVnU0eDU5TWl5MHVTRTNGSEd5OHJUVC1VeFFDZnpHN0ozZkp0c045M3hqUDhsN0tlZkp5MUU0MmM0M2pVZFV4SzBlQkY0blg4dTNyZDZKd1pialVLOHNxVlhfRU91QjBaRFh2Vnk0eE0tTGtGRmVrRC1LVGs0WEJ6Z0FEdDd0UlJOcFRkQlA2eUl4bHMycTVwbGhibHkxVVZDOWtqa0Q0N2hSYWQ",
-          "title": "Cuba consegue resistir a um ataque dos EUA? O que se sabe sobre as Forças Armadas da ilha",
-          "title_pt": "Cuba consegue resistir a um ataque dos EUA? O que se sabe sobre as Forças Armadas da ilha",
-          "summary_raw": "",
-          "summary_pt": "Especialistas avaliam a capacidade de resistência das Forças Armadas de Cuba diante de um eventual conflito militar com os Estados Unidos.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:42:05-03:00",
-          "fetched_at": "2026-12-28T11:30:42-03:00",
           "boosted": false,
           "ai_processed": true
         },
@@ -233,256 +495,6 @@
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "2f91d02f1043e72d",
-          "url": "https://www.poder360.com.br/poder-internacional/trump-pode-ter-algo-a-esconder-sobre-flavio-diz-deputada-dos-eua",
-          "title": "Trump pode ter “algo a esconder” sobre Flávio, diz deputada dos EUA",
-          "title_pt": "Trump pode ter “algo a esconder” sobre Flávio, diz deputada dos EUA",
-          "summary_raw": "Democratas cobram resposta à carta sobre fuga do senador e avaliam investigar atuação do governo na eleição brasileira",
-          "summary_pt": "Democratas cobram resposta à carta sobre fuga do senador e avaliam investigar atuação do governo na eleição brasileira",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:31:36-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "4818d16733cb7212",
-          "url": "https://www.poder360.com.br/poder-brasil/sao-silvestre-antecipa-largadas-por-causa-do-calor-em-sp",
-          "title": "São Silvestre antecipa largadas por causa do calor em SP",
-          "title_pt": "São Silvestre antecipa largadas por causa do calor em SP",
-          "summary_raw": "Último pelotão sai às 7h25, horário da 1ª largada no cronograma original; Inmet estima máxima de 38 °C na capital paulista",
-          "summary_pt": "Último pelotão sai às 7h25, horário da 1ª largada no cronograma original; Inmet estima máxima de 38 °C na capital paulista",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:13:27-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "5f2125d38e1dc38c",
-          "url": "https://www.poder360.com.br/poder-brasil/saiba-qual-e-a-diferenca-entre-sensacao-termica-e-temperatura",
-          "title": "Saiba qual é a diferença entre sensação térmica e temperatura",
-          "title_pt": "Saiba qual é a diferença entre sensação térmica e temperatura",
-          "summary_raw": "Diferentes fatores mudam a forma como o corpo humano percebe as condições do ambiente; parte do Brasil passa por onda de calor",
-          "summary_pt": "Diferentes fatores mudam a forma como o corpo humano percebe as condições do ambiente; parte do Brasil passa por onda de calor",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:12:31-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "ec24896194179c67",
-          "url": "https://www.poder360.com.br/poder-sustentavel/brasil-teve-mais-de-150-mil-focos-de-incendio-em-2026",
-          "title": "Brasil teve mais de 150 mil focos de incêndio em 2026",
-          "title_pt": "Brasil teve mais de 150 mil focos de incêndio em 2026",
-          "summary_raw": "Amazônia Legal concentrou 67% das queimadas ao longo do ano; Cerrado teve o menor número desde 2009",
-          "summary_pt": "Amazônia Legal concentrou 67% das queimadas ao longo do ano; Cerrado teve o menor número desde 2009",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:08:09-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "3925be406c871b6a",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pVzRaTHYtR2dCNnhsWU5zNUplNzU0TkdLQlI0eXpYb09TTHlQMHFTRFBGdVJ3MzFLMHVaSVNiUUQzdU1jbUc0RWp4TXZTWUFGY3B6NkJMSmJYZDQ5SjdZNG1uQQ",
-          "title": "Últimas Notícias de São Paulo",
-          "title_pt": "Últimas Notícias de São Paulo",
-          "summary_raw": "",
-          "summary_pt": "Últimas Notícias de São Paulo",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:04:56-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "d76d8b99dd032884",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzVLdENfTVU4RHpLMVRlaUR1eGFhNWliTUpOZnEzcTdZQloyNm05bGp4SXBVSE1wb1hxYWI5dWJybU50dTBkT3hoejI0QmUzZHBHMUxrSVFOa1hvakhDTWhPOElteFVqQW50LTJ2TDRyTFFiQTRncHJ5LW5FRHRnd2NFXzJkcXVLVHdKWlZDRlFPUHR5bzViU0FaVzJiS0JxeGVtM0FHcXo5V1dkWUl1ZlJSa3JMS2xSd2R1bEVPa3dKc0pldTF5c0hLN0VGaEFtNlJNRw",
-          "title": "Rubio entrou em contato com mais de uma dúzia de parlamentares antes dos ataques, diz porta-voz",
-          "title_pt": "Rubio entrou em contato com mais de uma dúzia de parlamentares antes dos ataques, diz porta-voz",
-          "summary_raw": "",
-          "summary_pt": "Rubio entrou em contato com mais de uma dúzia de parlamentares antes dos ataques, diz porta-voz",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:01:22-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "a14c6d061ca10c59",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWFZX2tpZUNFa3E1dXZKN2hySkRwUVk2VWVuNU96U3I3MGh0THRtbTExdVJSYmNpdVU3aUNYcmJBamVkeGpubjBoRHVhTDBWTDZaR1dxR2NyeFBOdVFoRHBVa0ZuUzZValN4R2tzSzc0YXBBZUFOSVZ2b0RHaUx5LUdZR2JVNGp2WDhEckhPNVN6YnBQOE96d1RkMWJBRmc5NUVNV3ZqbXZMWGRZ",
-          "title": "Brasil dará apoio humanitário a Cuba caso seja solicitado, diz Padilha",
-          "title_pt": "Brasil dará apoio humanitário a Cuba caso seja solicitado, diz Padilha",
-          "summary_raw": "",
-          "summary_pt": "Brasil dará apoio humanitário a Cuba caso seja solicitado, diz Padilha",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:50:44-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "cac19e263dfdac88",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlVNMi0zSm9hQXhmVTRyTjAwa2dOajVIOFNUZFVFZEdkUEJfb3YxZl93a3JQaU5TTHEtOWpPeUVYeU8yVGVleS1PVVpPamhWbkxjWTAwV2g1cnpSamJZNlZ3NDV3WkVRa0ZWb1U3RVh1LV9EYmRwTWNLTmZUZ3lhVXZLU3RVdFNUQkFLUzRFVkVVWlhuSTY3WWtreDJfWk80bm5Ed2sxVk5QRk0",
-          "title": "Fundo de investimento do ajuste fiscal tenta evitar \"fogo amigo\" no PT",
-          "title_pt": "Fundo de investimento do ajuste fiscal tenta evitar \"fogo amigo\" no PT",
-          "summary_raw": "",
-          "summary_pt": "Fundo de investimento do ajuste fiscal tenta evitar \"fogo amigo\" no PT",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:43:27-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "c90e37ac351a2b14",
-          "url": "https://www.poder360.com.br/poder-brasil/onda-de-calor-deve-durar-ate-o-dia-30-de-dezembro-diz-inmet",
-          "title": "Onda de calor deve durar até o dia 30 de dezembro, diz Inmet",
-          "title_pt": "Onda de calor deve durar até o dia 30 de dezembro, diz Inmet",
-          "summary_raw": "Instituto estendeu o alerta vermelho de grande perigo, que abrange 2.387 municípios de 15 Estados e do Distrito Federal",
-          "summary_pt": "O Inmet estendeu o alerta vermelho de grande perigo devido a uma onda de calor que deve persistir até o dia 30 de dezembro.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:27:22-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "7ddfef64e67eb012",
-          "url": "https://www.poder360.com.br/poder-justica/fachin-propoe-regras-para-conter-conflito-de-liminares-no-stf",
-          "title": "Fachin propõe regras para conter conflito de liminares no STF",
-          "title_pt": "Fachin propõe regras para conter conflito de liminares no STF",
-          "summary_raw": "Minuta proíbe decisões individuais que anulem ordens de colegas em outros processos e fixa prazos para análise colegiada",
-          "summary_pt": "O ministro Fachin propôs novas normas no STF para proibir decisões individuais que anulem ordens de outros magistrados.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:22:39-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXZ1dzNESlFyX1RObWU4Vk9CbUl4blJZTmpOTEZKWkFzcnIyQmVLZlFWaDFRWkVTcHFZRWR2dS1ReXRzTUUyUXl2bGJLR0ltQXRoOEhTbUowX2JIUlVGYmtkaUNHMDFleEFjQ2Q0ZnVhNlRGMFZDX0gyTjhSM1o0Nm5ncnk4NUlTc2FzcVJaQm94YzhsZzNGb1R0MklYd2tVckJpM2IxemwzX2ViTVA3dE1HQjNGU3ZyV0ZSV3l6X0JwVl9DTEFkaURlMnl3cGwta1BlYkN5aS14NEhnSFdiUWp3"
-            }
-          ]
-        },
-        {
-          "id": "05372dfa740ff73b",
-          "url": "https://www.poder360.com.br/poder-governo/governo-lula-via-ataque-a-cuba-como-provavel-e-sem-meios-de-reagir",
-          "title": "Governo Lula via ataque a Cuba como provável e sem meios de reagir",
-          "title_pt": "Governo Lula via ataque a Cuba como provável e sem meios de reagir",
-          "summary_raw": "Crise da ilha testará a relação do petista com Trump e será o 1º desafio do futuro chanceler brasileiro, Audo Faleiro",
-          "summary_pt": "A crise em Cuba é avaliada pelo governo como um teste para a relação com os Estados Unidos e para a diplomacia brasileira.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:20:24-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "76b0c877ccd48b3a",
-          "url": "https://www.poder360.com.br/poder-internacional/pt-convoca-ato-em-solidariedade-a-cuba-em-brasilia",
-          "title": "PT convoca ato em solidariedade a Cuba em Brasília",
-          "title_pt": "PT convoca ato em solidariedade a Cuba em Brasília",
-          "summary_raw": "Mobilização será realizada em frente à Embaixada de Cuba; protesto será o 2º do dia na capital federal",
-          "summary_pt": "O Partido dos Trabalhadores organizou um protesto em solidariedade a Cuba em frente à embaixada do país em Brasília.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:12:54-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "435463336b8c137f",
-          "url": "https://www.poder360.com.br/poder-internacional/cubanos-expatriados-vao-as-ruas-em-miami-comemorar-ataque-dos-eua",
-          "title": "Cubanos expatriados vão às ruas em Miami comemorar ataque dos EUA",
-          "title_pt": "Cubanos expatriados vão às ruas em Miami comemorar ataque dos EUA",
-          "summary_raw": "Ofensiva militar ordenada por Donald Trump atingiu instalações militares no porto de Havana; republicano afirma ter destruído armamentos ofensivos da ilha",
-          "summary_pt": "Cubanos expatriados protestaram em Miami após ofensiva militar dos EUA contra instalações em Havana.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:00:52-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUlGSFJHNTB3R0tTRmsyeVJSaUhnQVZvRlp4YlZDUWtENDdBd18za3VBajB6MDNGOTYwWF9jN1BTM28xajdPZ1pVQ0diTG40YVpocmU1TnJZYVNsYmNaNTJEUmxqOEhMYTRPRXNld1REU0VZZzcxVlVEbGM0MGVKV0U5clhiTkpQUjNqaXI1VFNSbUE4STF4cE1Tc0dRMDhaMVRBN3lzc1RybGNsWVI1alZyS1JUeWJnclN4NGdLWjhpX3Q5aFlrckhNWDNLekJnT04xR0hrWFFBMGwwbDRuejdRWUgyZw"
-            }
-          ]
-        },
-        {
-          "id": "6e503b50fae6e496",
-          "url": "https://www.poder360.com.br/poder-economia/divida-bruta-chegara-a-921-do-pib-em-2031-diz-tesouro",
-          "title": "Dívida bruta chegará a 92,1% do PIB em 2031, diz Tesouro",
-          "title_pt": "Dívida bruta chegará a 92,1% do PIB em 2031, diz Tesouro",
-          "summary_raw": "Endividamento só começará a recuar em 2032, mesmo com o cumprimento das metas fiscais; projeção do governo aumentou 4 pontos percentuais desde junho de 2026",
-          "summary_pt": "Projeções oficiais apontam alta do endividamento público nos próximos anos com queda prevista apenas para 2032.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:52:02-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": true,
-          "ai_processed": true
         }
       ]
     },
@@ -926,6 +938,67 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "a8d21d2a954ccc8a",
+          "url": "https://www.infomoney.com.br/mundo/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz",
+          "title": "Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz",
+          "title_pt": "Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz",
+          "summary_raw": "Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, ​Havana, na madrugada desta segunda-feira",
+          "summary_pt": "O presidente classificou como inaceitáveis as ações militares dos Estados Unidos contra instalações em Havana durante a madrugada.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:23:17-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "f20460eb688ce658",
+          "url": "https://www.seudinheiro.com/2026/internacional/reacao-em-duas-frentes-as-cartas-do-brasil-e-de-lula-sobre-o-ataque-dos-eua-a-cuba-ccgg",
+          "title": "Reação em duas frentes: as cartas do Brasil e de Lula sobre o ataque dos EUA a Cuba",
+          "title_pt": "Reação em duas frentes: as cartas do Brasil e de Lula sobre o ataque dos EUA a Cuba",
+          "summary_raw": "Em sua primeira manifestação assinada sobre o tema, presidente chama ofensiva de \"inaceitável\"; à ONU, governo apoia reunião de emergência",
+          "summary_pt": "O governo brasileiro classificou a ofensiva americana como inaceitável e apoiou a convocação de reunião de emergência na ONU.",
+          "source": "Seu Dinheiro",
+          "source_domain": "seudinheiro.com",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:21:49-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "InfoMoney",
+              "url": "https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba"
+            },
+            {
+              "name": "Bloomberg Línea Brasil",
+              "url": "https://www.bloomberglinea.com.br/internacional/o-que-esperar-da-china-e-da-russia-apos-o-ataque-aereo-dos-eua-a-cuba"
+            }
+          ]
+        },
+        {
+          "id": "721939d690e8fed5",
+          "url": "https://www.seudinheiro.com/2026/economia/credito-perde-forca-no-brasil-com-endividamento-das-familias-em-nivel-recorde-e-goldman-sachs-ve-mais-obstaculos-pela-frente-mazv",
+          "title": "Crédito perde força no Brasil com endividamento das famílias em nível recorde, e Goldman Sachs vê mais obstáculos pela frente",
+          "title_pt": "Crédito perde força no Brasil com endividamento das famílias em nível recorde, e Goldman Sachs vê mais obstáculos pela frente",
+          "summary_raw": "Inadimplência também subiu em novembro, e bancos já emprestam menos para pessoas físicas; veja o que ainda sustenta o crédito no país.",
+          "summary_pt": "O endividamento recorde das famílias reduz o ritmo do crédito no país, acompanhado por alta na inadimplência em novembro.",
+          "source": "Seu Dinheiro",
+          "source_domain": "seudinheiro.com",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:45:00-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
           "id": "146edf68ff9ac4b9",
           "url": "https://www.infomoney.com.br/mundo/la-nina-pode-ganhar-forca-em-meados-de-2027-apos-enfraquecimento-do-el-nino-diz-noaa",
           "title": "La Niña pode ganhar força em meados de 2027 após enfraquecimento do El Niño, diz NOAA",
@@ -941,33 +1014,6 @@
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "553c68422b358f7c",
-          "url": "https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba",
-          "title": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
-          "title_pt": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
-          "summary_raw": "Os contratos futuros do Brent fecharam com queda de 0,7%, a US$90,15 por barril, enquanto os contratos futuros do West Texas Intermediate (WTI) dos EUA foram negociados em baixa de 1,3%, a US$79,89 por barril",
-          "summary_pt": "Os preços do petróleo fecharam em baixa, ignorando notícias recentes. Os contratos do Brent e do WTI registraram quedas.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-28T19:13:01-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Bloomberg Línea Brasil",
-              "url": "https://www.bloomberglinea.com.br/internacional/o-que-esperar-da-china-e-da-russia-apos-o-ataque-aereo-dos-eua-a-cuba"
-            },
-            {
-              "name": "Seu Dinheiro",
-              "url": "https://www.seudinheiro.com/2026/internacional/de-cuba-sera-livre-a-podemos-ir-ate-o-fim-o-que-trump-e-rubio-disseram-sobre-o-ataque-dos-eua-a-ilha-mazv"
-            }
-          ]
         },
         {
           "id": "816e59efc6c8bd5d",
@@ -1331,40 +1377,6 @@
               "url": "https://www.seudinheiro.com/2026/colunistas/abre-essa-janela-decisao-trump-chips-ataque-eua-cuba-agitam-mercados-rsgp"
             }
           ]
-        },
-        {
-          "id": "576108417cb82395",
-          "url": "https://www.seudinheiro.com/2026/seu-negocio/prometido-aos-meis-perdao-de-dividas-comeca-a-valer-em-janeiro-entenda-as-regras-cbcb",
-          "title": "Prometido aos MEIs, perdão de dívidas começa a valer em janeiro; entenda as regras",
-          "title_pt": "Prometido aos MEIs, perdão de dívidas começa a valer em janeiro; entenda as regras",
-          "summary_raw": "Medida deve beneficiar cerca de 4 milhões de empreendedores e abrange débitos do INSS vencidos até 13 de outubro de 2026",
-          "summary_pt": "Medida deve beneficiar cerca de 4 milhões de empreendedores e abrange débitos do INSS vencidos até 13 de outubro de 2026",
-          "source": "Seu Dinheiro",
-          "source_domain": "seudinheiro.com",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-28T15:45:46-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "6a5e88a56d3c6774",
-          "url": "https://www.infomoney.com.br/minhas-financas/autonomos-de-alta-renda-tem-mais-tempo-para-inscricao-no-cnpj-tecnico-entenda",
-          "title": "Autônomos de alta renda têm mais tempo para inscrição no CNPJ técnico; entenda",
-          "title_pt": "Autônomos de alta renda têm mais tempo para inscrição no CNPJ técnico; entenda",
-          "summary_raw": "A medida alcança pessoas físicas que exercem atividades econômicas e se enquadram nas condições previstas na legislação para recolhimento dos novos tributos e emissão de documentos fiscais",
-          "summary_pt": "Trabalhadores autônomos de alta renda ganharam mais prazo para realizar a inscrição no CNPJ técnico.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-28T15:29:55-03:00",
-          "fetched_at": "2026-12-28T15:30:35-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -1374,6 +1386,139 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "98489678631d05ab",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN09fY1REYkZ4SWFLV3Jyd2k4OWdDeUF5UWtIYWRJWnpMTUo4SllJV2czVnZybmRwRzAwQ1I4ZlRJdTh6UXRDSjh0R1JMcWJmU1lPdWtPQTY2dklONmkzWVVrWjF1QWtlbGRIcVJfd3lvbDNXekszS2NheWU0Q3Njb2s5MVkxOGtWMTBoN1YzYm5uS1VYRW0wX3gwZ2Z2b3NuU3VPMXBpOFl3UkpIMTNXVNIBtgFBVV95cUxPRjBsS05yNWphOHpGRkk2Vmg4RndVNVBua3M3RzhYMHpYb1pwWXJ5TW1HYkVCQWIzejJZZ2VPbnBfZVpWUW1EUmpLXzdEcmZvbloxTjJua1o3UWR5Y0hJZ3RQUm4tZlhaSmc5bk5zcVN3eHVkMXNLaTQtMmJ5ajFHSlBFYkJNTDlPV1Z5cVFDVjZDb2U3WkpfdVBCOVFtUm5Ec2FBQ0dJRTY2aHoyOVpORnlqYU5Ddw",
+          "title": "Pesquisa em Harvard indica que a inteligência artificial pode prejudicar o aprendizado",
+          "title_pt": "Pesquisa em Harvard indica que a inteligência artificial pode prejudicar o aprendizado",
+          "summary_raw": "",
+          "summary_pt": "Um estudo realizado em Harvard aponta que o uso da inteligência artificial pode trazer prejuízos para o processo de aprendizado.",
+          "source": "Jornal O Sul",
+          "source_domain": "osul.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:09:23-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Tribuna Online",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3NITEFqYTNkVVl1QVNqYm91NGMtaksxbjBsd2tWbU1CNFpsa1g5VWdpTW4zWXh1cmp4dDFwRjJsNjFzeU1BWTlZdlVPZHcxbl8tM2U2aUE0SDdydVZUZWJYYkN3SEJranEwLUUwYmh4MVFvc3p6NEl4TjAydWRpaU0wM210QXdQ"
+            },
+            {
+              "name": "Diário do Rio",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX19PWUNaVExLdlZGdDllU1k0VE41dUthSjE2MEwzc3JsUnJnZDV2eFp4dlc2T25LZGdnZ0dNc3BlalI3ak5wdm9qUFdDRzNGSjV2a1RSQm5qYnhKOVZXS2xYZ2YzWlRtVEZVbnBPZzIzVXQxUjMyRmg5NU1UTHVRWUg0bGItYjVsYVdjRUFWNjl4bERvdjZXdldNUThoYlNjTUtPVGxDdDBvZlJlc1dBaUdWaXJOMkwxLXc"
+            },
+            {
+              "name": "eMóbile",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFVINl9hQVdPeldQOU5KY1dmYUJ1R25DMHFEakRKQWwxUjQ3cVg5YnNHQklYbGRtUzNxOWJmTUVuc3hFX3E4N1plVnVSQWc0c3pSV2hHVlNKdXNfRzNzSG11WTVmWTlJaV9SckpQcUlRd0JWX3FtSTR5UnQ5T0E4VjVaNEZpa3FYR2NQag"
+            }
+          ]
+        },
+        {
+          "id": "95a61efbd2e3336a",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcmF6aE9lVkQ3RzUydGkyWmF6ZkZFb3o0Q29uSzh6amxaQmJPR0huRXI4YVRKMjhqZjBCcFpFcHpFdVhXM0lPSU9UZFowRWg5Sm1DQ2pCZFQtLVZkTF9nNENOc0RCTG55dktURmdkel90dEs5LXRiMWF1M2xjYktZSjJlQVo",
+          "title": "Vagner Araujo: regras para a inteligência artificial em Natal",
+          "title_pt": "Vagner Araujo: regras para a inteligência artificial em Natal",
+          "summary_raw": "",
+          "summary_pt": "Artigo discute a implementação de novas normativas e regulamentações para o uso da inteligência artificial no município de Natal.",
+          "source": "Agora RN",
+          "source_domain": "agorarn.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:41:34-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Portal Rondon",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVhvcG4wU0NGbk40S0trdS1OdjRfc0ZmSk5fekYtdzdBYnlrMmtNV0xmZEtnSm5HWGhYQkRQaHVUSk5tcjlFTXBPeTIxUXM0LS1oQ1pUcnpMRXlpOXBPMWcwa0J3MjM3dTBpTU1mU1oxTVdhenFjbkVtRGdqVVBaS25B"
+            }
+          ]
+        },
+        {
+          "id": "a69d52ee6598c9fb",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVZqYkgxZS13OGxVOUdjMElTOXlTUTYyYVFocnRSVzQ2NzJqZGR6QkdFdUdOYlp1NEVuVHFSb2VkR0ZzWXZiVG5xTU5tQjJick1zeFZJTlF4bTVySFdia3VtSHRXLUphNkNjZGNaX3Vram16MVpNNWNJZEE5dXBNaEJ6X25GOVRDNnVPMDRiOTNQS3JyUEljTFprTThUaVRPQkF0U0ZNZHpkVlQwLWRPRWplcmZXTGZSS3BxZ2hxUllvWTVkY2xGNk1xYThmdw",
+          "title": "Festival Virada Salvador terá câmeras com inteligência artificial para monitorar público",
+          "title_pt": "Festival Virada Salvador terá câmeras com inteligência artificial para monitorar público",
+          "summary_raw": "",
+          "summary_pt": "O evento festivo na capital baiana utilizará tecnologia de inteligência artificial para o acompanhamento do público presente.",
+          "source": "Alô Alô Bahia",
+          "source_domain": "aloalobahia.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:02:37-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "aRede",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDhUMnE0eHVQNjVydkFJTGNCbW9IUWtoT3VTSkhUUHUyWXJhR0NVd3ZyY0pqREU1b2p4RjVQS29ieW9DdUN5SEtOVzNsMzlHSTlJV2FwWEwzU0tRdkE4Um5Pb1JDMG5NUHlLWGtPZ0Z4UGtLaTR4QlR3ajBUOGJCLWdHNks3dUZMdmptQWlLbDRHRGt6YkdjNmlrWjNIcVNZRnZqV0lsNGF1LUVUSDNiUXBJMmpWNUlWbnUycW5GOF9WUdIBygFBVV95cUxPNnp1WlcyNDl3d0xYSC14MEJaRlcxMTZsVV83OVNyMEpqVUJmUVNfRXV3MWtla1MtUG92M3llMTJfTzVwMjN1TDNEZDhKb0Q0MFpaVlR6V1VTWVhIRXFDYi1uNGJHZHNJQS1ob1VUdmFPY1FITXZxaTFZbExldi1Kczdsbk4xUndTZFppazh0Tk9zWFlHT0gydTlDemlHMDNFWGNqXzVFc3JDOWlEbXFObVhGSTBabWhNMDB0TURRaWVyazBqQzl0S2ZR"
+            },
+            {
+              "name": "sentidohorario.com.br",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWFyd25aeXF3VEJQWlBGa0xMb01oWEkyWDNPYjV5NEthel9qNEZ3bjRmd3h6allCaWlmTnk3UmZfTlpTMkU3ZDJBT0Iyem45MTVGeTNnMkM1aUFGOG11Vlpnbm8wMWIwclpSMlJtQzdud3FHT1NiQjM0bWFrekdUTVI1c0lJbldBMWJ4Vzd0RGlnLThYVlJUbG15d28wbmo2cmc"
+            },
+            {
+              "name": "24Horas.pt",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdS1VZ2ZUR09NdHlCZElVb19HZnk1blVyeVJUbGpRdU40dmhya2ctM2dLUThDZkNpdmIxRlh1b09BbHZ0NWl0YnpfMXJ4VkZ2clptMU5xa3hFVFR1T3hQYW5reFVVb1JJTHRIdEo5OGthQ2w3NEgzWFgtUk1LNlE"
+            }
+          ]
+        },
+        {
+          "id": "2e3490172fb835d6",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzMyMVJtT0hfOW5iNE5GbXVIU0hHcGlRemdPWjh1Wlh1TmVDZGlhNUpzdVVNN0Vsc2NXQkh3UDNlV0hCMVhaLUNhWXhwZFYyejBldllYUnpmM2NzMzF3RThsQ3VnRGo2YjJfUVRWeXF0Y0l2WFNzV0lkdEdSTGtGcEF6NEZrdVN0R0hYY3N5d0hnVUxkVWVLbTJlMUhBeE10dHhfV2wwQ2VnaDdQOWtvZ2ZVY3JYMlNVR1E",
+          "title": "Detran-PR adota inteligência artificial para identificar fraudes em veículos para 2027",
+          "title_pt": "Detran-PR adota inteligência artificial para identificar fraudes em veículos para 2027",
+          "summary_raw": "",
+          "summary_pt": "O órgão de trânsito paranaense planeja implementar recursos tecnológicos para detectar irregularidades e fraudes veiculares até 2027.",
+          "source": "Band News FM Curitiba",
+          "source_domain": "bandnewsfmcuritiba.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:49:36-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Movimento Econômico",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYk4xcWFpQmk4WWZrVGppYnVWZ3JtQm9LTno5OXFrZWxRUS1NajlCdERlYTlPeUVUcEQ5akpBM3hsOWpJZGlKdVBZM0RJeVkzc0FOUXplazhwc3B2LVdHQnIxUWUzRGpiOU5CbUhSenFKaXc2UjZyUXhwei0tdGxBZGRmdi12M2ttUVJucXBEZk1LYUI3TEZXcTZCcHFURGxoR0tMdjdvb2lWNG0xWXBfeThBWUFuZ1pmNHZxa2pWU1hKaHZqTkNBT2doRWV3bmtHWHpyUXpjTEcyZU1KeXc"
+            },
+            {
+              "name": "Alma Preta Jornalismo",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2JWbE5RN1UxQjZBWHljTGtSWUhXUUFmOXc1dWNxd2g4WVZnS3dTeV9xa3B1cUZVcTN1QzBIMElQS3F0V0I2SUVOT0xDYXhWSmswcEVIdFlYRkd0RzZ6VzUwTzJFWjA4QXZ6NmpZMGFrRXhPdVFzUjNjUkd5N2c3cUFfazRIOFZNVGxYR3daeVBPTmFhWFpoYw"
+            },
+            {
+              "name": "Diário de Curitiba",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNhWm5jZkltTkVNLTZRc0RONHlUMVlIQ2liVFVPWWgwdS1HOHhjMU5yZDFMQ1l1anVtOGViT2tjbTRiY1ZHR2dDSUlCRUc0LW5GQ2ZObkJORE9kZ083Z3B5RzNmdTNzcnNUWVNRRUR2Yk1sMkE0YzBibERvUUEzUlpYN0twTVNyZUhyWTBrdGZSZGd1UkltTldOS0xDT3pad3RNUlp4U3NqRnJ2RjQ1S3NlSGg4M3BsQUxqWGJjRGxjcHV5UzUtUTFlcTFsUXc"
+            }
+          ]
+        },
+        {
+          "id": "20877110b8393e66",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFM2RERTRldrR0VoNXNtSnNyMTREUGxvV0k3Q3VJNGFiXzh4a0NZaXI3aUZESHR6ZGlDMFgxQ1k3VVVfWWRfSkI3ZUJaT2cwVWpuSmRDanRqNjdtNkk1Z2JsS192MmlaQlBaaFAzbFJGRmtudk5YTENtVFU0MHkySzBhc3lBWmtHTENFTFJZamU",
+          "title": "Axe Compute se compromete a pagar parte do preço de aquisição diferido de GPUaaS",
+          "title_pt": "Axe Compute se compromete a pagar parte do preço de aquisição diferido de GPUaaS",
+          "summary_raw": "",
+          "summary_pt": "A empresa assumiu o compromisso de quitar parte do valor correspondente à aquisição diferida no setor de computação.",
+          "source": "Unite.AI",
+          "source_domain": "unite.ai",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T19:49:11-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
         {
           "id": "868cfa683f851775",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdlR4QjBYTGxGZEJhVzdzUEVtb1loUi1DaDRSbzJZZ0pCVkk0Y2xoN1Z3SXhINVc2a0RXN0YweGlBOVppUkpySDFPblZqRldjQk1rUkxrd2xBLS0tdzNHUmY2N3NZZG9HVlhudlZQVU50R2E0ZnotMVgzQWVmTEdzSlExUjllanRFT2pNRXlwbk5NNm1JM0VLTVdlQWdYX3ZUbFlxY0xBanBkbEhHdTc4R1F3MGxjMnVNTThndlhJTlZSLXlVWlJhSncwc0dKMGpD",
@@ -1443,6 +1588,23 @@
           "ai_processed": true
         },
         {
+          "id": "0d0851ad19aa987b",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbmNEU0FBN2t4MzRkM0JxT2xtczFqQ3I5dkNrd2tTZGZRLUVBejhheEk4dnVQdHpIdEwzS3BoQUVjaklfQ3pxNTlLTE5IaVlNVGhwMkJjOEZGS2U4bTB1b2lpc0szNm1MbW9DTEpRVlpPMWd4OHE0VUJ2VkhuTzFkZVNQNWhJQkFjemE1M0N4cjM0YVdNTms5LXRFR2o5UUh5d1RXWnJKY09RTWZ3aEVBZ3g3MV9yeWRhX1FjeDVKbXkydXNXYnNZUmRYZDdUOGdncWplZWZfaTJSVEUyQUY1dQ",
+          "title": "Escola cooperativa do ES vence prêmio nacional com uso de IA",
+          "title_pt": "Escola cooperativa do ES vence prêmio nacional com uso de IA",
+          "summary_raw": "",
+          "summary_pt": "Escola cooperativa do ES vence prêmio nacional com uso de IA",
+          "source": "Gazeta do Povo",
+          "source_domain": "gazetadopovo.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T18:46:00-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
           "id": "a69fad671d5cc15f",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSHppUnBBbkJkdW1ub0pKRmJoT09VazV6Zk5UblY2VzZXVFAwZzNTaloxTmF4SnUtdFZJcU1LOWxudmMxbHBuMVpNeW1YWDdXc0hZZ2pScU4wUF82WWUyeTkydkJxSEdXa2hjMXVHc0g1b3hFUXc5UFE5VXVYLVIyMDcyMHhTSGtfc09ibG5MaTczd1I0LTByaTI4SjdQcHVDZmN0Z242MmFDQi1qak1pWkFFSGVkZUxuN0JOamhRamRsYlBRRmY0YUw5V3REY0k3a29tbzFR",
           "title": "Cass Information Systems relata incidente de cibersegurança na plataforma TouchPoint",
@@ -1491,7 +1653,21 @@
           "published_at": "2026-12-28T18:07:00-03:00",
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "24Horas.pt",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdS1VZ2ZUR09NdHlCZElVb19HZnk1blVyeVJUbGpRdU40dmhya2ctM2dLUThDZkNpdmIxRlh1b09BbHZ0NWl0YnpfMXJ4VkZ2clptMU5xa3hFVFR1T3hQYW5reFVVb1JJTHRIdEo5OGthQ2w3NEgzWFgtUk1LNlE"
+            },
+            {
+              "name": "Virgula",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUpwQVJTTUozVUZDd0VVTFpLQTUxejUyYjNwMll4NVFlUHo5Q1NtWWlyRmpwcW43c2VyNU5XalNzaFFBeVJuTDM0SGhlVVpUT2txM0JlcDRNTlQxWHFObzFzd0w0d2phUnZTRzNuN2hTanJ1OHg4UVZoQmlvYjVCTkFuWUZfbHloNmlOV19wdF9hTVUtMzdhMGxfUlREVnc"
+            },
+            {
+              "name": "Correio Braziliense",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjJ3VU9QY25ZWlpUNHVqSTZkYVhvUGc4ZmEzanlrZU94YWFkRG1tWXJ1OF9wNFZBR2NyT2hTN1JXamNNbDVCS0VRU2k3d20tNUNEcmluZjJUQzJ6QTNUSV9FS24zT3hydXRXRjg2Mm4yeF82b2R2MVM5WV9iNE1VZ0tNWHJwUHNLS3FyRzJNM1ViTUtnczRvMlpUXzczQmxvcUhLQlc1Z2Z1NkVBaG8tZzBIY0trWGQtM00yVtIBwgFBVV95cUxNS2xyNFczcWloRTJxdWswSzR6d21qNFZXa2EtLXhORm1PQ3FFRjdJQ010NDNNU19WY0hZMi1LOUdLZFNtZUN4SUtSVGZJYzVPNGs0MmdGbDZuLXhXY3kzZTdEVVBsTHZXZXZBb29TQzRpMHBjSlRYRDlVRXRRX1doajFNTm5CZ1dFWkMwVE9DX3Y0b2t2QmFBSWJPdGpWVk5fbFhaazRCbjZSX1E4M1EzNlJrVHQ0N1N3dkVhbEQ0Nkkydw"
+            }
+          ]
         },
         {
           "id": "d5decf63e91ab88b",
@@ -1509,37 +1685,6 @@
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "58d271fe098cee5e",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYk4xcWFpQmk4WWZrVGppYnVWZ3JtQm9LTno5OXFrZWxRUS1NajlCdERlYTlPeUVUcEQ5akpBM3hsOWpJZGlKdVBZM0RJeVkzc0FOUXplazhwc3B2LVdHQnIxUWUzRGpiOU5CbUhSenFKaXc2UjZyUXhwei0tdGxBZGRmdi12M2ttUVJucXBEZk1LYUI3TEZXcTZCcHFURGxoR0tMdjdvb2lWNG0xWXBfeThBWUFuZ1pmNHZxa2pWU1hKaHZqTkNBT2doRWV3bmtHWHpyUXpjTEcyZU1KeXc",
-          "title": "Como a Masterboi está usando inteligência artificial para transformar seu negócio",
-          "title_pt": "Como a Masterboi está usando inteligência artificial para transformar seu negócio",
-          "summary_raw": "",
-          "summary_pt": "Como a Masterboi está usando inteligência artificial para transformar seu negócio",
-          "source": "Movimento Econômico",
-          "source_domain": "movimentoeconomico.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:03:32-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Alma Preta Jornalismo",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2JWbE5RN1UxQjZBWHljTGtSWUhXUUFmOXc1dWNxd2g4WVZnS3dTeV9xa3B1cUZVcTN1QzBIMElQS3F0V0I2SUVOT0xDYXhWSmswcEVIdFlYRkd0RzZ6VzUwTzJFWjA4QXZ6NmpZMGFrRXhPdVFzUjNjUkd5N2c3cUFfazRIOFZNVGxYR3daeVBPTmFhWFpoYw"
-            },
-            {
-              "name": "Revista Segurança Eletrônica",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2tQYjRrX0tRMFlQeEZPTDZqTjEtTzIya1c0YWgxMnp4LThlbE1aanh0R0E3M2ZDcGpMRWs4U0VMMEVTWWtBWDd1bUVBanBQbUFFR3NUek85Z2NxSlNndmV6MTdvLTNNTXFBei03X3phSnFzVlplenhZcHl5YW5xZWVjZWpIekV1V0NLcThaeTNMQVlWQ0xMQk82RXM5UzVLU1Q3UjVQbVpWd0ViMFdwNldBcw"
-            },
-            {
-              "name": "Brasil Inovador",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdXFpRUJzVTlCMEtrNlB3aUt5TXBWdkgyaW9VdHZ6SmNKXzZwNXBPZzRQU2NhbzJfNjZaNjJDdE51TjhDUkN4V0dmZmVjZElOemhBZXNDVVFJSWR5WlR6M1phSnhLREh5R2VudFBrTWJSSlhUNVd6OTk4WWNCYS1uQUpoOWpSdHZSa08zYjM3bExEb2lpSTRTcVFMV21WMXViVFdKcmRCdmk5ZDQ2MTloS2tMZ3NPMXphRWR5dDFXUnpNaDA"
-            }
-          ]
         },
         {
           "id": "ba544a0714db63aa",
@@ -1574,37 +1719,6 @@
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "4f83d39b9454573b",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3NITEFqYTNkVVl1QVNqYm91NGMtaksxbjBsd2tWbU1CNFpsa1g5VWdpTW4zWXh1cmp4dDFwRjJsNjFzeU1BWTlZdlVPZHcxbl8tM2U2aUE0SDdydVZUZWJYYkN3SEJranEwLUUwYmh4MVFvc3p6NEl4TjAydWRpaU0wM210QXdQ",
-          "title": "Inteligência artificial: pesquisa capixaba ganha norma global",
-          "title_pt": "Inteligência artificial: pesquisa capixaba ganha norma global",
-          "summary_raw": "",
-          "summary_pt": "Inteligência artificial: pesquisa capixaba ganha norma global",
-          "source": "Tribuna Online",
-          "source_domain": "tribunaonline.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:43:03-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Repórter MT",
-              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb3o0V096b3pwWHpqV3VySUFxaGlCNnVTX0VZOTFhYVJjZHhnU2FraVNnc18zUWl4RnB1Sms1WmpSM2plWjBxVlJxNVNubzdEY1Z4SWFHSEE3RGc2cnRRazkxN1V6R0ZBRDByTi00RldFdnVsams0R2tWbFhRWlVNWTZ0OUR4X2RHRzNTY005aExsUTNSTVZYUW14Q3hoYnFNMWU5UE9vUHYwenc2MUQzQV96SWFsT3hjWDh2MlhhWndJOVdQMGhfM1Vyb19PaFBVUElaZDlhdkJIVGdkVElrR0d5TEhxWDkz"
-            },
-            {
-              "name": "eMóbile",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFVINl9hQVdPeldQOU5KY1dmYUJ1R25DMHFEakRKQWwxUjQ3cVg5YnNHQklYbGRtUzNxOWJmTUVuc3hFX3E4N1plVnVSQWc0c3pSV2hHVlNKdXNfRzNzSG11WTVmWTlJaV9SckpQcUlRd0JWX3FtSTR5UnQ5T0E4VjVaNEZpa3FYR2NQag"
-            },
-            {
-              "name": "CBN Ribeirão",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTC1RamE1ODJTNWw4Y1FWMXlVSGtycDNkeGlRTVpNLXB6eW5zS05lQi0tcWdlLXhXTHEyMVd4SzF4R04wMXNiellQbk9OQjd0VnozUkF0dzRnWmU5SVZ4VWNRNjFjSXRlWFpZSFk3R2o2eERQaEFRcG1iRXpXSVc2SkVsZnpzZWpWZEVydmVtUGtXOXJ3TlBPZlhuQkptTS1ONmkwOWdHQmdQcWRoSVhESFlJajJvd3JBb05CWDgzcmtyaU1B"
-            }
-          ]
         },
         {
           "id": "389740bbebbc317b",
@@ -1643,10 +1757,6 @@
             {
               "name": "Vero Notícias",
               "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlRIRzJYZ1RGdEo2Ti1aaEZGVnBBaElHSTdxRTJ0SnI4dXdiYklOa25jajNqTlNIazMzTzJoV1d5alJDVFpFcUpBNVZjSFVNdjVKX3RpLUo1U2lCeExjaC1aOGJkM25HdWNWazk0VV9zTkdMQWIyT2F5cXhtY1BSbFNkSWJzT1Y2a2FDc0pZWUZ0bVFXd2VvS3FUd0h0aERBMWZoSlZJWXZSV0hCbUJtUFh2a21KOXdOb3c"
-            },
-            {
-              "name": "Brasil 247",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTMzWjhFZzJQX215SUhQOXd5NVBzNElGMVA2c0lQUjdNdjA2eVNVb2ZrdlZnYTN4Wl9jTTUtWmw1TkQwV1JuN1hYOXJDQWFtZ0stM2Q3V191VWVwUU4zSnY3Qy10T2ZDdWNZRlQycjV1azNvOTZ1cG1Yb3I0VjhBTHdtTFBkNFJxVVg3NW5vd2RmRG92bXI3amlOeGZOaUdWYk84am1Qdm9KbDFVbEpuOWZiZHdiTWMy"
             }
           ]
         },
@@ -1672,6 +1782,23 @@
               "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzlYVHdKMTlhcC1Xd2hFWTJycGJLTy1zU2g5NV9hQzhMLS1ucHl1UjZRYnYyVC1LTWlpbjNhX05SMS1CWjBJZ00tZjB2TTFrekFxWDIyVmJrd1dIdk41MGV0b0pmUWRkMjBlbl92T0c4b3ZUczdyOEtqOVUzaEtVd1ZjRlhiN25L"
             }
           ]
+        },
+        {
+          "id": "5d0fccc28c12e05e",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ0NGVFJGRUl4VzJ5VzVEdmlERXJnc0VDTzV0cXNyOG51UWZlU2k1Nm5aYlVTRTlqVk95Y2g1Y3FOZGdPV0Z1emlqOENuX0JUQXdOXzZhbjlHRU12MEJ6UUtPeDRLWk5rNVFkMHBDdXo4djBqckhieGktWTNQVERkM2hZQ21Hb1IySVg2cUFXcWZGNG1xUjc4NmZraXRDVzFKWHpnY0wwd084ZGFVTHVscDBqMTdSSTBLdGdrVjZ6MXlBQjAwYkdBekpHSVRBZ2pmZmJRbGJwaUhjT1F0Ym9ERG81aEZ6Z9IB9AFBVV95cUxPQnNkVWtSVGlJMTVjYmJiVmpfcGF3M0VFYWd1b2E0eHhpXzRQbkhJbEdPQWM1dWlKVVptdWRmX3ZHdklPNk9NMmFQSVZPRFJnckNSbjJCaVNUbVFhOVVvSTVfTktJY1FEZnRwekYyclFSVENUNG41X3BLeWRUX2VJd2w2WndISjN3aV9YVzk3bG1vRk1MSFpJMldEOVVOSXNHMUgtWkphbTBqOEY3T21GNFZoMmQyb0hJaDZXangwX0JRRTBpRG96d19TNFRyNm14YWJ1WWVobTZ4b2VYN3lVZW9tdDU3TzV4dXFDYUEtZ2V1VWJK",
+          "title": "Ex-pesquisadores da OpenAI e Anthropic detalham esforços para redução de padrões de segurança",
+          "title_pt": "Ex-pesquisadores da OpenAI e Anthropic detalham esforços para redução de padrões de segurança",
+          "summary_raw": "",
+          "summary_pt": "Ex-pesquisadores da OpenAI e Anthropic detalham esforços para redução de padrões de segurança",
+          "source": "Valor Econômico",
+          "source_domain": "valor.globo.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T17:05:38-03:00",
+          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "boosted": true,
+          "ai_processed": false
         },
         {
           "id": "5008e2f6c0e39104",
@@ -1742,37 +1869,6 @@
           "ai_processed": true
         },
         {
-          "id": "92a0cba884fc1314",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDhUMnE0eHVQNjVydkFJTGNCbW9IUWtoT3VTSkhUUHUyWXJhR0NVd3ZyY0pqREU1b2p4RjVQS29ieW9DdUN5SEtOVzNsMzlHSTlJV2FwWEwzU0tRdkE4Um5Pb1JDMG5NUHlLWGtPZ0Z4UGtLaTR4QlR3ajBUOGJCLWdHNks3dUZMdmptQWlLbDRHRGt6YkdjNmlrWjNIcVNZRnZqV0lsNGF1LUVUSDNiUXBJMmpWNUlWbnUycW5GOF9WUdIBygFBVV95cUxPNnp1WlcyNDl3d0xYSC14MEJaRlcxMTZsVV83OVNyMEpqVUJmUVNfRXV3MWtla1MtUG92M3llMTJfTzVwMjN1TDNEZDhKb0Q0MFpaVlR6V1VTWVhIRXFDYi1uNGJHZHNJQS1ob1VUdmFPY1FITXZxaTFZbExldi1Kczdsbk4xUndTZFppazh0Tk9zWFlHT0gydTlDemlHMDNFWGNqXzVFc3JDOWlEbXFObVhGSTBabWhNMDB0TURRaWVyazBqQzl0S2ZR",
-          "title": "Câmara dos Deputados adia votação da Lei Geral de Inteligência Artificial para fevereiro - aRede",
-          "title_pt": "Câmara dos Deputados adia votação da Lei Geral de Inteligência Artificial para fevereiro - aRede",
-          "summary_raw": "",
-          "summary_pt": "Câmara dos Deputados adia votação da Lei Geral de Inteligência Artificial para fevereiro - aRede",
-          "source": "aRede",
-          "source_domain": "arede.info",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:49:54-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "sentidohorario.com.br",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWFyd25aeXF3VEJQWlBGa0xMb01oWEkyWDNPYjV5NEthel9qNEZ3bjRmd3h6allCaWlmTnk3UmZfTlpTMkU3ZDJBT0Iyem45MTVGeTNnMkM1aUFGOG11Vlpnbm8wMWIwclpSMlJtQzdud3FHT1NiQjM0bWFrekdUTVI1c0lJbldBMWJ4Vzd0RGlnLThYVlJUbG15d28wbmo2cmc"
-            },
-            {
-              "name": "24Horas.pt",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdS1VZ2ZUR09NdHlCZElVb19HZnk1blVyeVJUbGpRdU40dmhya2ctM2dLUThDZkNpdmIxRlh1b09BbHZ0NWl0YnpfMXJ4VkZ2clptMU5xa3hFVFR1T3hQYW5reFVVb1JJTHRIdEo5OGthQ2w3NEgzWFgtUk1LNlE"
-            },
-            {
-              "name": "Portal Rondon",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVhvcG4wU0NGbk40S0trdS1OdjRfc0ZmSk5fekYtdzdBYnlrMmtNV0xmZEtnSm5HWGhYQkRQaHVUSk5tcjlFTXBPeTIxUXM0LS1oQ1pUcnpMRXlpOXBPMWcwa0J3MjM3dTBpTU1mU1oxTVdhenFjbkVtRGdqVVBaS25B"
-            }
-          ]
-        },
-        {
           "id": "178dc666730aae4b",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMC1PWUllV1RZampqUmxRRGJfQkZWSTNVSDBVcnBoNnV0eVFNczFpRXVsTEhUMTE0SG9ZOFlQY2kxdzFIQUgySmpHOXNNb1cwSXN2aVVzQ0RDajFHOXFraGc5Y3BBWU5OVmtzRXFNTHBFWXFrV0JpWlZMNkRCX2hfYlZuVHY",
           "title": "Exim lança a 4.100.4 e fecha falha na recepção SMTP",
@@ -1788,80 +1884,6 @@
           "fetched_at": "2026-12-28T17:30:56-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "5106d5eb31207f85",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNkF4Y0U3dXBSWlVuTjNRRDU2eW1TWGJsUjlFNnV0YlEwenpCUmNoNGh4NVVvNlBVUzJvU0dfVlg4cXpUR3c1eTFxbmpqN0lSTnViU3ktWmY3ZHhoWmROSVJMWDloeEViM3VZRXFBRkVndlBkWEtKYzFtNm1aVlF1ZF9hWU1PVHhYZFdCNElB",
-          "title": "Movable Type sofre ataques com falha que executa código sem login",
-          "title_pt": "Movable Type sofre ataques com falha que executa código sem login",
-          "summary_raw": "",
-          "summary_pt": "Movable Type sofre ataques com falha que executa código sem login",
-          "source": "Pasquale Pillitteri",
-          "source_domain": "pasqualepillitteri.it",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:36:29-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "9e83dd1244128528",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQm00T0ZtU1NTcVVlMWFMaEhiRWg4QThFbXp3NU9OWmVSVGNKVWwtZFprR1M2eWFta3Jnd1RhbDVoZ2ZrRWRabGdCcFFqV2xVWWVqazQybk1FVFhkXzVaYVlUdE4xUnl5TmNNbUgxZGN5a3MxNkl0QzY3WElhdG9DMnBHbXRFckJHVkNQTU9wRENyWnFHLTNmUFVrbEVWY1d5YU0za0dsT3FWSlJOZ1Mxa09DWkhJRlFUU0tjTmZFVzJOcXM3UFRKV25hT0VpS2Vnc1lfcnRNbHUwclVtLWJkanRZWnJxdw",
-          "title": "Novas restrições dos EUA à exportação de chips ameaçam ampliar tensões com a China",
-          "title_pt": "Novas restrições dos EUA à exportação de chips ameaçam ampliar tensões com a China",
-          "summary_raw": "",
-          "summary_pt": "Novas restrições dos EUA à exportação de chips ameaçam ampliar tensões com a China",
-          "source": "UOL Economia",
-          "source_domain": "economia.uol.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:24:00-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Tribuna do Sertão",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVEFGeXlPT3JsTERNNjlCVFh3bDdIa3E4NVdnOGZwWnp6a2YxcGJuaWFkYzNoeUJzbVkyMlpRckc3VGtqTVM5cGE3ay1ndmlZQVNIVHhBVk4ydnFHeExRMjFUWjhDMWNRY3NSaDBDblN1MFRuSmFHR21waXQ5R0hMR293UUJIcmxlcEJIb3dqZkZaN1l4bjdiVVZlcndGVDBVYWZqTm02TUlJSkg1cXYwclZaNGFrOUllRXhzNXcwbw"
-            }
-          ]
-        },
-        {
-          "id": "dcf2b2adab48052a",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSU93MDBHUm9qU3NQS1RxS1d2MV9fLUNxYUZGRFRLQkFBODFFdk40ZkxBSWszY1pyYlA1TU5PeDlHY0pOXzlkdzBhbnhiZEFncHVDWUJwSzZKbXdNeEY2WkRBa3N3dC10UWNWSnJ0My04TlFhcWJsU3BPZHB4ZnlYNGlVZkZ4TWk3VmJlNXRtV3J3Y3ctZ25n",
-          "title": "Por iniciativa do senador Eduardo Gomes (PL-TO), Congresso cria comissão de inteligência artificial e proteção de dados",
-          "title_pt": "Por iniciativa do senador Eduardo Gomes (PL-TO), Congresso cria comissão de inteligência artificial e proteção de dados",
-          "summary_raw": "",
-          "summary_pt": "Por iniciativa do senador Eduardo Gomes (PL-TO), Congresso cria comissão de inteligência artificial e proteção de dados",
-          "source": "Partido Liberal | PL 22",
-          "source_domain": "partidoliberal.org.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:22:39-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "f9af09b2f0716395",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVThHMl8yZjFFT2FtQW0xSE9ZUEx4S2Yzd3BUV1N0ZTNkSVhoOEFkVkhtWm8yTER5RDBzX0VNRllEY1VyRzVOYWZ2ZWFkQnVhMGtOc3dfdktyQ0tZb21qR2RuWkNNU3o4SzB4cXZqUk5jQWxUdUgzNEtTSXRXaDZzWlBIYnlFVDZWQ1FXb2FlMFFCenZKQ0Y5VlNiMWRPQkd4X285TkZxLWFUdnBlb1pwcmItaWUtZm41RmUzRWM3dXRUNDJ5TzRNWA",
-          "title": "Acelen completa cinco anos à frente da Refinaria de Mataripe com investimentos superiores a R$ 4 bilhões",
-          "title_pt": "Acelen completa cinco anos à frente da Refinaria de Mataripe com investimentos superiores a R$ 4 bilhões",
-          "summary_raw": "",
-          "summary_pt": "Acelen completa cinco anos à frente da Refinaria de Mataripe com investimentos superiores a R$ 4 bilhões",
-          "source": "BA de Valor",
-          "source_domain": "badevalor.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:21:07-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -2531,6 +2553,23 @@
     "title": "Banca",
     "items": [
       {
+        "id": "cd827de63adbabc2",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZl95TmVFemlMc3FhcVlIUF9SVVZFX0NSc3J6R2taSi1QOHZLUnRZYmVZcEtRdGZXYU1LNGJmR3NWaERIQTFCZk44dk01Qk0zME9fVlZObGpnNi1BaF8zVGZETzI0WDRqTEt5SEx3RHdhWFBVV2NibmF6QkZVTDJieWF2aEhXd2tJVGZPTjBhSzBPbzJyRjgwaWo0eDh4ckt5ZGxYOGpn0gGrAUFVX3lxTE81azd2RnRRMU1YMERnU3FfdGQxX0xFdnZtMHRlYlIyajhDZi02dFBZbnlaSEJGTWNTSDI4R2o5TF9ZbmpoTnl0d2I3SWRnUkV1b0ViWFpQSHlmdXQ3YlNHSUlHdWRzbU1rM3NZQ0VqT0Ntb29tS2V1TUFFbjM5OUppWVJTRVh4aVB4cmt6UzVscEpyb0tVbFZJSUVLVUVrbFEwS0lqVjZnQWJ5dw",
+        "title": "A ‘maldição do baterista’ é real? A ciência resolveu investigar",
+        "title_pt": "A ‘maldição do baterista’ é real? A ciência resolveu investigar",
+        "summary_raw": "",
+        "summary_pt": "A ‘maldição do baterista’ é real? A ciência resolveu investigar",
+        "source": "Estadão",
+        "source_domain": "estadao.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Ciência",
+        "published_at": "2026-12-28T18:00:00-03:00",
+        "fetched_at": "2026-12-28T21:30:43-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
         "id": "671eb0190ec83346",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVE9jOXVQcnMyb0VtbzJES3R6NDBJWGZTMTYzUlVWY2NzT2s1WXRWM0xuOTlDRzdGbzd2OTN0UUtEbkl2VThFZ0l5aTI0bDYwUVdCUUE5MFZIemhHeE9ud0hsUm93Y3RCc3ktdHpkOG12SzRjakcwN2JJalYzMU1VTW4zb0U0NHVRdExPaGhJYWxpLWdRMG02NGtkTWFnTmhnRzB2ZzN6UTBpYW1PcktGdVd6QkFoVzVOMGU40gHAAUFVX3lxTFBXVkVPVUVmRWtCRmFoeEs5R1FENUVFaDhRVXlHVWFjSDA3a0wwSEZTSnduVXZ6a0FwejJRaUJCbkpjcWpXQk00c2tjS0xjamEyd3psVVdocXB1UThiM3p1N3RGOTZqcnd3cmJzUWp2bUNKdUQ4Y0NXTHNGcDZReVB6VmJRNkxIR2ZvcXpRbWs0cmxHTWNfcmFyQWFXX1MwT0ZfZjRxeGxGSUs2WFl3cU4tbGhxUkxob0t1M05EbTc2Mg",
         "title": "Tecnologia sustenta cerca de 1,2 milhão de entregas por mês",
@@ -2698,6 +2737,23 @@
         "subtopic": "Tecnologia",
         "published_at": "2026-12-28T12:38:33-03:00",
         "fetched_at": "2026-12-28T15:30:35-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "84b67134cd4febfe",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjA3MkkxYlI3czVqVm9SSXloSGF5TzBjUC14a3JCemh5U1FKOUpZR3NBWXRHVFkxLWNnY00wUXU2U1NIZ2J3NnozUVQwVlVkU2hjMi1EcW9yTXdyUXYxQWVYelV6NXBQdzBZUEhkNmRTT3VISF9HYXVzeEU3b3lKSVNycFhsY1oxbXNKb21MMmpIZlZtdDR6SHVtejdNS3VEb21mNDY4WTUwUlctbXpBWkJR0gG3AUFVX3lxTE9wYk5DMVR6VXIxc0M1N29vSkYtVGcwVmJrcWx3Q3k1RjhkalBwdTlMeV9CYnZ0OGp2RmkxeUFYWFB2d3J1WFMxcmFZSmhkM1FYZHk4OVNvWDlwbHl0VzFxeWFyNzVwdTdyMDdpY0xkMDFRUm02bjNGNmtWV0g3WjRQZ192V0Y1ZFhlbnpjSkFWazFiOEltUU9SaFFWSDNzMTYxQzVGRnBLaXJQelVIV01KTjVVcjhMNA",
+        "title": "Trump classifica ataque a Cuba como 'sucesso absoluto'",
+        "title_pt": "Trump classifica ataque a Cuba como 'sucesso absoluto'",
+        "summary_raw": "",
+        "summary_pt": "Trump classifica ataque a Cuba como 'sucesso absoluto'",
+        "source": "O Dia",
+        "source_domain": "odia.ig.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Ciência",
+        "published_at": "2026-12-28T12:15:00-03:00",
+        "fetched_at": "2026-12-28T21:30:43-03:00",
         "boosted": false,
         "ai_processed": false
       },
@@ -2942,6 +2998,10 @@
           {
             "name": "G1",
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWZzdlFEVG1BZ2dzLVRabFJQanFWRmRMOVJtQ2piZ0xwd3c5bkpLZEk0TU8tSDR6cTZHVTBXR0wtakpFM0FGN0hvUE0zRFRCMERSVGJNZ3FBRHZkVnNjVzRNRXlxdElHQV95OGxHRUVVMDR6MlBMa3g5cGphT2FQQnpaV3piT2pIaXh6TkJma0pScWlDRkx2SUpR0gGoAUFVX3lxTE5XVjFfVXBOenZMSkxUQ01sOUk0OWdIWjlvRGJLYU5FZXEtVVQzNVEtVHR5dGlpempieTRJVmdic0lkdXIwd0lOMkNFOFd3RnhaMnY4VG41MTRXRG0wMkdOOG8zQjNYSW93VnJFQ29ETU5hdjNJemk4LUc5b0FnVW83c2g1VXl3Q0RhX2lOMmFFOE55TGRpMldvRWN5em5rS05hbW01cEtXbA"
+          },
+          {
+            "name": "O Dia",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHJsNjMzVG1yN3pmeFNJMENxVjQwQ1JiNWVMN2hlcU5JTzI5dDFlZWVxenFiVFdMNzdrUlNRM1dqSjJLUHhTT1cxYUtaVGFWYVNwcm8wZ1hzclFSTVBxUWhOVkdURFg5TWJzNDhjcldOeGJqd0djVEZjY1QxLVFPNTNzWnpaUlo3TWdudjlYX2h1UHhkbFlXOUxwUkN5bEMtWWkxd3hTcnk2czh0MHBkRlJudHBDZ9IBuwFBVV95cUxNRUJBY2I5OE9uU3dFM1Bxc1NVTGxSZUFIdUpRTm9TaVlqSjNjeWhCWF9RcEQ0RUx4SmJxTjB4TzI3REdCb2J3TVFBSDlLVUFSX3VBNk9nNDg0V2RpQWFQXzZBc215LUU5b25UM2lhMDI4aFA1N29LeVgtX3JVSUJtX3VwSmVYUlVpcGJSUFhJMDVNWnRLY0pVcXBOM0c0Wm1YZzVhR2Z3a3FIR3JEc0VZMzZHM2pMREc5VGJR"
           }
         ]
       },
@@ -3027,40 +3087,6 @@
         "subtopic": "Negócios",
         "published_at": "2026-12-28T08:01:07-03:00",
         "fetched_at": "2026-12-28T09:30:39-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "646ba9c7064d2a49",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZFFxMDVZUVZNX05kY2twR0lsUENvTDFHWnhiQjREVXo0cjFsbmc4U2xsM2xHa3duOUJBREZNYzZ6UFlyNXk1Wm43MkVDSFZ3Y2hkYno5VWc1NHNOS1RGUW5HaHdIREtDUHhQcDdJZUVXa2x1WVBtaTV2aHE0d1F6RjM5bHdRejVlU0hLclFnVG5SQjllc0dIN21qRF9pVjU0RDdmU2FrVWpjY0hJek1XZk91ZEdfQTRnSlhMOE5VQy16WERHaGFpT05fbEhxUU3SAdQBQVVfeXFMTlFLakFCejdGSWVnM3hfSThjdENrU1ZvcDA2MUlCYll2T0dLaG5rTkx6S0UtMU5VZnB1b01JaHIyeGlHcUlnZlNNblEtd3J0M2ZQTmNRNVYyTVpYY0lYYW5yQ2NBcGNSdVhSNU5oeloySTJFLVdPZ0MwSTdRdFRFdHlWVDR0QndEQUZSSGtJZzR2RHlPSk9LSlkwcnRJa1RqQjFDNFVQYkp2TTRUdUktY0M1bXhJc2JXbzdhbTBETFVnVF9UUEkwYVgzaThiNWNIdTVNSGs",
-        "title": "Este foi o ano em que a inteligência artificial entrou nos negócios com os dois pés",
-        "title_pt": "Este foi o ano em que a inteligência artificial entrou nos negócios com os dois pés",
-        "summary_raw": "",
-        "summary_pt": "Este foi o ano em que a inteligência artificial entrou nos negócios com os dois pés",
-        "source": "Estadão",
-        "source_domain": "estadao.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-28T08:00:32-03:00",
-        "fetched_at": "2026-12-28T13:30:36-03:00",
-        "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "876888439e5f7c18",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTExYaENaMi0xVW1QQ05IQ21iQ2t4c1A4LXpESmcwWVVQMlhQQWZQWElfM1d5dXg1ci1jeTdkTGJ6VS13cHBoN2pyMWVGMW1YeE1HdkVsMFFhc3RoN1pqb2d0LWJ5SFZteFRKRExidzhTaXh4Qnp2Y194UHRGS29MUWdmN2xJbHF5UkxReTlHZ3NEVUtYaW5ySTNCOC1Ya2ZrNndFdG1NY00tZkRTaDJXam5scmR2MDM0blBQVjRlYnFSNFRTd1JOMHpKNjlWR1cyUkRISTJYSG92c3ZWcExsUDBVWnBRS0h3dzVRZmtQSmJid0tIM21GcFl5QVN5VHdUODhncmkyb9IBlgJBVV95cUxQaG5memJFLWtXQkRNQTV6R0s1aVZQaE9NUzk3T1duSVVSeVJZT3FKWWZQR09fNG5EMWh1MjY5cVBTZE4zVTNOVzVCWlhIaWljdGd4Z2Zsemd5YlJzWUFqYm11OXlPR1E0TVZkN1pCazhRUThFb1hCUVhCMERNX1BtYXlzUzZPT3psQjNjaGdGY1l4dld4QndoRDRmdS1vYW9RQlVQXzhROFowd0dXYTJVMmRNOG45dXdqTG9ubUw3dERlUjl5ejhZSEhiYm4tdjBoYi15XzlJQjBDekVhWmlwd2pXOWlMLTZpUzA3T1VrRldoWVUxbkxjY3dzSlI0RkVHOFBocXQwc0NoRmR3MHNKVnZGWUlDQQ",
-        "title": "Técnico de informática da periferia de São Paulo cria negócio de tecnologia focado em IA e fatura R$ 120 milhões",
-        "title_pt": "Técnico de informática da periferia de São Paulo cria negócio de tecnologia focado em IA e fatura R$ 120 milhões",
-        "summary_raw": "",
-        "summary_pt": "Técnico de informática da periferia de São Paulo cria negócio de tecnologia focado em IA e fatura R$ 120 milhões",
-        "source": "Pequenas Empresas & Grandes Negócios",
-        "source_domain": "revistapegn.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-28T07:30:00-03:00",
-        "fetched_at": "2026-12-28T19:30:36-03:00",
         "boosted": false,
         "ai_processed": false
       }
