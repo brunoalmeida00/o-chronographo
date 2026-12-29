@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-28T21:30:43-03:00",
+    "generated_at": "2026-12-28T23:30:54-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 165
@@ -16,23 +16,23 @@
         {
           "id": "74f50bc6c882ba63",
           "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt",
-          "title": "Conselho de Segurança da ONU fará reunião de emergência sobre ataque a Cuba nesta terça",
+          "title": "Brasil, México e Canadá pedem que EUA respeitem soberania de Cuba",
           "title_pt": "Trump afirma que EUA lançaram 'ataque de precisão' contra Cuba; acompanhe",
-          "summary_raw": "Trump diz que ilha enfrentará ataque 'devastador' caso decida retaliar e pressiona Havana a negociar; presidente de Cuba afirma que seu país nunca atacará os Estados Unidos, mas se não renunciará ao 'direito soberano de se defender'.",
+          "summary_raw": "Conselho de Segurança da ONU fará reunião de emergência sobre ofensiva a Cuba nesta terça-feira (29/12). Mais cedo, Lula publicou carta afirmando que ataques dos EUA são 'inaceitáveis'",
           "summary_pt": "EUA realizam ataque de precisão contra instalações militares e o estaleiro naval em Havana. O presidente norte-americano confirmou a operação.",
           "source": "BBC News Brasil",
           "source_domain": "bbc.com",
           "lang": "pt",
           "section_id": "politica-mundo",
           "subtopic": null,
-          "published_at": "2026-12-28T21:30:43-03:00",
+          "published_at": "2026-12-28T23:30:54-03:00",
           "fetched_at": "2026-12-28T05:30:38-03:00",
           "boosted": true,
           "ai_processed": true,
           "related_sources": [
             {
               "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-governo/lula-diz-que-trump-afronta-paz-na-regiao-com-ataque-a-cuba"
+              "url": "https://www.poder360.com.br/poder-internacional/assista-ao-discurso-do-presidente-de-cuba-apos-ataque-dos-eua"
             },
             {
               "name": "CNN Brasil",
@@ -43,6 +43,131 @@
               "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba"
             }
           ]
+        },
+        {
+          "id": "73c008f8bec52785",
+          "url": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua",
+          "title": "Rubio diz ser “intolerável” Cuba ter armas que ameacem os EUA",
+          "title_pt": "Rubio diz ser “intolerável” Cuba ter armas que ameacem os EUA",
+          "summary_raw": "Secretário de Estado defende ofensiva militar e afirma que mudança política na ilha exige tempo e paciência",
+          "summary_pt": "O secretário de Estado americano classificou como intolerável a presença de armas em Cuba. Ele defendeu ações militares e afirmou que mudanças na ilha exigem tempo.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T23:21:00-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "10b4a1369a5f930e",
+          "url": "https://www.poder360.com.br/poder-energia/41-774-clientes-da-light-estao-sem-luz-no-estado-do-rio",
+          "title": "41.774 clientes da Light estão sem luz no Rio de Janeiro",
+          "title_pt": "41.774 clientes da Light estão sem luz no Rio de Janeiro",
+          "summary_raw": "Capital concentra 36.738 unidades sem energia; Copacabana e Ipanema reúnem cerca de 21.000, segundo a concessionária",
+          "summary_pt": "Um total de 41.774 clientes da Light está sem energia no Rio de Janeiro. A capital concentra a maioria dos afetados, incluindo bairros da zona sul.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:41:43-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "29d2070cb3abfd79",
+          "url": "https://www.poder360.com.br/poder-gente/sarney-esta-estavel-e-pode-deixar-a-uti-diz-assessoria",
+          "title": "Sarney está estável e pode deixar a UTI, diz assessoria",
+          "title_pt": "Sarney está estável e pode deixar a UTI, diz assessoria",
+          "summary_raw": "Ex-presidente, de 96 anos, está no Sírio-Libanês, em São Paulo, para tratar broncopneumonia e infecção urinária",
+          "summary_pt": "O ex-presidente Sarney está com quadro estável e pode deixar a UTI. Aos 96 anos, ele está internado em São Paulo para tratar uma broncopneumonia.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:32:44-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "8a23a1f64d8b853f",
+          "url": "https://www.poder360.com.br/poder-internacional/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-ofensivas-em-cuba",
+          "title": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
+          "title_pt": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
+          "summary_raw": "Governos defendem soberania da ilha, proteção de civis e acesso à ajuda humanitária; oferecem apoio ao diálogo",
+          "summary_pt": "Brasil, Canadá e México pediram que os EUA evitem novas ofensivas em Cuba. Os governos defenderam a soberania da ilha e ofereceram apoio ao diálogo.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:27:04-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFJ1emU4MUVJcG1HaE1BTjlQUFlLekh3LVk4dVFWamo3dmZBN2Nmei1hZER1S1dTNXphZjlQUW1YRm1XMG5tWDBISVBNU0FQQ01BQjhZT3M1cWUyTHZXbm9YX1hXdTlrb2RUXzJfcGM3YVd5UDJ2T2VPcnV2ai1Jdm5oeWhnbTNlclE2Um5vNlpwWU15NWtoNmVOV0FGTzBsSUFaVHZpbHNBQ3dUNWk4RWZiVk9KYjg2"
+            }
+          ]
+        },
+        {
+          "id": "ef147c8b3509d812",
+          "url": "https://www.poder360.com.br/poder-internacional/com-cuba-trump-soma-operacoes-militares-em-8-paises-no-2o-mandato",
+          "title": "Com Cuba, Trump soma operações militares em 8 países no 2º mandato",
+          "title_pt": "Com Cuba, Trump soma operações militares em 8 países no 2º mandato",
+          "summary_raw": "Lista inclui captura de Maduro na Venezuela, bombardeio de instalações nucleares no Irã e ações contra grupos armados",
+          "summary_pt": "O governo Trump acumula operações militares em oito países durante seu segundo mandato, incluindo ações recentes em Cuba.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:13:11-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "9772975340c31341",
+          "url": "https://www.poder360.com.br/poder-governo/lula-tera-tranquilidade-maior-para-governar-diz-kassab",
+          "title": "Lula terá “tranquilidade maior para governar”, diz Kassab",
+          "title_pt": "Lula terá “tranquilidade maior para governar”, diz Kassab",
+          "summary_raw": "Futuro ministro das Cidades cita convite a Trabuco e aproximação com o PSD como sinais de uma gestão mais ampla",
+          "summary_pt": "Gilberto Kassab afirmou que o chefe do Executivo federal terá melhores condições políticas para administrar o país.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:47:48-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "7433bd659dd45a01",
+          "url": "https://www.poder360.com.br/poder-congresso/kassab-ve-motta-perto-da-reeleicao-e-alcolumbre-favorito-no-senado",
+          "title": "Kassab vê Motta perto da reeleição e Alcolumbre favorito no Senado",
+          "title_pt": "Kassab vê Motta perto da reeleição e Alcolumbre favorito no Senado",
+          "summary_raw": "Futuro ministro das Cidades diz que Tereza Cristina pode ganhar força se Rogério Marinho não demonstrar ter 41 votos",
+          "summary_pt": "O dirigente político avaliou o cenário favorável para as presidências da Câmara dos Deputados e do Senado.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:44:46-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
         },
         {
           "id": "233b062cd8353922",
@@ -76,7 +201,13 @@
           "published_at": "2026-12-28T21:24:26-03:00",
           "fetched_at": "2026-12-28T21:30:43-03:00",
           "boosted": true,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRkJ6SVdNemc1QjlpUG9rN0x1bnNUS19HY3Y2bFhoWFNrZnhEVUdVaHNGdEpUUS1oblhTR1QxRHBtSHhwdHpLMjVOMUxaNVNqRGd3SzE3Wjd0clNTa1hYUzBiUXY1cnlUcGlETkhrV3RCbkVwajRIMFFQTHFHaDY3dmhnV0Y1YzJRdVJCUDNJWlFrcTFQeWhnUmRLdXdKaVJQQ3lmY3BJS3M4NXlvcEdwVGVkWHdMSFU4ZFpJYmUzajFlXy1XQTcyWE5xZlRkT2tW"
+            }
+          ]
         },
         {
           "id": "4d3121c589f1d728",
@@ -92,7 +223,7 @@
           "subtopic": null,
           "published_at": "2026-12-28T21:14:20-03:00",
           "fetched_at": "2026-12-28T21:30:43-03:00",
-          "boosted": true,
+          "boosted": false,
           "ai_processed": true,
           "related_sources": [
             {
@@ -136,6 +267,40 @@
           "ai_processed": true
         },
         {
+          "id": "4d90ad42bd54641b",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TZ3RmQnhaWlIzTGpydWx6STV2Yll1SjZHU2tjUUhVd21OaUo3VkxsZGVPRWZuT05zcFJEa3BrSWl0VkpMdUZvYkpJY0xQUGp0S1hlWXF5R0lwRG9ENlBTMjUwcw",
+          "title": "Últimas Notícias de São Paulo",
+          "title_pt": "Últimas Notícias de São Paulo",
+          "summary_raw": "",
+          "summary_pt": "Últimas Notícias de São Paulo",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:47:16-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "c5994ed1dcdcf6b9",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMEh6MUVHMEoweW5iWlpRT3pLejRWVG1uZFJNUUZCQ1M1Z0V6Nk8wVVFKWkR0NmZRUXFBMVlnaVVqLWRMbHp4dEd1a0treldpMzFlaWMzemEwbW1fWGhwVTVfdXVRUVJpWGdsWFlTTGpDT05UQ19CdV9YbXBXYWhHYlJkcGl5a2VHcXExcUdKeFpoZF9iQzNMbWFnVThqa2NTOWp5R0trTTl6aWhWZEZUY3dqeGJmYVM2emx3YmZLQnQ4djQ",
+          "title": "Especialista afirma que ataques dos EUA \"mudam muito pouco\" para os cubanos na ilha",
+          "title_pt": "Especialista afirma que ataques dos EUA \"mudam muito pouco\" para os cubanos na ilha",
+          "summary_raw": "",
+          "summary_pt": "Especialista afirma que ataques dos EUA \"mudam muito pouco\" para os cubanos na ilha",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:45:58-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
           "id": "a1cc0285beb19c0a",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdGVqWE9MaGRGX2dMMk5NRVlQUWRkWFh1TTFUWHF6WmNBVnU0eDU5TWl5MHVTRTNGSEd5OHJUVC1VeFFDZnpHN0ozZkp0c045M3hqUDhsN0tlZkp5MUU0MmM0M2pVZFV4SzBlQkY0blg4dTNyZDZKd1pialVLOHNxVlhfRU91QjBaRFh2Vnk0eE0tTGtGRmVrRC1LVGs0WEJ6Z0FEdDd0UlJOcFRkQlA2eUl4bHMycTVwbGhibHkxVVZDOWtqa0Q0N2hSYWQ",
           "title": "Cuba consegue resistir a um ataque dos EUA? O que se sabe sobre as Forças Armadas da ilha",
@@ -151,6 +316,23 @@
           "fetched_at": "2026-12-28T11:30:42-03:00",
           "boosted": false,
           "ai_processed": true
+        },
+        {
+          "id": "c7d08f824ef33b63",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMktsTVRNLWY2ZGVVcDdQVVlTTmd6em5GMEZfMUp5a3pyQncyZVdHOTJMRXMwRzV1UDRWV1FDZkxxZ3J3ZVZ0Mm9lakpZNzY2LWdKVmZqbGJzRk5ERlRIVGFoazRkbWRSd0ZaTzB1cHQ2d2dONlhaUkZaYUUzbjVXcEplZm03U3dTU1NwQVRhWXdSdFRmN1Bwc0hLRFRUQWRUVF94Znlpb0NIREU",
+          "title": "Quem governa Cuba? Veja por dentro da estrutura de poder da ilha",
+          "title_pt": "Quem governa Cuba? Veja por dentro da estrutura de poder da ilha",
+          "summary_raw": "",
+          "summary_pt": "Quem governa Cuba? Veja por dentro da estrutura de poder da ilha",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:36:03-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": false
         },
         {
           "id": "f1977de4392f0124",
@@ -169,10 +351,6 @@
           "boosted": true,
           "ai_processed": true,
           "related_sources": [
-            {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-gente/malafaia-rebate-criticas-apos-veto-de-moraes-a-visita-a-bolsonaro"
-            },
             {
               "name": "CNN Brasil",
               "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNFMxby0zR2h2YzVjWVh0c1ZETFdWR3FKZkFXUFNqUGU5Y2l2Vl9vQUxET0xmYmtPWGFiS2ZEY1lGWlAtUlBBdHUwZW9fOUlaWkZxWDMyU292UGx5UDVnZkkyQ0twdXhDWW1MeTRDcmZFak0wN3kzQ2lvY3pQWjFGVm5ndXlIamNjUzVXWHU4NTdhZzRfcGItX3dKeFhZbndpR2pHSXg0Z1FkajlialBkcHltNEo3WkxMOW91YjBlR2dCaUdCczhxYg"
@@ -248,12 +426,8 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-internacional/cubanos-expatriados-vao-as-ruas-em-miami-comemorar-ataque-dos-eua"
-            },
-            {
               "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUlGSFJHNTB3R0tTRmsyeVJSaUhnQVZvRlp4YlZDUWtENDdBd18za3VBajB6MDNGOTYwWF9jN1BTM28xajdPZ1pVQ0diTG40YVpocmU1TnJZYVNsYmNaNTJEUmxqOEhMYTRPRXNld1REU0VZZzcxVlVEbGM0MGVKV0U5clhiTkpQUjNqaXI1VFNSbUE4STF4cE1Tc0dRMDhaMVRBN3lzc1RybGNsWVI1alZyS1JUeWJnclN4NGdLWjhpX3Q5aFlrckhNWDNLekJnT04xR0hrWFFBMGwwbDRuejdRWUgyZw"
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXh2eHE4aWdiZldwd1g4M1piRmpQM3hrRUZDd1B4VDlhMkRjQTd0XzA4OHRGdjBPXy1IQWtxMXp1TzJtX1VKWldZRUE5a1hwV0ZsekZTN1pkUkdQeUJKUloySGdZUzdkbmtLbzNHRHl6Mm9RMDR5QXdtcm5NNTZIc1RoTllpVHN3VXBPb2s2amZzTnMzc1VxcHpTSm9tUHlfY2dVV1RZUzFjSHEtSDFMUUNwb1RFMi1wLThzeA"
             }
           ]
         },
@@ -292,23 +466,6 @@
           "ai_processed": true
         },
         {
-          "id": "bce88715e77deb01",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xb0wyLW5BUnhHaUVlODB6d0dXR0hNSnZESlJoSkFlMWQ2ak5Kb1h6eXdHRmxCSmpkcGFibzY4Y19UeGk4S2NrRHRPM1NSRmp3djAzNlVXeXdtWWppUDd4eDY1UQ",
-          "title": "Últimas Notícias de São Paulo",
-          "title_pt": "Últimas Notícias de São Paulo",
-          "summary_raw": "",
-          "summary_pt": "Últimas Notícias de São Paulo",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T19:28:29-03:00",
-          "fetched_at": "2026-12-28T21:30:43-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
           "id": "4f02c03a40c07d57",
           "url": "https://www.poder360.com.br/poder-saude/anvisa-aprova-insulina-de-aplicacao-semanal-para-diabetes-tipo-2",
           "title": "Anvisa aprova insulina de aplicação semanal para diabetes tipo 2",
@@ -330,171 +487,6 @@
               "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal"
             }
           ]
-        },
-        {
-          "id": "1c5695b1ef5d3379",
-          "url": "https://www.poder360.com.br/poder-internacional/china-inaugura-trem-bala-direto-entre-xangai-e-pequim",
-          "title": "China inaugura trem-bala direto entre Xangai e Pequim",
-          "title_pt": "China inaugura trem-bala direto entre Xangai e Pequim",
-          "summary_raw": "Nova tabela ferroviária estabelece 4 viagens diárias sem paradas entre as duas cidades",
-          "summary_pt": "A China inaugurou uma linha de trem-bala direto entre Xangai e Pequim. A nova tabela ferroviária estabelece quatro viagens diárias.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T19:24:58-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "71195165f0abe8d6",
-          "url": "https://www.poder360.com.br/poder-brasil/sp-soma-23-mortes-por-chuvas-desde-setembro",
-          "title": "São Paulo soma 23 mortes por causa das chuvas desde setembro",
-          "title_pt": "São Paulo soma 23 mortes por causa das chuvas desde setembro",
-          "summary_raw": "Homem morreu depois de ser arrastado por enxurrada na zona norte da capital paulista; outras duas pessoas ficaram feridas",
-          "summary_pt": "São Paulo registra 23 mortes provocadas por chuvas desde setembro. Uma das vítimas mais recentes foi arrastada por uma enxurrada.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T19:17:57-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "82cbacadafc6fc58",
-          "url": "https://www.poder360.com.br/poder-saude/brasil-tera-953-municipios-em-alerta-por-calor-ate-o-fim-do-ano",
-          "title": "Brasil terá 953 municípios em alerta por calor até o fim do ano",
-          "title_pt": "Brasil terá 953 municípios em alerta por calor até o fim do ano",
-          "summary_raw": "Ministério da Saúde classifica 751 cidades em situação de risco severo ou extremo; São Paulo é o Estado mais afetado",
-          "summary_pt": "O Ministério da Saúde aponta que 953 municípios estarão em alerta por calor até o fim do ano. São Paulo é o Estado mais afetado.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T19:13:53-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana"
-            }
-          ]
-        },
-        {
-          "id": "1b594c413feeef65",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmNLTkJGODRxWE1qRWFMeFFFWXA4ZW1aVHA2SFIycnVfSXpWRV8tR1lWMHJJZEt4YldBV3preUxpVVN4aFVsbU5Fbk40QmRFSWNkRWxxY2Zfd201ZXJCbWtiRWxGQkUwR09tTkdfNkRyM2h2aE9odExXMnJBckdpcTV2dE1hSlpKRENIaFl5b2xtaVg2RE9lcmpDcF9ENHZuRGJybEpvbXp5LXpjeUJXM3E3Z3hyNWJlWEdhMUt5anBsbTkxcnNr",
-          "title": "Fontes afirmam que drones caseiros de Cuba são sistemas rudimentares, de nível amador",
-          "title_pt": "Fontes afirmam que drones caseiros de Cuba são sistemas rudimentares, de nível amador",
-          "summary_raw": "",
-          "summary_pt": "Fontes afirmam que drones caseiros de Cuba são sistemas rudimentares, de nível amador",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T19:10:29-03:00",
-          "fetched_at": "2026-12-28T21:30:43-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "2e4eb6e7e5118d33",
-          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
-          "title": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
-          "title_pt": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
-          "summary_raw": "A presença de praticantes de religiões de matriz africana vestindo branco e de oferendas a Iemanjá faz parte da história do Réveillon de Copacabana, no Rio de Janeiro. A tradição ganhou força a partir da década de 1950, com a mobilização de terreiros liderada pelo sacerdote umbandista Tatá Tancredo, nome religioso de Tancredo da Silva. Para reconhecer a contribuição das religiões de matriz africana à festa, religiosos dessas tradições pedem que a prefeitura do Rio de Janeiro instale um busto de Tatá Tancredo na Praia de Copacabana. Notícias relacionadas: Réveillon em Copacabana terá show de drones e 12 minutos de fogos. Na tarde desta segunda-feira (28), eles percorreram a orla com uma imagem do líder, instalada em um tripé de quase três metros, e recolheram assinaturas em apoio à iniciativa. >> Siga o canal da Agência Brasil no WhatsApp De acordo com o interlocutor da Comissão de Combate à Intolerância Religiosa (CCIR), Ivanir dos Santos, a ideia é transformar a Avenida Atlântica, em Copacabana, em um espaço de memória, com informação sobre as próprias tradições brasileiras, destacando, no caso, o protagonismo de um intelectual negro, sacerdote, artista e articulador social na identidade carioca. Rio de Janeiro (RJ), 28/12/2026 - O babalawô Ivanir dos Santos participa de ato que pede homenagem a Tatá Tancredo. Foto: Tânia Rêgo/Agência Brasil Ivanir dos Santos lembrou que, quando Tatá Tancredo começou a organizar os festejos na orla, as religiões afro sofriam repressão policial. Terreiros e praticantes eram alvos de apreensão de objetos sagrados. Fazer a festa de Iemanjá na praia era, segundo ele, um ato de resistência, de afirmação de liberdade religiosa. \"Reconhecer as origens da festa de Copacabana é também reconhecer aqueles que ajudaram a construí-la\", afirmou Ivanir dos Santos, que é babalawô, na tradição do candomblé, e pós-doutor em história comparada pela Universidade Federal do Rio de Janeiro (UFRJ), onde atua como professor e orientador na pós-graduação. Segundo ele, a prefeitura, em 2025, assumiu o compromisso de instalar o busto, como uma contrapartida, depois das críticas por contratar para o réveillon shows de música gospel, evangélica. A medida desagradou praticantes de outras religiões, principalmente, os afro, que reivindicam o reconhecimento de seu protagonismo na história da festa. O compromisso, no entanto, não saiu do papel e, às vésperas de uma nova noite de réveillon, os religiosos decidiram retomar a cobrança. \"Nós defendemos o respeito aos saberes afro-brasileiros e a pluralidade\", disse, defendendo também um palco para essa matriz religiosa na noite da festa, quando uma variedade de artistas se apresenta pela orla da cidade. Procurada, a prefeitura do Rio de Janeiro não se manifestou sobre o compromisso com a instalação da estátua. Entre as pessoas que passavam pela praia, a proposta recebeu apoio. Luis Eduardo da Silva, servidor público de 60 anos, considerou o busto um ato de justiça e reconhecimento. \"Antes, Copacabana, não tinha nada, os umbandistas que trouxeram essa tradição de axé para cá\". A publicitária Natália de Deus, de 32 anos, disse que Tatá Tancredo deixou um legado e, por isso, merece ser lembrado. \"O ano novo da cidade do Rio não nasceu de um dia para o outro, antes de palco, de fogos, existiu uma estrutura, existiram pessoas que construíram esse caminho\". Rio de Janeiro (RJ), 28/12/2026 - Ato em homenagem a Tatá Tancredo. Foto: Tânia Rêgo/Agência Brasil Religioso e pesquisador da história de Tatá Tancredo, Caio César Bayma recorda que, antes dos grandes shows na praia, havia atabaques, velas, passes e oferendas entregues no mar. Depois, os hotéis iniciaram a queima de fogos. Quem era Tatá Tancredo Nascido em Cantagalo, no interior fluminense, a cerca de 200 quilômetros da capital, Tatá Tancredo foi sacerdote da umbanda omolocô. Ele foi iniciado por familiares, na Baixada Fluminense. Tatá dedicou a vida à organização da umbanda, valorizando suas raízes negras e indígenas.Também atuou contra a perseguição aos terreiros. Em resposta à repressão, incentivava celebrações públicas como forma de resistir à intolerância. Ao final dos anos 1960, junto com o intelectual Abdias Nascimento, que vivia no exílio, o religioso também escreveu à Organização das Nações Unidas (ONU) denunciando o racismo no Brasil. Caio César lembra que, no período, em plena ditadura militar no Brasil, Tatá ajudou a organizar a fundação de diversos terreiros. \"Ele entendia que para que as nossas tradições tivessem futuro, os nossos corpos e nossos terreiros precisavam estar de pé e abertos\", explicou. No início de 2026, Tatá Tancredo foi homenageado pela escola de samba Estácio de Sá com o enredo Tatá Tancredo – o Papa Negro no Terreiro do Estácio , que destacou sua contribuição à cultura e à história do carnaval carioca.",
-          "summary_pt": "A presença de praticantes de religiões de matriz africana vestindo branco e de oferendas a Iemanjá faz parte da história do Réveillon de Copacabana, no Rio de Janeiro.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T19:04:00-03:00",
-          "fetched_at": "2026-12-28T21:30:43-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "f162593756919e8f",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
-          "title": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
-          "title_pt": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
-          "summary_raw": "Após 90 anos operando apenas voos da aviação particular, o Aeroporto Campo de Marte, localizado na zona norte da capital paulista, retomou sua operação para atender também a voos comerciais. O Campo de Marte foi o primeiro aeroporto de São Paulo, inaugurado em 1929. A retomada no Campo de Marte começou com voos oferecidos pela Azul Conecta, empresa de aviação regional e de negócios da Azul. Notícias relacionadas: Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos. Os voos entre Campo de Marte e Angra dos Reis (RJ) vão acontecer diariamente até o dia 3 de janeiro e serão realizados com aeronaves Cessna Grand Caravan, com capacidade para até nove passageiros. >> Siga o canal da Agência Brasil no WhatsApp Segundo a PAX Aeroportos, concessionária responsável pela administração do aeroporto, um dos objetivos é fazer com que o Campo de Marte passe a conectar voos para localidades que não contam atualmente com voos comerciais regulares. Entre janeiro e novembro deste ano, o Aeroporto Campo de Marte registrou 64,3 mil movimentos, ocupando a 12ª posição entre os aeroportos mais movimentados do país e a segunda colocação em volume de operações da aviação geral. Voos por instrumentos Além da retomada dos voos comerciais, o aeroporto começou nesta segunda-feira (28) a operar sob Regras de Voo por Instrumentos (IFR, na sigla em inglês). Segundo a Força Aérea Brasileira (FAB), com essa mudança, as condições operacionais do aeroporto serão ampliadas, oferecendo mais previsibilidade a pilotos e operadores, especialmente em situações de condições meteorológicas adversas. Até então, o terminal operava exclusivamente sob regras de voo visual (VFR, na sigla em inglês), modelo em que os pilotos dependem de condições mínimas de visibilidade e de altura da base das nuvens para realizar as operações. Inicialmente, a operação por IFR vai acontecer de forma gradativa por um período de seis meses, conforme coordenação do Departamento de Controle do Espaço Aéreo (Decea) e da Secretaria Nacional de Aviação Civil. O investimento feito pela concessionária foi de R$ 120 milhões, que contemplou obras de modernização e de adequação da infraestrutura aeroportuária como melhorias na pista de pouso e decolagem, pistas de táxi, áreas de segurança, iluminação, sinalização e drenagem.",
-          "summary_pt": "O Aeroporto Campo de Marte voltou a receber voos comerciais após nove décadas focado exclusivamente na aviação executiva.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:44:00-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "398119f88db0b0bb",
-          "url": "https://www.bbc.com/portuguese/watch/cm0jjgp35gweo",
-          "title": "'EUA querem exterminar povo cubano', diz presidente Díaz-Canel",
-          "title_pt": "'EUA querem exterminar povo cubano', diz presidente Díaz-Canel",
-          "summary_raw": "Díaz-Canel critica ameaças dos EUA e afirma que Cuba não abrirá mão do direito de se defender.",
-          "summary_pt": "O presidente cubano Miguel Díaz-Canel criticou sanções externas e declarou que o país manterá sua defesa soberana.",
-          "source": "BBC News Brasil",
-          "source_domain": "bbc.com",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:40:18-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLTNUOXNjOVVhbGI1ZVBydmk4S3hrVXBaNU1seV9fanloN1dLZ1FnM2FQVkFFSS1melpJZlVod05KbXJ4MUdlR1hJRnpyRW1wcmptRUZWRWdjeGZoOFFSdTNOTldwU1hXUUtRMG1nZHJtSHZfNXpKMmJpLTdKM0ppOHJMYk91QVdGSGFESTRRbVU5SzJ1QWdEVWZYSQ"
-            }
-          ]
-        },
-        {
-          "id": "47e76c43975b958b",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ2Iza2VrNU9xMmdmZ2gyYnROUUhrRDN0b3hYUzF4NFNfQWFrS1MxNHRVaDg0ZS13WDhxeUhMdnBsdl94ZU9XdUVKcWRQcUpwelFJbVIyXzB2RjJLNy01TmxrVGFmVHBZY3NScmFlMW9hQ3ptaXlWcG1ZRExNdzRTbjNzSWJ6MEVtMW9YVnNHRnVhNGRPVV9jNzlNTGNHdzdmV0VmQm5LU01NeGVzVHplT1l4WW5yYW5Hb3VKcUNIZWtrY2swR1BvbGtRVVd4aF8zaHJKYjlvVHQ",
-          "title": "Panamá, Granada e Venezuela: como foram as últimas intervenções militares dos EUA na América Latina",
-          "title_pt": "Panamá, Granada e Venezuela: como foram as últimas intervenções militares dos EUA na América Latina",
-          "summary_raw": "",
-          "summary_pt": "O histórico recente de intervenções militares dos Estados Unidos na América Latina inclui ações em países como Panamá, Granada e Venezuela.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:39:22-03:00",
-          "fetched_at": "2026-12-28T11:30:42-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "689fda372615e603",
-          "url": "https://www.poder360.com.br/poder-internacional/trump-trata-taiwan-como-parte-da-china-em-post-sobre-chips",
-          "title": "Trump trata Taiwan como parte da China em post sobre chips",
-          "title_pt": "Trump trata Taiwan como parte da China em post sobre chips",
-          "summary_raw": "Taipé afirma que não há subordinação entre a ilha e Pequim; China reivindica soberania sobre o território",
-          "summary_pt": "Taipé afirma que não há subordinação entre a ilha e Pequim; China reivindica soberania sobre o território",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-28T18:31:43-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -938,48 +930,116 @@
       "retention_hours": 36,
       "items": [
         {
-          "id": "a8d21d2a954ccc8a",
-          "url": "https://www.infomoney.com.br/mundo/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz",
-          "title": "Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz",
-          "title_pt": "Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz",
-          "summary_raw": "Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, ​Havana, na madrugada desta segunda-feira",
-          "summary_pt": "O presidente classificou como inaceitáveis as ações militares dos Estados Unidos contra instalações em Havana durante a madrugada.",
+          "id": "ade8c694576d58e9",
+          "url": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu",
+          "title": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”",
+          "title_pt": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”",
+          "summary_raw": "Perda caiu 63,6% ante setembro, mas receita recuou 12% e patrimônio líquido negativo chegou a R$ 13,3 bilhões",
+          "summary_pt": "A Casas Bahia registrou prejuízo de R$ 661 milhões em outubro. A receita recuou 12% e o patrimônio líquido negativo chegou a R$ 13,3 bilhões.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
           "section_id": "economia-investimentos",
           "subtopic": null,
-          "published_at": "2026-12-28T20:23:17-03:00",
-          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "published_at": "2026-12-28T23:11:46-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
           "boosted": false,
           "ai_processed": true
         },
         {
-          "id": "f20460eb688ce658",
-          "url": "https://www.seudinheiro.com/2026/internacional/reacao-em-duas-frentes-as-cartas-do-brasil-e-de-lula-sobre-o-ataque-dos-eua-a-cuba-ccgg",
-          "title": "Reação em duas frentes: as cartas do Brasil e de Lula sobre o ataque dos EUA a Cuba",
-          "title_pt": "Reação em duas frentes: as cartas do Brasil e de Lula sobre o ataque dos EUA a Cuba",
-          "summary_raw": "Em sua primeira manifestação assinada sobre o tema, presidente chama ofensiva de \"inaceitável\"; à ONU, governo apoia reunião de emergência",
-          "summary_pt": "O governo brasileiro classificou a ofensiva americana como inaceitável e apoiou a convocação de reunião de emergência na ONU.",
-          "source": "Seu Dinheiro",
-          "source_domain": "seudinheiro.com",
+          "id": "a7366bad3ad64fc1",
+          "url": "https://www.infomoney.com.br/mundo/nao-somos-a-venezuela-cubanos-marcham-em-havana-apos-ataque-dos-eua",
+          "title": "“Não somos a Venezuela”: cubanos marcham em Havana após ataque dos EUA",
+          "title_pt": "“Não somos a Venezuela”: cubanos marcham em Havana após ataque dos EUA",
+          "summary_raw": "Marcha em Havana ocorreu após Díaz-Canel pedir calma e preparo para lutar; Trump diz que bombardeio destruiu drones que ameaçavam os EUA",
+          "summary_pt": "Cubanos marcharam em Havana após um ataque dos EUA. O ato ocorreu depois de o governo pedir calma e preparo, enquanto Washington afirmou ter destruído drones.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
           "lang": "pt",
           "section_id": "economia-investimentos",
           "subtopic": null,
-          "published_at": "2026-12-28T20:21:49-03:00",
-          "fetched_at": "2026-12-28T21:30:43-03:00",
+          "published_at": "2026-12-28T23:06:16-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "ff490fda640e2e0e",
+          "url": "https://www.infomoney.com.br/mundo/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-acoes-militares-em-cuba",
+          "title": "Brasil, Canadá e México pedem que EUA evitem novas ações militares em Cuba",
+          "title_pt": "Brasil, Canadá e México pedem que EUA evitem novas ações militares em Cuba",
+          "summary_raw": "Em nota conjunta, países defendem soberania da ilha e se oferecem para facilitar diálogo; Conselho de Segurança da ONU se reúne na terça-feira",
+          "summary_pt": "Brasil, Canadá e México pediram em nota conjunta que os EUA evitem novas ações militares em Cuba. Os países defenderam a soberania e ofereceram diálogo.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-28T23:03:02-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "b47db1fb6f28d234",
+          "url": "https://www.infomoney.com.br/politica/stj-tem-78-desembargadores-na-disputa-por-tres-vagas-de-ministro-sp-lidera-lista",
+          "title": "STJ tem 78 desembargadores na disputa por três vagas de ministro; SP lidera lista",
+          "title_pt": "STJ tem 78 desembargadores na disputa por três vagas de ministro; SP lidera lista",
+          "summary_raw": "Número de candidatos supera em 37% o da seleção anterior; tribunal define finalistas até abril de 2027, e escolha final cabe a Lula",
+          "summary_pt": "O STJ tem 78 desembargadores na disputa por três vagas de ministro. A definição dos finalistas ocorrerá até abril de 2027 e a escolha final caberá a Lula.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-28T23:00:37-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "a45781257cfff691",
+          "url": "https://www.infomoney.com.br/mundo/embaixador-de-cuba-no-brasil-chama-justificativa-dos-eua-para-ataque-de-caluniosa",
+          "title": "Embaixador de Cuba no Brasil chama justificativa dos EUA para ataque de “caluniosa”",
+          "title_pt": "Embaixador de Cuba no Brasil chama justificativa dos EUA para ataque de “caluniosa”",
+          "summary_raw": "Víctor Cairo diz que país não abrirá mão de se defender, cobra ação da ONU e afirma ter recebido apoio de Lula via Celso Amorim",
+          "summary_pt": "O embaixador de Cuba no Brasil classificou a justificativa dos EUA para o ataque como caluniosa. Ele afirmou que o país não abrirá mão de se defender.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:58:25-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
           "boosted": true,
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "InfoMoney",
-              "url": "https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba"
+              "name": "Seu Dinheiro",
+              "url": "https://www.seudinheiro.com/2026/internacional/reacao-em-duas-frentes-as-cartas-do-brasil-e-de-lula-sobre-o-ataque-dos-eua-a-cuba-ccgg"
             },
             {
               "name": "Bloomberg Línea Brasil",
               "url": "https://www.bloomberglinea.com.br/internacional/o-que-esperar-da-china-e-da-russia-apos-o-ataque-aereo-dos-eua-a-cuba"
             }
           ]
+        },
+        {
+          "id": "314ff08acfe14411",
+          "url": "https://www.infomoney.com.br/minhas-financas/conta-de-luz-deve-ficar-sem-cobranca-extra-em-2027-projeta-ccee",
+          "title": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
+          "title_pt": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
+          "summary_raw": "Bandeira verde pode durar até o início de 2028, mas um dos cenários prevê acionamento da amarela em outubro e novembro",
+          "summary_pt": "A conta de luz deve permanecer sem cobrança extra em 2027, segundo projeção da CCEE. A bandeira verde pode vigorar até o início de 2028.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:54:14-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
         },
         {
           "id": "721939d690e8fed5",
@@ -1303,80 +1363,6 @@
           "fetched_at": "2026-12-28T17:30:56-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "1d2668a92d5c3c67",
-          "url": "https://www.infomoney.com.br/brasil/corrida-sao-silvestre-como-assistir-horario-ruas-bloqueadas",
-          "title": "Corrida de São Silvestre: como assistir, horário e ruas bloqueadas em São Paulo",
-          "title_pt": "Corrida de São Silvestre: como assistir, horário e ruas bloqueadas em São Paulo",
-          "summary_raw": "A 101ª edição da corrida acontece no último dia do ano",
-          "summary_pt": "A 101ª edição da corrida acontece no último dia do ano",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:16:00-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "21d633aa442b7836",
-          "url": "https://www.infomoney.com.br/politica/moraes-reduz-pena-de-mais-47-condenados-em-atos-do-8-1-total-ja-chega-a-384",
-          "title": "Moraes reduz pena de mais 47 condenados em atos do 8/1; total já chega a 384",
-          "title_pt": "Moraes reduz pena de mais 47 condenados em atos do 8/1; total já chega a 384",
-          "summary_raw": "Revisão de penas teve inicio após validação da Lei da Dosimetria",
-          "summary_pt": "Revisão de penas teve inicio após validação da Lei da Dosimetria",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:08:00-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "453e7295c2815374",
-          "url": "https://www.infomoney.com.br/business/ameaca-quantica-abre-ciclo-bilionario-de-renovacao-de-hardware-de-seguranca",
-          "title": "Ameaça quântica abre ciclo bilionário de renovação de hardware de segurança",
-          "title_pt": "Ameaça quântica abre ciclo bilionário de renovação de hardware de segurança",
-          "summary_raw": "Com a corrida por criptografia à prova de computadores quânticos, a francesa Thales vê um ciclo de renovação de hardware capaz de reavivar o crescimento de seu negócio de cibersegurança",
-          "summary_pt": "Com a corrida por criptografia à prova de computadores quânticos, a francesa Thales vê um ciclo de renovação de hardware capaz de reavivar o crescimento de seu negócio de…",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:03:26-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "2eb546b73ed37756",
-          "url": "https://www.infomoney.com.br/mundo/especialistas-contestam-trump-sobre-cuba-esses-drones-sao-coisa-de-crianca",
-          "title": "Especialistas contestam Trump sobre Cuba: “Esses drones são coisa de criança”",
-          "title_pt": "Especialistas contestam Trump sobre Cuba: “Esses drones são coisa de criança”",
-          "summary_raw": "Analistas questionam a justificativa para o ataque dos EUA e dizem que as imagens divulgadas mostram equipamentos rudimentares, embora drones simples ainda possam representar riscos",
-          "summary_pt": "Analistas questionam a justificativa para o ataque dos EUA e dizem que as imagens divulgadas mostram equipamentos rudimentares, embora drones simples ainda possam representar…",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:02:26-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Seu Dinheiro",
-              "url": "https://www.seudinheiro.com/2026/colunistas/abre-essa-janela-decisao-trump-chips-ataque-eua-cuba-agitam-mercados-rsgp"
-            }
-          ]
         }
       ]
     },
@@ -1386,6 +1372,63 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "28e2e593d1fac1c8",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOG0tUXpxN0xMbWJCMnZPMXJkQUZCNVFBRlhkVWJ5RzlJMGNwWjhodTBRYzE0VU1nWVNKM1ZUbUZxOHY1MmZubjl6QS02ekdjQlVRUHB0ZUM5b01kSkNTUERqNzJKcHNBX0NBTXJFSG80S2FLTl9QeTNOZENOcUJRa1dacG0xd09lNkt1b01HYTdxa3FkMTN3ekRvb0hCOFdUcUFOY3Y0bjlXNVFpN0ZqM3pJOVZHSWlZZnptMzNzZkQ3eHkwMWdCT3k0b3pZa0V6MmdtaENn",
+          "title": "Empresário de Itamaraju leva inteligência artificial ao campo com aplicativos de gestão agropecuária",
+          "title_pt": "Empresário de Itamaraju leva inteligência artificial ao campo com aplicativos de gestão agropecuária",
+          "summary_raw": "",
+          "summary_pt": "Um empresário do município baiano de Itamaraju desenvolveu aplicativos de gestão para modernizar a produção rural.",
+          "source": "Bahia sem Fronteiras",
+          "source_domain": "bahiasemfronteiras.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:08:00-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "4c1f0df1a640fd8e",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdk1FS1JlNXdJRGhzYU1hWXZvWkJ3Qkpqd205WG5lNnlUblRaZGN0SzY1TUJqMGt3WGpSZUNSX2cyR3JkOUZtd05QODdKNGdqczdCcWszS0xCanRMRVRSUnJoLUZtYU45SE9wUlhKa05rbDlfMXYxRk5ZbDBpSV9LY1psSHpUam9GaXZfMzFtOWRpUTJLdFpRVVZyaEE3YmN3azZKdzZLNA",
+          "title": "Inteligência artificial impulsiona o empreendedorismo individual no Brasil",
+          "title_pt": "Inteligência artificial impulsiona o empreendedorismo individual no Brasil",
+          "summary_raw": "",
+          "summary_pt": "O uso de ferramentas de inteligência artificial tem ampliado o suporte ao trabalho de microempreendedores no país.",
+          "source": "O Hoje",
+          "source_domain": "ohoje.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:03:58-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "bfa0f1291f220ef7",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNW0wSk9CVGdUd0ozdXpsRjQyWkhNZ1hLWHc5Vmlkb0VQa2lwb3U1ZVRPSlVtdTBuTzNqaGRsZDF4LTgxZWNwM1Z4b2xyMmRiQmJxc0NhZ2xUUnlYOFoxbVRpUThfS0RHbk9tZjFQQXc4Tm1KMWNlRm1tdWhrSlJfbV9wSmtxbnlndVpHN3NtQ3BRLVRx",
+          "title": "Addy Osmani, da equipe do Claude Code na Anthropic, considera excessivo teste de coleta de dados do Claude Desktop",
+          "title_pt": "Addy Osmani, da equipe do Claude Code na Anthropic, considera excessivo teste de coleta de dados do Claude Desktop",
+          "summary_raw": "",
+          "summary_pt": "Especialista da Anthropic avaliou como exagerada uma avaliação de coleta de informações feita no aplicativo.",
+          "source": "Unite.AI",
+          "source_domain": "unite.ai",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:02:08-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Estadão",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2U1SkFCMDU0OEpldkxNWUZMNktBSTU3NFJEVmRnOEtORnA5M3UxUEVyYU9KbzVESWROdVFwUng5b21KdEhRQzZqSm5sNDNfWlc0SXFSLW1oLW9HQXc4YWtUSVd2bXZJNXpuNTdUYWYwNHRSaHpGWnhrS1cxSU9ZOGN1WXFNRnBnamRVemRrOWs0X1hGaWwyR3dyVlJNRTNXWVZhRExSQldqRGVaelR1UEE5M2Y3VnFTdXY2bC0xVUFEUnJFZ2JJMS05ODZJcEt2cDBVRVNlV09KcTQ3XzZWcNIB5gFBVV95cUxPWDIxQXNLb3g4UllMOU9FLUJVZFdaYm9GaXI1dTBoRzc2dlg1Z0YxT3NmTzVHbkVGYk41blRJV2JkbG1sT2dvWktrUUlXak1TcjFsVl9hVHBodHJxYzloblV4MFNkckdWb0x6NFlQcVllRDhYREJubzlvLUZjS0FXNnc3NmNBSGl2RFZHY3Z4V19raGxOLTdxT1g3bWNTODZ6QUdUVnFEQzlKeXpnb21UUFJsX0NneXpldVhlOWx5Y09peDB6anRKcHZjVFZaWkpRRk1iTnBkN0R3bTRpVHdKVXhSMG1YZw"
+            }
+          ]
+        },
         {
           "id": "98489678631d05ab",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN09fY1REYkZ4SWFLV3Jyd2k4OWdDeUF5UWtIYWRJWnpMTUo4SllJV2czVnZybmRwRzAwQ1I4ZlRJdTh6UXRDSjh0R1JMcWJmU1lPdWtPQTY2dklONmkzWVVrWjF1QWtlbGRIcVJfd3lvbDNXekszS2NheWU0Q3Njb2s5MVkxOGtWMTBoN1YzYm5uS1VYRW0wX3gwZ2Z2b3NuU3VPMXBpOFl3UkpIMTNXVNIBtgFBVV95cUxPRjBsS05yNWphOHpGRkk2Vmg4RndVNVBua3M3RzhYMHpYb1pwWXJ5TW1HYkVCQWIzejJZZ2VPbnBfZVpWUW1EUmpLXzdEcmZvbloxTjJua1o3UWR5Y0hJZ3RQUm4tZlhaSmc5bk5zcVN3eHVkMXNLaTQtMmJ5ajFHSlBFYkJNTDlPV1Z5cVFDVjZDb2U3WkpfdVBCOVFtUm5Ec2FBQ0dJRTY2aHoyOVpORnlqYU5Ddw",
@@ -1408,12 +1451,12 @@
               "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3NITEFqYTNkVVl1QVNqYm91NGMtaksxbjBsd2tWbU1CNFpsa1g5VWdpTW4zWXh1cmp4dDFwRjJsNjFzeU1BWTlZdlVPZHcxbl8tM2U2aUE0SDdydVZUZWJYYkN3SEJranEwLUUwYmh4MVFvc3p6NEl4TjAydWRpaU0wM210QXdQ"
             },
             {
-              "name": "Diário do Rio",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX19PWUNaVExLdlZGdDllU1k0VE41dUthSjE2MEwzc3JsUnJnZDV2eFp4dlc2T25LZGdnZ0dNc3BlalI3ak5wdm9qUFdDRzNGSjV2a1RSQm5qYnhKOVZXS2xYZ2YzWlRtVEZVbnBPZzIzVXQxUjMyRmg5NU1UTHVRWUg0bGItYjVsYVdjRUFWNjl4bERvdjZXdldNUThoYlNjTUtPVGxDdDBvZlJlc1dBaUdWaXJOMkwxLXc"
+              "name": "Guru dos Carros",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHQyV3l6YllkTlFfTlZ5ZnZLZWhFamNUY2ZVZnFpZUZ5Yll0OGtMOGV4RmRMRl9KWk9renB2UDZyOTJ4SGZqeDdJUzRGM2NTeVU4UVpQZ2R0aE5pam5XZENYZVRmMDFWNjh1TW1sUXRmd2NGelhXLVdTMDlJZnhqWlhnTHVSY012UFprSlVrYVNWeUJTZk1JaXE3YmlKX1EybHBSZkpMRmhYQ3E1b21aUS1zWWRzU0JPd1pTVmV5dDJMcEdCVU1R"
             },
             {
-              "name": "eMóbile",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFVINl9hQVdPeldQOU5KY1dmYUJ1R25DMHFEakRKQWwxUjQ3cVg5YnNHQklYbGRtUzNxOWJmTUVuc3hFX3E4N1plVnVSQWc0c3pSV2hHVlNKdXNfRzNzSG11WTVmWTlJaV9SckpQcUlRd0JWX3FtSTR5UnQ5T0E4VjVaNEZpa3FYR2NQag"
+              "name": "A Crítica de Campo Grande",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVdHREVqbWFJS0tVUXRfd2VRcGlIb05jN3lKNVc0T3hLVHY3WGhoYUdXWkwwNGZ4bjJYWS1vYVE3NXpkQUhWUUlGanQ2YmJLb1lXSmJkYnlMc25qTTA3bzdvNk54LVpvWGpnT3NNTm43ZUk4b1pUZXc4MnU2WlNnbm40OTAwdzNzR1pGb1hhSGNWQUFueTJ4bXpfWjFyZ2dm"
             }
           ]
         },
@@ -1437,6 +1480,10 @@
             {
               "name": "Portal Rondon",
               "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVhvcG4wU0NGbk40S0trdS1OdjRfc0ZmSk5fekYtdzdBYnlrMmtNV0xmZEtnSm5HWGhYQkRQaHVUSk5tcjlFTXBPeTIxUXM0LS1oQ1pUcnpMRXlpOXBPMWcwa0J3MjM3dTBpTU1mU1oxTVdhenFjbkVtRGdqVVBaS25B"
+            },
+            {
+              "name": "sampi.net.br",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT2JiM3FILTV5UE1obUp5ZWt1Yi15SUFzbGxhZF9GbHFLcV9PUkpoYUx4UHNMWXN2c3NwNk15MmI4RFlvZEpwbTlaY1VaZkhpTGg3WmpyMnlXVzFSWENJSlBFWG1RRmRnU2NvU3FpTnFJZ1ppSTF0YlZlRFZDQXBhdTlxR1pVamI5YWFfcEY4Y2dBNi1fam1uU19uMVQyd1p5VTVBZ3NzLUt3cm1lUlhoemxoTkh5akZyc3NlbTNB"
             }
           ]
         },
@@ -1452,22 +1499,22 @@
           "lang": "pt",
           "section_id": "tecnologia-inovacao",
           "subtopic": null,
-          "published_at": "2026-12-28T20:02:37-03:00",
+          "published_at": "2026-12-28T20:03:45-03:00",
           "fetched_at": "2026-12-28T21:30:43-03:00",
           "boosted": true,
           "ai_processed": true,
           "related_sources": [
             {
+              "name": "CBN Curitiba",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTnczalJRTDJHS1dwSThKUWhzQWtKQXdrMWphUUxTcy1XVE5GSmJFODJwYjJUUVk4V1VZQWZydFdnbzRuVnZDMTdCdTNad2tXTTVYNlEybzR0UmxFSmVMQXQ3WnlCRXNiNnZFTmdTQWRPbmltTFJNdHU3VUlGc1RtcU5kcEdJZlpaZE9LRkpER1plQ0FnU2ktM0pRVWYyNUNVWHQtN3ZDRl9MLWtDQmtEM2tOdmNmT3dZN2RqLWFWVkYtLVBUZWJTS2hmclVUcFM4"
+            },
+            {
               "name": "aRede",
               "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDhUMnE0eHVQNjVydkFJTGNCbW9IUWtoT3VTSkhUUHUyWXJhR0NVd3ZyY0pqREU1b2p4RjVQS29ieW9DdUN5SEtOVzNsMzlHSTlJV2FwWEwzU0tRdkE4Um5Pb1JDMG5NUHlLWGtPZ0Z4UGtLaTR4QlR3ajBUOGJCLWdHNks3dUZMdmptQWlLbDRHRGt6YkdjNmlrWjNIcVNZRnZqV0lsNGF1LUVUSDNiUXBJMmpWNUlWbnUycW5GOF9WUdIBygFBVV95cUxPNnp1WlcyNDl3d0xYSC14MEJaRlcxMTZsVV83OVNyMEpqVUJmUVNfRXV3MWtla1MtUG92M3llMTJfTzVwMjN1TDNEZDhKb0Q0MFpaVlR6V1VTWVhIRXFDYi1uNGJHZHNJQS1ob1VUdmFPY1FITXZxaTFZbExldi1Kczdsbk4xUndTZFppazh0Tk9zWFlHT0gydTlDemlHMDNFWGNqXzVFc3JDOWlEbXFObVhGSTBabWhNMDB0TURRaWVyazBqQzl0S2ZR"
             },
             {
-              "name": "sentidohorario.com.br",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWFyd25aeXF3VEJQWlBGa0xMb01oWEkyWDNPYjV5NEthel9qNEZ3bjRmd3h6allCaWlmTnk3UmZfTlpTMkU3ZDJBT0Iyem45MTVGeTNnMkM1aUFGOG11Vlpnbm8wMWIwclpSMlJtQzdud3FHT1NiQjM0bWFrekdUTVI1c0lJbldBMWJ4Vzd0RGlnLThYVlJUbG15d28wbmo2cmc"
-            },
-            {
-              "name": "24Horas.pt",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdS1VZ2ZUR09NdHlCZElVb19HZnk1blVyeVJUbGpRdU40dmhya2ctM2dLUThDZkNpdmIxRlh1b09BbHZ0NWl0YnpfMXJ4VkZ2clptMU5xa3hFVFR1T3hQYW5reFVVb1JJTHRIdEo5OGthQ2w3NEgzWFgtUk1LNlE"
+              "name": "Agência Lupa",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNTRTWmVEX1VsUEtsaUNlelJmRHFiblREM3oyTXY1ek9ZZnBXdzF3WTF5T2o4R1JTZS02TWM2MXJnVmJhS1NFNkpCYTBmNUpTZHRTYW1Pai1uUUlMejJRSFNkdzhuVlhqRk4ydHhtbFZod25RLU1LcllmUUYzU3B6S1Vpblowbm5Td09NY3hrcXlHamloYnl0amZqdVBuc0RtSkFZQWo3MU1TdTFGTmMwSE1zajBMcGFVeGtVZ1hYU3Z0VHVHc3JrOTdnazlLcld1dTVxYUFn"
             }
           ]
         },
@@ -1489,16 +1536,16 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "Movimento Econômico",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYk4xcWFpQmk4WWZrVGppYnVWZ3JtQm9LTno5OXFrZWxRUS1NajlCdERlYTlPeUVUcEQ5akpBM3hsOWpJZGlKdVBZM0RJeVkzc0FOUXplazhwc3B2LVdHQnIxUWUzRGpiOU5CbUhSenFKaXc2UjZyUXhwei0tdGxBZGRmdi12M2ttUVJucXBEZk1LYUI3TEZXcTZCcHFURGxoR0tMdjdvb2lWNG0xWXBfeThBWUFuZ1pmNHZxa2pWU1hKaHZqTkNBT2doRWV3bmtHWHpyUXpjTEcyZU1KeXc"
-            },
-            {
-              "name": "Alma Preta Jornalismo",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2JWbE5RN1UxQjZBWHljTGtSWUhXUUFmOXc1dWNxd2g4WVZnS3dTeV9xa3B1cUZVcTN1QzBIMElQS3F0V0I2SUVOT0xDYXhWSmswcEVIdFlYRkd0RzZ6VzUwTzJFWjA4QXZ6NmpZMGFrRXhPdVFzUjNjUkd5N2c3cUFfazRIOFZNVGxYR3daeVBPTmFhWFpoYw"
-            },
-            {
               "name": "Diário de Curitiba",
               "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNhWm5jZkltTkVNLTZRc0RONHlUMVlIQ2liVFVPWWgwdS1HOHhjMU5yZDFMQ1l1anVtOGViT2tjbTRiY1ZHR2dDSUlCRUc0LW5GQ2ZObkJORE9kZ083Z3B5RzNmdTNzcnNUWVNRRUR2Yk1sMkE0YzBibERvUUEzUlpYN0twTVNyZUhyWTBrdGZSZGd1UkltTldOS0xDT3pad3RNUlp4U3NqRnJ2RjQ1S3NlSGg4M3BsQUxqWGJjRGxjcHV5UzUtUTFlcTFsUXc"
+            },
+            {
+              "name": "CBN Curitiba",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVVd5V0tRMFB3cG9XMWpyekVMalZWeWY5dUE2NzRieHJoandtbW5KcVFVTmdFV1YxVzdFNkdMV0ltQUZQeVlhd1hqelRBbl92NE1hOXlzUFZDNzdka29uNDFHNW9uOVkzU0NUT0RwNjlfWjVIRWEtbmNBU3lPYmpZZGw5RDhjVW91ak01dG9FVjVSZ3FVb25LMVhrWkt6c0JBVDZRZ1hQR2dIWDJkR0FnZ0JUeG4wTHZoNFhDRjZJZXh0b09oU1B6MDI2MlVENDVOeFVfVHA3RlR1ZHByVHVn"
+            },
+            {
+              "name": "Portal Juristas",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT0c1OXVfYzFSalhRWktraU1KRVd3ZEtBQ0VTVXpWalE5X1VIV1Frc1JqVVlKYnRHdlA1Y1NTYk1kbTVvbmhnVnVCczlRY3RRcENJWGFYRjllSVZYcXI2T1lQS2NXaTV5Q2NvVFJtempFQ2MyUHZ4SlBnN1VQeUpSWWNFcFJ6ZWVPT2FGdXNldnNtM1Q4amZwN3YwMmhDTVRfdXBjRW8ydWFHVFRTVVdJcnZta0ZmTU1LQVNaUGNiV2pnWk5id21HYUU2dWNFODJ1UjBHSml1Z1lXZw"
             }
           ]
         },
@@ -1653,21 +1700,7 @@
           "published_at": "2026-12-28T18:07:00-03:00",
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "24Horas.pt",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdS1VZ2ZUR09NdHlCZElVb19HZnk1blVyeVJUbGpRdU40dmhya2ctM2dLUThDZkNpdmIxRlh1b09BbHZ0NWl0YnpfMXJ4VkZ2clptMU5xa3hFVFR1T3hQYW5reFVVb1JJTHRIdEo5OGthQ2w3NEgzWFgtUk1LNlE"
-            },
-            {
-              "name": "Virgula",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUpwQVJTTUozVUZDd0VVTFpLQTUxejUyYjNwMll4NVFlUHo5Q1NtWWlyRmpwcW43c2VyNU5XalNzaFFBeVJuTDM0SGhlVVpUT2txM0JlcDRNTlQxWHFObzFzd0w0d2phUnZTRzNuN2hTanJ1OHg4UVZoQmlvYjVCTkFuWUZfbHloNmlOV19wdF9hTVUtMzdhMGxfUlREVnc"
-            },
-            {
-              "name": "Correio Braziliense",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjJ3VU9QY25ZWlpUNHVqSTZkYVhvUGc4ZmEzanlrZU94YWFkRG1tWXJ1OF9wNFZBR2NyT2hTN1JXamNNbDVCS0VRU2k3d20tNUNEcmluZjJUQzJ6QTNUSV9FS24zT3hydXRXRjg2Mm4yeF82b2R2MVM5WV9iNE1VZ0tNWHJwUHNLS3FyRzJNM1ViTUtnczRvMlpUXzczQmxvcUhLQlc1Z2Z1NkVBaG8tZzBIY0trWGQtM00yVtIBwgFBVV95cUxNS2xyNFczcWloRTJxdWswSzR6d21qNFZXa2EtLXhORm1PQ3FFRjdJQ010NDNNU19WY0hZMi1LOUdLZFNtZUN4SUtSVGZJYzVPNGs0MmdGbDZuLXhXY3kzZTdEVVBsTHZXZXZBb29TQzRpMHBjSlRYRDlVRXRRX1doajFNTm5CZ1dFWkMwVE9DX3Y0b2t2QmFBSWJPdGpWVk5fbFhaazRCbjZSX1E4M1EzNlJrVHQ0N1N3dkVhbEQ0Nkkydw"
-            }
-          ]
+          "ai_processed": false
         },
         {
           "id": "d5decf63e91ab88b",
@@ -1687,21 +1720,35 @@
           "ai_processed": false
         },
         {
-          "id": "ba544a0714db63aa",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2U1SkFCMDU0OEpldkxNWUZMNktBSTU3NFJEVmRnOEtORnA5M3UxUEVyYU9KbzVESWROdVFwUng5b21KdEhRQzZqSm5sNDNfWlc0SXFSLW1oLW9HQXc4YWtUSVd2bXZJNXpuNTdUYWYwNHRSaHpGWnhrS1cxSU9ZOGN1WXFNRnBnamRVemRrOWs0X1hGaWwyR3dyVlJNRTNXWVZhRExSQldqRGVaelR1UEE5M2Y3VnFTdXY2bC0xVUFEUnJFZ2JJMS05ODZJcEt2cDBVRVNlV09KcTQ3XzZWcNIB5gFBVV95cUxPWDIxQXNLb3g4UllMOU9FLUJVZFdaYm9GaXI1dTBoRzc2dlg1Z0YxT3NmTzVHbkVGYk41blRJV2JkbG1sT2dvWktrUUlXak1TcjFsVl9hVHBodHJxYzloblV4MFNkckdWb0x6NFlQcVllRDhYREJubzlvLUZjS0FXNnc3NmNBSGl2RFZHY3Z4V19raGxOLTdxT1g3bWNTODZ6QUdUVnFEQzlKeXpnb21UUFJsX0NneXpldVhlOWx5Y09peDB6anRKcHZjVFZaWkpRRk1iTnBkN0R3bTRpVHdKVXhSMG1YZw",
-          "title": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
-          "title_pt": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
+          "id": "58d271fe098cee5e",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYk4xcWFpQmk4WWZrVGppYnVWZ3JtQm9LTno5OXFrZWxRUS1NajlCdERlYTlPeUVUcEQ5akpBM3hsOWpJZGlKdVBZM0RJeVkzc0FOUXplazhwc3B2LVdHQnIxUWUzRGpiOU5CbUhSenFKaXc2UjZyUXhwei0tdGxBZGRmdi12M2ttUVJucXBEZk1LYUI3TEZXcTZCcHFURGxoR0tMdjdvb2lWNG0xWXBfeThBWUFuZ1pmNHZxa2pWU1hKaHZqTkNBT2doRWV3bmtHWHpyUXpjTEcyZU1KeXc",
+          "title": "Como a Masterboi está usando inteligência artificial para transformar seu negócio",
+          "title_pt": "Como a Masterboi está usando inteligência artificial para transformar seu negócio",
           "summary_raw": "",
-          "summary_pt": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
-          "source": "Estadão",
-          "source_domain": "estadao.com.br",
+          "summary_pt": "Como a Masterboi está usando inteligência artificial para transformar seu negócio",
+          "source": "Movimento Econômico",
+          "source_domain": "movimentoeconomico.com.br",
           "lang": "pt",
           "section_id": "tecnologia-inovacao",
           "subtopic": null,
-          "published_at": "2026-12-28T18:00:00-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
+          "published_at": "2026-12-28T18:03:32-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Alma Preta Jornalismo",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2JWbE5RN1UxQjZBWHljTGtSWUhXUUFmOXc1dWNxd2g4WVZnS3dTeV9xa3B1cUZVcTN1QzBIMElQS3F0V0I2SUVOT0xDYXhWSmswcEVIdFlYRkd0RzZ6VzUwTzJFWjA4QXZ6NmpZMGFrRXhPdVFzUjNjUkd5N2c3cUFfazRIOFZNVGxYR3daeVBPTmFhWFpoYw"
+            },
+            {
+              "name": "Brasil Inovador",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdXFpRUJzVTlCMEtrNlB3aUt5TXBWdkgyaW9VdHZ6SmNKXzZwNXBPZzRQU2NhbzJfNjZaNjJDdE51TjhDUkN4V0dmZmVjZElOemhBZXNDVVFJSWR5WlR6M1phSnhLREh5R2VudFBrTWJSSlhUNVd6OTk4WWNCYS1uQUpoOWpSdHZSa08zYjM3bExEb2lpSTRTcVFMV21WMXViVFdKcmRCdmk5ZDQ2MTloS2tMZ3NPMXphRWR5dDFXUnpNaDA"
+            },
+            {
+              "name": "Revista Segurança Eletrônica",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2tQYjRrX0tRMFlQeEZPTDZqTjEtTzIya1c0YWgxMnp4LThlbE1aanh0R0E3M2ZDcGpMRWs4U0VMMEVTWWtBWDd1bUVBanBQbUFFR3NUek85Z2NxSlNndmV6MTdvLTNNTXFBei03X3phSnFzVlplenhZcHl5YW5xZWVjZWpIekV1V0NLcThaeTNMQVlWQ0xMQk82RXM5UzVLU1Q3UjVQbVpWd0ViMFdwNldBcw"
+            }
+          ]
         },
         {
           "id": "3a85b5e5a733fc4e",
@@ -1775,13 +1822,7 @@
           "published_at": "2026-12-28T17:05:58-03:00",
           "fetched_at": "2026-12-28T17:30:56-03:00",
           "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "allconnected.media",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzlYVHdKMTlhcC1Xd2hFWTJycGJLTy1zU2g5NV9hQzhMLS1ucHl1UjZRYnYyVC1LTWlpbjNhX05SMS1CWjBJZ00tZjB2TTFrekFxWDIyVmJrd1dIdk41MGV0b0pmUWRkMjBlbl92T0c4b3ZUczdyOEtqOVUzaEtVd1ZjRlhiN25L"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "5d0fccc28c12e05e",
@@ -1833,57 +1874,6 @@
           "fetched_at": "2026-12-28T17:30:56-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "2d47b9ce5715292b",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aRUNFNjVpbUVOZVBuS2E5dmw4bHVPTGZheU13NTFORE1tai1IQktRRHczaWJrOVBhV3dJZmpIMnhCSnU3ZXRrUDlYeHdsNzhVbVlvcy1UdlJaTGNFbzctVGNRbDNYdDBTRk9qQ05FNU4",
-          "title": "Rabbit R1 prometia IA sem mensalidade; agora cobra até de quem já tinha comprado o aparelho",
-          "title_pt": "Rabbit R1 prometia IA sem mensalidade; agora cobra até de quem já tinha comprado o aparelho",
-          "summary_raw": "",
-          "summary_pt": "Rabbit R1 prometia IA sem mensalidade; agora cobra até de quem já tinha comprado o aparelho",
-          "source": "EpicGeek",
-          "source_domain": "epicgeek.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:00:00-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "08eaca7e6306329c",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzhtYW11cVM5OHo0dm44X2dqdDFQVmJLR1pLRmszcU9aTVd5RVEtWmZ1a2ZDWUl3ZmJEREo2MUJ6ZTFUSU8wYkhYNnNWaDFiWjBrVDlIQkJKU2t4d3BnbnVKOG1jbzBfd3RqM3ByLXRtM0h3RWd6ZXBYSlBxY3AzZlB4SDh3cS04d3BDTGpIaWo",
-          "title": "OpenSSH 10.7 é lançado com correções e muda a chave padrão",
-          "title_pt": "OpenSSH 10.7 é lançado com correções e muda a chave padrão",
-          "summary_raw": "",
-          "summary_pt": "Nova versão do software traz atualizações de segurança e altera o padrão de criptografia.",
-          "source": "Pasquale Pillitteri",
-          "source_domain": "pasqualepillitteri.it",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:50:17-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "178dc666730aae4b",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMC1PWUllV1RZampqUmxRRGJfQkZWSTNVSDBVcnBoNnV0eVFNczFpRXVsTEhUMTE0SG9ZOFlQY2kxdzFIQUgySmpHOXNNb1cwSXN2aVVzQ0RDajFHOXFraGc5Y3BBWU5OVmtzRXFNTHBFWXFrV0JpWlZMNkRCX2hfYlZuVHY",
-          "title": "Exim lança a 4.100.4 e fecha falha na recepção SMTP",
-          "title_pt": "Exim lança a 4.100.4 e fecha falha na recepção SMTP",
-          "summary_raw": "",
-          "summary_pt": "Atualização do sistema de correio eletrônico corrige vulnerabilidade na etapa de recepção.",
-          "source": "Pasquale Pillitteri",
-          "source_domain": "pasqualepillitteri.it",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-28T16:46:30-03:00",
-          "fetched_at": "2026-12-28T17:30:56-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -1893,6 +1883,125 @@
       "default_open": false,
       "retention_hours": 72,
       "items": [
+        {
+          "id": "81788ed7135b0e5f",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQblNMOERtbmNzZTdLcHI2cnVkNmFQMDRyOWFvR1dtSjhaMTBFZkxYUGpJNk1zMER5cXRMZzJoTUFpN1Npcmtod1NaT3MxOVl1eVJ3RTM3MHdkWlZJb3Q4czNrZ2d4a1lTQy14d1VRREw0eUFkSXhQZFV4cFRwRE5WZ0FzSkZmdW1WYWtGYXFwTHg",
+          "title": "Estudante Brasileiro Recebe Reconhecimento da NASA por Falha",
+          "title_pt": "Estudante Brasileiro Recebe Reconhecimento da NASA por Falha",
+          "summary_raw": "",
+          "summary_pt": "Um estudante do Brasil foi condecorado pela agência espacial norte-americana após identificar uma falha.",
+          "source": "Jornal Brasília Capital",
+          "source_domain": "bsbcapital.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-28T22:02:00-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "bd7fdbdcdf5a2078",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHJxaF9STWpOY191MEFFck5ZeVdFYnN4eFlRSmJvY0h0b0FoV2VjM0Z5U3FBeHBROTFPb2hUanA2ZE4wSXhjRUU0b1JiSHM4UjE0VnVKMUQzdFM2SV9wMGo3QmljTXVtV0lwS2duMEFlSGZyemdPY0dyMHNnRXNDSVhreWJtakFhSnc",
+          "title": "Projeto STASH avança no estudo de torpor para viagens espaciais",
+          "title_pt": "Projeto STASH avança no estudo de torpor para viagens espaciais",
+          "summary_raw": "",
+          "summary_pt": "A iniciativa voltada ao estudo de estados de torpor humano registra novos avanços para exploração do espaço.",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:48:44-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "079b6c621be74789",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjFHTlFsbldRREdqQ1RVMC1DTHZwcmFDYVJBbnNBR2RtT2tuSXdrWUZ2VXVYamMxWF90ekd6VThmV1hud3dNMWltaFgtOVE1OE1iSWFkRktSQVlNdzVhUUJaWW9vNk16LXg5ZnR1bW1udjlmYmYzR1BLZmJxSEg2eW4xeGg0Zkk",
+          "title": "NASA detalha como avalia dados comerciais de satélites",
+          "title_pt": "NASA detalha como avalia dados comerciais de satélites",
+          "summary_raw": "",
+          "summary_pt": "A agência espacial norte-americana explicou os critérios metodológicos utilizados na análise de informações orbitais.",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:43:48-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "6f1814826e7237a2",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVUdKOU1OT0QyQTZyQnFKT0JqRWxnMVlZcVB5Z1lWM0hDUG5xX25ydWt1bmIwSFJBbU9lbVY1VGFlVklTODFnaUZWWHRxVTlZRXdHM1NCUDhxVFBBMGhpOGhMY05OLU1sSG9TRV9RX2twM1NKclFDd1M4cDFPeXc4aGs2SjF1QQ",
+          "title": "Acordos Artemis chegam a 79 países após adesão recorde em 2026",
+          "title_pt": "Acordos Artemis chegam a 79 países após adesão recorde em 2026",
+          "summary_raw": "",
+          "summary_pt": "O programa internacional de cooperação espacial alcançou a marca de setenta e nove nações participantes.",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:43:33-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "168c85de737e9ef6",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbElMTXQ5NjFGOXZLdk1IMGhsMHAxWG9sUXM0eFk2ZFJITS04c3NlUmRZeDRNeWpza0FWYi1qZlFiVGVUS2JwQWVzZWd2RDVFNVMxc05zZ1lESnZfR25mLUNhMmNBVTRzU3pVY0c4dmdPUXVCV3AtR3h4VjlnTlBBb1VqMV95Yk5nakM2dEZFZkd6TWlSY2VvdGNkWTZuVmpwVzdR",
+          "title": "SpaceX prepara estreia do Grok 4.8 com arquitetura looped para superar Gemini e Claude",
+          "title_pt": "SpaceX prepara estreia do Grok 4.8 com arquitetura looped para superar Gemini e Claude",
+          "summary_raw": "",
+          "summary_pt": "SpaceX prepara estreia do Grok 4.8 com arquitetura looped para superar Gemini e Claude",
+          "source": "TudoCelular.com",
+          "source_domain": "tudocelular.com",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-28T21:35:13-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "f756f6c8d7fa87ed",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUmltd2NkaVRtNERBQjdSUmt5QVdaRVMwNFZwZGpFdG5OOWJSeFJ1SXRrWTVHd25ZbDhGRTVXVUVEd2hJX05JaS1KaEpJaE5uVjZPVkJCU0h3TTN3UXg4YmNSMWF6SnpSWENYOGdGUHdaM2hGc0FQRFEyOGxOWklwLXJjOHRFTHdlejdESG5CTnVQcjBodmVhY25hc1lEMTJZYm9rRkhfcTVZbVd2TW0xYWFrVmR1VGpKdnA3R3J1TnRxR00",
+          "title": "SpaceX e Tesla projetam fábrica de chips Terafab no Texas com aporte de US$ 16,8 bilhões",
+          "title_pt": "SpaceX e Tesla projetam fábrica de chips Terafab no Texas com aporte de US$ 16,8 bilhões",
+          "summary_raw": "",
+          "summary_pt": "SpaceX e Tesla projetam fábrica de chips Terafab no Texas com aporte de US$ 16,8 bilhões",
+          "source": "Brasil Inovador",
+          "source_domain": "brasilinovador.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:58:51-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "7662e4c0d3fc0bdc",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWQ2bTItSTZCOUExcXk4Q09ySGVxUWxjTk1QY3prOXkxdFhWLUNEVzg0T09Ub1MwdkQxaXlhQUU5SHlkdEN0SDJ3bGZTNWhCV0d5a0VXb2FROW80am9xR0dzXzZyZEVNMkRjQ296dVFZVUQ4bE45V1JfLVdPNlFJcUhNOWhxNklYOV96TlZsWGc1YXJIeTRCZkZoUlo1TU5DLXlTM1RIaHRQWkZVMnc",
+          "title": "De cápsulas em crise à corrida lunar: por que 2027 será um ano decisivo para a Nasa?",
+          "title_pt": "De cápsulas em crise à corrida lunar: por que 2027 será um ano decisivo para a Nasa?",
+          "summary_raw": "",
+          "summary_pt": "De cápsulas em crise à corrida lunar: por que 2027 será um ano decisivo para a Nasa?",
+          "source": "Exame",
+          "source_domain": "exame.com",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-28T20:34:49-03:00",
+          "fetched_at": "2026-12-28T15:30:35-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
         {
           "id": "a541a58c4da052fa",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0pRWnRHRVFsU1VzOGNFWkJOR2R0Rm55QmF1VFJQaWdlLUxJN3NVeFpkTzlOY1I2TFpLSVFxTE0yOVQ0Q2NEQml0WDhUSnRyS0I3MXVfaGVMQlBhQU9VWmV3NmU1RVQ4N2w2VEdaYVRabldQZWFCbzhXU3hxcVpCb0ZIckV3MEtnYXZ5RWxKR2JKdjE3WUh4dHVMSGgyN2ItWVB3cUcyaW9BMFdXSHZPY0MwYnfSAboBQVVfeXFMT0swSm9oYjF6eDRHbkw2RE9ETDZKU3F1NDdPU21PMXg5U2xROWlxNkd2TUZXenhjaVBsYWNMSTBPY0lOY2tNM0tSb1NGcEMwVTZPUDZLM21KR2Z3N0dCUEg2VGdVd0V4OGpwa0RuQ1lrSmctdU1CcU5LU1pDN2NHdmtWX2ZPTUZKTXVYUVdxUjJuUmptVURZd0tsbGlRY1haM3paeWZadmJmSmRVX19SVU9IUFJsaGZfYjlB",
@@ -1911,6 +2020,37 @@
           "ai_processed": true
         },
         {
+          "id": "93f1384f6f32bc54",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHJhaTEyVHdzUkhjOVJ0XzZZdGNwVmhfWmliOUItOVRaYkNWRlpGcVZjbGpqcTYwYk1waU9iRXgxbGdVNHlDZU5KZ2JjUEdaSU5fTXFvdlhDc0lKd2NVOHJDTzlVdEdKanBCUjVDcVc0eVlmczdOOGxBektFTTc0Vk03dmN4c1RTU2hwbFl1SUpINUlCSlY2UDVhc1p1VmpqTjl0VUFvVFdLdw",
+          "title": "Estudante do ITA recebe carta da NASA após relatar três falhas de segurança",
+          "title_pt": "Estudante do ITA recebe carta da NASA após relatar três falhas de segurança",
+          "summary_raw": "",
+          "summary_pt": "Estudante do ITA recebe carta da NASA após relatar três falhas de segurança",
+          "source": "sentidohorario.com.br",
+          "source_domain": "sentidohorario.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-28T18:05:23-03:00",
+          "fetched_at": "2026-12-28T23:30:54-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Canaltech",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEZ4WVVEM3hleU1ReGFJLXl4cW84dVlrZXpJTjlISks3Yl9GWHEyTWdVN2VVOGRBZnpnVUxGLXFVQU43eEdfV0ZFM04zX2lYaTk3NHQtcnpOTDBQMGRuX1VOSXg0MFJBSWdmWUEwMDY0bVlJdmlMUnhyZ2ZVS2Zmb1BSamZOVU1NN2ZaUF95eFNtVHQyZzhTUjYwTGtpOW9EQ2llbTlWbkNHQW5u"
+            },
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQXFrNFd3ZVBPV05Ud2F0d29taUQtc1RkbzNkbS0yS2ZSRHRwZ1liZDhPWFVRbE5TbF9SVU1OZUdKdlVSTVpoOUJIc2VFUm1hTlhnNnlISERQNENDN2hGcVlxUFlaX2dGcHZEMUpMNklTcFlRdTlFS1VFaklMUEl6dG9qN1ZMVlRPem4zRkptcWFvV2lsLTZSeXRLRXlSYWk0UVRwY2pZYXBsYnVvSC03Sl9SYWpqX09EQjJaVW55RWRwN0UtUlZHOXVpOG8td0U"
+            },
+            {
+              "name": "MEON",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM24tR2Q5eEhOWDNhdG9ZV2xBa2pBMmwzU01IZGdXakFQWVVmNGF6UENxYzkyZHhKelU0V0kydERiWU9BQlR6UTVPdTlHWXVkOWxubHRzaUZfeFE5em9sbUMtUzhVUTJkYXFQY1lNRnJJU3RkcVAxN0tOa2xlb1VIUkIzTnJPMTdVeExkaGRLbnRDV1dfdGo2OHNnZl9qWnE1ZWJweWtBVDY0ZGNZdnFxZzBvMkx4eVh6eG8zcUhqQnJ6YmRseXBreGpB"
+            }
+          ]
+        },
+        {
           "id": "91a7c0e0ed0712ed",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHREdVFoRHlYRE5NVG0yQ0R5SnhCT25xeXZHQ204VlNqcWRSRUtpbTRsSWZBSE56elI3d0hoUjFJVnRFQ1Bvdk8yNS1aN0FfdWdtQ21EVkctaVhNOEtFb3pQaXJFM09qTTFOYmFCSXVERGxZd3o1QUlyeE9WOW5wdXUtUUkwTmF6YzRsaEFKNFVSWW12d3BubVYzOEpuRXlEdGVucVFEamlrMFFYeDRSbQ",
           "title": "Astrônomos detectam ondas de rádio emitidas por exoplaneta pela primeira vez",
@@ -1925,13 +2065,7 @@
           "published_at": "2026-12-28T17:54:31-03:00",
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": false,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Metrópoles",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXdVVkdhb3gxNGpCd2NIckluNjRGOEhZNUVHRE93M2JteTY0RlFjRFZtVzIyd19YaUtGV0U5cFFNa3NhOGdzcUhtQk0wa3FZV1pmcHVjVlZxNmo1V0dmUlp6NlZUOTFfRkJhWGtySWhJS3ZxSnVuU1k0cjZXYmZucEFnS2VPZ0JaVDBNYWt4TFJVRW9YNEh3NjhBNzlVZy1YMWtuLWlFSkNLZw"
-            }
-          ]
+          "ai_processed": false
         },
         {
           "id": "69124cc24eca71ad",
@@ -1946,23 +2080,6 @@
           "section_id": "ciencia-espaco",
           "subtopic": null,
           "published_at": "2026-12-28T17:31:04-03:00",
-          "fetched_at": "2026-12-28T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "da1d39ab5074e9e3",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEZ4WVVEM3hleU1ReGFJLXl4cW84dVlrZXpJTjlISks3Yl9GWHEyTWdVN2VVOGRBZnpnVUxGLXFVQU43eEdfV0ZFM04zX2lYaTk3NHQtcnpOTDBQMGRuX1VOSXg0MFJBSWdmWUEwMDY0bVlJdmlMUnhyZ2ZVS2Zmb1BSamZOVU1NN2ZaUF95eFNtVHQyZzhTUjYwTGtpOW9EQ2llbTlWbkNHQW5u",
-          "title": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência",
-          "title_pt": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência",
-          "summary_raw": "",
-          "summary_pt": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-28T17:02:00-03:00",
           "fetched_at": "2026-12-28T19:30:36-03:00",
           "boosted": true,
           "ai_processed": false
@@ -2019,23 +2136,6 @@
           "ai_processed": false
         },
         {
-          "id": "7662e4c0d3fc0bdc",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWQ2bTItSTZCOUExcXk4Q09ySGVxUWxjTk1QY3prOXkxdFhWLUNEVzg0T09Ub1MwdkQxaXlhQUU5SHlkdEN0SDJ3bGZTNWhCV0d5a0VXb2FROW80am9xR0dzXzZyZEVNMkRjQ296dVFZVUQ4bE45V1JfLVdPNlFJcUhNOWhxNklYOV96TlZsWGc1YXJIeTRCZkZoUlo1TU5DLXlTM1RIaHRQWkZVMnc",
-          "title": "De cápsulas em crise à corrida lunar: por que 2027 será um ano decisivo para a Nasa?",
-          "title_pt": "De cápsulas em crise à corrida lunar: por que 2027 será um ano decisivo para a Nasa?",
-          "summary_raw": "",
-          "summary_pt": "De cápsulas em crise à corrida lunar: por que 2027 será um ano decisivo para a Nasa?",
-          "source": "Exame",
-          "source_domain": "exame.com",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-28T14:09:01-03:00",
-          "fetched_at": "2026-12-28T15:30:35-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
           "id": "ae50415d79737c6f",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNODdRZFFDNGRFZXMwUjFVdUNPLTZKVkpTRE45ZjFicGE3ZWxZZmd3amc5SDRxeGJNT2swTzN4NlR4TjEzdXBXR3VOY2RHU0Y2eEVENDZtUDREMVoySzV6Z1JJMFdORHBQM3FXbHQ0RkIxSFR3a1hnaEFqWlJrN1ZFQTdITkM3UjgzcVZ4alFEa01fQjBYOHdYMEpHclJkVnZzQ2RtbXZR",
           "title": "5 destaques da astronomia que nos surpreenderam em 2026",
@@ -2072,10 +2172,6 @@
             {
               "name": "Times Brasil | CNBC",
               "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQY2g2QjB6eFBZMjhGWGhwTC1MT3Q2NGUyMzJ6dEJoM3NNdE9STkw5cHZlRE1TV2dUQ1FzYW9wOFNsOWU3LV9Nb0sydGZFUTVyX1VUX3c5aVF4NXBqVzNzQl9KbktJRjBHX25vUDNBczAwYV9wLUVfRzJSbVJKd0JwOUNHV2RHcTM3NFRYc241RHBmQ1VpY3F3WHl6N2xHMnA4Y0dDTFFPX01Qd3owY3Nrem55THRwQ0dGLV9kU1JSMFBQemtRbkNtRlRYaE9VSWVtWkd4RjhqbnZWVlNfRzdLdVI3SDNqR3lVc0MwTWFfSUswUlFfZW16Tk5pdkVucUlRdXc"
-            },
-            {
-              "name": "Xataka Brasil",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2l1S3h4cExfYW5xb3JFZ1R2UUZYbHdtN0tfZzhUYVA2UDhScnhlSVRWZl9odWgwZmxubzJzN1FYal9UYmswYUpKbUZCb25FeVY1QVVxMzlFdnk0SW1yM3JKZ1pJemhQcE1JUTlFUm9Ba1VFYzhxTDlGWUpNeUlGU1hYdXNzWTB6V1hCeEFLcVhzU1ZiRGlEVUNFRU9IaG0tcTF6MUNxT3ZONVVLSTdyWDZqSlhqUmxJQ0Z0YWdLcVpILXllZmVz"
             }
           ]
         },
@@ -2094,21 +2190,7 @@
           "published_at": "2026-12-28T13:00:41-03:00",
           "fetched_at": "2026-12-28T13:30:36-03:00",
           "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQXFrNFd3ZVBPV05Ud2F0d29taUQtc1RkbzNkbS0yS2ZSRHRwZ1liZDhPWFVRbE5TbF9SVU1OZUdKdlVSTVpoOUJIc2VFUm1hTlhnNnlISERQNENDN2hGcVlxUFlaX2dGcHZEMUpMNklTcFlRdTlFS1VFaklMUEl6dG9qN1ZMVlRPem4zRkptcWFvV2lsLTZSeXRLRXlSYWk0UVRwY2pZYXBsYnVvSC03Sl9SYWpqX09EQjJaVW55RWRwN0UtUlZHOXVpOG8td0U"
-            },
-            {
-              "name": "sentidohorario.com.br",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHJhaTEyVHdzUkhjOVJ0XzZZdGNwVmhfWmliOUItOVRaYkNWRlpGcVZjbGpqcTYwYk1waU9iRXgxbGdVNHlDZU5KZ2JjUEdaSU5fTXFvdlhDc0lKd2NVOHJDTzlVdEdKanBCUjVDcVc0eVlmczdOOGxBektFTTc0Vk03dmN4c1RTU2hwbFl1SUpINUlCSlY2UDVhc1p1VmpqTjl0VUFvVFdLdw"
-            },
-            {
-              "name": "MEON",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM24tR2Q5eEhOWDNhdG9ZV2xBa2pBMmwzU01IZGdXakFQWVVmNGF6UENxYzkyZHhKelU0V0kydERiWU9BQlR6UTVPdTlHWXVkOWxubHRzaUZfeFE5em9sbUMtUzhVUTJkYXFQY1lNRnJJU3RkcVAxN0tOa2xlb1VIUkIzTnJPMTdVeExkaGRLbnRDV1dfdGo2OHNnZl9qWnE1ZWJweWtBVDY0ZGNZdnFxZzBvMkx4eVh6eG8zcUhqQnJ6YmRseXBreGpB"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "69b7e08dee139ef9",
@@ -2251,108 +2333,6 @@
           "fetched_at": "2026-12-28T11:30:42-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "99454b2e609a06a9",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMHFTWmxfemM4aTlMOGNoREFQWGhYYTVoOFY4emNsWGRWWUV1ZXgwV2xfblpQb0RfSk9sWWVSTjZVWUtpUTFIN25vcmRDYzhkWmFxM1dSWUtoNGM4TEpTaWFxc0IyN2tTSU9PRW05bFVZVkxWU19VNWRscVlPU2pWMjhDaklHaFhlQTRkczVBOA",
-          "title": "Espectro pancromático do James Webb revela que KELT-7 b tem 92 vezes a metalicidade do Sol",
-          "title_pt": "Espectro pancromático do James Webb revela que KELT-7 b tem 92 vezes a metalicidade do Sol",
-          "summary_raw": "",
-          "summary_pt": "Espectro pancromático do James Webb revela que KELT-7 b tem 92 vezes a metalicidade do Sol",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-28T07:49:07-03:00",
-          "fetched_at": "2026-12-28T09:30:39-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "77a4e251e3b91a52",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTElvX0ZoQ0tFVEpnS0xaaXVLbU54d0YzTS15VDZmZzljX3dldXR3WjBqcVVWNWlpblpDOUZPTkQtTElhLWROWnF0WTB5aXJuTXNhQ1BfSzZmUnd5c1dXbFB3N29Ld1lDUDJuR2VtemxubkdROVhKU1VBckdCeXZ1Smp4aTZKUEF4aHppNl9Qbw",
-          "title": "IA revela pista de um planeta potencialmente habitável",
-          "title_pt": "IA revela pista de um planeta potencialmente habitável",
-          "summary_raw": "",
-          "summary_pt": "IA revela pista de um planeta potencialmente habitável",
-          "source": "MaisTecnologia",
-          "source_domain": "maistecnologia.com",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-28T05:52:37-03:00",
-          "fetched_at": "2026-12-28T07:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "71cfb13cc628531f",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR05MZkY3VkdUMEY0cnpaTmIyNVV3QlRHdjZvNGl5THRpM0ZCSmE2dmx4Ykx4cy1tTkFKTEotdlBUMDhud2Y3bWZuaFduSGRRQ0lJLWJTVjBWQ3gyMWx1Z1ltTmZabVVNV3lRN214ZkpIaVlRX1p1V08wdE0zQnhudENxbw",
-          "title": "APOD mostra corona, halo e arcos ao redor da Lua sobre Manitoba",
-          "title_pt": "APOD mostra corona, halo e arcos ao redor da Lua sobre Manitoba",
-          "summary_raw": "",
-          "summary_pt": "Imagem astronômica do dia destaca fenômenos ópticos lunares. O registro foi feito sobre a região de Manitoba, no Canadá.",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-28T03:42:24-03:00",
-          "fetched_at": "2026-12-28T05:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "de165e3c43c8aa9b",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUTlsX1o1UldBVElkSXF5b09acVh6WjNWaWJMZWdZR1dMbVpFcnFsNThBX0ZyMDhwUXY3Y0gyT00yMWRYdFluTmc5LUJTTXMzU2xNeWVnYklFUmVJMDdyNEtXZy1XODZ6alpZaWQzVkZfeFBNWWpQblFFNjFQanhjVVNrX09PX3BLei1vMVpMVnFyQ3NOaS1RSjJNNjg5S1NTSzRYWnBwTjRTSkVfVGNCYkdVcTYzSV9FTTRXX0traHVmSzBfNkNkbFdOdUU4ODlnRFlibTBERFNKcDNQREJDVjBaNzRJOHlDUTNkTDhOM0FTa29rWTBSUVhn",
-          "title": "Viagem histórica à Lua, animais desconhecidos e problemas matemáticos centenários: os acontecimentos científicos que marcaram 2026",
-          "title_pt": "Viagem histórica à Lua, animais desconhecidos e problemas matemáticos centenários: os acontecimentos científicos que marcaram 2026",
-          "summary_raw": "",
-          "summary_pt": "O ano de 2026 foi marcado por marcos relevantes na ciência. O período teve missão lunar, descobertas de animais e avanços matemáticos.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-28T00:43:57-03:00",
-          "fetched_at": "2026-12-28T05:30:38-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "5c5af45c0197fca4",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vU0RZdksxZHF0REJuYjNqNWxTT2UzNGZuZzZBT3UxcWJPMW4tQTV4OXZFM2hQblZMMVoybjVVMGxfN2tSOGx1VmFOMnlOYktEVk1lcG0zM3k3Xy0tS0xqMThBZnFyVTl5TEplVWRlMzFNdw",
-          "title": "Imagens profundas do GTC revelam forte alargamento vertical no disco da galáxia NGC 5308",
-          "title_pt": "Imagens profundas do GTC revelam forte alargamento vertical no disco da galáxia NGC 5308",
-          "summary_raw": "",
-          "summary_pt": "Novas observações astronômicas detalham a estrutura e a extensão vertical do disco da galáxia NGC 5308.",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-27T22:03:45-03:00",
-          "fetched_at": "2026-12-27T23:31:00-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "c3de992a4054ebe0",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVS1TV1VDY19UR29TVVVDVjlMZUdiRS11cEJjRkMxeW51WEtKdmNYLXpnTmp1MGlPN0I0NVhCcXdpUzE2YkxVRjVsZjNrYkJMc0JiX3QtZlItcUpjT2pnaE1HTTFWWWtSbzZsUEtvUkJfRkczZm9hZ3JOSGt3RGdlZlU1aHhIQQ",
-          "title": "Roman e Euclid encontram candidata a galáxia muito brilhante em z ≈ 10",
-          "title_pt": "Roman e Euclid encontram candidata a galáxia muito brilhante em z ≈ 10",
-          "summary_raw": "",
-          "summary_pt": "Telescópios espaciais identificaram um objeto celeste com características de galáxia distante e alta luminosidade.",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-27T21:38:11-03:00",
-          "fetched_at": "2026-12-27T23:31:00-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -2394,7 +2374,13 @@
           "published_at": "2026-12-28T11:18:01-03:00",
           "fetched_at": "2026-12-28T11:30:42-03:00",
           "boosted": true,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Magazine Luiza",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjNwMjBHdDJWYUktenNTem9CYTdOZTZsTWFSQ0RxQTdSeXYyYmk3b1dYQ09HUnFvVnY5WDJ2UmVtOTZPRUtHMFBaNWdJWGZVV1lzdGxpMHo4V3VrcEJzMnFOUjloSk1SS2xXbWxseVVQbjYyWjl3SDQtUlkwVGRrbnBJZnE0OEV5c1l4Z28xM2hsdlRKa1llMGpYYWVtVEZjNG55UWtFM1FKaDlzRzZ1bWxR"
+            }
+          ]
         },
         {
           "id": "7274cf2e83b989e6",
@@ -2476,7 +2462,13 @@
           "published_at": "2026-12-27T10:25:00-03:00",
           "fetched_at": "2026-12-27T11:30:37-03:00",
           "boosted": false,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Olhar Direto",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZ1ZnaU1aeXFMZzlMZnA4a29BQmFzRmtCbGh1OWVwRDhZOTdnaDV3Q1JOb1l4OTNEaVl4dFIwQzBIU1FNcFdmM0s3TU5XcXNFRGgyc1BXVV9EdkV3cGZrLVRPcTRQR0NGbmRpa0xieEJSY2lPdmlhRElWeVcyTXUtTUVOdTlKSVgtanZQRnE2T3pkX0hkWGVSVjFZUWNlenVrNVE3WDVFT2pvd3FQVkh2Rm5rRUtrVTdkTWp4WEJjcFZCdWFUQ21hMUJWMVdwVi1UclZqYWRFYUdCcVFlY0U1Z3V5eVdZZU1OMzRaZ0NIWndwemc"
+            }
+          ]
         },
         {
           "id": "68d1784e043a32e6",
@@ -2552,6 +2544,40 @@
   "banca": {
     "title": "Banca",
     "items": [
+      {
+        "id": "91ec30fdbe3f4b39",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoTzdxY3gxY3d0NXQxQUIyd0hrQjhXQ3lCTm9RbUlqTjF0VTlNaUlQenEyWGNwZG00TE9DLVd1NmQyQlI2RVJSdXRxeEZoVk9k",
+        "title": "Projeto UEPB desenvolve tecnologia produção de tomates sem agrotóxicos em Lagoa Seca",
+        "title_pt": "Projeto UEPB desenvolve tecnologia produção de tomates sem agrotóxicos em Lagoa Seca",
+        "summary_raw": "",
+        "summary_pt": "Projeto UEPB desenvolve tecnologia produção de tomates sem agrotóxicos em Lagoa Seca",
+        "source": "Globoplay",
+        "source_domain": "globoplay.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-28T20:41:56-03:00",
+        "fetched_at": "2026-12-28T23:30:54-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "d751a856ccd65be0",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0JtOTA1NW9scEVWSXRYSFhCYV9tb3k0bTc4R1QwZGtONGZReUtBZkthWnFIOEtyQlJNc1hNaWR1aVRwSUw1eUp5eXI1eGdxX2cwSDItX3pDeVVNUWVQQXhCOWJZUFg0ZDFEWHpIdkVHWko1VWVZbnd2MzhRdWtXUm1Lc2phV2ZaUnYwaVh1V2JJR0JwRGdxQnVYX0kyaENuZWtlSnk3SHdkZllmcmR3ZGVKRmpMRjM2akU5UnJHWndNai1Oam9N",
+        "title": "Magazine Luiza dispara 12% com notícia sobre possível investimento de empresa chinesa",
+        "title_pt": "Magazine Luiza dispara 12% com notícia sobre possível investimento de empresa chinesa",
+        "summary_raw": "",
+        "summary_pt": "Magazine Luiza dispara 12% com notícia sobre possível investimento de empresa chinesa",
+        "source": "c-level.folha.uol.com.br",
+        "source_domain": "c-level.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Negócios",
+        "published_at": "2026-12-28T20:30:00-03:00",
+        "fetched_at": "2026-12-28T23:30:54-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
       {
         "id": "cd827de63adbabc2",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZl95TmVFemlMc3FhcVlIUF9SVVZFX0NSc3J6R2taSi1QOHZLUnRZYmVZcEtRdGZXYU1LNGJmR3NWaERIQTFCZk44dk01Qk0zME9fVlZObGpnNi1BaF8zVGZETzI0WDRqTEt5SEx3RHdhWFBVV2NibmF6QkZVTDJieWF2aEhXd2tJVGZPTjBhSzBPbzJyRjgwaWo0eDh4ckt5ZGxYOGpn0gGrAUFVX3lxTE81azd2RnRRMU1YMERnU3FfdGQxX0xFdnZtMHRlYlIyajhDZi02dFBZbnlaSEJGTWNTSDI4R2o5TF9ZbmpoTnl0d2I3SWRnUkV1b0ViWFpQSHlmdXQ3YlNHSUlHdWRzbU1rM3NZQ0VqT0Ntb29tS2V1TUFFbjM5OUppWVJTRVh4aVB4cmt6UzVscEpyb0tVbFZJSUVLVUVrbFEwS0lqVjZnQWJ5dw",
@@ -2663,7 +2689,7 @@
         "subtopic": "Economia",
         "published_at": "2026-12-28T16:14:00-03:00",
         "fetched_at": "2026-12-28T17:30:56-03:00",
-        "boosted": true,
+        "boosted": false,
         "ai_processed": false,
         "related_sources": [
           {
@@ -2704,6 +2730,40 @@
         "published_at": "2026-12-28T14:37:00-03:00",
         "fetched_at": "2026-12-28T15:30:35-03:00",
         "boosted": true,
+        "ai_processed": false
+      },
+      {
+        "id": "185d1bc43b21d023",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObUJFelhIUUdJOTRfX2NYLVY4RmJkaVZjY3JsQzJQTnQtSlluemgtRGhibXJpRGI1RXduMmFhQUEzeDlidVdDUHQzZlZ5RmFTU3ZUdF9vYWJfakRfRFo2aDB2bElJUnRRS0FQRjY1MjR6aVZ1TUxQS2pBSXBpMnVSU3hPSzJiVTFIUktma3lnRGJMVGVqMElCVkoxc3FyQ25XaHFudHJLRFBoNk5KekVQWW9Ib1g2RmZraU5DVkpPZw",
+        "title": "Central de Atendimento de tecnologia do governo de RO registra mais de 67 mil chamados em 2026",
+        "title_pt": "Central de Atendimento de tecnologia do governo de RO registra mais de 67 mil chamados em 2026",
+        "summary_raw": "",
+        "summary_pt": "Central de Atendimento de tecnologia do governo de RO registra mais de 67 mil chamados em 2026",
+        "source": "ro.gov.br",
+        "source_domain": "rondonia.ro.gov.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
+        "published_at": "2026-12-28T13:27:45-03:00",
+        "fetched_at": "2026-12-28T23:30:54-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "ff94c5fdf678a692",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWTVNYjZqX0xna3BqR0lIa19Qa2tpd2taMkZCcnZKMy04eVZLSjVuTnhiRlM3bW54eW4zZlljMEVnRThBUE5JQXh5ZE4xWjJLWnkyT3AyR04xRXdENFFZN2U1WkM2Yy0xb29MYkotc2hLUHR4THpOZmtycjd3SGdnX3RLVUhrdnVkUVFBWUZHV2hBbkIzN2h5T3FDQklpZjIyVnk1bTA4SnJlQ0hyVzdVcGZLNlEwa0N3UDBxUGNNOVQ1RDNCZU5xMUJSMzBqTXZYd3NrMkYxUXpNSXhOSV9Z",
+        "title": "Mara Gabrilli, 1ª senadora tetraplégica do país, admite susto com 'votação inexpressiva' e mira 2028",
+        "title_pt": "Mara Gabrilli, 1ª senadora tetraplégica do país, admite susto com 'votação inexpressiva' e mira 2028",
+        "summary_raw": "",
+        "summary_pt": "Mara Gabrilli, 1ª senadora tetraplégica do país, admite susto com 'votação inexpressiva' e mira 2028",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-28T13:00:00-03:00",
+        "fetched_at": "2026-12-28T23:30:54-03:00",
+        "boosted": false,
         "ai_processed": false
       },
       {
@@ -3019,74 +3079,6 @@
         "subtopic": "Política",
         "published_at": "2026-12-28T08:41:00-03:00",
         "fetched_at": "2026-12-28T11:30:42-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "fb1a4722cb6779c6",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05Y3hZYmV1UkhsdEp0YzNsNjBOajJKLXhJU3hKMWE3NUFmcTlTdkp3dVNKVEx5aVBabGlYUmp1QXZuQjNjWFhXakV1N0JDODc2",
-        "title": "Bom Dia MT | Inteligência artificial agiliza análise de provas e laudos periciais",
-        "title_pt": "Bom Dia MT | Inteligência artificial agiliza análise de provas e laudos periciais",
-        "summary_raw": "",
-        "summary_pt": "Bom Dia MT | Inteligência artificial agiliza análise de provas e laudos periciais",
-        "source": "Globoplay",
-        "source_domain": "globoplay.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-28T08:36:29-03:00",
-        "fetched_at": "2026-12-28T13:30:36-03:00",
-        "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "d977d17e541ef3d3",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3JSUEg0RDBnT3lDbEpjWl9YOWtnUWw3dWJESDhYUkg5Y1RXQ2lwY3VFcmRkSW5oNFhWT1ctWnp0WE5vYUFVcXhxT2hDU2lkYVVaM3pvWVRuNXJscmF1RzBwOXlobDVPVzZTVGRWTE9GRXZGb3JQcHBuOVRrUGVFdDBuaW94RkU2YnRXNldhRndkR0paVnZJOUhCMDVET1dnSExJa05SVzNaRmVQYTM2WURJUVpEdnZQS19aT2Z2N0Mza2d0",
-        "title": "Mercado prevê inflação de 5,38% e crescimento de 0,6% do PIB em 2027",
-        "title_pt": "Mercado prevê inflação de 5,38% e crescimento de 0,6% do PIB em 2027",
-        "summary_raw": "",
-        "summary_pt": "Projeções econômicas para 2027 apontam uma taxa de inflação de 5,38% e um crescimento de 0,6% para o PIB.",
-        "source": "UOL Economia",
-        "source_domain": "economia.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Economia",
-        "published_at": "2026-12-28T08:34:06-03:00",
-        "fetched_at": "2026-12-28T09:30:39-03:00",
-        "boosted": true,
-        "ai_processed": true
-      },
-      {
-        "id": "3f8f533f0cdd661e",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU29ZeUhxYmNXa2J4SkpqQ2s4THRxdHdXT1JuNXhrR0MxMnRKcUcyZzlsVEt4UUE5WHNnWWQ3U3ROM2hGNUtVd3V0a1FUWEJ3bWJIcDVNTTgxNGhDb21vRFVQS3hSUGJSUDc0bm9zbGJJc3JqcFJGX2o4Vkd1WTFkRGdkT0lLQWZyZ3Rsblh2YV9iMGNXQjhIREZPTlJUaER6RlVQcUZXUVpjaXB3MHNoTmRNRTBzQXVlQUZWY0pJUjVEaFNZS3JWMmd5OEVQbUtmU3p3UjlhbWFvQ3pobmxhOGFzUU8xLS1pZ1RDaERVLTJhYkVKOWdKSnR3UdIBigJBVV95cUxPWG13aHppYkcyR0RBNzI4VW9TQ0xuU2ZxcjNiR2lrdmJrUDhsVUs4RF9IMzVKazQtSFktZExNelJqc3hxMFh0OU5nMXEwSjJaaTFQUzF1LXFqUnducHZWRFNWS2oyTGJxWkdYWWc1RDEzeGlkdUNKbDE3c3ROTVEyS0twRkhkb2ZJanBLSDJjYUtLTnYzbEJ2ZWk2TEJyS1N4bWdrbnVBTHFpUVZ3Z3dENE9xV0tJaEdwUTQzVl9FdDBGcTBPTGJyMjg1UVBUVDFMaGNVX05wS3h2YmRSRjc0cGNyWHBCNFlRSjNURjdBZ3FaV09nMGlBV29QMUt1N1FJMlQ2aXQ3R1cyUQ",
-        "title": "Escala 5x2 é aprovada por 71% dos brasileiros, mas cresce preocupação para as empresas, mostra Datafolha",
-        "title_pt": "Escala 5x2 é aprovada por 71% dos brasileiros, mas cresce preocupação para as empresas, mostra Datafolha",
-        "summary_raw": "",
-        "summary_pt": "Escala 5x2 é aprovada por 71% dos brasileiros, mas cresce preocupação para as empresas, mostra Datafolha",
-        "source": "O GLOBO",
-        "source_domain": "oglobo.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Negócios",
-        "published_at": "2026-12-28T08:32:43-03:00",
-        "fetched_at": "2026-12-28T17:30:56-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "7826f69f3c8ba6fe",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXFGaWtnWUtidHZUWTM2NENYWk51bHNETG5qNktoUWo3ZjFUZVlqOWRGc1Nva1ljdEViSzJHZ1VOX1B5blVndnZUYi1pMXNGLTRrT0NveFh4SzFvV05KUzh5XzU3ZHdTZFpFdDF5LVBHTjlkZXBIQWhHdVo0MGZhS1NXWnNUSkhIWmh4TjN1YmcxckRXeGJ0REViVkpscnRPLUt4b3l1a25mU2MxQVRrYTRyUGszOTRHYk9OenVjRDE4TlZzbmtJVXNNX1k4Tk80VGkzd0hhQnlyYjlyWHR4cNIB7wFBVV95cUxNUUpMRUpBXzNtZkhJOWEyN1hMZHh5Y3JxNE9qWFBCcVJKNi1SNl9UeVNhS24xaFM4T0JXV2FoY0JrU01ndG15N2FOYldmTGVmRkp1OGx6ZTNJaUV1cmJhbkZNT2M2TnFXb3N6WGs2N2QzTWNoM2U3OHpmaUFsWHNtaFRMTWFjbFotTHRNSW96S3BkWmtrQ1ZXZGo4TmljTTF6VGtPeU9zUWJZZ1RPVzhxMWVuc1BKeWhiQ3dMbGlxejhlWUd5amRKbVFUN3lIZ0xwWHBEamlSajhBbFcwU3p5VTR4eXczUVZYYWg1b0puTQ",
-        "title": "Quem ajuda empresas a adotar IA na operação? Diagnóstico antes da compra",
-        "title_pt": "Quem ajuda empresas a adotar IA na operação? Diagnóstico antes da compra",
-        "summary_raw": "",
-        "summary_pt": "Quem ajuda empresas a adotar IA na operação? Diagnóstico antes da compra",
-        "source": "O GLOBO",
-        "source_domain": "oglobo.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Negócios",
-        "published_at": "2026-12-28T08:01:07-03:00",
-        "fetched_at": "2026-12-28T09:30:39-03:00",
         "boosted": false,
         "ai_processed": false
       }
