@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-29-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2026-12-29-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2026-12-29",
-  "updated_at": "2026-12-29T05:30:59-03:00",
+  "updated_at": "2026-12-29T11:30:57-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O ataque militar dos Estados Unidos contra instalações em Cuba e as projeções econômicas para o Ibovespa e carteiras de investimento em 2027 concentram as atenções desta edição.",
+  "lead": "A convocação de reunião de emergência na ONU após ataques dos EUA a Cuba, a desaceleração do desemprego a 5% em novembro e o alerta vermelho de calor emitido pelo Inmet mobilizam o noticiário nesta terça-feira.",
   "epigraph": {
     "text": "É no detalhe que se reconhece o ofício; é na constância que se constrói a reputação.",
     "author": "Baltasar Gracián"
@@ -13,42 +13,65 @@
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "EUA realizam ataque de precisão em Cuba e governo reforça alerta sobre segurança",
-      "body": "As forças norte-americanas conduziram um ataque de precisão contra instalações militares e o estaleiro naval em Havana. O presidente dos Estados Unidos confirmou a operação militar no território cubano. Em outra frente, o secretário de Estado classificou como intolerável a presença de armamentos que representem ameaças diretas ao país.",
+      "headline": "Conselho de Segurança da ONU debate ataques dos EUA a Cuba em sessão de emergência",
+      "body": "O Conselho de Segurança da Organização das Nações Unidas realiza uma reunião de emergência para discutir a recente ofensiva militar dos Estados Unidos contra Cuba. O governo brasileiro solicitou espaço para discursar na sessão, manifestando apoio a Havana e condenação aos ataques. Paralelamente, as Filipinas prorrogaram a suspensão de importações de carne suína, afetando o principal destino das exportações brasileiras da proteína com o objetivo de proteger a indústria local.",
       "sources": [
         {
           "name": "BBC News Brasil",
-          "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt"
+          "url": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua"
+          "url": "https://www.poder360.com.br/poder-agro/filipinas-prorrogam-suspensao-de-importacoes-de-carne-suina"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/brasil-pede-para-discursar-em-reuniao-de-emergencia-da-onu-sobre-cuba"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Estrategistas projetam rumos da Bolsa e da renda fixa para o próximo ano",
-      "body": "Analistas financeiros divergem sobre o patamar do Ibovespa para 2027, com estimativas que oscilam entre 160 mil e 210 mil pontos. Com o juro real próximo de 8%, especialistas recomendam manter a maior parte do capital alocada na renda fixa. Paralelamente, o mercado acompanha o avanço das recuperações judiciais e renegociações de dívidas corporativas.",
+      "headline": "Desemprego recua a 5% em novembro enquanto governo planeja redução gradual de subsídio",
+      "body": "A taxa de desemprego do trimestre encerrado em novembro recuou para 5%, mantendo a pressão sobre o Banco Central no combate à inflação em meio à renda recorde que sustenta o consumo. Em outra frente, a equipe econômica planeja retirar gradualmente o subsídio à gasolina a partir de janeiro, reduzindo o benefício tributário por litro conforme fontes da área. Enquanto isso, a Anvisa determinou o recolhimento de um lote de água mineral da marca Indaiá.",
       "sources": [
         {
+          "name": "Bloomberg Línea Brasil",
+          "url": "https://www.bloomberglinea.com.br/brasil/desemprego-recua-a-5-em-novembro-e-mantem-pressao-sobre-o-bc-no-combate-a-inflacao"
+        },
+        {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/como-montar-uma-carteira-moderada-em-2027-renda-fixa-na-base-bolsa-com-cautela"
+          "url": "https://www.infomoney.com.br/brasil/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & VAREJO",
-      "headline": "Setor de franquias e varejo farmacêutico registram expansão no encerramento de 2026",
-      "body": "As redes associativistas do varejo farmacêutico brasileiro registraram faturamento expressivo e ganho de participação de mercado ao longo do ano. No setor de alimentos, a rede colombiana Juan Valdez estreou seu e-commerce próprio no país. Enquanto isso, companhias do varejo tradicional enfrentam dificuldades financeiras e retração nas receitas operacionais.",
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "Dispositivo com IA para gravação de conversas é homologado e supermercados adotam caixas autônomos",
+      "body": "O fone de ouvido Nothing Ear, capaz de gravar e transcrever conversas utilizando inteligência artificial mesmo sem o celular por perto, foi oficialmente homologado para comercialização no Brasil. Em outra frente, redes supermercadistas estão implementando sistemas baseados em inteligência artificial e câmeras para eliminar filas e automatizar pagamentos. A tecnologia reforça o avanço de ferramentas autônomas no varejo nacional.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/29/12/2026/foodservice/juan-valdez-estreia-e-commerce-no-brasil-apos-entrada-no-tiktok-shop"
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu"
+          "name": "Portal Juristas",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEJnSkoyb2lyLVJRTkxJNjFBLXVfVkl1Y1BKZklhS083UzVVcXFaZVBjV0hyTW1Bdy1WdEdsRTVjUWJBM2tRajBjQXROQnFvRE9EekxvYmUtWG5hN2pvY3VZNU55VnlkNUxDcVpNZFg0R3V1NW0yNmdmVFhobmNwbUhDWW9vTU13aVZ0WGNMWlhjNGRVcC1pOEMzQ09KZktxbjV4S216RQ"
+        }
+      ]
+    },
+    {
+      "kicker": "CLIMA & SOCIEDADE",
+      "headline": "Inmet emite alerta vermelho de calor extremo para quase dois mil municípios",
+      "body": "O Instituto Nacional de Meteorologia emitiu um alerta vermelho de calor extremo que abrange 1.940 municípios distribuídos por oito estados e o Distrito Federal. O aviso meteorológico permanece válido até quarta-feira, com previsão de que as temperaturas máximas superem os 38ºC em diversas regiões afetadas.",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/inmet-emite-alerta-vermelho-de-calor-para-1-940-municipios"
         }
       ]
     }
