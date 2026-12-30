@@ -1,11 +1,11 @@
 {
-  "edition_id": "2026-12-30-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-30-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-30",
-  "updated_at": "2026-12-30T11:30:35-03:00",
+  "updated_at": "2026-12-30T17:30:52-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A reunião de emergência do Conselho de Segurança da ONU após o ataque dos EUA a Cuba, a aplicação da lei antidesmatamento pela União Europeia e o acionamento da lei de reciprocidade pelo governo brasileiro concentram as atenções desta edição.",
+  "lead": "A reunião de emergência do Conselho de Segurança da ONU após ataque dos EUA a Cuba, a sanção da lei do streaming por Lula e o fechamento do dólar a R$ 5,72 concentram as atenções desta noite.",
   "epigraph": {
     "text": "Não podemos ensinar nada a um homem; só podemos ajudá-lo a encontrar a resposta dentro de si.",
     "author": "Galileu Galilei"
@@ -13,46 +13,57 @@
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "ONU realiza reunião de emergência após ataques dos Estados Unidos a Cuba",
-      "body": "O Conselho de Segurança da Organização das Nações Unidas convocou uma sessão de emergência para debater a situação diplomática e militar em Havana. Autoridades cubanas demonstraram resistência a negociações imediatas com Washington na esteira da ofensiva. Paralelamente, o Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde para atuar no atendimento de emergência devido ao calor extremo registrado no Rio de Janeiro.",
+      "headline": "ONU realiza reunião de emergência sobre ataque a Cuba",
+      "body": "O Conselho de Segurança da Organização das Nações Unidas convocou uma sessão de emergência para debater os desdobramentos do recente ataque militar dos Estados Unidos a Cuba. Paralelamente, o grupo Escudo das Américas reuniu-se para avaliar medidas diplomáticas e de segurança regional diante da escalada de tensões na área caribenha. Em outra frente legislativa, o presidente Luiz Inácio Lula da Silva sancionou a nova lei do setor de streaming, estabelecendo cota nacional de conteúdo e uma contribuição sobre a receita das plataformas.",
       "sources": [
         {
           "name": "BBC News Brasil",
           "url": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTDVwVFhlUDJQRzlqdnkyNERLelZOQWw2RWxGUzFNaUQybE1tMUJpaVc5RGc1YW5xNFR5X28yY3U5UjlPeS1Lem5BeXA2Tkg5WG9mRFJzRGRtLWVHV3VCYWJOMVNWMzhwYURCelltb1F1Sy1BeG85TzFPNkVwREwyUTQ3V3FHSmFhTEJId0N1eDh1SlBrVUY1VDVnVkl4QWR5VjRycVJsMkpJaHA1cVFGN2RFdG8wTVdrZ0xQcG1abEt5SndTbFJLYWY5MURNSktuMmtDYU1jMnBBdDBubHI5Z1BDLVpsN0tyS1NOTktYbi1fUGxQenhlYQ"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio"
-        }
-      ]
-    },
-    {
-      "kicker": "COMÉRCIO INTERNACIONAL",
-      "headline": "União Europeia aplica lei antidesmatamento e Brasil reage com reciprocidade",
-      "body": "A nova norma europeia passa a exigir rigorosa rastreabilidade para produtos agrícolas e florestais importados do Brasil e de outras origens. Em resposta direta, o governo brasileiro confirmou o pedido formal para acionar dispositivos de reciprocidade comercial. A medida visa proteger os interesses de produtores nacionais diante das exigências do bloco europeu.",
-      "sources": [
-        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-agro/ue-passa-a-aplicar-lei-antidesmatamento-saiba-o-que-muda-para-o-brasil"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/30/12/2026/economia/governo-brasileiro-confirma-pedido-para-acionar-lei-da-reciprocidade-contra-a-ue"
+          "url": "https://www.poder360.com.br/poder-brasil/lula-sanciona-lei-do-streaming-com-cota-nacional-de-10"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Mercado de trabalho formal fecha vagas em novembro e supera projeções",
-      "body": "O mercado de trabalho brasileiro encerrou novembro com o fechamento de 12.751 vagas formais, resultado inferior às projeções de economistas. Em outra frente corporativa, a Heineken concluiu a aquisição do controle acionário da empresa detentora das marcas Praya, Mamba Water e Baer Mate, mantendo os fundadores como consultores estratégicos.",
+      "headline": "Dólar encerra o ano cotado a R$ 5,72 com alta acumulada",
+      "body": "A moeda norte-americana encerrou a última sessão do ano cotada a R$ 5,72, registrando uma valorização acumulada de 4,34% no acumulado de 2026. No mercado de juros futuros, os contratos de DI fecharam o dia em leve baixa após a divulgação de indicadores de emprego e da ata do Federal Reserve. Paralelamente, o BNDES e o BID firmaram estudos conjuntos para estruturar um novo mecanismo financeiro voltado a ampliar investimentos em projetos ambientais no país.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/brasil-fecha-12-751-vagas-formais-em-novembro-resultado-pior-que-o-esperado"
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & CONSUMO",
+      "headline": "Varejo físico registra queda natalina enquanto e-commerce avança",
+      "body": "As vendas do varejo físico brasileiro registraram recuo no período natalino, marcando a primeira retração neste canal de vendas desde o período da pandemia. Em contraste direto com o desempenho das lojas tradicionais, o comércio eletrônico nacional apresentou expansão de 15,9% nas transações online. Além disso, o Ministério do Trabalho apontou que fatores do cenário macroeconômico externo e tarifas comerciais impactaram o ritmo de geração de vagas no mercado de trabalho brasileiro.",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/30/12/2026/noticias-varejo/varejo-fisico-tem-primeira-queda-no-natal-desde-a-pandemia-e-commerce-cresce-159"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & ESPAÇO",
+      "headline": "Disputa corporativa envolve restrições de acesso a dados de IA",
+      "body": "Empresas do setor tecnológico intensificaram restrições ao compartilhamento de dados voltados ao treinamento de inteligência artificial após controvérsias envolvendo bases consideradas contaminadas. No campo espacial, a Nasa realizou um teste de transmissão de imagem por feixe de laser direcionado à Lua, superando falhas técnicas durante o envio. Enquanto isso, o mercado corporativo contabilizou novos recordes em transações de fusões e aquisições voltadas ao segmento de cibersegurança.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KWDVaMUFZU2xpQTBhUEJzbXhRNFFGQTJYaGhLSmY3NzN2NTZ3OGNzWGdXbkRYNjRQbm5hcWl2dXVCalJ0N2xLTlFiaDZxSlE3TFJ4QjVsbjliY3VTaWI4ZDhHSlp2Umd2RkM0VENlTFdXWHFwbzdr"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNanJQd25aNlQ4UFJVdFV1NjNJQmlmWW1vdkdfcWRQbEc2ekV2UHF3Skh5YjJaSjJldlotbTJZbzFydGQ4bFFiNEhGMDIwRXN6Z0JVbjNaSU9SUVlOc05wTmhiRi1lbU05YlExQUQzNGRoc3VlOWdZbHdvdXlOLXU0Z2JqSUczZExfYV85MFNac0NvWW1w"
+        },
+        {
+          "name": "Brasil Inovador",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjVnM0tLcUhZaXRxWEU4ZmlIMEVaUENwcGx1bXRXZFU1UmN4XzRGVlNXcDUtNW84OTk2Rk1tblBaRkZtWk4xeFZyQ09wZGZKN2RObVVWSHVoQkc3elp1NEFWcnBLcjkxX1cwSURMY0JhaHVGY2gzOWluUnlIM1BFN05nSVQwTTIwdi1FS3R1TTcxVEtNZTA5Z0tSV19jcTFyNzVFYy1nVWd6UnNWMWpqRWpfaVJLamRZ"
         }
       ]
     }
