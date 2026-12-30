@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-29T21:30:37-03:00",
+    "generated_at": "2026-12-29T23:30:40-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 168
@@ -25,20 +25,122 @@
           "lang": "pt",
           "section_id": "politica-mundo",
           "subtopic": null,
-          "published_at": "2026-12-29T21:30:37-03:00",
+          "published_at": "2026-12-29T23:30:40-03:00",
           "fetched_at": "2026-12-29T07:30:40-03:00",
           "boosted": true,
           "ai_processed": true,
           "related_sources": [
             {
               "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDJ1cTZyUFNqY19MM3dYZEhwMHR2Y0I3dmNFZFlVNWtTLUQzMzR4dVJINkJ1SUJOLVdYMENTSnFFVFMxZDlLeTZSRmttWnlKQWtNRjh0YXdIb3NqWDE2Q2NFYXRLcjZSZ2p0LXZ2U2R5aUVLVHRSMjltRFFMTEpWRDBUVVlISkJrUDBNZkhCY1UzZnE5TWlueUliUm1VQXBQQm1oSWVHNEtUNUNNcDRUREhWZTMtRjVMcWgzbUdycWU4cUh2bmVqZGp4NjZzUQ"
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZTFTWDV6aWVidlAwcEp5bEJqcmtkejBrYUhZZ0lnLUhISG9UUXZtNWZwVmtKeTNpY2JDdzlzUEdsbThZNzZVRjdyMVdHTXEtdUZMaGh4a0xkb0htaEhEYmIzekJpSEotbGw4MTlNYjVEdURaOFQxdkVQWmRSbEtXSVJDZVdKWEU1eE4xM0Njc09hNmU4YmxHLWoteDRjMExadnVqLVQ3QzVqVTJ0RDVaX2VYR1hXMnZLbFNNcWNrcFRacS15LVI4eHdZN2paUFZwTkFkZTRYZGdDUDd0QWNacDB6WQ"
             },
             {
               "name": "Agência Brasil",
               "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu"
             }
           ]
+        },
+        {
+          "id": "7b7487218f27c778",
+          "url": "https://www.poder360.com.br/poder-internacional/paciencia-dos-eua-com-a-ditadura-cubana-nao-e-ilimitada-diz-trump",
+          "title": "“Paciência dos EUA com a ditadura cubana não é ilimitada”, diz Trump",
+          "title_pt": "“Paciência dos EUA com a ditadura cubana não é ilimitada”, diz Trump",
+          "summary_raw": "Republicano diz esperar uma Cuba livre em breve e afirma que Rubio foi encarregado de levar as condições do país a Havana",
+          "summary_pt": "Donald Trump afirmou que a paciência dos EUA com Cuba não é ilimitada. Ele indicou Rubio para tratar das condições com Havana.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T23:16:02-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "75d839b4c02632a9",
+          "url": "https://www.poder360.com.br/poder-internacional/teremos-uma-cuba-livre-diz-trump",
+          "title": "“Teremos uma Cuba livre”, diz Trump",
+          "title_pt": "“Teremos uma Cuba livre”, diz Trump",
+          "summary_raw": "Presidente dos Estados Unidos classificou o governo da ilha como um “regime comunista corrupto”",
+          "summary_pt": "O presidente dos Estados Unidos declarou que o país terá uma Cuba livre em breve. Ele classificou o governo da ilha como um regime corrupto.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T22:52:34-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "6e82d1bbc280e180",
+          "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-armas-de-cuba-podem-ter-tecnologia-iraniana",
+          "title": "Trump diz que armas de Cuba podem ter tecnologia iraniana",
+          "title_pt": "Trump diz que armas de Cuba podem ter tecnologia iraniana",
+          "summary_raw": "O presidente dos Estados Unidos afirma que o governo cubano preparava e armava drones de ataque, mísseis e submersíveis com explosivos",
+          "summary_pt": "O presidente dos Estados Unidos afirmou que o governo cubano preparava armamentos com tecnologia iraniana, incluindo drones e mísseis.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T22:46:33-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "0ec6ce28cd3374f4",
+          "url": "https://www.poder360.com.br/poder-governo/em-telefonema-presidente-cubano-agradece-apoio-de-lula-apos-ataque",
+          "title": "Em telefonema, presidente cubano agradece apoio de Lula após ataque",
+          "title_pt": "Em telefonema, presidente cubano agradece apoio de Lula após ataque",
+          "summary_raw": "Líderes conversaram nesta 3ª feira (29.dez), 1 dia após os EUA atacarem o país; petista afirma que ação foi “inaceitável”",
+          "summary_pt": "O presidente de Cuba agradeceu o apoio de Lula após ataque militar dos EUA. O líder brasileiro classificou a ação como inaceitável.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T21:58:40-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "788b7a5404f68903",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWlHUTItYzcyc2hTZXBKTndvVlQzYTlybE11eXlZQml4X01oS2tFRzBHOW05U3JhWVYyeS01RWZFR0EzanpESi1saUVMU0FHVG4yY0pza0hEaG03MUY5X0VYMGxELWJxSDBGWHRGMFBjV2ZOZ3JmOEl4bTE5TU0tWGRaN1pZY1VxWFRiWnk5RDUzVWR4cEpTeXdIRDUwa2JiRkJQU2FtakhBSm05OHlWZDdjenFBR09SN1RtbndwdlcxQ08zLVJEdWptMW1VX01iZEpRN1dTdEN5Y1NfUGY5blR6aWhjVllSV2xXcElxOWtaUjhhbG9r",
+          "title": "PT leva Pedro Rousseff para Conselho de Ética por falas sobre maioridade penal; deputado eleito diz para também intimarem Lula",
+          "title_pt": "PT leva Pedro Rousseff para Conselho de Ética por falas sobre maioridade penal; deputado eleito diz para também intimarem Lula",
+          "summary_raw": "",
+          "summary_pt": "O PT levou Pedro Rousseff ao Conselho de Ética devido a declarações sobre a maioridade penal. O deputado sugeriu que intimem Lula.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T21:46:06-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "6a16239f0822d149",
+          "url": "https://www.poder360.com.br/poder-brasil/com-372c-sao-paulo-iguala-recorde-de-calor-para-dezembro",
+          "title": "Com 37,2°C, São Paulo iguala recorde de calor para dezembro",
+          "title_pt": "Com 37,2°C, São Paulo iguala recorde de calor para dezembro",
+          "summary_raw": "Calor deve persistir na capital paulista nos próximos dias por causa de uma massa de ar quente que cobre o Sudeste",
+          "summary_pt": "São Paulo registrou 37,2°C e igualou o recorde de calor para dezembro. A alta temperatura deve persistir nos próximos dias.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-29T21:44:26-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
         },
         {
           "id": "f1cc666de8ebe817",
@@ -140,13 +242,7 @@
           "published_at": "2026-12-29T19:58:00-03:00",
           "fetched_at": "2026-12-29T21:30:37-03:00",
           "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-governo/governo-lula-pede-aplicacao-da-lei-da-reciprocidade-contra-a-europa"
-            }
-          ]
+          "ai_processed": true
         },
         {
           "id": "8d7359e66fab3bee",
@@ -171,7 +267,7 @@
           "title": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
           "title_pt": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
           "summary_raw": "Rodoviários de duas empresas de ônibus do Rio de Janeiro encerraram na tarde desta terça-feira (29) uma greve por falta de pagamento de salários e benefícios. Houve um início de acordo entre os trabalhadores e as empresas Transportes Campo Grande e Viação Pavunense. O movimento começou durante a madrugada. A Secretaria Municipal de Transportes disse que foram impactadas 36 linhas municipais que atendem as zonas Norte, Oeste e Central. A Rio Ônibus, sindicato das empresas de ônibus, fala em 48 linhas. Notícias relacionadas: Setor de serviços varia -0,1% em setembro, impactado pelos transportes. A Rio Ônibus responsabiliza a Prefeitura do Rio por não transferir integralmente o subsídio às empresas. Diz que o acordo firmado em 2025 estabeleceu o pagamento de R$ 9 por km rodado. O sindicato das empresas afirma que a Prefeitura não repassou R$ 48 milhões de R$ 70 milhões devidos em novembro. E alega que houve impacto sobre as empresas, que passaram a ter dificuldades para o pagamento de salários, o décimo terceiro, a compra de combustível e a manutenção da frota. A Secretaria Municipal de Transportes disse que a alegação da Rio Ônibus é injustificável, porque o cumprimento das obrigações trabalhistas é de responsabilidade dos empregadores. Diz que cabe aos consórcios gerir adequadamente os recursos recebidos e que o subsídio municipal tem caráter complementar à receita tarifária. Segundo a secretaria, os consórcios receberam R$ 1,8 bilhão entre janeiro e novembro deste ano: R$ 1,2 bilhão em receita tarifária e R$ 600 milhões em subsídios municipais. Diz ainda que os consórcios receberam R$ 95 milhões a mais do que o previsto em subsídios, por força de uma liminar em vigor desde abril. A Agência Brasil entrou em contato com o Sindicato dos Rodoviários do Rio de Janeiro, mas ainda não teve resposta. O espaço continua aberto para manifestação.",
-          "summary_pt": "Rodoviários de duas empresas de ônibus do Rio de Janeiro encerraram na tarde desta terça-feira (29) uma greve por falta de pagamento de salários e benefícios.",
+          "summary_pt": "Rodoviários de duas empresas do Rio de Janeiro encerraram greve após acordo sobre salários. A paralisação afetou o transporte na tarde desta terça-feira.",
           "source": "Agência Brasil",
           "source_domain": "agenciabrasil.ebc.com.br",
           "lang": "pt",
@@ -180,7 +276,7 @@
           "published_at": "2026-12-29T19:19:00-03:00",
           "fetched_at": "2026-12-29T21:30:37-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "ae7413bd431b9eaa",
@@ -188,7 +284,7 @@
           "title": "Brasília terá dois pontos facultativos por causa da posse presidencial",
           "title_pt": "Brasília terá dois pontos facultativos por causa da posse presidencial",
           "summary_raw": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos Ministérios , devido à preparação e à realização das solenidades de posse da Presidência da República, no quarto do presidente reeleito Luiz Inácio Lula da Silva, agendada para a próxima terça-feira (5). Os dois pontos facultativos têm abrangência restrita a Brasília. Notícias relacionadas: EBC esclarece Justiça sobre a transmissão da posse presidencial. Planalto afirma que segurança para a posse de Lula está garantida. Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro. As datas constam no calendário oficial de feriados nacionais e pontos facultativos em 2027 divulgado nesta terça-feira (29) pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI). >> Siga o canal da Agência Brasil no WhatsApp A antecipação do calendário tem a função de permitir que os órgãos públicos federais planejem suas atividades ao longo do ano, além de dar previsibilidade aos servidores públicos e à população que utilizam os serviços públicos prestados. Em 24 de novembro, o governo do Distrito Federal (GDF) já havia determinado ponto facultativo nos dias 5 e 6 de janeiro para cerimônias de posse do presidente da República e da nova gestão distrital. Calendário de 2027 Segundo o pelo Ministério da Gestão, o calendário oficial de 2027 inclui dez feriados nacionais e dez dias de ponto facultativo. O ponto facultativo em comemoração ao Dia do Servidor Público Federal, celebrado em 28 de outubro, será transferido para o dia 1º de novembro (segunda-feira). O calendário abrange datas tradicionais do calendário cívico e religioso brasileiro, além do Carnaval e das vésperas de Natal e Ano Novo. Confira o calendário de feriados nacionais e pontos facultativos em 2027: · 1º de janeiro, Confraternização Universal (feriado nacional); · 4 de janeiro, preparação para Posse Presidencial, nas unidades administrativas dos órgãos e das entidades da Administração Pública federal localizadas na Esplanada dos Ministérios, em Brasília, Distrito Federal (ponto facultativo); · 5 de janeiro, posse Presidencial, nas unidades administrativas dos órgãos e das entidades da administração pública federal localizadas em Brasília, Distrito Federal (ponto facultativo); · 8 de fevereiro, Carnaval (ponto facultativo); · 9 de fevereiro, Carnaval (ponto facultativo); · 10 de fevereiro, Quarta-feira de Cinzas (ponto facultativo até as 14 horas); · 26 de março, Paixão de Cristo (feriado nacional); · 21 de abril, Tiradentes (feriado nacional); · 1º de maio, Dia Mundial do Trabalho (feriado nacional); · 27 de maio, Corpus Christi (ponto facultativo); · 28 de maio (ponto facultativo); · 7 de setembro, Independência do Brasil (feriado nacional); · 12 de outubro, Nossa Senhora Aparecida (feriado nacional); · 28 de outubro, Dia do Servidor Público federal (ponto facultativo), a ser comemorado no dia 01 de novembro; · 2 de novembro, Finados (feriado nacional); · 15 de novembro, Proclamação da República (feriado nacional); · 20 de novembro, Dia Nacional de Zumbi e da Consciência Negra (feriado nacional); · 24 de dezembro, Véspera do Natal (ponto facultativo após às 13 horas); · 25 de dezembro, Natal (feriado nacional); e · 31 de dezembro, véspera do Ano Novo (ponto facultativo após às 13 horas). Feriados estaduais e municipais A portaria do Ministério da Gestão estabelece ainda que os feriados instituídos por leis estadual e municipal deverão ser observados pelas repartições públicas federais nas respectivas localidades. A medida contempla os feriados religiosos e também a comemoração de datas relevantes de cada unidade da federação, além das datas de início e término do ano do centenário de fundação dos municípios, previstas em legislação municipal. A norma também prevê que o servidor ou empregado público poderá faltar ao trabalho por motivos religiosos em datas que não são feriados oficiais, com autorização prévia da chefia, desde que compense essas horas posteriormente.",
-          "summary_pt": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos…",
+          "summary_pt": "Brasília terá ponto facultativo para servidores federais na Esplanada nos dias 4 e 5 de janeiro. A medida ocorre devido às solenidades de posse presidencial.",
           "source": "Agência Brasil",
           "source_domain": "agenciabrasil.ebc.com.br",
           "lang": "pt",
@@ -197,7 +293,7 @@
           "published_at": "2026-12-29T19:10:00-03:00",
           "fetched_at": "2026-12-29T21:30:37-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "af8877a2e6124cb8",
@@ -222,7 +318,7 @@
           "title": "Dissidentes cubanos são detidos após ataques dos EUA, dizem grupos de direitos humanos",
           "title_pt": "Dissidentes cubanos são detidos após ataques dos EUA, dizem grupos de direitos humanos",
           "summary_raw": "",
-          "summary_pt": "Dissidentes cubanos são detidos após ataques dos EUA, dizem grupos de direitos humanos",
+          "summary_pt": "Grupos de direitos humanos relataram a detenção de dissidentes políticos em Cuba após recentes ações e declarações dos Estados Unidos.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -231,7 +327,7 @@
           "published_at": "2026-12-29T18:30:23-03:00",
           "fetched_at": "2026-12-29T21:30:37-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "f6202ca11357111c",
@@ -369,114 +465,6 @@
           "fetched_at": "2026-12-29T19:30:38-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "22af4303981b02cd",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia",
-          "title": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
-          "title_pt": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
-          "summary_raw": "O ex-banqueiro Daniel Vorcaro passou mal no presídio da Papudinha nesta terça-feira (29) e foi levado para realizar exames no Hospital DF Star, em Brasília. De acordo com os advogados do ex-banqueiro, Vorcaro apresentou dores abdominais e foi levado por policiais militares à unidade hospitalar, onde permanece sem previsão de alta. Notícias relacionadas: PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro. Presidente do Supremo mantém prisão de Vorcaro. >> Siga o canal da Agência Brasil no WhatsApp O ex-banqueiro está preso desde março. Ele e mais 14 investigados já foram indiciados pela Polícia Federal (PF) no âmbito das investigações das fraudes financeiras provocadas pelo Banco Master no processo de tentativa de compra do Banco de Brasília (BRB). O caso é investigado na Operação Compliance Zero .",
-          "summary_pt": "O ex-banqueiro Daniel Vorcaro passou mal no presídio da Papudinha nesta terça-feira (29) e foi levado para realizar exames no Hospital DF Star, em Brasília.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T17:28:00-03:00",
-          "fetched_at": "2026-12-29T19:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmo3RTJZcVQ4S1FzOWhHczQxam5xMVRiaW11UnJ3MGRhUDBlU2lGTVI0STN6aXlmWHl2aTlWSGVHZ0ZYbkhEZUUxYW9IdnlvX0pPQ3dsRW03c0JUOWppWUZmRGRTRVdzd0pZVHNUMVZYUXNIMzM4U1JBS3BuWUQzdmIzQjNzUC1UYmx4N2dLRzRfUHRlWXltV05LbExMN1JyZENWRWwwcHdHb2w4VGNIQQ"
-            }
-          ]
-        },
-        {
-          "id": "4bd0edcf04c8511a",
-          "url": "https://www.poder360.com.br/poder-justica/nunes-marques-libera-diplomacao-de-deputado-condenado-por-corrupcao",
-          "title": "Nunes Marques libera diplomação de deputado condenado por corrupção",
-          "title_pt": "Nunes Marques libera diplomação de deputado condenado por corrupção",
-          "summary_raw": "Presidente do TSE suspendeu decisão do TRE-RO em sentido contrário ao entendimento de André Mendonça; ministro concedeu efeito suspensivo a recurso de Jean Oliveira",
-          "summary_pt": "O TSE suspendeu decisão do TRE-RO e liberou a diplomação de deputado condenado por corrupção.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T17:26:43-03:00",
-          "fetched_at": "2026-12-29T17:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "2a59289056b286fa",
-          "url": "https://www.poder360.com.br/poder-governo/lula-escolhe-marco-aurelio-para-assumir-o-ministerio-da-justica",
-          "title": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
-          "title_pt": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
-          "summary_raw": "Advogado e coordenador de campanha do petista assumirá a pasta em substituição a Wellington César Lima e Silva",
-          "summary_pt": "O advogado e coordenador de campanha foi escolhido para assumir a pasta ministerial.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T17:24:20-03:00",
-          "fetched_at": "2026-12-29T17:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "d39048896f5cfe7a",
-          "url": "https://www.poder360.com.br/poder-internacional/bill-gates-doa-us-10-bi-a-organizacao-autorizada-a-fazer-lobby",
-          "title": "Bill Gates doa US$ 10 bi a organização autorizada a fazer lobby",
-          "title_pt": "Bill Gates doa US$ 10 bi a organização autorizada a fazer lobby",
-          "summary_raw": "Doação feita em 2025 pode tornar a Gates Global Philanthropy uma das instituições mais bem financiadas do mundo",
-          "summary_pt": "O recurso milionário pode posicionar a entidade entre as mais financiadas do mundo.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T17:16:02-03:00",
-          "fetched_at": "2026-12-29T17:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "7af38841931075ef",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp",
-          "title": "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
-          "title_pt": "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
-          "summary_raw": "A Vigilância Sanitária Municipal de São Paulo decidiu interditar a casa de repouso que pegou fogo na madrugada do último domingo (27), na zona leste da capital paulista. Segundo a Secretaria Municipal da Saúde, duas idosas morreram no incêndio – uma de 65 e outra de 78 anos. Outras duas vítimas, de 95 anos e de 60 anos, seguem internadas. Segundo a secretaria, o estabelecimento não tinha licença sanitária ativa e também não havia solicitado o documento à Vigilância Sanitária. Notícias relacionadas: Idosa morre e quatro se ferem em incêndio em casa de repouso em SP. Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos. Lula lamenta incêndio em lar de idosos de SC e promete fiscalização. >> Siga o canal da Agência Brasil no WhatsApp Por meio de nota, a pasta informou que a casa de repouso, localizada na Vila Curuçá, tinha um auto de licença de funcionamento emitido no dia 6 de novembro deste ano. Mas, de acordo com a secretaria, esse documento era apenas autodeclaratório e não dispensa a necessidade de outras licenças exigidas para o funcionamento de um estabelecimento. Após uma vistoria realizada ontem (28), a subprefeitura Itaim Paulista também decidiu dar início a um processo de cassação da licença de funcionamento do estabelecimento. De acordo com a Secretaria de Segurança Pública, os primeiros indícios apontam que o fogo teria começado durante a madrugada de domingo, após um curto-circuito em um ventilador.",
-          "summary_pt": "A Vigilância Sanitária Municipal de São Paulo decidiu interditar a casa de repouso que pegou fogo na madrugada do último domingo (27), na zona leste da capital paulista.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T17:09:00-03:00",
-          "fetched_at": "2026-12-29T19:30:38-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "d1cedbf6b17bc700",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
-          "title": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
-          "title_pt": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
-          "summary_raw": "O Banco do Brasil confirmou nesta terça-feira (29) a indicação do economista Rossano Maranhão para o cargo de presidente da instituição. Rossano já ocupou a função no primeiro mandato do presidente Luiz Inácio Lula da Silva, em 2004. Em fato relevante enviado ao mercado, o banco informou que Maranhão vai suceder a atual presidente, Tarciana Medeiros, durante o quarto mandato de Lula, que terá início em 5 de janeiro de 2027. Notícias relacionadas: IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%. Déficit do Governo Central cai 55% em novembro. Desemprego cai para 5%, menor taxa desde 2012. A indicação foi comunicada por meio de ofício enviado pelo Ministério da Fazenda ao banco e ainda será formalizada perante os órgãos de governança, para o cumprimento dos requisitos estabelecidos por lei. Enquanto os trâmites legais estiverem em andamento, Tarciana continuará no cargo. No ofício, o ministério também agradeceu à presidente pelos serviços prestados durante os últimos quatro anos e reconheceu que Tarciana deixou um \"legado de excelência\". Segundo a pasta, a atuação da presidente, primeira mulher a presidir a instituição, representou um \"marco histórico na trajetória do BB\".",
-          "summary_pt": "O Banco do Brasil confirmou nesta terça-feira (29) a indicação do economista Rossano Maranhão para o cargo de presidente da instituição.",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-29T16:56:00-03:00",
-          "fetched_at": "2026-12-29T19:30:38-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -486,6 +474,23 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "d81c99d81d590c85",
+          "url": "https://neofeed.com.br/negocios/gpa-conclui-recuperacao-extrajudicial-e-reduz-divida-liquida-em-r-21-bilhoes",
+          "title": "GPA conclui recuperação extrajudicial e reduz dívida líquida em R$ 2,1 bilhões",
+          "title_pt": "GPA conclui recuperação extrajudicial e reduz dívida líquida em R$ 2,1 bilhões",
+          "summary_raw": "O GPA está encerrando 2026 com o equacionamento de um dos principais problemas que comprometeram sua saúde financeira nos últimos anos: o elevado endividamento. A companhia, dona das bandeiras Pão de Açúcar e Extra, anunciou na terça-feira, 29 de dezembro, a conclusão de seu processo de recuperação extrajudicial (RE), com a reestruturação de R$ 4,6 […]",
+          "summary_pt": "O GPA concluiu sua recuperação extrajudicial e reduziu a dívida líquida em R$ 2,1 bilhões. A medida equaciona problemas financeiros recentes.",
+          "source": "NeoFeed",
+          "source_domain": "neofeed.com.br",
+          "lang": "pt",
+          "section_id": "negocios-carreira",
+          "subtopic": null,
+          "published_at": "2026-12-29T21:34:47-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "45db0382b9942b37",
           "url": "https://mercadoeconsumo.com.br/29/12/2026/foodservice/franqueados-de-outback-subway-e-wendys-enfrentam-crise-nos-eua",
@@ -893,23 +898,6 @@
           "fetched_at": "2026-12-29T13:31:01-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "e56430e84c0e9f0b",
-          "url": "https://startups.com.br/negocios/inteligencia-artificial/quando-a-ia-diz-onde-investir-quem-responde-se-der-errado",
-          "title": "Quando a IA diz onde investir, quem responde se der errado?",
-          "title_pt": "Quando a IA diz onde investir, quem responde se der errado?",
-          "summary_raw": "Ferramentas de IA já respondem a perguntas sobre investimentos | Crédito: Canva Teste do Startups com 11 ferramentas mostra como elas sugerem aplicações, tratam os riscos e lidam com a responsabilidade por eventuais perdas",
-          "summary_pt": "Ferramentas de IA já respondem a perguntas sobre investimentos | Crédito: Canva Teste do Startups com 11 ferramentas mostra como elas sugerem aplicações, tratam os riscos e lidam…",
-          "source": "Startups",
-          "source_domain": "startups.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-29T08:00:00-03:00",
-          "fetched_at": "2026-12-29T09:30:39-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -919,6 +907,67 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "1d6fa9dd0c8c5897",
+          "url": "https://www.infomoney.com.br/politica/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu",
+          "title": "Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU",
+          "title_pt": "Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU",
+          "summary_raw": "Em telefonema, presidente expressou solidariedade a Miguel Díaz-Canel; Estados Unidos dizem ter mirado drones e outras armas",
+          "summary_pt": "Lula telefonou para o presidente de Cuba para expressar solidariedade após ataque dos EUA. Ele também criticou a omissão da ONU.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T21:38:17-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Seu Dinheiro",
+              "url": "https://www.seudinheiro.com/2026/internacional/cuba-brasil-e-outros-paises-defendem-fim-de-embargo-durante-reuniao-de-emergencia-da-onu-apos-ataque-norte-americano-mlem"
+            },
+            {
+              "name": "Bloomberg Línea Brasil",
+              "url": "https://www.bloomberglinea.com.br/internacional/o-que-esperar-da-china-e-da-russia-apos-o-ataque-aereo-dos-eua-a-cuba"
+            }
+          ]
+        },
+        {
+          "id": "527842de11c90890",
+          "url": "https://www.infomoney.com.br/mundo/ameaca-de-bomba-faz-passageiros-sairem-de-aviao-em-aeroporto-de-nova-york-nos-eua",
+          "title": "Ameaça de bomba faz passageiros saírem de avião em aeroporto de Nova York, nos EUA",
+          "title_pt": "Ameaça de bomba faz passageiros saírem de avião em aeroporto de Nova York, nos EUA",
+          "summary_raw": "Voo da Frontier Airlines vinha de Detroit; varredura não encontrou nada, e autoridades descartaram o risco",
+          "summary_pt": "Uma ameaça de bomba obrigou passageiros a deixarem um avião em aeroporto de Nova York. Autoridades fizeram varredura e descartaram riscos.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T21:34:48-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "1fb49497642a2f6a",
+          "url": "https://www.infomoney.com.br/business/jf-dos-irmaos-batista-compra-mais-30-da-distribuidora-de-energia-do-amazonas",
+          "title": "J&F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas",
+          "title_pt": "J&F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas",
+          "summary_raw": "Grupo passará a ter 94,09% da Âmbar Energia Amazonas, antiga Amazonas Energia; operação ainda depende do aval da Aneel",
+          "summary_pt": "O grupo J&F comprou mais 30% da Âmbar Energia Amazonas e passará a deter 94,09% da empresa. A operação ainda aguarda aval da Aneel.",
+          "source": "InfoMoney",
+          "source_domain": "infomoney.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-29T21:31:41-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "ad8fdd92306e68e4",
           "url": "https://www.infomoney.com.br/brasil/goleiro-do-santos-esta-desaparecido-apos-acidente-que-deixou-3-mortos-em-buzios-rj",
@@ -1215,29 +1264,6 @@
           "ai_processed": true
         },
         {
-          "id": "d97d368ed4a97cb6",
-          "url": "https://www.seudinheiro.com/2026/internacional/cuba-brasil-e-outros-paises-defendem-fim-de-embargo-durante-reuniao-de-emergencia-da-onu-apos-ataque-norte-americano-mlem",
-          "title": "A posição de Brasil, China, Argentina e de outros países na reunião de emergência da ONU após ataque dos EUA a Cuba",
-          "title_pt": "A posição de Brasil, China, Argentina e de outros países na reunião de emergência da ONU após ataque dos EUA a Cuba",
-          "summary_raw": "O encontro foi marcado por uma divisão clara entre os líderes que estiveram no encontro; confira o posicionamento de cada um deles",
-          "summary_pt": "A reunião extraordinária evidenciou divergências entre as nações presentes diante da situação em Cuba.",
-          "source": "Seu Dinheiro",
-          "source_domain": "seudinheiro.com",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T16:53:24-03:00",
-          "fetched_at": "2026-12-29T17:30:36-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Bloomberg Línea Brasil",
-              "url": "https://www.bloomberglinea.com.br/internacional/o-que-esperar-da-china-e-da-russia-apos-o-ataque-aereo-dos-eua-a-cuba"
-            }
-          ]
-        },
-        {
           "id": "8da2129c7808a03e",
           "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo",
           "title": "Lula indica Rossano Maranhão para presidir o BB (BBAS3) no lugar de Tarciana Medeiros",
@@ -1327,40 +1353,6 @@
           "fetched_at": "2026-12-29T17:30:36-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "96bf5e44b9a76340",
-          "url": "https://www.infomoney.com.br/politica/oab-apoia-proposta-de-fachin-para-limitar-decisoes-monocraticas-no-stf",
-          "title": "OAB apoia proposta de Fachin para limitar decisões monocráticas no STF",
-          "title_pt": "OAB apoia proposta de Fachin para limitar decisões monocráticas no STF",
-          "summary_raw": "Ordem cita reforma do Judiciário e projeto aprovado pelo Senado; Gilmar Mendes também propôs restrição após embate entre Dino e Fux",
-          "summary_pt": "Ordem cita reforma do Judiciário e projeto aprovado pelo Senado; Gilmar Mendes também propôs restrição após embate entre Dino e Fux",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T15:39:36-03:00",
-          "fetched_at": "2026-12-29T17:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "4c1006943bbc207d",
-          "url": "https://www.infomoney.com.br/brasil/mpf-ve-riscos-em-pl-que-pune-bancos-por-discriminar-politicos",
-          "title": "MPF vê riscos em PL que pune bancos por discriminar políticos",
-          "title_pt": "MPF vê riscos em PL que pune bancos por discriminar políticos",
-          "summary_raw": "MPF diz que a nova norma pode colocar em risco a reputação internacional do sistema financeiro brasileiro",
-          "summary_pt": "O Ministério Público Federal apontou riscos em projeto de lei que pune instituições financeiras por discriminação a políticos.",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-29T15:19:46-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -1436,16 +1428,16 @@
           "ai_processed": true,
           "related_sources": [
             {
+              "name": "CBN Curitiba",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQTdEQ3c4NWNKSk1ROG9lUzdNbko5VHVCNHFPNVkyWlBwT3o1Zy05MkR4NjhzMmJiVERIUzVFcVlseHAyZlk2WFNoQk1sdFYwMmdCMEFfMGVmNHI0eElzY1JlOXdKQ2k4elg5N3U2LUtqcUUxcXM4SWc5N3FqMkJFWTlSeEdSbWNFU200ZW00NW5XeEJQcXlMNHFiUzVPS0xaV3RidERLR3ZzV0tXamdYaDBGM3NUaHc4WU5HZUFVdGFRZHR2MzlyMTNn"
+            },
+            {
               "name": "SA+ Ecossistema de Varejo",
               "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYldmT0wxZUF4V05zQjhhLXY0anIxZHNEenhLRGdTQmZseUV4LUk0bUhyQjE3TlkzRG1YbEtTUHhrQnJVampSNmg5VWhRZkJIQmM4VlFrWjFyY1hBbjJpcVZWVDA0Ym1yTjZyZmVCT01TX2pyRjlLWmlkb1NldzFQLTVJMDVRQjhEbkI4czdiWW0teHF1VW43bDBpODdqR2dTeVR5eUJtb3dUMmFBZ29telp5WlJDYnBocmNraWZmckN3b2RhRE9YVUNBMGxVZkNuajF2SUhVdw"
             },
             {
-              "name": "O GLOBO",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeE9GR2ZqS0FncW5kNG1CMWFZeFBYT3BPZnp3LXJneUlkYTM1OG9XWnlndG15dDRsSXhPZ3I0YVlkZWRTNDJQN09qYlI4aC1IOWtLS0xBdUE3LTNFVTRkajJaUGN5NUJ5b183VTVSS29nTTZyNWZJSHZIc1Q1OTd0R1YwLV9BLWNSdjV5M3dTZHVlUUdQTFBuV2dXQWJVMW9Od0ZtdWI2UHVXOXk3eDA3aUJqWkpDMVZKRWZlTlR4bmNOaDhRR3J0X2Y4T0dMWmpRdHp5Z9IB4wFBVV95cUxPZ3R3Q2VmY1VmT3UxVVNCY1c5dHNSMW5qQV8xUXloM1dycE5vWnZFMWltNDNVM2ppYmliM3dFOWtQdzNQcUNrenkzaWxUYThzTUNHam5IdE9SNEwyOUlJSnlrV3JKU2NJcC1UeXN6Ry1EZXRKeHNxeVdNb2xyb05paEdUQzJaelF1Z25aeE5qWV9QSjktaXdkek51dUlhVkI2R3htRUhLUmJlQlFITUdTaG1haVdsUk4wUWJZOXhqZ0Nfa0tQaERyVUtWSUcyVUR4a0JNWm9EbTdSX1hPVlM2WnZ6QQ"
-            },
-            {
-              "name": "Brasil Inovador",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUVo1OEJuSzEwZEdzQjNVc1lhVndQVS13NS1WZmRKa3JjMWYxdzdTeHkzNEs2UHgzTGgzTFJ4enZFdzZ2VkZtUE1sU0VfazVZdEtwM1UzTmhaaXpuVEpVTEJwakJNMDliVWJ4cVBKTTVycTlabkMtUzZsNDdWS09hTVBzWnhTUE0tbUJpUEo1dWZWX0JCUkk0aThJamNiaDNXc1BlVVNBS2NKeWJuQTBONlpYNkdIbXRmXzlv"
+              "name": "Alô Alô Bahia",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPODlUdVhycXBldUR4dWNFSXItclp2d0FiLU1tY0x4cUtyUHp6b2FUcUVvZHl5bnV6ZEtjNmtYWUIwT0gyUDNlVHlrSVRRMUtFQmQ1aEtXa1FlcGt3emdjWTBYcENnNTQ4anpaNmg1Uk5zeEJSQzEzWEM0QVo5bks1WENxcFZCa29DeTZoTFF1Z0FqUzVWZHdSemlBWGdCSDRZbURBSzYzbGRvbWZrVHB0WnprLWF5Z0FTTjBkNEgwZXFNNFBfVTRVSjh3NTZzXzJyckdrbE9n"
             }
           ]
         },
@@ -1481,7 +1473,13 @@
           "published_at": "2026-12-29T20:02:43-03:00",
           "fetched_at": "2026-12-29T21:30:37-03:00",
           "boosted": true,
-          "ai_processed": true
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Partido Liberal | PL 22",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSU93MDBHUm9qU3NQS1RxS1d2MV9fLUNxYUZGRFRLQkFBODFFdk40ZkxBSWszY1pyYlA1TU5PeDlHY0pOXzlkdzBhbnhiZEFncHVDWUJwSzZKbXdNeEY2WkRBa3N3dC10UWNWSnJ0My04TlFhcWJsU3BPZHB4ZnlYNGlVZkZ4TWk3VmJlNXRtV3J3Y3ctZ25n"
+            }
+          ]
         },
         {
           "id": "72eec884e76d718c",
@@ -1518,6 +1516,23 @@
           "ai_processed": true
         },
         {
+          "id": "8fba11074c393d02",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSTJfNkhIampQWEpNMktYQ0FkWjFFTVRNQnpudHVwM01JVUpvNzl5ZHQwTWw3UHM1c3piUVY4VVJ2cTRXcmxKRE9CRVBwa3NtLTZjalJxbnhKdEFLdHRFRl9qcERBbnFtYW9qejZ0cGVQcFprcUZZSTFPNmRPQTZ3OEhqOENyQUFlOXVibzhmVXRWbDdQT3ZvdWtHRFk4d25aTEJCTFdDcC1IazZUZFM0dVlzSTVFWVBqYW5wV3J1cmd5R3liT1lhenRkVjVYYTNLT0RmdVJsUlpqUWNSTGppR2RVUGhORHVWcDEzb0sySXJCZFXSAfgBQVVfeXFMTjJNMUlRYjV6NkZiclNDTGJVYW1tOXRCRThtU0F2Nm4wcDl0NVA5OWZ0RVkxY1FuX1h4LU01a2xyMXplbEFyV3dZaGx2UE5WYmZOUGNDQkxpSTRraGprWkplanNpT3ktQXBjWmJ5SGIydzBRdHpUZ3VfdVl6YklTVlRhZVF5cUlpRENnSG5ZaW54bzFBWHBJQlg3YW1HVUVkSGZ4VXB6cW12WklBaDFVS2R4cl9aSXdvS1c4aHU3OHBKS0ZsbDM0RFFkYnBta3dTNnBxQTE3LTFtTUN0MEtMWllBRjlEaDNBa2pSVVpzR2J1Z2w2VEZlMnQ",
+          "title": "ASML diz que lei dos EUA ameaça assistência na China e pode afetar cadeia de semicondutores",
+          "title_pt": "ASML diz que lei dos EUA ameaça assistência na China e pode afetar cadeia de semicondutores",
+          "summary_raw": "",
+          "summary_pt": "A empresa ASML afirmou que novas restrições legais dos Estados Unidos ameaçam o suporte técnico na China. A situação pode impactar a cadeia global de semicondutores.",
+          "source": "Jornal Correio do Norte",
+          "source_domain": "jornalcorreiodonorte.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T18:59:00-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
           "id": "b81ebdd0d9ee13d2",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGRjZ1Nkb29IVkN2NnVpZ2JNbVNuQ2JoLWllb1hHUlpHVFV0RlprRjRlazBERko5UWI3STVNeWpSNHBVRTZDRlh6RzMzR1R4Nm81S1phQ0pKXzV4UUg2Z3haajhKMHJlN3BFZllXSnVRQm5FMnVQWWNMUXB4UHZoQVMwNGxpMWl2X09xQUNpeFc5LTZYUFVhLW5VLTNzd2JuTkYyU2owTmZvcG5UbnhJTndCdURZcjVMaWtqSGE4UzZBSWcxcWY0TUZta2VlRmp3UkE",
           "title": "Câmara de Vereadores de Guaíba lança novo portal com ferramentas de inteligência artificial",
@@ -1543,8 +1558,8 @@
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHJfd2NleXNvYWdRVVlXRVFic1JrT1VGYnI4ZWttWWR1UUpEYy1IczdSMGowYnZDeTJqWldYdnBVVXJuXzJKaVlEZ2xuNjYwdzd4bklRNHNtcEV5LVVGMnFkRFc2c2g3ay1FXzdqcjJNRVlTaUFlOF9TMVNSbVlBOVpjM19Tb09uTG5KaTdiUHhZYlhSd0pLSkh2VUg3YVYySzFfa3FR"
             },
             {
-              "name": "Metrópoles",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXBhY0VGVW50TVJfTzgyaVN5ZFJROWdQV1dqYWlNamN5VHVDYnViaXEzU3FVRzBiTXg3N3NOdUtzR29talpFUTBZSGNwUS1wN3oyd1ZpRFptQlFBTnRfWGFOVVQ0eHN1czkxVWpMZ0RWU3dYdjZHM1hXbTFYWmZvVWtycjVaOUdxNXVfQVBpeC10YllMYnhtTFRVYWJWbEYxS3c"
+              "name": "Fast Company Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGQxWThyY1N6UUJST2NVeENfTm5nMEx4Uk5RTllJT0tEcWVlRWJ3MUsxY3hUdEo0ZDRqTHJWRU9lekowRkFLdWVtYUxkclNvSFdwSjRQTV90aVl5YkNhWko0bG9Sa2RJd3RlV0RtWHIzTU5nTy05TmRFSzExZEliVjI1V0poSGtpUTV4Y1JNMF9FaDNvZGNsN0txeW9TUWltWkE"
             }
           ]
         },
@@ -1571,7 +1586,7 @@
           "title": "Garmin Venu 3 (45 mm) sai 43% mais barato em até 10x sem juros na Amazon",
           "title_pt": "Garmin Venu 3 (45 mm) sai 43% mais barato em até 10x sem juros na Amazon",
           "summary_raw": "Garmin Venu 3 possui suporte a mais de 30 atividades esportivas e bateria para até 14 dias. Smartwatch sai pelo menor preço registrado a partir do nosso monitoramento Garmin Venu 3 (45 mm) sai 43% mais barato em até 10x sem juros na Amazon",
-          "summary_pt": "Garmin Venu 3 possui suporte a mais de 30 atividades esportivas e bateria para até 14 dias. Smartwatch sai pelo menor preço registrado a partir do nosso monitoramento Garmin Venu…",
+          "summary_pt": "O smartwatch Garmin Venu 3 registra desconto de 43% na Amazon. O modelo oferece monitoramento de dezenas de atividades e bateria de longa duração.",
           "source": "Tecnoblog",
           "source_domain": "tecnoblog.net",
           "lang": "pt",
@@ -1580,7 +1595,7 @@
           "published_at": "2026-12-29T18:11:25-03:00",
           "fetched_at": "2026-12-29T19:30:38-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "84596e5673824f70",
@@ -1588,7 +1603,7 @@
           "title": "Senado reajusta auxílio-moradia dos senadores em cerca de 90%",
           "title_pt": "Senado reajusta auxílio-moradia dos senadores em cerca de 90%",
           "summary_raw": "",
-          "summary_pt": "Senado reajusta auxílio-moradia dos senadores em cerca de 90%",
+          "summary_pt": "A Mesa Diretora do Senado Federal aprovou um reajuste de aproximadamente 90% no valor do auxílio-moradia pago aos parlamentares.",
           "source": "Tribuna do Sertão",
           "source_domain": "tribunadosertao.com.br",
           "lang": "pt",
@@ -1597,15 +1612,28 @@
           "published_at": "2026-12-29T18:03:00-03:00",
           "fetched_at": "2026-12-29T19:30:38-03:00",
           "boosted": false,
-          "ai_processed": false,
+          "ai_processed": true
+        },
+        {
+          "id": "d20406de8f5e4753",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NmtocmRrV3VXTE1pRTZESUNFLUxMd3J1cEQwVk1IU1RJVGlHMUVMZC1vb2MyYkdWSGtmdkYzMWpPSDFZeXlmZjUwYVJwVDVHWUgtVG15ZXBWNXIxNnhYT0dqM2gyMXNEbjVnaDVuaVVITnI4TDh30gF8QVVfeXFMTlV3Q3BadWd2T1E3X0JfSEQ1UVFyMXI3Wm5kS2FlOWhaRk9vd3UyVU1vVHNkY0lCc0kwbW1QS2NvcGZTRW1EYVpHMm1pb0t0aFNfTXJOQk8zN294WFZTclRrc0dxVmN0N1FXTEc4T2k3UHJtam1LWUFrUEFiNQ",
+          "title": "Microsoft aponta avanço de 240% em programação e projeta impacto da inteligência artificial",
+          "title_pt": "Microsoft aponta avanço de 240% em programação e projeta impacto da inteligência artificial",
+          "summary_raw": "",
+          "summary_pt": "Estudo da Microsoft aponta um crescimento acentuado no uso de inteligência artificial para programação. A tecnologia redefine projeções de produtividade no setor.",
+          "source": "IT Forum",
+          "source_domain": "itforum.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T18:02:09-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": true,
           "related_sources": [
             {
-              "name": "Portal Terra da Luz",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm9fWnhYemZQYk54dF93UFpfbkw3S3NObDFwSExiOGpNTkhPbmNHdEwtaFVkTkR3N09qemg5WExRRXNRMnRLcWdmMTI2YWk3LXpSbFg2cEpaeTN5elE5a2VNRUV2a1JTVzFBX0Q2a2k0Mk9nam55VjY2NEJkOEtSUU8xMUd3MGFoeFRDVmdqeVJkUUVEUTJBazRYdlBwM3B0RjZwUlVVQ2kweHVDSmwwNU5B"
-            },
-            {
-              "name": "Revista Fórum",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2lmSXNQQ3BwdlBicDVDUlpNTnB4MFFCTkZ4ZkcxRnFRWEdkN2NZb0s2NHlINXdvUzNERHlKUURrVnB0azBjanpzMVR0RWtRYS1MY3o1Smd5T2EtQ1RnR1FJLTlxdVI2c3VUUUh0RVV0ZkoyZ0dtTHFId1NySENCLUk1NW84U3l6UXRDZ2c3Qml4Q0U"
+              "name": "G1",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQVdQME9WcTA0YXloUS1IUHRyalNtQl81eDFqbEFndWRpYVFCZnF1VlF6MW5WaUc3N3JvUXY5MFVGZWUwd3E1WjRyczFNSk9vTHpkWmJQZXNxcUxfdklYRlFtUVM3eTkzTEt6bl80ZUxmUEg1TFBKdmhyYzBvTzV4bHJrak9XWldIcEt0NEc0UkxUOEc2aDRwLWE0THY1ODQ1WVg4Z3BDYmdsdS1jSV82TWJTcUNzWUx5QU5PVGZLTmIweXNkQ1NyZFNuTDlBQzhwcERMOUM0Snk2NUlrQWhMVmRxOUfSAfMBQVVfeXFMUEZjaTVOMWM0dlpyRk5MYzhaNEVOam9tV2lKOEdRODV0cUl4UEVYVWtTaTNseUtfVzRKcGprR0Y1dzZyOEJPNmo5MG52SWNaU2psLVg2NW5BanE4VjZkMjA0dDhKWFhKUEc3WHU0WlA1UzE5OGJTX25QVm45cmRVVURsdkZjM2ZILWNLcFdaR21KN21STGQ5b3VmYXV6cUtiVWJsNHo3Zi12UnA5WnZGRmhqMzhpcTVfNmRJc3dyS3UxS3dIZXpNR3I0UHBGQUx0dTNSVDNUR0w0UEJIamswVi1YRFktdHRCXzNyYmRKUjJNbG9R"
             }
           ]
         },
@@ -1615,7 +1643,7 @@
           "title": "2026 foi o maior ano da história da inteligência artificial (até agora)",
           "title_pt": "2026 foi o maior ano da história da inteligência artificial (até agora)",
           "summary_raw": "",
-          "summary_pt": "2026 foi o maior ano da história da inteligência artificial (até agora)",
+          "summary_pt": "Especialistas apontam que o desenvolvimento e a adoção de tecnologias de inteligência artificial atingiram marcas históricas sem precedentes.",
           "source": "Estadão",
           "source_domain": "estadao.com.br",
           "lang": "pt",
@@ -1624,7 +1652,7 @@
           "published_at": "2026-12-29T18:00:00-03:00",
           "fetched_at": "2026-12-29T19:30:38-03:00",
           "boosted": true,
-          "ai_processed": false,
+          "ai_processed": true,
           "related_sources": [
             {
               "name": "Forbes Brasil",
@@ -1656,6 +1684,29 @@
           "fetched_at": "2026-12-29T19:30:38-03:00",
           "boosted": false,
           "ai_processed": false
+        },
+        {
+          "id": "a2b751a5dc5836bf",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaUxYeE1pcmZHdm9lLXR1dXVwbmNsajFWd1dzOUVKRFZvWWZYZ0VpekVkSldOWE9IRDR5Si1MdTNJM2RhMTNYT3hvN29zQUJfNndMRGlhQmtBbU5FNHJjR1pJTlE1S1ZVUEViaEhuakRONmVtUG5laUVISGFySXpnZmdma0UyRVFjV0tEdElZNjlhVkFSM2thcGF1clRrcUVVamJxTHlUelF2Z2E2MlF5Ri1ZS2swdFZwa0E",
+          "title": "Zuckerberg, Musk e Altman são convocados para audiência sobre inteligência artificial nos EUA",
+          "title_pt": "Zuckerberg, Musk e Altman são convocados para audiência sobre inteligência artificial nos EUA",
+          "summary_raw": "",
+          "summary_pt": "Zuckerberg, Musk e Altman são convocados para audiência sobre inteligência artificial nos EUA",
+          "source": "Blog Antenado",
+          "source_domain": "blogantenado.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-29T17:38:09-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Times Brasil | CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVlZS2xYUjZEZXVZTEZIMXpWSU9CUGxHSGVhdkpkTzNUN2NnWU9zTThmSkRQUFRwWldLUmFLZk96STM1aXZ6MGtjTUY0V1piRjl0cmNjc3JNMWtTVmxhQXA5WDVMVFRJRnpMRFRNNzY0V2RYazFtQzBoLWFudXlzTXRWWjV6TmlnVEE"
+            }
+          ]
         },
         {
           "id": "7864d94a60e47af6",
@@ -1825,57 +1876,6 @@
           "fetched_at": "2026-12-29T17:30:36-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "fc5ecba955fc2fcc",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORUNGeUxsWkNuQlNhZk5yT1pSQ3hVWlN0dXFUYW5FWWVPNU5Nd2QwdkttN3VwUF9iRmgtNktsSTFUOGJHdFZ2YWl5T3VHeWRKWjg0Z3NfS1ZaVkJsNlJoYl8tUGVWVHgweENreHRrVDkzYlRxUkNnd3o4ZS1xd3RCcmdRdjRDUHU1UmNR",
-          "title": "6G avança com novo teste de internet ultrarrápida",
-          "title_pt": "6G avança com novo teste de internet ultrarrápida",
-          "summary_raw": "",
-          "summary_pt": "A tecnologia de rede 6G registrou novos avanços após testes bem-sucedidos de conexão ultrarrápida.",
-          "source": "Canaltech",
-          "source_domain": "canaltech.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T16:32:20-03:00",
-          "fetched_at": "2026-12-29T17:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "b69331f16027bca1",
-          "url": "https://tecnoblog.net/noticias/arte-com-ia-e-onda-de-calor-afinal-o-que-uma-coisa-tem-a-ver-com-a-outra",
-          "title": "Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
-          "title_pt": "Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
-          "summary_raw": "Popularização da inteligência artificial aumenta demanda por processamento. Brasil tem 535 data centers em operação. Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
-          "summary_pt": "Popularização da inteligência artificial aumenta demanda por processamento. Brasil tem 535 data centers em operação.",
-          "source": "Tecnoblog",
-          "source_domain": "tecnoblog.net",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T16:27:48-03:00",
-          "fetched_at": "2026-12-29T17:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "313608b4626919c2",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGpnVVBpeWRpRExqdkNuV2g3LVdqRUVucGhrNGJqQUZaUGttZ3ZoVlNCOWNOYUhRb19Ec1ZOcGZTOUY2QVZrREM4X1BmZTEwTHJPVWphT21uRUVtM0lLUUxzV2JmY3JWcl9oVXN3aW5URmljZFQ0Z0hKbVlORUtma0lDTzhPWjBBQ3NBQTdFREJEeDl5bi1JNUNtYXhoNmdmTFZ1UzB6UzA5bGllXzJ1ZDFTVGQ2MGlveHc",
-          "title": "Inteligência artificial acha mais filhotes de belugas no Ártico com só 34 fotos rotuladas",
-          "title_pt": "Inteligência artificial acha mais filhotes de belugas no Ártico com só 34 fotos rotuladas",
-          "summary_raw": "",
-          "summary_pt": "Inteligência artificial acha mais filhotes de belugas no Ártico com só 34 fotos rotuladas",
-          "source": "SoCientífica",
-          "source_domain": "socientifica.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-29T16:01:51-03:00",
-          "fetched_at": "2026-12-29T19:30:38-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -2117,7 +2117,7 @@
           "subtopic": null,
           "published_at": "2026-12-29T15:50:51-03:00",
           "fetched_at": "2026-12-29T17:30:36-03:00",
-          "boosted": true,
+          "boosted": false,
           "ai_processed": false
         },
         {
@@ -2180,37 +2180,6 @@
           "fetched_at": "2026-12-29T15:30:39-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "bddbd184636f319f",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbi1hWjA0RkpyWjN4bmRpX09kX2JmN2F2SmcyNEhtOWJQTDJKSXJSRmV0WE40TFF4MHIxbFh3U0hsaFJhcVlpX01vLTVhVWhqSEVCNzM0bmVBbU80R2VhOWNmQ19rb1pvRkNEdXZNaXZPRWdSODBiLTlGV2Jibkt4Yy1QVWR3TXgyVGZVd3hYUm9WemZtOHVN",
-          "title": "SpaceX quer criar rede de comunicações entre a Terra e a Lua",
-          "title_pt": "SpaceX quer criar rede de comunicações entre a Terra e a Lua",
-          "summary_raw": "",
-          "summary_pt": "Empresa espacial planeja implementar infraestrutura de conectividade entre o planeta e o satélite natural.",
-          "source": "ECO",
-          "source_domain": "eco.sapo.pt",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-29T15:07:00-03:00",
-          "fetched_at": "2026-12-29T15:30:39-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Valor Econômico",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmxJOUVlbm5kaHJqWlJhaHRTXzBDNDIzZ0U0MGVIRTVBZk9nWVU1VDgtWHdaSzltY0hiVUtIbFNPYjFhb1pWSm0xMFc3N1gzMHRSTU8yR2JXZGRPV1g1NXB5OTVtcjNZdzRhM1hjNl9ucUZHN2ZMY0FiTGd0aE9VR0c4ZXhQRTBlVDJVaVFaYjNxZ3BGdFlVeUxtTE44MUNxSE9QT09fRDBUcWptTFdjZnNoY1BIeGlhNTZLd2d5SkJiVXNQcUkxNWFvVkl1d1EyWHdZWDA4dEVsVS16VE5zSGZPLXB1UdIB9AFBVV95cUxPVlRteFY3enpwU1NtQlVJdm83ZEpHUEdsTjNQVXZvbWl3emc1T3ZfWVRzbnVmVmZPN19heG81SmlCdTEtSnpRdkl2TUlHclR1dGhVZkxsVTRKZl9DY3BrU2J2WVJwUWFGbmVzaHZYdXp1R1BWZ0t3VjJaS21mb29DSUY0VlBwcWQ0cW9Ndk5VeHc3LTUxbGpYRkFPLXhvZXJlVXAtYkF1bzh0OGtlb1NGZldNNEdxdGtFLTVhYVhubVJXYTk3S2xnZ0JtMzV1N29QVG1hbVVvdVlESVliUHVKN1pDeWlMUFF4d3hiQmRQbjNJMlBL"
-            },
-            {
-              "name": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQcFRDdFdHSDV2TUNHT0VxQzc3QWpIRGZkYVEybXB4MUFmdGxhNFBzSUhEXzBfczFOYndmR0tUaUJ1RTU5d2NBandwUFdOdW80MTdmVVJCVVo4QS1FNW9rNWd4M3ZodGx1ZW5fTFI5bkg4R2ZzdEtB"
-            },
-            {
-              "name": "TV Sim Brasil",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlBVU3lJNFRadzY2NER2aGVIUjREZDlwWWE0eGMwcjFrdXRBRHFPNEEyTHhwU29NYzdLeDNleFVRcW94YkRUNWVrRUpSdWxXWlJtamZ0MDBVRWVkYTZWcE1aWUh5d0V6VXF0VVVJN0ZtQjl5bXdBbTk4dkZPSWk0d0ZkQWVIYmZFZXVGYXRuVlR0SlpFbFRyNENqbnJvYms3azJvMnZ2Qmc1UVRMMkJF"
-            }
-          ]
         },
         {
           "id": "5c724778fe9d6ad9",
@@ -2346,6 +2315,23 @@
           "published_at": "2026-12-29T12:47:44-03:00",
           "fetched_at": "2026-12-29T19:30:38-03:00",
           "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "b0cdfffb2d9e98ce",
+          "url": "https://revistapesquisa.fapesp.br/o-ano-pelas-capas-de-pesquisa-fapesp-3",
+          "title": "O ano pelas capas de Pesquisa FAPESP",
+          "title_pt": "O ano pelas capas de Pesquisa FAPESP",
+          "summary_raw": "Super El Niño, cannabis medicinal, fagoterapia e IA na matemática estão entre os temas que estamparam a revista",
+          "summary_pt": "Super El Niño, cannabis medicinal, fagoterapia e IA na matemática estão entre os temas que estamparam a revista",
+          "source": "Pesquisa FAPESP",
+          "source_domain": "revistapesquisa.fapesp.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-29T08:53:29-03:00",
+          "fetched_at": "2026-12-29T23:30:40-03:00",
+          "boosted": false,
           "ai_processed": false
         }
       ]
@@ -2640,7 +2626,7 @@
         "title": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
         "title_pt": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
         "summary_raw": "",
-        "summary_pt": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
+        "summary_pt": "O presidente escolheu o comandante do Exército para assumir o comando do Gabinete de Segurança Institucional.",
         "source": "Folha de S.Paulo",
         "source_domain": "www1.folha.uol.com.br",
         "lang": "pt",
@@ -2649,7 +2635,7 @@
         "published_at": "2026-12-29T19:17:00-03:00",
         "fetched_at": "2026-12-29T21:30:37-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "e2d723e92bd748c0",
@@ -2657,7 +2643,7 @@
         "title": "Cientistas acompanham experimento em universidade na Austrália desde 1927",
         "title_pt": "Cientistas acompanham experimento em universidade na Austrália desde 1927",
         "summary_raw": "",
-        "summary_pt": "Cientistas acompanham experimento em universidade na Austrália desde 1927",
+        "summary_pt": "Pesquisadores acompanham de forma contínua um experimento de longa duração em uma universidade australiana desde o ano de 1927.",
         "source": "Folha de S.Paulo",
         "source_domain": "www1.folha.uol.com.br",
         "lang": "pt",
@@ -2666,7 +2652,7 @@
         "published_at": "2026-12-29T19:12:00-03:00",
         "fetched_at": "2026-12-29T21:30:37-03:00",
         "boosted": false,
-        "ai_processed": false
+        "ai_processed": true
       },
       {
         "id": "f6584833be5f3457",
