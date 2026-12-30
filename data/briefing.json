@@ -1,58 +1,81 @@
 {
-  "edition_id": "2026-12-29-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-29",
-  "updated_at": "2026-12-29T17:30:36-03:00",
+  "edition_id": "2026-12-30-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-30",
+  "updated_at": "2026-12-30T05:30:56-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A convocação de reunião de emergência no Conselho de Segurança da ONU após ataque dos EUA a Cuba e a indicação de Rossano Maranhão para a presidência do Banco do Brasil concentram as atenções desta noite.",
+  "lead": "A convocação de reunião de emergência no Conselho de Segurança da ONU após a ofensiva militar dos EUA em Cuba e a rearticulação de ministérios em Brasília concentram as atenções desta manhã.",
   "epigraph": {
-    "text": "É no detalhe que se reconhece o ofício; é na constância que se constrói a reputação.",
-    "author": "Baltasar Gracián"
+    "text": "Não podemos ensinar nada a um homem; só podemos ajudá-lo a encontrar a resposta dentro de si.",
+    "author": "Galileu Galilei"
   },
   "sections": [
     {
       "kicker": "POLÍTICA & MUNDO",
-      "headline": "ONU debate ataque dos EUA a Cuba em reunião de emergência",
-      "body": "O Conselho de Segurança da Organização das Nações Unidas realiza encontro extraordinário para discutir o recente ataque militar dos Estados Unidos a Cuba. A sessão gerou divisões diplomáticas e posicionamentos divergentes entre potências globais e governos latino-americanos sobre o embargo e a soberania na região. Paralelamente, o presidente Luiz Inácio Lula da Silva confirmou a escolha de Marco Aurélio de Carvalho para comandar o Ministério da Justiça.",
+      "headline": "ONU debate ação militar dos EUA em Cuba enquanto governo ajusta ministérios",
+      "body": "O Conselho de Segurança da Organização das Nações Unidas realizou uma reunião de emergência para discutir a recente ação militar dos Estados Unidos em território cubano, gerando críticas de potências globais sobre violações do direito internacional. Paralelamente, o governo brasileiro deu andamento à definição de ministros palacianos e planeja uma nova rodada de anúncios para completar a composição da Esplanada dos Ministérios. Em outra frente regional, autoridades norte-americanas intensificaram o discurso sobre a atuação de cartéis e organizações criminosas no continente.",
       "sources": [
         {
           "name": "BBC News Brasil",
           "url": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t"
         },
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/internacional/cuba-brasil-e-outros-paises-defendem-fim-de-embargo-durante-reuniao-de-emergencia-da-onu-apos-ataque-norte-americano-mlem"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLUN1ZWNjMUE0OE5Jak80NW9Gdk5zMFpqWWdkUnhYZnFpd24xOEpTSGt0bjdyNXhnZHhTRXFOXzFUeTJ5UHVLWVVGYXdWT3hkSDNQSDhweEliQ3RSY1F3X2gxckRDVXkzbnlJVnp3T0hOclpWU2xkb2VPY2ZhWnN3NnVxNmU1UTN2SzZNZUFwakdzalRrSG9pOEEzVDNDWUVwME82SHZCU1Iyd2IwMFVId1dRSFR6SlRJb0E"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/lula-escolhe-marco-aurelio-para-assumir-o-ministerio-da-justica"
+          "url": "https://www.poder360.com.br/poder-internacional/carteis-so-entendem-linguagem-da-espada-diz-secretario-de-guerra-dos-eua"
+        },
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/29/12/2026/economia/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Banco do Brasil anuncia Rossano Maranhão como novo CEO",
-      "body": "O Banco do Brasil confirmou a indicação de Rossano Maranhão para assumir a presidência da instituição financeira, substituindo Tarciana Medeiros. O anúncio impulsionou os papéis do banco negociados na B3 durante o pregão. Em outra frente, o Tesouro Nacional projetou que o governo federal deve encerrar o ano de 2026 com déficit primário de até 0,5% do Produto Interno Bruto.",
+      "headline": "Ações na Crimeia afetam infraestrutura e fundos de renda fixa exigem cautela",
+      "body": "Ataques ucranianos direcionados à ligação com a Rússia isolaram parte da Crimeia, provocando apagões prolongados, preços elevados e longas filas por combustível entre os moradores locais. Paralelamente, o mercado brasileiro de fundos de investimento em direitos creditórios registra captações expressivas, embora gestores recomende cautela diante do aumento pontual na taxa de inadimplência. No setor filantrópico, estruturas de atuação externa ganharam destaque com a movimentação de recursos bilionários voltados para atividades de incidência política.",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo"
+          "url": "https://www.infomoney.com.br/business/global/tornar-impossivel-como-ataques-ucranianos-isolaram-a-crimeia-ocupada-pela-russia"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & TECNOLOGIA",
-      "headline": "Google sofre roubo de dados de código do Gemini",
-      "body": "A Alphabet, controladora do Google, informou que invasores cibernéticos roubaram o código de software de duas divisões da plataforma de inteligência artificial Gemini. A companhia reforçou protocolos de segurança após o incidente. No setor de meios de pagamento, o Cade arquivou inquérito administrativo que investigava práticas da plataforma iFood no mercado de vale-refeição.",
+      "kicker": "NEGÓCIOS & EMPRESAS",
+      "headline": "GPA conclui recuperação extrajudicial e varejistas ampliam serviços financeiros",
+      "body": "O grupo GPA finalizou com sucesso seu processo de recuperação extrajudicial, alcançando uma redução de R$ 2,1 bilhões em sua dívida líquida e equacionando pendências financeiras recentes. Em outra frente de mercado, o varejo alimentar amplia sua atuação em serviços com o lançamento de linhas de crédito consignado para trabalhadores e a inauguração de novas unidades farmacêuticas no interior paulista. Enquanto isso, operadores de redes de alimentação nos Estados Unidos enfrentam desafios operacionais decorrentes da alta de custos e da retração no fluxo de clientes.",
       "sources": [
         {
-          "name": "NeoFeed",
-          "url": "https://neofeed.com.br/negocios/vitima-da-propria-criacao-google-e-alvo-de-roubo-de-dados-da-plataforma-de-ia-gemini"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/30/12/2026/meios-de-pagamento/grupo-pereira-lanca-credito-consignado-com-taxas-a-partir-de-249-ao-mes"
         },
         {
-          "name": "Startups",
-          "url": "https://startups.com.br/negocios/cade-arquiva-inquerito-contra-ifood-sobre-vale-refeicao-em-meio-a-analise-da-caju"
+          "name": "NeoFeed",
+          "url": "https://neofeed.com.br/negocios/gpa-conclui-recuperacao-extrajudicial-e-reduz-divida-liquida-em-r-21-bilhoes"
+        }
+      ]
+    },
+    {
+      "kicker": "TECNOLOGIA & ESPAÇO",
+      "headline": "Inteligência artificial acelera descobertas astronômicas e SpaceX planeja satélites lunares",
+      "body": "Ferramentas avançadas de inteligência artificial desenvolvidas pela Anthropic identificaram um possível planeta anão em tempo recorde, demonstrando a capacidade analítica dos novos algoritmos. Paralelamente, a SpaceX protocolou um pedido formal para lançar uma constelação composta por 605 satélites posicionados entre a Terra e a Lua. Em outra frente orbital, astronautas concluíram os reparos necessários para restabelecer integralmente o sistema de resfriamento da Estação Espacial Internacional.",
+      "sources": [
+        {
+          "name": "www.radio96fmns.com.br",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMFl0R3AzWmhnanhGWEhqSng2R0xLYmhROGM2aTN1TWc1aTR6YnpLRnAteGZtTkxPQjdnd3BVMXB1YU0yaExvTXJvSFFGVDRVdE1wOVgzQmYwTVRpX3hCdkVGT3AwUmphdXQ5UFNCd1ZqVFNOZVZRN3JvUVdfWWZsU0F6XzRrMjR2eWxYdUdIaUR1YnVWVEZxVW51RWZyWDNoVUhqREV0aEFDVFBheXhKU0dZS0dac0dkLTR5SG5fTzZrcW9Q"
+        },
+        {
+          "name": "Rádio Itatiaia",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMHRCeGJUcjdsRmxvSXNTQlF6bjZBaG92WkxnOVRTeTJIXzJoTGZ2anktUDBYbHBtNC0tNW1CcnlWcTYzS1RhRzRHRG1FSmJ5N1d1X2NGV19YYlpVdnJoRlRVMVhCd0RXU2Y4aWltbTVfZW5UZkMwVkpvanBVNFl4TzU0YVdfRkh4OUVic0pmZm5UcUFRYnB0TC1Kb2xPbmd6TjRIdmhPaHVSbmtTcjI0Rk1BaUhTZk11WFlRXzN3"
+        },
+        {
+          "name": "Space Today",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzZsdy1HLVlULW51TVhSYUdqeTlvVDh2Z0tYZGF1UnpiWGVyOGVNeGtkY0RwcjhabUhFRC1ZcDZsLUxMUDludF9tMFJrbWttdzFrM19sUk5OSndmcXV0eHNGeWJWQkFwNmlDeHNWVmpQdXllVFNqcHlTWmhDM2JSdlcxTVdJbWlnbjBJVTFVS05SYmc"
         }
       ]
     }
