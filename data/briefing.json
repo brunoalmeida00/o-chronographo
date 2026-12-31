@@ -1,58 +1,58 @@
 {
-  "edition_id": "2026-12-31-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2026-12-31-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2026-12-31",
-  "updated_at": "2026-12-31T11:30:39-03:00",
+  "updated_at": "2026-12-31T17:30:35-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A sanção de lei nos Estados Unidos que proíbe veículos chineses e a nova redução da desoneração sobre a gasolina concentram as atenções econômicas e geopolíticas desta edição.",
+  "lead": "As tarifas comerciais anunciadas pelos Estados Unidos sobre cobre e aeronaves brasileiras, somadas às novas diretrizes ministeriais em Brasília, concentram as atenções desta noite.",
   "epigraph": {
     "text": "A liberdade começa onde termina a ignorância.",
     "author": "Victor Hugo"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "EUA proíbem carros chineses e governo brasileiro reduz desoneração da gasolina",
-      "body": "O presidente dos Estados Unidos sancionou a lei que proíbe a venda de veículos chineses no país até pelo menos 2042, ampliando restrições comerciais a nações consideradas adversárias. Em outra frente, o governo brasileiro reduziu a desoneração tributária incidente sobre a gasolina, fixando o tributo em R$ 0,79 por litro. Paralelamente, a dívida pública federal avançou 1,82% em novembro, alcançando o patamar de R$ 9,67 trilhões.",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/30/12/2026/economia/divida-publica-federal-sobre-182-em-novembro-e-vai-a-r-967-tri"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & INOVAÇÃO",
-      "headline": "Pressão regulatória da União Europeia impulsiona adoção do navegador Firefox",
-      "body": "O navegador Firefox registrou um acréscimo de 8 milhões de usuários decorrente direto da pressão regulatória exercida pela União Europeia sobre grandes empresas de tecnologia. As novas diretrizes exigem que fabricantes ofereçam opções nativas de navegadores concorrentes em dispositivos móveis. Paralelamente, o mercado de cibersegurança registrou forte alta em 2026 impulsionado pelo aumento global nos incidentes de invasão a redes corporativas.",
-      "sources": [
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/firefox-ganhou-8-milhoes-de-usuarios-com-pressao-da-ue-sobre-google-e-apple"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qcVRpWEpGY0JwZkpnSEFfMTFVUUU4VWQ5UmFyY0pzQ3pzQjlEc21TWmNOakFpTHVDRHZCWDNRRlRhM1BMZl9yVTdsUEJIUzUzbzFOSTdrZzFQMEZQekdETDdOdnBuQUhhSkt2OXVjUVhVUnN3RVM0"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & VAREJO",
-      "headline": "Vendas natalinas em shoppings crescem 14,6% e superam patamar anterior",
-      "body": "As vendas de Natal em centros de compras brasileiros registraram expansão de 14,6%, totalizando R$ 6,83 bilhões e superando o recorde anterior de 2021. O gasto médio por consumidor atingiu a marca de R$ 222,02 durante o período festivo. Em outra frente, o setor de e-commerce manteve investimentos robustos para preservação de fatias de mercado, embora analistas financeiros tenham revisado projeções de lucro para o segmento.",
+      "kicker": "POLÍTICA & INTERNACIONAL",
+      "headline": "EUA impõem tarifas sobre cobre e geram reação de aéreas contra taxas sobre jatos brasileiros",
+      "body": "O governo norte-americano anunciou a aplicação de uma tarifa de 15% sobre o cobre refinado a partir de janeiro, com previsão de alta para 2028. Em outra frente, companhias aéreas dos Estados Unidos manifestaram oposição a barreiras alfandegárias contra aeronaves da Embraer. Paralelamente, em Brasília, o governo federal promoveu mudanças na composição ministerial com a chegada de novos nomes à Esplanada.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/vendas-de-natal-em-shoppings-crescem-146-e-chegam-a-r-683-bi"
+          "url": "https://www.poder360.com.br/poder-internacional/trump-anuncia-tarifa-de-15-sobre-cobre-refinado"
         },
         {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/seu-negocio/quem-e-luciana-santos-nova-ministra-do-empreendedorismo-no-governo-lula-cbcb"
+        }
+      ]
+    },
+    {
+      "kicker": "ECONOMIA & MERCADO",
+      "headline": "Vendas natalinas crescem no varejo nacional enquanto o mercado monitora ativos digitais",
+      "body": "O faturamento dos shopping centers brasileiros registrou alta de 14,6% nas vendas de Natal, com maior volume concentrado na região Sudeste. Analistas financeiros ajustaram projeções para o bitcoin, apontando cenário de cautela para o próximo ano. Em outra frente regulatória, órgãos competentes liberaram estoques industriais de produtos de limpeza fabricados no período anterior.",
+      "sources": [
+        {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/31/12/2026/ecommerce/mercado-livre-investe-para-defender-lideranca-mas-itau-bba-corta-projecao-de-lucro"
+          "url": "https://mercadoeconsumo.com.br/31/12/2026/shopping-centers-artigos/vendas-de-natal-nos-shopping-centers-crescem-146-diz-abrasce-sudeste-lidera"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas"
+        }
+      ]
+    },
+    {
+      "kicker": "SUSTENTABILIDADE & INFRAESTRUTURA",
+      "headline": "Governo destina recursos para combate a incêndios e decreta auxílio a áreas afetadas por temporais",
+      "body": "A administração federal anunciou a liberação de R$ 100 milhões para ações de prevenção e combate a queimadas no estado do Pará, incluindo o reforço de brigadistas. No Sul do país, fortes temporais atingiram centenas de municípios no Rio Grande do Sul, deixando desalojados e prejuízos materiais contabilizados pela Defesa Civil.",
+      "sources": [
+        {
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/31/12/2026/sustentabilidade/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/temporais-atingem-157-cidades-do-rs-e-deixam-2-mortos"
         }
       ]
     }
