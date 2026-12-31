@@ -1,7 +1,7 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2026-12-30T21:30:36-03:00",
+    "generated_at": "2026-12-30T23:30:35-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
     "total_items": 168
@@ -13,6 +13,148 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "d373ba082a3598ac",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZXdncWtKa2lIQnNWdjdGVGZBRE5weEc5a1E4Rk5Wc0tVRk5kNHVBc0hyRzdmb2hTQjZZcXEwNEtzTGZydHdUQ2o4eTAwRVNaRkJkRGhWRTNGWmFmVXozZzFxQUM1RFQ1dGxpR3g2UmZxbDltMndScmhlZExMYlJHLW9pcENRVm94UkpBemN0Q29yd3d2eVAxaFg5c2xEVHhfbnBXMnRtWVplTDNteUFEU3lwblkyakJHTzZJWG4wNU0xWk9EeXQxdURNUUVNcEZ5RGlhTkhlUU1JeE91d2UtcERJMmplZWdybnYwQg",
+          "title": "Marina Silva deseja sorte a Jorge Viana no Ministério do Meio Ambiente e discorda de fala de Lula sobre estar cansada",
+          "title_pt": "Marina Silva deseja sorte a Jorge Viana no Ministério do Meio Ambiente e discorda de fala de Lula sobre estar cansada",
+          "summary_raw": "",
+          "summary_pt": "A ministra comentou transições na pasta ambiental e divergiu de declarações recentes do chefe do Executivo sobre exaustão no cargo.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T22:58:34-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "f6cb0406452561e5",
+          "url": "https://www.poder360.com.br/poder-economia/estatais-acumulam-rombo-de-r-142-bilhoes-ate-novembro",
+          "title": "Estatais acumulam rombo de R$ 14,2 bilhões até novembro",
+          "title_pt": "Estatais acumulam rombo de R$ 14,2 bilhões até novembro",
+          "summary_raw": "Só no 11º mês de 2026, o deficit primário somou R$ 2,4 bilhões, segundo o Banco Central",
+          "summary_pt": "Dados do Banco Central apontam saldo negativo nas contas das empresas estatais até novembro. Apenas no penúltimo mês, o deficit primário foi expressivo.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T22:55:47-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "f714bcbefb949e30",
+          "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo",
+          "title": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+          "title_pt": "Goleiro Diógenes desparecido: o que se sabe sobre acidente com lancha que deixou 3 mortos em Búzios",
+          "summary_raw": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
+          "summary_pt": "Acidente de lancha em Búzios resultou na morte de três pessoas, incluindo familiares do goleiro Diógenes. A investigação apura as causas do ocorrido.",
+          "source": "BBC News Brasil",
+          "source_domain": "bbc.com",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T22:10:16-03:00",
+          "fetched_at": "2026-12-30T07:30:34-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "7c669c964279a319",
+          "url": "https://www.poder360.com.br/poder-gente/chefe-de-ia-da-meta-se-desculpa-por-chamar-humanos-de-retardados",
+          "title": "Chefe de IA da Meta se desculpa por chamar humanos de “retardados”",
+          "title_pt": "Chefe de IA da Meta se desculpa por chamar humanos de “retardados”",
+          "summary_raw": "Alexandr Wang disse que a tecnologia superará os humanos na capacidade de ganhar dinheiro e criar empresas",
+          "summary_pt": "Executivo de inteligência artificial da Meta pediu desculpas por declaração polêmica. Ele também afirmou que sistemas avançados superarão humanos.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T22:08:58-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjI3anhyUEtVcU5PUGpua2p1NU5tMG9ReDU4c2pqSkx5bFlqOTc4dTl5MXhOdEN6eFdiTEk5TXVHaDdmcGw1ZXliSXVTOGdJNWJ6VTBOdmV0ajJkQi13LTRnZGxqSzRmZlZxQlZEZzV6RHc3QzBCWjF1WVFXQS1fU1EwMTg0VWNnOTB3Vmk2QmUwQThhYzcyYlRZVldxLWdZeWNTM1h0c01Jc3BJT2FWdDJqRU9sS2c"
+            }
+          ]
+        },
+        {
+          "id": "bee1157c0fff2fce",
+          "url": "https://www.poder360.com.br/poder-economia/marinho-chama-de-bobagem-atribuir-demissoes-ao-fim-da-6-x-1",
+          "title": "Marinho chama de “bobagem” atribuir demissões ao fim da 6 X 1",
+          "title_pt": "Marinho chama de “bobagem” atribuir demissões ao fim da 6 X 1",
+          "summary_raw": "Ministro atribui saldo negativo de 12.751 empregos formais em novembro à desaceleração da economia e aos juros elevados",
+          "summary_pt": "O ministro classificou como equívoco relacionar cortes de vagas ao debate sobre a jornada de trabalho. Ele culpou a desaceleração e os juros altos.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T21:58:32-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "e12604d9859c79a7",
+          "url": "https://www.poder360.com.br/poder-governo/lula-amplia-esplanada-mas-reduz-numero-de-ministras-no-4o-mandato",
+          "title": "Lula amplia Esplanada, mas reduz número de ministras no 4º mandato",
+          "title_pt": "Lula amplia Esplanada, mas reduz número de ministras no 4º mandato",
+          "summary_raw": "Mulheres comandarão 10 dos 41 órgãos, ante 11 das 37 no início do 3º mandato do petista",
+          "summary_pt": "A estrutura ministerial foi expandida, mas a participação feminina no comando dos órgãos sofreu redução percentual. A mudança marca o início do novo ciclo.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T21:56:55-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "75183828a58db439",
+          "url": "https://www.poder360.com.br/poder-governo/lula-pede-chope-no-fim-de-live-para-celebrar",
+          "title": "Lula pede chope no fim de live para celebrar",
+          "title_pt": "Lula pede chope no fim de live para celebrar",
+          "summary_raw": "Janja serviu a bebida ao presidente e ao deputado André Janones, que participou da transmissão nesta 4ª feira",
+          "summary_pt": "O presidente celebrou o encerramento de transmissão ao vivo com uma bebida servida pela primeira-dama. O parlamentar André Janones participou do ato.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T21:37:20-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "37950f82fa695ede",
+          "url": "https://www.poder360.com.br/poder-economia/divida-bruta-do-brasil-atinge-836-do-pib-maior-nivel-desde-2021",
+          "title": "Dívida bruta do Brasil atinge 83,6% do PIB, maior nível desde 2021",
+          "title_pt": "Dívida bruta do Brasil atinge 83,6% do PIB, maior nível desde 2021",
+          "summary_raw": "Endividamento chegou a R$ 11,4 trilhões em novembro e subiu 11,9 pontos percentuais do PIB no 3º mandato de Lula",
+          "summary_pt": "A dívida bruta do país alcançou 83,6% do Produto Interno Bruto em novembro. O montante totalizou R$ 11,4 trilhões no período.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T21:36:17-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
         {
           "id": "e6f6db2eaa4c8800",
           "url": "https://www.poder360.com.br/poder-governo/lula-diz-que-trump-sofreria-impeachment-se-fosse-brasileiro",
@@ -78,25 +220,18 @@
           "subtopic": null,
           "published_at": "2026-12-30T21:09:28-03:00",
           "fetched_at": "2026-12-30T21:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "f714bcbefb949e30",
-          "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo",
-          "title": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
-          "title_pt": "Goleiro Diógenes desparecido: o que se sabe sobre acidente com lancha que deixou 3 mortos em Búzios",
-          "summary_raw": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
-          "summary_pt": "Acidente de lancha em Búzios resultou na morte de três pessoas, incluindo familiares do goleiro Diógenes. A investigação apura as causas do ocorrido.",
-          "source": "BBC News Brasil",
-          "source_domain": "bbc.com",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T21:06:15-03:00",
-          "fetched_at": "2026-12-30T07:30:34-03:00",
-          "boosted": false,
-          "ai_processed": true
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZTRqX1F2bEV5OTRpYm5BOFdaeVJYTXZyelJHNTN1cDFKY3M4QUhJWl90OTI3aGszbnp3QVl3bXRJNUpNMUlUMHdLMUpDX3VzbUFaQTVsMVVoc2QxRkNGUl9VSWQ3ZUVKOWRFQ2dTZnd5TGtiejJxakhlTkozQ0dXVEQ1S3ZVbWxNd0dyRXVGV2V3ZE84Tm9yYmlqVlp2ekpWMldNaW95czJGR05QNF9aNTVBWHVyYWZfYUJ5dW5sOHVxTUlDOHF1dHVrYmdHZ2pCRkxKNjFMelM"
+            },
+            {
+              "name": "BBC News Brasil",
+              "url": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo"
+            }
+          ]
         },
         {
           "id": "144b97dc0b5de36c",
@@ -146,6 +281,23 @@
           "subtopic": null,
           "published_at": "2026-12-30T20:53:04-03:00",
           "fetched_at": "2026-12-30T21:30:36-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "98ea20675ab62b2d",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzbWNRNFRVVEVWUUNReFFOQW5SdDBBdU4xdFlrYTRYYVJ2aVZKeGh1OEd2RlVSTHZpOTdmRDJSMURuZlgyNDVhdVY4cEsyQzZWWXhYN1dkNW1vYlByWEVkN1o1SQ",
+          "title": "Últimas Notícias de São Paulo",
+          "title_pt": "Últimas Notícias de São Paulo",
+          "summary_raw": "",
+          "summary_pt": "Acompanhe as principais informações e atualizações recentes sobre a capital paulista.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2026-12-30T20:51:01-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
           "boosted": false,
           "ai_processed": true
         },
@@ -207,8 +359,8 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-governo/lula-anuncia-21-ministros-e-completa-equipe-de-seu-4o-mandato"
+              "name": "CNN Brasil",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdkVtcE5icWswdVphRDctdTZ4VGNXVGtDVnJyLWZzSEx0QTdWX08yVlZnYmQxaVlIY3hRU0RuUDUyQjVucXdpbmFrUUY5ZTd6a2IyRHk2emF0YUlpalM0Y0ZtRE1URVcyUVVKT3Jvcmlxckp6dXlEMGVGWWJ3OE5ZejIyZ1haMkJrOG81eVo2OEpOOWZMMVNUTkZkc2lNUjA2bm5jSzZnVjJOYlg1Vk1fY01ZYThWOEpqT2xGVUtJMFoydy1fUGVXRkZUYU9lWUZFVGNEV3UybjRiMXBST01r"
             }
           ]
         },
@@ -235,7 +387,7 @@
           "title": "Lula diz que chamará Marina Silva para conversar e quer que ela faça representação internacional",
           "title_pt": "Lula diz que chamará Marina Silva para conversar e quer que ela faça representação internacional",
           "summary_raw": "",
-          "summary_pt": "Lula diz que chamará Marina Silva para conversar e quer que ela faça representação internacional",
+          "summary_pt": "O chefe do Executivo declarou que convidará Marina Silva para uma reunião. A intenção é designá-la para atuação em representações internacionais.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -244,7 +396,7 @@
           "published_at": "2026-12-30T20:19:45-03:00",
           "fetched_at": "2026-12-30T21:30:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "e3fa9e0e13974546",
@@ -252,7 +404,7 @@
           "title": "Rafael Fonteles ministro: relembre outros governadores que trocaram o cargo pela Esplanada",
           "title_pt": "Rafael Fonteles ministro: relembre outros governadores que trocaram o cargo pela Esplanada",
           "summary_raw": "",
-          "summary_pt": "Rafael Fonteles ministro: relembre outros governadores que trocaram o cargo pela Esplanada",
+          "summary_pt": "A escolha de Rafael Fonteles para a Esplanada retoma um histórico de chefes de Executivo estadual que assumiram cargos ministeriais.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -261,7 +413,7 @@
           "published_at": "2026-12-30T20:16:39-03:00",
           "fetched_at": "2026-12-30T21:30:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "a25c9dab7cca5ab1",
@@ -269,7 +421,7 @@
           "title": "Lula empodera Centrão no quarto mandato e entrega comando de 11 ministérios ao MDB e a mais quatro partidos",
           "title_pt": "Lula empodera Centrão no quarto mandato e entrega comando de 11 ministérios ao MDB e a mais quatro partidos",
           "summary_raw": "",
-          "summary_pt": "Lula empodera Centrão no quarto mandato e entrega comando de 11 ministérios ao MDB e a mais quatro partidos",
+          "summary_pt": "O governo repassou o comando de 11 pastas para legendas do Centrão, incluindo o MDB, no início do novo mandato.",
           "source": "CNN Brasil",
           "source_domain": "cnnbrasil.com.br",
           "lang": "pt",
@@ -278,7 +430,7 @@
           "published_at": "2026-12-30T20:14:06-03:00",
           "fetched_at": "2026-12-30T21:30:36-03:00",
           "boosted": false,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "53b67f4cefc17cee",
@@ -313,148 +465,6 @@
           "fetched_at": "2026-12-30T21:30:36-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "aa76a9fba5537c91",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
-          "title": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
-          "title_pt": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
-          "summary_raw": "O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de janeiro. Com o anúncio, ficam confirmados 41 ministérios. Entre os anunciados estão o advogado Marco Aurélio de Carvalho para a pasta da Justiça e o governador reeleito do Piauí, o petista Rafael Fonteles, como ministro da Educação. Notícias relacionadas: Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres. Lula anuncia Rui Costa no Ministério de Minas e Energia. Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros. Candidato derrotado ao governo de Pernambuco, o ex-prefeito do Recife João Campos (PSB) será o novo ministro da Ciência e Tecnologia. >> Siga o canal da Agência Brasil no WhatsApp Contrariando uma campanha pública pela manutenção de Marina Silva no governo, Lula decidiu nomear o ex-deputado Jorge Viana para o Meio Ambiente. Com histórico de atuação na área, o deputado eleito Marcelo Freixo (PT) foi anunciado para a pasta dos Direitos Humanos. Bruno Moretti vai continuar no Planejamento. Já o deputado eleito pela Paraíba Aguinaldo Ribeiro (PP) vai ficar responsável pela pasta da Indústria e Comércio. Derrotado na corrida ao Senado pelo Rio Grande do Sul, o deputado Paulo Pimenta (PT) fica a cargo da Previdência Social. O atual comandante do Exército, o general Tomás Paiva ficará à frente do Gabinete de Segurança Institucional (GSI). Atual presidente do porto de Santos, o advogado Anderson Pomini, indicado pelo Republicanos, será o novo ministro de Portos e Aeroportos. O deputado Claudio Cajado (PP) será ministro dos Esportes, enquanto o deputado Domingos Neto (PSD) foi anunciado para a pasta da Agricultura. A Integração e Desenvolvimento Regional será chefiada pelo deputado Pedro Lucas Fernandes (União). Na pasta dedicada aos Povos Indígenas, o presidente indicou Joênia Wapichana, que hoje preside a Fundação Nacional dos Povos Indígenas (Funai). O deputado Murilo Galdino (Republicanos) fica responsável pela Pesca e Moses Rodrigues (União) vai para os Turismo. O senador Renan Filho (MDB) será ministro dos Transportes pela segunda vez, enquanto o deputado eleito Jáder Filho (MDB) vai chefiar as Comunicações. No Desenvolvimento Agrário será mantida Fernanda Machiavelli, e no Empreendedorismo fica Luciana Santos (PCdoB). Demais nomes Em oportunidades anteriores, Lula já havia confirmado 20 indicações para o primeiro escalão de seu quarto mandato como presidente, que começa em 5 de janeiro. A lista inclui lideranças petistas, como o senador Camilo Santana (PT-CE), que assumirá a Casa Civil; a deputada federal Gleisi Hoffmann (PT-PR), que será titular do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome; e o deputado federal Reginaldo Lopes (PT-MG), indicado para a Secretaria de Comunicação Social da Presidência da República (Secom). A também deputada federal Benedita da Silva (PT-RJ), em fim de mandato na Câmara, será ministra dos Direitos e Proteção à Pessoa Idosa, nova pasta a ser criada pelo presidente Lula. Outra novidade é a deputada federal Jack Rocha (PT-ES), no Ministério da Igualdade Racial. O presidente Lula também oficializou Miriam Belchior na futura Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República. Atualmente, Miriam ocupa a chefia da Casa Civil. Ministros que já ocupam seus cargos também tiveram a continuidade oficializada, como Guilherme Boulos (PT-SP), na Secretaria-Geral da Presidência da República; Jorge Messias, na Advocacia-Geral da União (AGU); e Vinicius Carvalho, na Controladoria-Geral da União (CGU). O senador eleito Rui Costa , ex-ministro da Casa Civil, também foi anunciado como o próximo ministro de Minas e Energia (MME), sucedendo Alexandre Silveira. Em 20 de dezembro, o presidente havia confirmado que os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) permanecerão nos cargos que ocupam. Já para o Ministério das Relações Exteriores, L ula indicou o embaixador Audo Araújo Faleiro , que substituirá o também embaixador Mauro Vieira. Na semana anterior, Lula havia confirmado a permanência no cargo do atual ministro da Saúde, Alexandre Padilha, e anunciado o banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda . Além disso, o presidente já tinha anunciado o convite ao atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Elias Rosa, para assumir o Ministério da Defesa , e ao vice-presidente Geraldo Alckmin para comandar o novo Ministério da Segurança Pública . Confira a lista completa dos ministros: Casa Civil da Presidência da República Camilo Santana Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República Miriam Belchior Secretaria de Comunicação Social da Presidência da República Reginaldo Lopes Secretaria Geral da Presidência da República Guilherme Boulos Secretaria de Relações Institucionais da Presidência da República Isnaldo Bulhões Advocacia Geral da União Jorge Messias Controladoria Geral da União Vinicius Carvalho Gabinete de Segurança Institucional General Tomás Miguel Miné Ribeiro Paiva Ministério da Agricultura e Pecuária Domingos Neto Ministério das Cidades Gilberto Kassab Ministério da Ciência, Tecnologia e Inovação João Campos Ministério das Comunicações Jáder Filho Ministério da Cultura Margareth Menezes Ministério da Defesa Márcio Elias Rosa Ministério do Desenvolvimento Agrário e Agricultura Familiar Fernanda Machiavelli Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome Gleisi Hoffmann Ministério do Desenvolvimento, Indústria, Comércio e Serviços Aguinaldo Ribeiro Ministério dos Direitos Humanos e Cidadania Marcelo Freixo Ministério dos Direitos e Proteção à Pessoa Idosa Benedita da Silva Ministério da Educação Rafael Fonteles Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte Luciana Santos Ministério do Esporte Cláudio Cajado Ministério da Fazenda Luiz Carlos Trabuco Ministério da Gestão e Inovação em Serviços Públicos Esther Dweck Ministério da Igualdade Racial Jack Rocha Ministério da Integração e Desenvolvimento Regional Pedro Lucas Fernandes Ministério da Justiça Marco Aurélio de Carvalho Ministério do Meio Ambiente e Mudança do Clima Jorge Viana Ministério de Minas e Energia Rui Costa Ministério das Mulheres Fátima Bezerra Ministério da Pesca e Aquicultura Murilo Galdino Ministério do Planejamento e Orçamento Bruno Moretti Ministério de Portos e Aeroportos Anderson Pomini Ministério dos Povos Indígenas Joênia Wapichana Ministério da Previdência Social Paulo Pimenta Ministério das Relações Exteriores Audo Faleiro Ministério da Saúde Alexandre Padilha Ministério da Segurança Pública Geraldo Alckmin Ministério do Trabalho e Emprego Luiz Marinho Ministérios dos Transportes Renan Filho Ministério do Turismo Moses Rodrigues",
-          "summary_pt": "O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de…",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T19:51:00-03:00",
-          "fetched_at": "2026-12-30T21:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-governo/lula-anuncia-seus-41-ministros-um-recorde-leia-a-lista-completa"
-            }
-          ]
-        },
-        {
-          "id": "26dbbe071a543e27",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb2F2bFZpSTNNdWdPSGZhc0kyUXdzOVFLX2ZBYkxXUEhhb2plNDhsYzNmZXM3NHhDQXg4UzNPaGtYa2VPd1NGNWoybDlINkw3QTVRcGo4Si1PMG5PV2tjUHVCYTY4UUxFR1l0aUlYZjhhTWxXN2d1LUhkcktjX3FWZ3JKeENPM2lXNzV4UldPQ2RuZ2NTWVVjVHpENnhxODJFVWNES0hrX0xEUmZaYzQ3Y18waVJlRXowZFY0VFRkYWJWOFJEaHFZSUVYb2hMN1pfZ1QxM0Y0MEI4Z1U4",
-          "title": "Exclusivo: Relatório da CIA sobre drones de Cuba coloca em dúvida justificativa de Trump para ataques",
-          "title_pt": "Exclusivo: Relatório da CIA sobre drones de Cuba coloca em dúvida justificativa de Trump para ataques",
-          "summary_raw": "",
-          "summary_pt": "Exclusivo: Relatório da CIA sobre drones de Cuba coloca em dúvida justificativa de Trump para ataques",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T19:46:09-03:00",
-          "fetched_at": "2026-12-30T21:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "304750e285669d4d",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS1ZVZ1hDQzZzTzFKZHI3Zy16cHZFVWJ2VW9nYzRsRzRtclNlQTdGMXAya01TVkhjNEc4M3pWNGpWYV9kYkpFeS1kMTh4YmNab0ZfRXpONUhjVFJyYjNlSk9YLVlKQ0pSMVhiRG4wSFdpUENuNVZlQS04a0hvQ0dPLUl2eHJOR25vb3pEaGVFdUFUdy1va0dSUWpEdG9VaHdCYkhqQ1JfLWN5bkN6TjBfQ1hIRzA1cW1oSldGeUE5c2hVTURPM1E",
-          "title": "Lula reclama de lista de ministros divulgada antes de anúncio em live: \"Não vou falar mais\"",
-          "title_pt": "Lula reclama de lista de ministros divulgada antes de anúncio em live: \"Não vou falar mais\"",
-          "summary_raw": "",
-          "summary_pt": "Lula reclama de lista de ministros divulgada antes de anúncio em live: \"Não vou falar mais\"",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T19:45:09-03:00",
-          "fetched_at": "2026-12-30T21:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "2e5f16cb54267535",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHYzRUQxWk1nNmZLUkJFYmpKVXVCLXZfdFFqdzktVW1EaWdWOV9uTGlWdDB4WmlfRDE2dVpSQjRySHhhbXp5RzNrYjN1WWxoNzV0OXB3dm40dFhhMVVJNEc2d2FxRjl0N3FIbVp3cThkUDlSVzdVM1ZUNDVDYUtfel9VMURNdDJMWU1fd04wcVR3a01hOVlnc3BxcUxEZms2XzlOQ3A4WVJHOXdMN2MyUw",
-          "title": "Lula lamenta morte de goleiro Diógenes e sua família: \"Triste e lamentável\"",
-          "title_pt": "Lula lamenta morte de goleiro Diógenes e sua família: \"Triste e lamentável\"",
-          "summary_raw": "",
-          "summary_pt": "Lula lamenta morte de goleiro Diógenes e sua família: \"Triste e lamentável\"",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T19:44:02-03:00",
-          "fetched_at": "2026-12-30T21:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "85860327e0af1f81",
-          "url": "https://www.poder360.com.br/poder-governo/lula-se-irrita-com-divulgacao-antecipada-da-lista-de-ministros",
-          "title": "Lula se irrita com divulgação antecipada da lista de ministros",
-          "title_pt": "Lula se irrita com divulgação antecipada da lista de ministros",
-          "summary_raw": "Presidente pretendia anunciar os nomes em live com Janones; disse que sua equipe gosta de “atirar na própria canela”",
-          "summary_pt": "Presidente pretendia anunciar os nomes em live com Janones; disse que sua equipe gosta de “atirar na própria canela”",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T19:40:01-03:00",
-          "fetched_at": "2026-12-30T21:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "25d30d132c1b3e1b",
-          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais",
-          "title": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
-          "title_pt": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
-          "summary_raw": "O Ministério da Cultura (MinC) assinou termos de compromisso cultural com 16 organizações da sociedade civil selecionadas no 2º Edital de Seleção para Fomento à Rede de Pontões de Cultura Viva. As parcerias somam R$ 9,08 milhões em investimentos e preveem ações de formação, intercâmbio de conhecimentos, comunicação e mobilização cultural em todo o país. Os recursos estão distribuídos em dois eixos. O primeiro, regional e territorial, contempla seis organizações, com investimento de R$ 3,08 milhões. Há uma entidade selecionada para cada região brasileira e outra para o território da Bacia do Rio Doce. O segundo eixo - nacional, temático e identitário - reúne dez organizações e concentra R$ 6 milhões. As iniciativas contempladas abrangem culturas tradicionais e populares, povos indígenas, culturas urbanas e periféricas, territórios rurais e cultura alimentar, cultura da infância, linguagens artísticas, livro e leitura, cultura e saúde, além de duas organizações ligadas aos povos e comunidades tradicionais de matriz africana. O edital de fomento é conduzido pela Secretaria de Cidadania e Diversidade Cultural do MinC. Segundo o ministério, a suplementação de recursos da Fundação Nacional de Artes (Funarte), da Secretaria de Formação Artística e Cultural, Livro e Leitura e do Ministério da Saúde permitiu ampliar de 13 para 16 o número de organizações contempladas. Articulação comunitária Os projetos terão duração inicial de 12 meses, com possibilidade de prorrogação por igual período. Entre as ações previstas estão a formação e participação de pelo menos 174 agentes Jovens Cultura Viva e a criação de comitês gestores com representantes de, no mínimo, 130 Pontos e Pontões de Cultura certificados no cadastro nacional. Seis das 16 organizações contempladas ingressaram por meio de vagas reservadas: quatro destinadas a pessoas negras, pretas e pardas, e duas a pessoas indígenas. Segundo o Ministério da Cultura, não houve proponentes para preencher as vagas destinadas a pessoas com deficiência. O edital tem vigência até 24 de novembro de 2028, com possibilidade de prorrogação por mais dois anos. Nesse período, outras organizações classificadas poderão ser convocadas, desde que haja disponibilidade orçamentária e financeira.",
-          "summary_pt": "O Ministério da Cultura (MinC) assinou termos de compromisso cultural com 16 organizações da sociedade civil selecionadas no 2º Edital de Seleção para Fomento à Rede de Pontões…",
-          "source": "Agência Brasil",
-          "source_domain": "agenciabrasil.ebc.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T19:25:00-03:00",
-          "fetched_at": "2026-12-30T21:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "00e50840b20c8e50",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRjl3akd5X0M3TzVEN2FjM3Ixc3hNQmU2OEl2NkREdE0wY3VxTXdzczFUMGloQ2s3Y3BrU3o0VEJMTEVMN0dkWlBFOWVBS0ZZc2tZSGxmS09hcWNHa0Y1WWZFazYxMkVpQ3JhampocUdDVXJjOGROallCLV9UdEloREZNb19QbW1JR01icTR4dnlfVFQyUndNYTYzT19tZjdyellfenktTk0yZjFXeFB1Z2pYdW1vTGdrN2g2dlpXWk82UkFkMVFVRw",
-          "title": "Boulos, Padilha e outros sete seguirão à frente dos mesmos ministérios no novo governo Lula",
-          "title_pt": "Boulos, Padilha e outros sete seguirão à frente dos mesmos ministérios no novo governo Lula",
-          "summary_raw": "",
-          "summary_pt": "Vários ministros atuais continuarão comandando as mesmas pastas na próxima gestão presidencial.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T19:17:05-03:00",
-          "fetched_at": "2026-12-30T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "00951daab4ff5e92",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORkIwSElJa1FvYTJjSFc3VlNnRDh3SFFFdTNQTno4NW9JcF93OWhjR3I0cGVnSzFDRjV6dDB5NHBiLW1lclR6WVpzVlh0dWJMZG1EWUVWZmcxNHg4UHBKeHowbnd4UEluV29XMUxaekpZSTlTZy1BeUwzRFNMc3hmaU1PaE9jTzA2cHVLb1FuNy1NaEtLOUdINWJNNVVMQzA2ekVSekVPQWpMb1M2bnlabk84NjJWZjBLckpXWlh6U3B1UHhtV3o3Tk9tM3FVeG5RQ1NYd2hXYmItd3M",
-          "title": "Mulheres ocuparão menos de um quarto dos postos no novo primeiro escalão de Lula; serão 10 entre 41 nomes",
-          "title_pt": "Mulheres ocuparão menos de um quarto dos postos no novo primeiro escalão de Lula; serão 10 entre 41 nomes",
-          "summary_raw": "",
-          "summary_pt": "A nova equipe ministerial contará com dez mulheres entre os 41 nomes anunciados.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2026-12-30T19:15:10-03:00",
-          "fetched_at": "2026-12-30T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": true
         }
       ]
     },
@@ -908,6 +918,40 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "18b101d6e3f4751e",
+          "url": "https://www.bloomberglinea.com.br/internacional/da-inflacao-ao-desemprego-as-principais-preocupacoes-na-america-latina-antes-de-2027",
+          "title": "Da inflação ao desemprego: as principais preocupações na América Latina antes de 2027",
+          "title_pt": "Da inflação ao desemprego: as principais preocupações na América Latina antes de 2027",
+          "summary_raw": "A inflação superou o crime e a violência e se tornou a maior preocupação mundial no fim de 2026, segundo a Ipsos; no Brasil, 54% acham que o país está no caminho errado, ante 58% na Argentina, 59% na Colômbia e 60% no México",
+          "summary_pt": "A alta de preços lidera as apreensões na região, superando a violência no fim de 2026. Índices de pessimismo econômico variam entre países sul-americanos.",
+          "source": "Bloomberg Línea Brasil",
+          "source_domain": "bloomberglinea.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-30T22:55:52-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "891ada11eacf0808",
+          "url": "https://www.bloomberglinea.com.br/mercados/de-bb-a-weg-jefferies-recomenda-20-acoes-para-investir-na-america-latina-em-2027",
+          "title": "De BB a WEG: Jefferies recomenda 20 ações para investir na América Latina em 2027",
+          "title_pt": "De BB a WEG: Jefferies recomenda 20 ações para investir na América Latina em 2027",
+          "summary_raw": "As recomendações do banco incluem empresas financeiras, de mineração, industriais e de bens de consumo, com preços-alvo e perspectivas de lucro para o próximo ano",
+          "summary_pt": "Instituição financeira divulga seleção com duas dezenas de papéis para o próximo ano. A lista contempla companhias de diversos setores econômicos.",
+          "source": "Bloomberg Línea Brasil",
+          "source_domain": "bloomberglinea.com.br",
+          "lang": "pt",
+          "section_id": "economia-investimentos",
+          "subtopic": null,
+          "published_at": "2026-12-30T22:36:12-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
           "id": "dfce30d754c311c2",
           "url": "https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026",
           "title": "As 10 ações que mais subiram no Ibovespa em 2026",
@@ -964,7 +1008,7 @@
           "title": "7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano",
           "title_pt": "7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano",
           "summary_raw": "Saúde, varejo e construção estão entre os setores que mais perderam no Ibovespa em 2026",
-          "summary_pt": "Saúde, varejo e construção estão entre os setores que mais perderam no Ibovespa em 2026",
+          "summary_pt": "Setores como saúde, varejo e construção registraram perdas expressivas no Ibovespa. Sete ações acumulam quedas superiores a 40% no ano.",
           "source": "InfoMoney",
           "source_domain": "infomoney.com.br",
           "lang": "pt",
@@ -973,7 +1017,7 @@
           "published_at": "2026-12-30T20:22:19-03:00",
           "fetched_at": "2026-12-30T21:30:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "a0b3938dd3dadabb",
@@ -981,7 +1025,7 @@
           "title": "Moody’s melhora nota da Raízen Energia, mas é mais dura que a S&P. O que isso diz a quem tem debêntures e CRAs?",
           "title_pt": "Moody’s melhora nota da Raízen Energia, mas é mais dura que a S&P. O que isso diz a quem tem debêntures e CRAs?",
           "summary_raw": "Agências reconhecem o alívio na dívida após a reestruturação, mas divergem sobre a recuperação dos resultados e o peso da venda de usinas.",
-          "summary_pt": "Agências reconhecem o alívio na dívida após a reestruturação, mas divergem sobre a recuperação dos resultados e o peso da venda de usinas.",
+          "summary_pt": "A agência elevou a avaliação da empresa após reestruturação de dívidas. No entanto, persistem divergências sobre a recuperação operacional.",
           "source": "Seu Dinheiro",
           "source_domain": "seudinheiro.com",
           "lang": "pt",
@@ -990,7 +1034,7 @@
           "published_at": "2026-12-30T20:12:54-03:00",
           "fetched_at": "2026-12-30T21:30:36-03:00",
           "boosted": true,
-          "ai_processed": false
+          "ai_processed": true
         },
         {
           "id": "d87373e397aad6b5",
@@ -1297,40 +1341,6 @@
           "fetched_at": "2026-12-30T17:30:52-03:00",
           "boosted": true,
           "ai_processed": true
-        },
-        {
-          "id": "bd0ee33e829bfb70",
-          "url": "https://www.infomoney.com.br/brasil/bndes-e-bid-estudam-mecanismo-para-ampliar-investimentos-em-projetos-ambientais",
-          "title": "BNDES e BID estudam mecanismo para ampliar investimentos em projetos ambientais",
-          "title_pt": "BNDES e BID estudam mecanismo para ampliar investimentos em projetos ambientais",
-          "summary_raw": "A parceria prevê a contratação de uma consultoria especializada para propor o modelo jurídico, institucional, financeiro e operacional do instrumento",
-          "summary_pt": "A parceria prevê a contratação de uma consultoria especializada para propor o modelo jurídico, institucional, financeiro e operacional do instrumento",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-30T16:39:37-03:00",
-          "fetched_at": "2026-12-30T17:30:52-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "6a904bb18d6ec9e4",
-          "url": "https://www.infomoney.com.br/mercados/maioria-do-fed-considerou-que-novas-altas-de-juros-seriam-apropriadas-diz-ata",
-          "title": "Maioria do Fed considerou que novas altas de juros seriam apropriadas, diz ata",
-          "title_pt": "Maioria do Fed considerou que novas altas de juros seriam apropriadas, diz ata",
-          "summary_raw": "Colegiado optou por subir juros na última reunião e sinalizou a possibilidade de mais três altas, na decisão divulgada em 9 de dezembro",
-          "summary_pt": "Colegiado optou por subir juros na última reunião e sinalizou a possibilidade de mais três altas, na decisão divulgada em 9 de dezembro",
-          "source": "InfoMoney",
-          "source_domain": "infomoney.com.br",
-          "lang": "pt",
-          "section_id": "economia-investimentos",
-          "subtopic": null,
-          "published_at": "2026-12-30T16:20:41-03:00",
-          "fetched_at": "2026-12-30T17:30:52-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -1340,6 +1350,40 @@
       "default_open": false,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "1ffeea4ee502c07a",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3d5X01uenNJMUFXblZhLTh3aVh6ajJiZUp1RXZQa0FBMFJsbV91amM3SU1CbFVwMGJ3bktKTDM5dlZ5SDlpZk03Z3ozaVR2SDZTSjFINXFxdG1UQ0VVWXhjNzd2VjdIYXA5RllXYlFCNi1rOHo0dDRScG1XeFJqWUNwX3Z5Sk9qT21xNzNZS19SeDBfak43UG1fWU02bG9lOWQ4ck1IWTFSMWszNTUxVw",
+          "title": "Inteligência artificial muda a busca por viagens e hospedagens de férias",
+          "title_pt": "Inteligência artificial muda a busca por viagens e hospedagens de férias",
+          "summary_raw": "",
+          "summary_pt": "Novas ferramentas tecnológicas transformam a maneira como turistas planejam férias, voos e hotéis. O recurso otimiza pesquisas e personaliza roteiros.",
+          "source": "Visite Brasília",
+          "source_domain": "visitebrasilia.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-30T23:18:59-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "d9fa4272aead5cd1",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTk1XaFVDeTJnV0ZiUGFtX0kzdGJOMUZLTUhvb0FRanJzemF4MXUtbjBPcUduUXpzYmtyMjlHOHNOYUI0a1RnUkxXRFl0TnZ5Y1MwVVJ0ZlVxNUhuM1FLUEdpY2N5ZW9QVFROQXI4b2VaOHd2UElwSXNOOVJvem9tWV9rUFd0T1BTay1MM2F4RUJBVTdUeVVReTl1RWNKeUgyNjRxM09sbEEtVlQ2SFAxRkg5elpYQQ",
+          "title": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon",
+          "title_pt": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon",
+          "summary_raw": "",
+          "summary_pt": "O mercado de hardware ganha um novo componente de alto desempenho fabricado na China. O modelo chega para competir com as principais marcas do setor.",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-30T23:06:00-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "fda4bdd0fcb9324b",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDR3dGN0bTFieFNmYUtVOWc1V2lKNnRLT3R5Y0YxU0NzUWJOS2lNeE5odmV4aC1takI0aXhTcEQyZDVUM1VqQ1FBQjJsQl9lZm84SmN0ejJNb2doSER2S0dCcFNza1JadHRVRVc5Q19kUFV1Tl9Gc2QweHRUejRCYXNseUFFS0huVjVNSnJqdENlYkEyeFBtaDFuNA",
@@ -1569,10 +1613,6 @@
               "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGZsN0NXcGlJNXpvNWY4UUsyc3NLcGMyd2NIYUwtR2hDZWRVZlEtTGQ5SHNrdlRCT19BczQ1OHhwbE82ODhpbEczTjBjdV9PWVRaZmpSdlEtRC0yWFdHd1NBc0JfbDlHWGx1YW5mdzRuV3hTeXpMMTl2N005Q29VcDBQUjVXNG5FcEp4Z1pIakRpemt0MmQ0aVNZbEtMc19GMXduSGM4Y21RZHhKb1pZSXU0c2FzaEpoRkFuOWM5WHBzdlNuQ2xLeDRVcUhNSHhZVk5TeW9BQQ"
             },
             {
-              "name": "Belém.com.br",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOUE3SU1CY3d0dmhZZU5NZVNlRlEyMS1KTnZtNDFEY1d2dEhlNmlFcnZ1RU43aTBuTG9rU0N0NkVZQUZabkVyNVhXNjhMY0F3aUJNWFVCNlFudXhYSm5WSUFOMDdWUFFTeDFOYUpUQUN0YjVIYzVhZ2djWGZ1bEtmdmd1VUJSRGY4Wi1URzRJTGREWjhhUTBtb3ZFOGVSWnQ0eHZwdUZpcjRSUzFfZWRFN1VyeGRsQUx4bjR1UDVKWGlzbWM"
-            },
-            {
               "name": "Rádio Paiquerê FM 98.9",
               "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM3FRWU4ydmlORGJvWk9zbmsyVFUySldocklQNHdRYWRtOEU1eXpRdEJvZno2ejhaeFFTLVJXVkJZLVJjWkk1aXNxeEFyZ3NBQ3pPb2lNejRJSlVWaE1IOEUxSzJyakVhMTRVUzhoelpoY0FhRUZUWXlDOExoZkxDNjRXbGFfbzhHY1VVaUNYcEgtQldHc1dJUTNuVGRNb0g5RVZTaWdfb0xLbmxMWllSWXplNW02Um84Mk82OGt3"
             }
@@ -1596,6 +1636,23 @@
           "ai_processed": false
         },
         {
+          "id": "9788ffc848951a86",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVDEzbnBTa09FUk1EcC1id2dlOWhZUC05dHhLdzdJNGlKVmhYQTVWT2kwZU44YjVhMWpGZUQtN2hpSVN0WVdCNW5qVkpnMVNKTlNFdmVuUUhRalhzRWdqT0E2NmlHY2FxNDZuWEVqaTZpWFd0Q0owQWFSNWJ1dTZlQ1pYaFNqcmFXMFZhTFBpaVl5SVd4UUxzNjJTWFNDZmFNWGgtazNYNFZWWnJGT3F1SDdoUjl0UExUbEJ5aVJPaV8tZy1TZUZ6ZG1qdlVaLTNLT19EYXVXRVVtaF8tUVY5SjBlaG1MZjlYaUNka1ZlTXNyTVg4empFQjNhd3NZLW9lNDNpSGZGRGM3Tldx",
+          "title": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+          "title_pt": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+          "summary_raw": "",
+          "summary_pt": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+          "source": "Governo Federal",
+          "source_domain": "gov.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-30T17:55:50-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
+        {
           "id": "7589ff5fd926a05d",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZnlwM1hBTjdKS0hpQ2dFUExPRndMNnZvNzVqbEZ6VmtweUphWENkU2k3RWVZcnBhdE12anpVZlVZVUJLRkw1MHNQZjJVSFVVQjU0VlV5Rnp3NnF2cEVwYXQwd0dIUDBiREJRUFdUTUJIaEhoTnpXTWd1RllFSkFIZ1FwbHhsekhVcjluQkFzR25FbjJFR2NaWnZFeS1jc1lCQ2ZJODRySGpMWGJfcnlPV2ZGd0VURUxEYVlleWhCbjNseDYzUXZjOHdCS1cyRmtiZXhkaFB5RQ",
           "title": "Sobrinho de Michael Jackson rebate críticas sobre uso de inteligência artificial em cinebiografia",
@@ -1610,6 +1667,23 @@
           "published_at": "2026-12-30T17:29:32-03:00",
           "fetched_at": "2026-12-30T19:30:36-03:00",
           "boosted": true,
+          "ai_processed": false
+        },
+        {
+          "id": "67e0f2c1332fc74d",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVXZwcUVDb0pTWFVhQ0NBVUY4V1F4WkVsRm42aHZaaF9FS0V6R19JZnZEaEFmX21ZY3dQRHowQmQ4VzVISGhsSmcxc0tobUQzeXM4NDhSY1JVR1YxMTJIa1ZfVm5GR0lrZGc5Zmo1d3FIVmJxaDBpWkNrLTlpQzUtWlBKMF9MdTlVRlJHTV9ELVROWXJOWFBjdWU0T1paa1kzWGd2MVZZbUpjdGIwSDBFY011UG9PQW5p",
+          "title": "IA: estamos criando uma ferramenta ou entregando o controle da humanidade?",
+          "title_pt": "IA: estamos criando uma ferramenta ou entregando o controle da humanidade?",
+          "summary_raw": "",
+          "summary_pt": "IA: estamos criando uma ferramenta ou entregando o controle da humanidade?",
+          "source": "Carta de Notícias",
+          "source_domain": "cartadenoticias.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-30T17:25:38-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
           "ai_processed": false
         },
         {
@@ -1634,14 +1708,31 @@
               "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQTBoODd2Qkhpc1ZFRFNwX1luSU9idnNiaXdZdDQ1QmJGNmw1VzRyUFg5dFVaaVFaWDBrT2F1WS1WVnVobW5tSmJST0pmZEFIOHV0U2VVV0pjSUtqSXhvZkpHWklaZVVBMTRfbEZINlB5WU9VR2RfdE10M1QyNDRBWWtyamRGZ25KYXJnQ0VySUsydXg4dFhKLVdfcHhpTVVyMW9WdUt0X09PN1YzWFZTVHZxUnhuRmM4ZDVja2dTc0xwWHRwdnBfaDNBVnItV0F5b1VRb1IwY09hRWFuRlJMT2xROTJMVFlmbURPSVIwa3Z1TGNjMjBidTVBNldJQWg2SUJN"
             },
             {
-              "name": "www.gov.br",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPellCTjVNR1kzSTI4aC0zSXoyaDVUS3lUVmpOMHkwbklYV05NVkRqMDJQWGVlblR3b28xT3c3bGU3ME5XOFdWN2JwVTZtYWc4MWxpdmFiRm5fblNUZk9OZl9SMUZzSnhuV2liMTU0YzcxUHhLYUh5MVVweUstS3UzZzlvYVNzX25IdFNyZ3dOX2tXU2F4dUhKSUVyU284RWtNM2pvczJtR1NnNy1haWJmaWNVTEQ2WDJRNHBadmVXZjVuUjFfamJnTjRuZnNqbzBVRk85a0NEbVAzUmtsU0sxTUR6SFU"
-            },
-            {
               "name": "A Tribuna",
               "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX1hucVZMQkZ1dWoxOVp3MEFxdmFteDRNZFBLVTAweFp1cFdyc19sZjMxaF9QcFp1LXNaUXdyU2lfT3BOVWwteVppWmdhY1NpbDVIRWpvUkFsNUpuMFpuNDV4bWloRHFybFEwRTByUWdUeEoxQzNCSTBFYkNjRUo5MWRZNjFaNjRnMmpRaE9PVFF2OUtsWGtFT2xkYVc2Y1ZxYUoxalFTTTRBRThsRGdpNVJseEczZDIweU9UUnRpcGxFWC0zNUhkbk1nX2VZaWRxSzlSZFRVb1NzTUJyQW80dXk1b1N3bUNC"
+            },
+            {
+              "name": "www.gov.br",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPellCTjVNR1kzSTI4aC0zSXoyaDVUS3lUVmpOMHkwbklYV05NVkRqMDJQWGVlblR3b28xT3c3bGU3ME5XOFdWN2JwVTZtYWc4MWxpdmFiRm5fblNUZk9OZl9SMUZzSnhuV2liMTU0YzcxUHhLYUh5MVVweUstS3UzZzlvYVNzX25IdFNyZ3dOX2tXU2F4dUhKSUVyU284RWtNM2pvczJtR1NnNy1haWJmaWNVTEQ2WDJRNHBadmVXZjVuUjFfamJnTjRuZnNqbzBVRk85a0NEbVAzUmtsU0sxTUR6SFU"
             }
           ]
+        },
+        {
+          "id": "0a59de73064a221d",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRUJpbWJoa2lzN1E4bGZSUU5UN3o0bklOUE1JNGFsMjBuTVllVkszQjFTN1lRcEVrOC1qVmpPNnpyQUZkcnZFTnpQSmRvSzU2WUctQVptaVg4LV8yOFRYd3pGMHZEY0ZZS1U4Z3VTX3IxSGc1VTRWSW9rWjJ2MVQ2RWFJbmV1Q2s3MVJFRG9qNzRlbEpxNElMMW16OG4waVZxUHlpOWVmYjcyaEZoYnFqSDRSbw",
+          "title": "Provas para Download",
+          "title_pt": "Provas para Download",
+          "summary_raw": "",
+          "summary_pt": "Provas para Download",
+          "source": "PCI Concursos",
+          "source_domain": "pciconcursos.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-30T17:15:58-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": false
         },
         {
           "id": "a3316d7b2a985aa4",
@@ -1678,6 +1769,23 @@
           "ai_processed": true
         },
         {
+          "id": "51483aaf58672315",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTJ2ajYwMzRZX20zSk1HX0dwZFU5enBYaXlFalRZRzB3ZkRiS1NmWlMzdVZmSUNWZS0zV0tIY0RDaG5NOVRYQVVEOEhDajNVaDlneEJPd3dmTDR0NkdYcy1FU2lFYXlxbmE3b29jR21SRlkxZkpva3lQRENsQVZwWjRnLVg1dTZ6ZC1kdWRQV1Y",
+          "title": "Especialização gratuita da UNIFAP tem 112 vagas em Inclusão e IA",
+          "title_pt": "Especialização gratuita da UNIFAP tem 112 vagas em Inclusão e IA",
+          "summary_raw": "",
+          "summary_pt": "Especialização gratuita da UNIFAP tem 112 vagas em Inclusão e IA",
+          "source": "PEBSP",
+          "source_domain": "pebsp.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2026-12-30T17:04:50-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
           "id": "e35e6f906fe44e00",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMkdvaUlDOTRPUkh5R1ZrS0NoN2lRVWdrTTJ6QmxkZlpqRGtuZmxYWjJlUTVPM1pDdm13aGFKT25qYy1mNFlyNW5leTh6UGZrZnY1X1lKNm4zNU9lLUpUMldWY2RwVjFxaU92UURlWW1jQWtUc1lmZFFMR2JxMnhoYW5wTWRsU3l0ajdiN2tUdV9MRnFIRGNJ",
           "title": "Quais carros Peugeot e Citroën vão lançar no Brasil em 2027?",
@@ -1710,142 +1818,6 @@
           "fetched_at": "2026-12-30T17:30:52-03:00",
           "boosted": false,
           "ai_processed": true
-        },
-        {
-          "id": "7aedce8ba6a19bad",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeElJRDR2RUcxd0x2d29CbC1nTzFVaUF4eWs5QnlJcDI0d2tBN3EyQ3dQNWcybjZWbkNBbWhOai1rSk5kUUR2NHNxUXlRWEJLSUFIYjJUVTNOTmZFd2FSbWdEMnY2RHNmTFNLLXBlVl9RVnhQdW1qTlFBSnZhdUh0NG5LVFNKMlVyaWk2OS1FbVlGeGRHeDJ3bmJHMjdGOFM4Mi0zLXo2Z0x1OWc3LWNtYW1lV3NzRmJFbG5CRV90b0xhRnRYMFYw",
-          "title": "UFG investe R$ 17,5 milhões em supercomputação e amplia capacidade de inteligência artificial",
-          "title_pt": "UFG investe R$ 17,5 milhões em supercomputação e amplia capacidade de inteligência artificial",
-          "summary_raw": "",
-          "summary_pt": "UFG investe R$ 17,5 milhões em supercomputação e amplia capacidade de inteligência artificial",
-          "source": "Diário de Goiás",
-          "source_domain": "diariodegoias.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-30T17:00:00-03:00",
-          "fetched_at": "2026-12-30T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "RCWTV",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLUxSRE9YWThPWUppd2Z5N2t2RGNtUmF5ZEllc0x5RXYtQ2drbnNIaUtoQktENENKZ2RVMjFsb1B1bzV6bm9OZlduZ19ybHNQeXhSOWN2eVMxclFPVjhQYVN4M1paYmlDQWEweXhIQzl5RnBRNHphcWQ1WUJoRHIxRmN1aFVEdm1hdW9wNEVERm5sQlZrNW9TdTN1RldfQ0VrX201QkVLWQ"
-            }
-          ]
-        },
-        {
-          "id": "21d8f29e68142a29",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeVZucUQzSHRRM0UzaW5Sd213OVF5WVFhN2ZCcW5PVkx6V0x6TDdnbmprQWEwczl0Z1ltb1BjcVVXbHctUHlaaDQwajZ3YlZpYXFsNWRHSC1tU3pwU0ZIalFSQ0xRZnBlM1hFVWEtNEVKc09kVmIwcTUtZFItTjRNMlZRVWlmYmdNRk5xNWhQbU1jbVFnVFYxOVh2YkpETWZUTms4N2tlaFRFR0o5bExlU2k1dl9qU01yWDFySWVKdzhyamxIcDdNeGFuUGRhY2Q1aUNhVkpqOHNLTWdvQXRhenQzOEI3SFo0Qk9OeVplTVdiS2o1TXBvUVFOdlJTaWfSAY4CQVVfeXFMTlJlSU11M21UWFd2eWtHVVZRVUludjdVLTNMQUdkb3B4Y3ZMSHJiNkgzY2Y0VG1DcnhZbk5RWUVqR3Q2NTB3cnB5OVRzSVRMMWoxc04zOVFWejdQd2NhVGtwQXhCXzQzejBZdW1EaS0wTTdTUGM3NTF6LWpqd2Iydi1Rb2FLREVUWHhTQ19SVjd0S2lqOHRnMlMzMVg0WVluZE1LbVVlYnQ4VjVhb3JXajJuSlVtSW1mOTRJLXBWMlc5OGlld0xoazFERWNKMk1lYnE4S3JCQkZ5MndLNjlvQ1JPZUNFVjEzRnVUeGFpV242R01qaDMyUmtfY0lUWkJsM05remNpeGh2QUh0SjhR",
-          "title": "Cursos de IA para 2027: o que aprender primeiro para usar a inteligência artificial no trabalho",
-          "title_pt": "Cursos de IA para 2027: o que aprender primeiro para usar a inteligência artificial no trabalho",
-          "summary_raw": "",
-          "summary_pt": "Cursos de IA para 2027: o que aprender primeiro para usar a inteligência artificial no trabalho",
-          "source": "O GLOBO",
-          "source_domain": "oglobo.globo.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-30T16:55:08-03:00",
-          "fetched_at": "2026-12-30T19:30:36-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Espaço do Povo",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMWFYa01wVGRabEdWVjZIdEE2SVBjUy1iSUoxS3BsWjZ1c2ZCUWVSdmQyMl9scXM3U25DSlV5dXlFcEJrN2tJQTc1aG01UVZaREx0V3Jva19XRG5oZ3VULUtfZWxNblk3ckJLbW9oRTViSE44SUFiak42cjRGUGpSa3FlNmNrRXBFT0E4Q0ZFSUlQdlV3THhtOUotQ3EzUnhFRUpJN2hqVDlvS0NkN1BZQWxuQ1pLVkhMMkR2Z3NvTno1YmVzdUtRQWM4SVIxd2hZ"
-            },
-            {
-              "name": "Catve",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEJOdEItY2RYRkRIaVI2a0FfTFFKVVFZTmRvbUFfVXBkYlBVeDlyeHd4dTF4WWtUaTBObmVGcXc2WVVJbWRIVDFhbVF0TWNLbDJLU0dDbzhkdjdNQnM3Zlo5UHBncGU0VlZlbDV5WnJBSGgxdzI1QmZEOHItQjVjNTBkUVhKcnZocmgxY0pxMFd4T1VncEFJLXVqdy05QQ"
-            },
-            {
-              "name": "iMasters",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qVkYzTGR4WVkyeW9RVTY4cHhvUGtDeFNNQkR0X0hTbGI2bWE2MTJCRUFxb29pb2kxRWl2ZFZoYnBUMlUwWjRrWXNZLU5sVHBUcGc"
-            }
-          ]
-        },
-        {
-          "id": "4588ac5745f906d8",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjVnM0tLcUhZaXRxWEU4ZmlIMEVaUENwcGx1bXRXZFU1UmN4XzRGVlNXcDUtNW84OTk2Rk1tblBaRkZtWk4xeFZyQ09wZGZKN2RObVVWSHVoQkc3elp1NEFWcnBLcjkxX1cwSURMY0JhaHVGY2gzOWluUnlIM1BFN05nSVQwTTIwdi1FS3R1TTcxVEtNZTA5Z0tSV19jcTFyNzVFYy1nVWd6UnNWMWpqRWpfaVJLamRZ",
-          "title": "FC Partners aponta recorde de fusões e aquisições em cibersegurança com 336 transações",
-          "title_pt": "FC Partners aponta recorde de fusões e aquisições em cibersegurança com 336 transações",
-          "summary_raw": "",
-          "summary_pt": "FC Partners aponta recorde de fusões e aquisições em cibersegurança com 336 transações",
-          "source": "Brasil Inovador",
-          "source_domain": "brasilinovador.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-30T16:45:09-03:00",
-          "fetched_at": "2026-12-30T17:30:52-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "cc5a351f39e8510e",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlNsVHdfYzBUWmVTMjUxYTR4cS1lOUUtRlpWU0FaR1VyZVU5Ti0zSE1kMGVqQUZKVUdWXzV6eFRaWVQ2VVVFRTFUWUR3QnRkV09jS3doT2M0cU5sNkZLM2JQeHNDeldwNGFFTENNNDVVSV9XYldaSVd1YmJNcmZxQ0pIR09GQl9JMTlOb2dRVlk4eC0wY3Iydw",
-          "title": "Portugal concorre a gigafábrica de Inteligência Artificial",
-          "title_pt": "Portugal concorre a gigafábrica de Inteligência Artificial",
-          "summary_raw": "",
-          "summary_pt": "Portugal concorre a gigafábrica de Inteligência Artificial",
-          "source": "Euronews.com",
-          "source_domain": "pt.euronews.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-30T16:40:31-03:00",
-          "fetched_at": "2026-12-30T17:30:52-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Portal VV8",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbDFNei1rRXpMVmhYSEJyS21YZDREZ3JIZDhxbDVpVHNmNXpvUE9NckpaQUZ1WXU5U2xrU2E3RW5PTzJOX1Q5amY2SE1yOTRCMVYzd2lya09INGI1V2hDYjVLLVZrenNHVnJ0N0J5RFlIT2E2MWc3cV9ycmI5YldKOVNadDFmY0tiSHgzdFRyVUlQQWZYY2JoTURucVR4a2FycEZtT2gtSkpnLThWdk5UcUhSUHUzanl1Y191dkNtNjRuTmdLV2dPWmE0dw"
-            },
-            {
-              "name": "aRede",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeXFtWHZha1FpeTVQc2pVanZSTkQxMGoyR1hab3BkaWVmeTk0YkZ0TjBXZHlBSU4xMUp0aFhUaDFWQXBfVklnaER6cmJOd0dYMGJudm9aV0FHQUE4VEVqTFBNakNLWk9RdE1FOHc0SDlJYTdNX3Y1MDAyV1JpV1pPVllqZ3dwdW5DbFJGdEswcVhyMVF0T2J6bkxMLTFIR0l1V3F3Zl9vWHVlUk5IZlVlbExlM0JZckhtTllZ0gHDAUFVX3lxTFBFaU5WYkllZ0JDOURFeFZtcy1POVBUeFJfaWEzN2g3cDhnRFA4cmFPemVvRHNjQmhTdWNQTldKcm1jMktvUzNLb1ZCVlVReVlYOEJRRDhRYkdaZmh2RTRjUUlfLVVZV1RROVVpcWNLR3hVWThWNW5Pb3JsRGl2bHd1ZEhWNE1DWDlKTWJzUTBEdlYzam5QeEJZdXNCUk5jRUYtR1l1WnFoRnB2X2ROcTZWTGhNZl9Sd3VrZFJ2NXdnZFZDTQ"
-            },
-            {
-              "name": "Jornal O Sul",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZjFVN2l0WEZNMHBqYmtpVENPWjRGZnhtRXVBRHJ0cGtzSV9sVEJvM19hc2NsZWpCaHhocklvZm5veE14emxtaWN4QVM2Sjh2OXR3ZFhON1FfSThtVW1vRXBMQU01SFp1V2s0UjlLVDJVX2lCTUQ2dmtjd2gtaXQ4VTFFN1hOaUVJX0pCeG9DQXRzU1YtbDVTXzhTLXV1d1VhVkHSAacBQVVfeXFMTVR6Nm5KR0R5bjAyWGxYNWc3ZFJVZkRydVNsX242OGZnVEJKZzVRMm1mZEMwYndQQVc3UjNOYWFLT1ViSzY0UVRiZVlOUXVGbVVVR0dQVU1XcnFMRzJJWWExano4aFg1anRuRGJ0OUczNU9ob3B0d0JyY3Z5aVZPT19YNTlZYm1vLXlTVDVxeW5UZXFCcEJRS1ZJREoyeGVEYVhzc1ZxX3c"
-            }
-          ]
-        },
-        {
-          "id": "a0716f5a13b8929c",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLV9pOGN4VVBiQy1BSlRZUVNIM3E1VmhCUktXTWJ0VzdRM083aTZjOXlBR0dJdDI5VjFDSVRQVmxWb0ZWaVcwMUtibjN2X0UxRk5HaW9zSElBNEJJbUdrVFV2eV9zWWY3SzNKQjdvREYzUkx2SmstRjdWalcxRWVyaU9fVTNmclV1eURVUjZkZ09rZzBQelJETVQ4UnFVRjFxLWw2ZWtEWQ",
-          "title": "Bancos da Europa e da Ásia reforçam defesas cibernéticas após onda de ataques impulsionados por IA que interrompeu serviços",
-          "title_pt": "Bancos da Europa e da Ásia reforçam defesas cibernéticas após onda de ataques impulsionados por IA que interrompeu serviços",
-          "summary_raw": "",
-          "summary_pt": "Bancos da Europa e da Ásia reforçam defesas cibernéticas após onda de ataques impulsionados por IA que interrompeu serviços",
-          "source": "CEO Economy",
-          "source_domain": "ceoeconomy.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-30T16:26:55-03:00",
-          "fetched_at": "2026-12-30T19:30:36-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "7f0b4bad23618463",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUpMc21sZlRmMy1hbDUyVS1jU0lUQ2FRWGFZYnhUT3JYYVlOQURNTkxJcTdYNFJkMjlYRmhLWDBuVkRGMHVmVFR6a1Nmb2dLdmoyVGFRTHh3Q05CbEF6cTdpTng3RkJvUkx3WUozWi16dmpjdnZvZms4Y0RuNGkxOWU1OGV5QmptcU16dkZRTXhxQQ",
-          "title": "Musk revela acordo de longo prazo entre Tesla e Anthropic após disputa sobre dados",
-          "title_pt": "Musk revela acordo de longo prazo entre Tesla e Anthropic após disputa sobre dados",
-          "summary_raw": "",
-          "summary_pt": "Musk revela acordo de longo prazo entre Tesla e Anthropic após disputa sobre dados",
-          "source": "Unite.AI",
-          "source_domain": "unite.ai",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2026-12-30T16:21:01-03:00",
-          "fetched_at": "2026-12-30T17:30:52-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -1855,6 +1827,23 @@
       "default_open": false,
       "retention_hours": 72,
       "items": [
+        {
+          "id": "91a7c0e0ed0712ed",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHREdVFoRHlYRE5NVG0yQ0R5SnhCT25xeXZHQ204VlNqcWRSRUtpbTRsSWZBSE56elI3d0hoUjFJVnRFQ1Bvdk8yNS1aN0FfdWdtQ21EVkctaVhNOEtFb3pQaXJFM09qTTFOYmFCSXVERGxZd3o1QUlyeE9WOW5wdXUtUUkwTmF6YzRsaEFKNFVSWW12d3BubVYzOEpuRXlEdGVucVFEamlrMFFYeDRSbQ",
+          "title": "Astrônomos detectam ondas de rádio emitidas por exoplaneta pela primeira vez",
+          "title_pt": "Astrônomos detectam ondas de rádio emitidas por exoplaneta pela primeira vez",
+          "summary_raw": "",
+          "summary_pt": "Pesquisadores registraram pela primeira vez ondas de rádio vindas de um planeta fora do sistema solar.",
+          "source": "VEJA",
+          "source_domain": "veja.abril.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2026-12-30T22:25:49-03:00",
+          "fetched_at": "2026-12-30T17:30:52-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "ddad63ec8108b5cb",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM2UyRXcwWUxzNUk4SFNGWkp6ckg0Umt1eDEtZWZxc2RXM1BLZHJnbHI5OFBueXFuOG9sbVB4bGxhNllzSHUwXzJDWTBUM3FMcFM5YjAwcUxTMzlWZGtFRGUzeWRrWlQ2Vmhmc25vdloyNDlSZkxHeHQ3X19kSWUwMDRySzlkT0w4",
@@ -1873,35 +1862,18 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "VEJA",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUUQ5NTFDNmpqOTlwREUwcXZWVjFIbktvaUw2RklfbktzaTFCMy1hWHVoR0JhWUdxSS1UUS00bFA0RlJTeUxtZko5OHd4OVF2Zk9pOXRnYUNFcE9YQ3J3akhjTnhoRnBiQjMzRjE0cm14VnFXZHRCeEMxbjVWNEV4OHAtdk52M1RqY3ZwZk5kUzVIWFdVRDd3bnU1SWYwbXNiUTlRWWJfVlExaUFi"
-            },
-            {
               "name": "Poder360",
               "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUNPR3Uzb1l4MERSSHc3THRYVWZhSWJhZFJ4N1c3enA0anZIWFUwUjEza0RlQXE1TzRWN1hsSVZhRk9VNGRmQTc1anpPdWVVMTBRbWcyaURuM1Z1MkIxNlJYejJlX0I1R1Jia0NZei1vbHBJMnFRUC1NYmZ2bHFhRWZoS3hXM2pvbmQ0Rm1RaXRHdjlYWFVVOXRVVQ"
+            },
+            {
+              "name": "VEJA",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUUQ5NTFDNmpqOTlwREUwcXZWVjFIbktvaUw2RklfbktzaTFCMy1hWHVoR0JhWUdxSS1UUS00bFA0RlJTeUxtZko5OHd4OVF2Zk9pOXRnYUNFcE9YQ3J3akhjTnhoRnBiQjMzRjE0cm14VnFXZHRCeEMxbjVWNEV4OHAtdk52M1RqY3ZwZk5kUzVIWFdVRDd3bnU1SWYwbXNiUTlRWWJfVlExaUFi"
             },
             {
               "name": "Valor Econômico",
               "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmxJOUVlbm5kaHJqWlJhaHRTXzBDNDIzZ0U0MGVIRTVBZk9nWVU1VDgtWHdaSzltY0hiVUtIbFNPYjFhb1pWSm0xMFc3N1gzMHRSTU8yR2JXZGRPV1g1NXB5OTVtcjNZdzRhM1hjNl9ucUZHN2ZMY0FiTGd0aE9VR0c4ZXhQRTBlVDJVaVFaYjNxZ3BGdFlVeUxtTE44MUNxSE9QT09fRDBUcWptTFdjZnNoY1BIeGlhNTZLd2d5SkJiVXNQcUkxNWFvVkl1d1EyWHdZWDA4dEVsVS16VE5zSGZPLXB1UdIB9AFBVV95cUxPVlRteFY3enpwU1NtQlVJdm83ZEpHUEdsTjNQVXZvbWl3emc1T3ZfWVRzbnVmVmZPN19heG81SmlCdTEtSnpRdkl2TUlHclR1dGhVZkxsVTRKZl9DY3BrU2J2WVJwUWFGbmVzaHZYdXp1R1BWZ0t3VjJaS21mb29DSUY0VlBwcWQ0cW9Ndk5VeHc3LTUxbGpYRkFPLXhvZXJlVXAtYkF1bzh0OGtlb1NGZldNNEdxdGtFLTVhYVhubVJXYTk3S2xnZ0JtMzV1N29QVG1hbVVvdVlESVliUHVKN1pDeWlMUFF4d3hiQmRQbjNJMlBL"
             }
           ]
-        },
-        {
-          "id": "91a7c0e0ed0712ed",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHREdVFoRHlYRE5NVG0yQ0R5SnhCT25xeXZHQ204VlNqcWRSRUtpbTRsSWZBSE56elI3d0hoUjFJVnRFQ1Bvdk8yNS1aN0FfdWdtQ21EVkctaVhNOEtFb3pQaXJFM09qTTFOYmFCSXVERGxZd3o1QUlyeE9WOW5wdXUtUUkwTmF6YzRsaEFKNFVSWW12d3BubVYzOEpuRXlEdGVucVFEamlrMFFYeDRSbQ",
-          "title": "Astrônomos detectam ondas de rádio emitidas por exoplaneta pela primeira vez",
-          "title_pt": "Astrônomos detectam ondas de rádio emitidas por exoplaneta pela primeira vez",
-          "summary_raw": "",
-          "summary_pt": "Pesquisadores registraram pela primeira vez ondas de rádio vindas de um planeta fora do sistema solar.",
-          "source": "VEJA",
-          "source_domain": "veja.abril.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2026-12-30T20:55:49-03:00",
-          "fetched_at": "2026-12-30T17:30:52-03:00",
-          "boosted": false,
-          "ai_processed": true
         },
         {
           "id": "d5cc82e119aeaf53",
@@ -2347,6 +2319,60 @@
       "retention_hours": 168,
       "items": [
         {
+          "id": "8c4a85c9265ee0f1",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3pMLTdGY2hpSXZhSVhlaTlLYzJCd2ZfQ2pKcjBiek9PYmFSX2R5OUdLd1VHMDBJMDhiQ0otWUZTT1pwdDlGMEhTTzFXVmhydnlYV0x6NHBnOFhGd2JZSDdRRVFhYmt5WWl3aDRsSzNuOE1GUl9UMThRdzlFRzIzOGJDMTFOak9kTTdBLUZCMm8zeHE2dG1JWGJ6bmFBRkg2QnhpLU8xLUduU0M5",
+          "title": "Suspeito de integrar a 'gangue do Rolex' morre em operação policial",
+          "title_pt": "Suspeito de integrar a 'gangue do Rolex' morre em operação policial",
+          "summary_raw": "",
+          "summary_pt": "Suspeito de integrar a 'gangue do Rolex' morre em operação policial",
+          "source": "O Liberal",
+          "source_domain": "oliberal.com",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Relojoaria",
+          "published_at": "2026-12-30T19:46:44-03:00",
+          "fetched_at": "2026-12-30T15:30:37-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "RomaNews.com.br",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVnNtZi00eUprR3V6Vk5ZQzRZZVJfMjNvS0ctSDlydmc2cVY2amEwUG1nTGt2YmRxODliZG1SNHNFWUREUnRSVmM2a1JELTFJTXA5bXd3M3hHZEFsYW1CalpVX19yYWdZVE01RlFJOEp1OXpOd2p1VnJIV1pfYmhfZ1BtMXpXbzJJdDNnZGU3VG83UzJpV29UcHBPVXRIcF9YT1gtS1N0dDZIM2hXMDZYM3Bqa2hoUUJ1LW1mdEVobGxCR2ZBSXlORk81N09ZQ0JM"
+            }
+          ]
+        },
+        {
+          "id": "1eee73671c85214f",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQXh0TVhraU1XajdiczdBbUdHY2NITnQ4aHpFUU53ZVVzbkhUZGRibjNuV1NfYk9wWUR2YU5OcE1oZm1MRlJEWWh1STQwRzc0cTRxMHpGSzR0dFUyNmdqRVhaTTVTeWVaS2lhZ1czZXB2ajVVZ1pybm5IZ3hiRWE0TS1na1FCUFFnTDBHcVpZbGk2WFVWdTVUbVI0NllJckZEUlNOaWNqaVQwUDQ",
+          "title": "PF apreende 78 relógios de luxo e bloqueia R$ 29 milhões de ex-consultor do TCE-MT",
+          "title_pt": "PF apreende 78 relógios de luxo e bloqueia R$ 29 milhões de ex-consultor do TCE-MT",
+          "summary_raw": "",
+          "summary_pt": "PF apreende 78 relógios de luxo e bloqueia R$ 29 milhões de ex-consultor do TCE-MT",
+          "source": "Midiamax",
+          "source_domain": "midiamax.com.br",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Relojoaria",
+          "published_at": "2026-12-30T16:22:00-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
+          "boosted": false,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Estadão",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLWtSTlhQMDJVb3lDYXR3RUJxV3k5NTVZR3B2bGZxaGxUMlpBMUhCclkyNWVPWUlHblIyLTFlRnVHVC1iUEwycFpLR2FkeWVVbUNyd0hfSGlxTGZpZ3NEMEdYRXRCNVlsSUpJV3JpQ0ZNN0UxNXdpcE4zaVNsbnpvcEE3YWNYV1J4WGo1cS10NnRpeHRXZEJXaWpWdmE4TnpkcmNDT3NpLVNsYVFRWXVtdjdIclZlVGNaNXJxNU15aTd5VW9CY3psRjVpRnZPQ1RVWGxiaGdhQnZkcmVtSFpzLWZoTHFTN2M0Z2Rr0gHwAUFVX3lxTE9wMkNLTmRiWG9UaEZ4MWJlWk91QTlHZlhLaVVFNHhCa3M1bkVXclFxUnFsLVYwWnNkUGtlcnRWZjlKS0JtdHdrMlREc3hHZDlYb3BrdTZwVTIxZU81UnRmM2l5NWpJUzB0QVlfeWcwMXh4RlFlS0p4X29JX0ZiMk1NTmk5ZjNCbkl6ZlN5ZDBvUkhSa0JpdzRXeUVqN1FWZU1pMm03RnV1ell2b01KSFBXcjJDVm5ncl8wdVhYWTBvblJVTDNpNWk2SUhzSDFheXBDS1lxeFN5NkpydjRxSTV3b0w4WEtMVjJHS1RhZlNwWQ"
+            },
+            {
+              "name": "Repórter MT",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUWxsRzQtREVIakRDbTBvZ3hSdmlObjl5eTMwODdrTk92b1AxcDdEQTEwR0o2WEN3NGFIYnN4bUlfall0TzFldHBwMl9fYnI2UEh4T0xqRzBXX0pkYkd4dy1UTld2Y0RhNlI4SGNLTmJobnRmWTdGdElwZ3hXUUl0RWhud0paVmd4ZWFHS2xXUmM0OEh2cU13ZHIyZFdjVEZHRUlUQk9VeW1JRHd5dmFMTllwcGxnNUdDMTFhdlF2SEdqZzQ"
+            },
+            {
+              "name": "Olhar Direto",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZ1ZnaU1aeXFMZzlMZnA4a29BQmFzRmtCbGh1OWVwRDhZOTdnaDV3Q1JOb1l4OTNEaVl4dFIwQzBIU1FNcFdmM0s3TU5XcXNFRGgyc1BXVV9EdkV3cGZrLVRPcTRQR0NGbmRpa0xieEJSY2lPdmlhRElWeVcyTXUtTUVOdTlKSVgtanZQRnE2T3pkX0hkWGVSVjFZUWNlenVrNVE3WDVFT2pvd3FQVkh2Rm5rRUtrVTdkTWp4WEJjcFZCdWFUQ21hMUJWMVdwVi1UclZqYWRFYUdCcVFlY0U1Z3V5eVdZZU1OMzRaZ0NIWndwemc"
+            }
+          ]
+        },
+        {
           "id": "9d8f2ed9ac10fe87",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVFnUG9qSWZzdFBWVUVWc1kzZDhDOUJxN1VIdjJjOWplZVNCbTg1eDllQ1NmR2t0MnlzVGRjZXIxYzQxcWxvWHJ4b1paV1JnSjhESHVUS3NVQ2RBcWRYZmJQMk1tNWpFMFhTYUVuRzNrRWIzblVNNnJhTXF0Y0EwczdsVXlZNnRVZkJUdlREUmQyR2lrWldmNlVSWndwMk1ib0JPOUFRc3BUV092dGFIdVlB",
           "title": "Relógio SEIKO SUR558 Quartzo com Mostrador Branco Bicolor",
@@ -2364,25 +2390,25 @@
           "ai_processed": false
         },
         {
-          "id": "8c4a85c9265ee0f1",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3pMLTdGY2hpSXZhSVhlaTlLYzJCd2ZfQ2pKcjBiek9PYmFSX2R5OUdLd1VHMDBJMDhiQ0otWUZTT1pwdDlGMEhTTzFXVmhydnlYV0x6NHBnOFhGd2JZSDdRRVFhYmt5WWl3aDRsSzNuOE1GUl9UMThRdzlFRzIzOGJDMTFOak9kTTdBLUZCMm8zeHE2dG1JWGJ6bmFBRkg2QnhpLU8xLUduU0M5",
-          "title": "Suspeito de integrar a 'gangue do Rolex' morre em operação policial",
-          "title_pt": "Suspeito de integrar a 'gangue do Rolex' morre em operação policial",
+          "id": "5a93fca919bf5f87",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTnRoS1BOdFJEM0VLS2M2QS00Z1RJaEQ0REZEWjBtbFhWZDZNNUxWOWxDSDc3d1ZjajRuYTFraG1ZN19FOHUtRm4xU2VDVzdWVHc3S1BZVVlNM1o2bDBWMFhoZUZVUXNoQjFjWWtCRzRqak1SRmtiSFNrM1dQM1F4UENSblVLVGtSRVlrM3BJai05eUlpNVduY3R1SF93NjQ0eHJvZ1gzSk1WSDBuamJGZHlOQWhkb0Fkbmlvbzk3cFM5ajd4WHJMZWJRdmFjTlAzRzRSMHN6SUZ6dnppOFhtNkF3",
+          "title": "Rolex mostrado nas redes era o alvo do crime que matou policial aposentado em Ourinhos",
+          "title_pt": "Rolex mostrado nas redes era o alvo do crime que matou policial aposentado em Ourinhos",
           "summary_raw": "",
-          "summary_pt": "Suspeito de integrar a 'gangue do Rolex' morre em operação policial",
-          "source": "O Liberal",
-          "source_domain": "oliberal.com",
+          "summary_pt": "Rolex mostrado nas redes era o alvo do crime que matou policial aposentado em Ourinhos",
+          "source": "Portal da Cidade - Jacarezinho / PR",
+          "source_domain": "jacarezinho.portaldacidade.com",
           "lang": "pt",
           "section_id": "nichos",
           "subtopic": "Relojoaria",
-          "published_at": "2026-12-30T14:12:26-03:00",
-          "fetched_at": "2026-12-30T15:30:37-03:00",
+          "published_at": "2026-12-30T14:28:00-03:00",
+          "fetched_at": "2026-12-30T23:30:35-03:00",
           "boosted": true,
           "ai_processed": false,
           "related_sources": [
             {
-              "name": "RomaNews.com.br",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVnNtZi00eUprR3V6Vk5ZQzRZZVJfMjNvS0ctSDlydmc2cVY2amEwUG1nTGt2YmRxODliZG1SNHNFWUREUnRSVmM2a1JELTFJTXA5bXd3M3hHZEFsYW1CalpVX19yYWdZVE01RlFJOEp1OXpOd2p1VnJIV1pfYmhfZ1BtMXpXbzJJdDNnZGU3VG83UzJpV29UcHBPVXRIcF9YT1gtS1N0dDZIM2hXMDZYM3Bqa2hoUUJ1LW1mdEVobGxCR2ZBSXlORk81N09ZQ0JM"
+              "name": "G1",
+              "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNa045MTlVZ2NiNDRoRy1nb1Bvdi1XMjMxVTV1T29GZjZ0WV9oVkJObTZoajZka1VaTnAtWXBYcTI1Rk1XYXpKbWNOM1RMTnYtNXhOeUxpTzZiMkNhX2lqN3JSTnhGTEdFNUF4cXNMTEdObXg2a1dmTGE5T3htNEZab2J5eXpHekJwbVR6cnhGT2taLUJBWnN1Um9KdkNjZnM1SFVKeVpGVWphbWlGWkNFMG5aLXRXbkpLc2JjU1A5WHZyd2pQcjF6ZExqeGNEQlE3TzlqZVZUNUFCME4xSXFHanh4MkpIcWVkdlZ5Zkd6cWI0MnVyUmljTE5menljdlJvNEZWb1pKWG1yYXFO0gGbAkFVX3lxTE02TlhDNFZhZ1VFaG9tdDZvMmJFb0Zsem9nNDZWcHFTc3ZsRkdJOExOWm9yTV9ZTHBSUU9COUhOb0U3UDFhYjlpQ0hRc05RR1JOT1E4NEx6U2dzdElwOWNDb1ZCb3ZqUm5qcUFFS1lBbjZUMlRzcmNWU29HVDd6akM1bEt2ZzJhTDFPVzNNNFZ4T1B3aFREaXVMbi13cmJSb1lXR2hSdXBNM0hOY3l6ajVkcXFlYm9kbkg2SVpySVFnX1R4cGR0eU9KTXU2WGREbUxnSFVncUR4RmhmOGJObDRHaTNnaUwzaHpvMlhENXJsS2h4a0tqSnVMeWNleFpfSllOcmxFVmphZXJYSlBBSHhyWDNKdTBDQU41VFU"
             }
           ]
         },
@@ -2401,23 +2427,6 @@
           "published_at": "2026-12-30T11:42:05-03:00",
           "fetched_at": "2026-12-30T19:30:36-03:00",
           "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "91afa01e599fd80c",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNa045MTlVZ2NiNDRoRy1nb1Bvdi1XMjMxVTV1T29GZjZ0WV9oVkJObTZoajZka1VaTnAtWXBYcTI1Rk1XYXpKbWNOM1RMTnYtNXhOeUxpTzZiMkNhX2lqN3JSTnhGTEdFNUF4cXNMTEdObXg2a1dmTGE5T3htNEZab2J5eXpHekJwbVR6cnhGT2taLUJBWnN1Um9KdkNjZnM1SFVKeVpGVWphbWlGWkNFMG5aLXRXbkpLc2JjU1A5WHZyd2pQcjF6ZExqeGNEQlE3TzlqZVZUNUFCME4xSXFHanh4MkpIcWVkdlZ5Zkd6cWI0MnVyUmljTE5menljdlJvNEZWb1pKWG1yYXFO0gGbAkFVX3lxTE02TlhDNFZhZ1VFaG9tdDZvMmJFb0Zsem9nNDZWcHFTc3ZsRkdJOExOWm9yTV9ZTHBSUU9COUhOb0U3UDFhYjlpQ0hRc05RR1JOT1E4NEx6U2dzdElwOWNDb1ZCb3ZqUm5qcUFFS1lBbjZUMlRzcmNWU29HVDd6akM1bEt2ZzJhTDFPVzNNNFZ4T1B3aFREaXVMbi13cmJSb1lXR2hSdXBNM0hOY3l6ajVkcXFlYm9kbkg2SVpySVFnX1R4cGR0eU9KTXU2WGREbUxnSFVncUR4RmhmOGJObDRHaTNnaUwzaHpvMlhENXJsS2h4a0tqSnVMeWNleFpfSllOcmxFVmphZXJYSlBBSHhyWDNKdTBDQU41VFU",
-          "title": "Suspeitos de matar policial aposentado em Ourinhos tinham como alvo relógio de luxo de médico, diz polícia",
-          "title_pt": "Suspeitos de matar policial aposentado em Ourinhos tinham como alvo relógio de luxo de médico, diz polícia",
-          "summary_raw": "",
-          "summary_pt": "Suspeitos de matar policial aposentado em Ourinhos tinham como alvo relógio de luxo de médico, diz polícia",
-          "source": "G1",
-          "source_domain": "g1.globo.com",
-          "lang": "pt",
-          "section_id": "nichos",
-          "subtopic": "Relojoaria",
-          "published_at": "2026-12-30T09:51:15-03:00",
-          "fetched_at": "2026-12-30T11:30:35-03:00",
-          "boosted": false,
           "ai_processed": false
         },
         {
@@ -2550,37 +2559,6 @@
           ]
         },
         {
-          "id": "7274cf2e83b989e6",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNdndPTVZLZWQ1ZC1GQk54N1U2RlZ0aWJ0M2lsd1M2ZHBubGxEY3YxaDFZOUFyWFpXdzdlNl83ZnN2c0Rudy1IZGNNeFRRVnZqWjZwVlh1UndXLVB4RjZWSVJqaXdkYk5mbXVHTEhjNk1BTjdHbkF3NmhiajIzd1hWZFhuakZnMzB1djlfaFJHTXlVVlk3Qk5oSjNrazNhWTJXd0JRSGktRkpzOFAyR3ZGTmhxaVdsZHdzSzBmVU1fMHNST0FTWjlZTGZGX1M0SlIwMnFqWUd2MS1SdnVfMldVVmVDc0Q4Y2dRaFRjaC03OU9ZZWFVd2t1RTFuTTN2ZGIwV0dWaWhSSk80ekpZZldfU1p6QkJrU1lJNF9zVVZCMVhFSHAyeTc2UnlZUHR6YktBUi1zMFpJYlFidkFCRHA2Q3dhZ2hOVjA",
-          "title": "Ex do jogador Hulk, Iran Ângelo surge abalada em vídeo após 'assalto com revólver na cabeça' em praia do Nordeste: 'Levaram joias, relógio Rolex'",
-          "title_pt": "Ex do jogador Hulk, Iran Ângelo surge abalada em vídeo após 'assalto com revólver na cabeça' em praia do Nordeste: 'Levaram joias, relógio Rolex'",
-          "summary_raw": "",
-          "summary_pt": "A empresária relatou ter sofrido um assalto à mão armada em uma praia da região nordestina. Criminosos levaram joias e um relógio de luxo.",
-          "source": "Terra",
-          "source_domain": "terra.com.br",
-          "lang": "pt",
-          "section_id": "nichos",
-          "subtopic": "Relojoaria",
-          "published_at": "2026-12-27T20:48:00-03:00",
-          "fetched_at": "2026-12-27T21:30:59-03:00",
-          "boosted": true,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "ClickPB",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sVGxkTENZbjVSZE50MDI3emxHejg3bHNMUUxtTXgxZ0EwSjBJTHVoVUp0blZwVE5KRkRJaGVNdzNzSWE4Nll3SFJRVVg1N1N5dGczOGNuaDVmS0JSRndlVkNUMk83TmtoUWhqN2lJclp4QQ"
-            },
-            {
-              "name": "No Ataque",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUVAtTi1MUWNQdHcybUtQTEJvczF2WWJHSm05RGQwNDh0UUpOVFhrYlFqb2VxdV9sUlhfb3poODJSQ09ZX05YUFJhWTNMNEVrTUc3bU5nRGgyUHZSS3dwalFNaGZ6Z0g0SGlEWUNNYzJybDdpWkxyZGxxOWtHQnhmRTRGVUVTY0N1eHQybmJHN0ptSDJrazNEMS02LTg3TGg4U3FiNVJFWTFacjFMZThqR2czZnFTMmdOb2o1aWtRUF93Q25aeXVkN2NzVWNFZGhQRlNsQjF3UlFZQkMxWXZ6MUxwZEljS2hRaW00R3AwUQ"
-            },
-            {
-              "name": "OFuxico",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFk5VUlSQ2lKYXFZX04xSk9LMVlubjZfaWVibkFLQWlUeXg4UmtCNmdTMVdmRE10TzBGUFpUcE9VT1JrN2hGWDVhcnJXTEhIV1lHQkFrTjIwN2FOdHd5WjFkd21xN3B5TVFFVUh1Nm90MS0wYmE3TkhXcVp6SFBsc2hjZ1JSMUdNcXVmVVNoUVcwQlI2dFVFOGZwMndJZ0RtVXdTYw"
-            }
-          ]
-        },
-        {
           "id": "6d44d5c23be25a82",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdmZRTlVwaWpLcVh3VzdnR2dHUU15TXhyQUJhREx4bXgzWTI2Mmc3aGRoQW1vSm9tTVF6aWVEYWo2MW9KcWlPblIzNzcxWnlEc3BUbzh3YWNiMUItOTVzNnNvckNBdlc2MGd3NGtrNXFkaS1XeVZ5Mk9vRHgyQ2JSOEZadVpwN2lMc3dmdlN2VnJsR2_SAZgBQVVfeXFMT2ZEZWgtTldHbmFReGt2UjgtMm1wUkJpTGpSZkpEeE12RUFoWGFlUF9fQVdiWGdMakEzbkNIaTlxVmdrWWdDR0I1VW1YSEh4SXRFUkdHajYtX2lpR2QzRHBqNlk4bkp3N1FQYUEwTEI3WnRKdFBhSFo1NXVtLWx1WWdydnVXaE9zVzlNbWJ4eWQ2VTlPalFoZjQ",
           "title": "Alto verão masculino",
@@ -2604,12 +2582,46 @@
     "title": "Banca",
     "items": [
       {
+        "id": "5a3746064b0e482b",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZzZTXzQzc3MyZEJFSzE1NDBGLWF4OTViaGk5SnM3TzZsdkVyeWFUa0VMaFVtOE5rdkE4eV9hOTN4NndwbTlGcV9qZDM3Y3lQMXpPNVBKOGJxLVNKMDY5X1hSY0xPZ2N0MWhxUWkwZmswQ2ZXTDI2SlZGMUZocFpGYkRGTktNN3ZnLU5jaDlWQkFTZzNZVm5yQmhsdWhudXd1MGQ5YWs1dHlPaXdYY0JuLU9Pc3FCb2o5ZEg4MjdjWmIzaENTeXFHRWVqaFpES19jUFNVQmhoY25wdW5oT2RLN0I4Q3hLaWNaeFNkUmFjMy1WMkRFR0c0LV8xWFRsRnE0eGfSAZACQVVfeXFMUFZiVWxrY3h6TklVZDk0WmlhV3dpaUVlamc4YmplYU1FZ0U3SXJZUW1jaDBQQlZnTnp2MGJOdEJJbU4xRGRWYWNzMk5TSmcwM3JQZHdndnE4dkJ2RGVWN2FwQjZsSEY1ZllDaGN3WXZMZjA3NDNRRXc3UXZSVkVLQ0NfSnh3Zm1ldlFGMGlmd2dVM1pjNzc1WEViT2dEam5NTm9GVlFGT0gycndVYlRYeWhJZ0x2djZoZzAwN1pzNm1RLXZhVlBBLXlIR2ZCZExsbjNUMlhXZXdrQ3E2MU53eGhFN2cwNV9fM3BZeXNOWDdqUmREeWZvaUFJTDlIbUxwWkRTVkNYYkw0YkZQSlQyQ2M",
+        "title": "Lula não teve nenhuma conversa com Marina sobre volta ao governo e diz que ela 'deve estar cansada de ser ministra'",
+        "title_pt": "Lula não teve nenhuma conversa com Marina sobre volta ao governo e diz que ela 'deve estar cansada de ser ministra'",
+        "summary_raw": "",
+        "summary_pt": "O presidente afirmou que não tratou de retorno ao governo com Marina Silva. Ele declarou que ela pode estar cansada da função.",
+        "source": "O GLOBO",
+        "source_domain": "oglobo.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-30T20:25:36-03:00",
+        "fetched_at": "2026-12-30T23:30:35-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "3d143b94873f5b4d",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON2tYRHJfU0ZBcnZ0TWhBSWF6ZDRYWFUybnc2aW9UYkMtWFpqUmlRbmZtb21ySUpwMVFZbVBCWEZxeEVNSmEtOTM4WjdJaFM1Q2QzWmlVeVpOejJQWXRlallMSkZLbGR4UDlJNnVyRHBINXJmbVBXN3NURUR0NzR4ZDAxUl9HTzVubmNpWHZBMnZfQWNqYVo2U2pqUjFxX1d1amE3RjNSR2N2OFQzOUFxelE4NksxMVh4RGd2alJWMUY5dnYzWU5RS0hWa2tmcG04V041Rw",
+        "title": "Relator da reforma tributária, Aguinaldo Ribeiro comandará a política industrial do quarto governo Lula",
+        "title_pt": "Relator da reforma tributária, Aguinaldo Ribeiro comandará a política industrial do quarto governo Lula",
+        "summary_raw": "",
+        "summary_pt": "O parlamentar Aguinaldo Ribeiro assumirá a coordenação da política industrial. Ele atuou anteriormente como relator da reforma tributária.",
+        "source": "Brasil 247",
+        "source_domain": "brasil247.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-30T20:24:03-03:00",
+        "fetched_at": "2026-12-30T23:30:35-03:00",
+        "boosted": true,
+        "ai_processed": true
+      },
+      {
         "id": "5f911eedee6e11c7",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeHdvcDd4V3h1LUVVOGV1LUZmaUNRelBRZl9kR0Z6dXpMRkl0WlNYNlZwcUczNHd6U1FZUUVLUUhjdGxReHA0TFpodGRoQ2pPTXEtTlRGVGM0V3llV21NekZHVTJaaDlJaTE0WXVXb3NfMzdMNFItWjJHaFFtQTM3bVExaktVdEpqdHNMQVlROG93WlBXYWliNzZCVnJ0RGNReDgxaFlDWkhTcDB0RUE",
         "title": "Entrevista: Ana Paula Salviati faz retrospectiva econômica",
         "title_pt": "Entrevista: Ana Paula Salviati faz retrospectiva econômica",
         "summary_raw": "",
-        "summary_pt": "Entrevista: Ana Paula Salviati faz retrospectiva econômica",
+        "summary_pt": "A especialista Ana Paula Salviati analisa os principais indicadores e os desdobramentos da economia no período.",
         "source": "TV Brasil |",
         "source_domain": "tvbrasil.ebc.com.br",
         "lang": "pt",
@@ -2617,6 +2629,40 @@
         "subtopic": "Economia",
         "published_at": "2026-12-30T20:15:00-03:00",
         "fetched_at": "2026-12-30T21:30:36-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "d41fc8b9f07da3a1",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQjVEYUltZllDVWVCeVZMZnVsUGd2OEJJVjJaSXZkcFBqaVVSQXo1Z3RhRFNiajJtZi1oLWlWS1RBWHFoWTZzQkdlNHU0YTBmQlZtMW5MOEhxbkhEWWRBM19DRkJqU1AzbVpiS0hnM0xaMnhVbGI0Zkw2QWZNZFpsVmQ3TGp3WGc1dmJrZ2tFZzRfZ0pWTzZ0MXY4QlJaQ2R0WnU5N2xWQmVNOGNjTW5tLXloeFlhSEdHeWg1UzQ4VGVtWGFUNTdB",
+        "title": "Lula oficializa lista final de ministros do novo governo; veja os nomes | Política",
+        "title_pt": "Lula oficializa lista final de ministros do novo governo; veja os nomes | Política",
+        "summary_raw": "",
+        "summary_pt": "Lula oficializa lista final de ministros do novo governo; veja os nomes | Política",
+        "source": "Valor Econômico",
+        "source_domain": "valor.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-30T19:14:46-03:00",
+        "fetched_at": "2026-12-30T23:30:35-03:00",
+        "boosted": false,
+        "ai_processed": false
+      },
+      {
+        "id": "1325b5890764522d",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX09MRk9lMDd5WGJSRlBDT2YwQ0F1QzIyX2ozaDlWcXl4b3RsNHNLd05OVS1JZjJxTWxIaXduMktvQ2c0M1N5anJ5ZlgzS1o0eHRLM25sSm96UzNwUlBpT3BLZDE5Y3ZMeW53VTIxa3dpOUcxM3JIQnJsLWN0UHc2N25jZm1aYTd1NlZ0MDZaQjRna3lDMGNaRjJURWpqZU1Rc2VpNC1YVFg2MVJROERYeHEwTU9XZlVTcVRfLWlaSUQzc0RjRUNzZzNaSDd2YTA5M0JOZGFlWWtXQWFlNmc",
+        "title": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
+        "title_pt": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
+        "summary_raw": "",
+        "summary_pt": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
+        "source": "Folha de S.Paulo",
+        "source_domain": "www1.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Política",
+        "published_at": "2026-12-30T19:11:00-03:00",
+        "fetched_at": "2026-12-30T23:30:35-03:00",
         "boosted": false,
         "ai_processed": false
       },
@@ -3055,84 +3101,6 @@
         "published_at": "2026-12-30T10:07:00-03:00",
         "fetched_at": "2026-12-30T13:30:39-03:00",
         "boosted": true,
-        "ai_processed": false
-      },
-      {
-        "id": "cff7fefb5872b870",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Kc1NsaTNIbXdBOWRIYjh2M2syRVdmbXlNQi02a25HWkVZZ3p2cGxLVUE2cHVrSDRVVUhLM3RzcEhJa2xGRkZWS2tBNTVjejF5",
-        "title": "Edição de 30/12/2026 | Bom Dia Brasil",
-        "title_pt": "Edição de 30/12/2026 | Bom Dia Brasil",
-        "summary_raw": "",
-        "summary_pt": "Edição de 30/12/2026 | Bom Dia Brasil",
-        "source": "Globoplay",
-        "source_domain": "globoplay.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Política",
-        "published_at": "2026-12-30T09:56:48-03:00",
-        "fetched_at": "2026-12-30T15:30:37-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "249e715e755c6660",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeDQ3ZjhyeWtPYzZBV2V2OU5UOFh3OW5tVkk0RFo0M0Vibkpjckt6cWdhWk9VN2tGYm1sSk4zOTdCWFlaRlRwS0VvU09GY2oxeGxoQ2d2SFBuNHVRSTRXV1lTZmZYSFR0TnAydGNHRFlwUEkza2dmZmh4ZVdqbmI0WUkwSmVSLS1BTEtOeWR1cThjbDVUM0JzM2c5V3JPMEJxX3BVdkpEeVE3eDhHTXFxOWdwRm8zSFdYTzBIRDNlLXl5MEpLQk1pS21kVS1heFJGSG1Wakh1QVFLQS10UFg2WVN1Z19CSGpaSUHSAfgBQVVfeXFMUHI3OTJDR1FXZWFMX0trclBTMGlYQXhaNWpicTBkZzRpdG9SVzdLYXFPb2xnZHNHRU1LV3QzOEI0WTZFQW5USlNDV1lPODU2RjRyUHZwYnZVMmZZcmNqOFJzT0drMXhSa1FibG80WlAwUFJrRUdlQlF4UG1CQ2R6SGtZMnJ0SkczM240Q19hUVVsREJfeFJXWkRZazVhZjRVZEo3NndWMGhfTUF5WXM2cElTTlNKQVBaNVVISXpFVUdpYVFRZHRUU09WR256ZFhJdVJtRXlsY1BaaXlfWjlCRUFOa2NySFVTNWpuZk9BNy1xcTdOR1JXWEM",
-        "title": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-        "title_pt": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-        "summary_raw": "",
-        "summary_pt": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2026-12-30T09:41:40-03:00",
-        "fetched_at": "2026-12-30T21:30:36-03:00",
-        "boosted": false,
-        "ai_processed": false,
-        "related_sources": [
-          {
-            "name": "O GLOBO",
-            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRUZNXy1HZFlzY2kzNW8tVlAzNFE2anZldVdLZ0dNQ1g3b3l3dzhoWVRaeFNBc3NkdjAtU2E0cVdqYXQzaW5LaXNyaUxkcmhfZUJublR2eGcyRzZBMjJQTU43V0JMWHlfTDI3UVpMYzRGeUVfMzU4dEtxWmhLWG95bkxFZTFlMFFzaDJ3MXNlNzRtajZyeksxNHozVlowdWxkNkdKamVfNVpuVXVPVFA4M2oxcnJ3NnRoOWN1bGdqMGJKSE1KT1NYQ050b0lXTEpsMWNNa2F2dDB6RkM4anZLTjRIQzR0akpQS1RpcTFRN2hMQzdvazVoRTFhTkJOZ9IBjAJBVV95cUxPQ2hFZXNCNmxsaXBoU2lTeFlRaDV4ZkhiSEF1aVItcHZ5ZEIxV21uNXJHYm8xV05jem5NV0tGVzJPSlcyX1V6aWZyaC1QeWJSUFdSeVZyQmlwVGlXamFwMGRwOHlaME42RmRDNmI0M1YyXzgwWlM5N3dLWlVMVVhvWWF5TjRPa3hGZk9TZVdjSHBRS3VXRTNobzdhWkIxYlp5Z0dHTkJteGNKdmZBd0NsdElENkM1QUwwQWt2YXQzeXFFQVlrbUptdDA1TnRMRS1rMVRxUWdheHIyM3E1STM0SmVSc1JZd1R2S2h0Nmsxa2xudnU4QWxsMWJ1VWZkV0t6WkhTckt0LW5pVWVw"
-          },
-          {
-            "name": "Exame",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUC0ya0tHRm1NMm1sZDFKeHdyVWZ0OFRQd3F2aDBqZUx4a2tvOWMtNDRJRHJsQlRTOGlkOFV3TVVMWGRLeWw0ZDYtY2ZrLXk4TkttakZXcy1tcExkYk8zVXRDMHRQUlA0d2w2bUxDbW5FM1VoTjFyZTNROGxpZmFFLWY3S1RlTmg5cHdGSlBDR2xvdTRfNkdDMVdxVjB0ZlFHY3RMdEV2X195bFhueGZvcWd5b0o"
-          }
-        ]
-      },
-      {
-        "id": "328f486344c9d2c1",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnp5SUVfY0VDS3R3bFI1UXh6bUVweHhRbkdvc2luTzd2T2Jwc1VnMF9sSFRYWGlHNmV1RzcwMkpzY21OdC1TVlFqQkk1cS1fQWxYUXhvM2FjTkdDOERBZVpZblJIcHIwd1VfdGd4dURJUEIwUlRWcmVkNDA5MllJNFY1NXgwUFRWM2N0OUlVUGphbTZOQTVoX1ZRWmVWQnB5d0FHQ1pMQmNzM1NkaERxbi1FS09FZGNCOEZNSmpsaGZCalRsSU54THRfbEl5b3F2VWFMUFRhSdIB5gFBVV95cUxNOFlCS2xyXzl2eFdMZGZ6OEdBXzU1T0VTbE1kWl9KSmRiUlQzd2Z5b0QtRHhvRHlwNkpEOE8wU2w3UDM1YUJ6LVRRbHdJM0NYc0RlME1tVWI2bGpjOHR2R3VSRnFFcXpNc2dGMjhzNDJzYTE0VE9mLVp5dW5jTkt4Y3ZINExLeHY3b25sNG4xNU9FelhZa2tvWGJSanhsQi1IR3p2MXItbnBHRlVid3AtTXZwc2V1V2gwbUlxd0REemd0cnZwRGlYRTZrOURvMjAtbmJwQVlfSEpPSzdTZXpHTVc0bXZhQQ",
-        "title": "Goleiro Diógenes, do Santos, morre aos 25 anos no auge da carreira após tragédia com lancha em Búzios",
-        "title_pt": "Goleiro Diógenes, do Santos, morre aos 25 anos no auge da carreira após tragédia com lancha em Búzios",
-        "summary_raw": "",
-        "summary_pt": "Goleiro Diógenes, do Santos, morre aos 25 anos no auge da carreira após tragédia com lancha em Búzios",
-        "source": "O GLOBO",
-        "source_domain": "oglobo.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Negócios",
-        "published_at": "2026-12-30T09:32:34-03:00",
-        "fetched_at": "2026-12-30T11:30:35-03:00",
-        "boosted": false,
-        "ai_processed": false
-      },
-      {
-        "id": "ab8dd55c8fb48e26",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUGhjUWFiZWNtUjFWWlF6Yk1oT0tVTXo2VDlsQ1dNSzltQjg4X245TG1xX3BDanhtcm9nRjl3c1hpZjJsUjRTSklwR2pLaTFMdUFnSHZTaWNneFZoRGRSbkgwYnJWVnl5VFZGT28tOWczT09DTUZpZ0tyMlgxTUZpd2dJNkRvakh5aGxSQS11WlJ5SW5TZUY5akM0S244aXc3RWdzZ3ZjQXZ6ZGV5aVBhMHlvZVg0RWpNa1JhaA",
-        "title": "Ações da Kering caem após CEO chamar clientes da Gucci de 'loucos'",
-        "title_pt": "Ações da Kering caem após CEO chamar clientes da Gucci de 'loucos'",
-        "summary_raw": "",
-        "summary_pt": "Ações da Kering caem após CEO chamar clientes da Gucci de 'loucos'",
-        "source": "c-level.folha.uol.com.br",
-        "source_domain": "c-level.folha.uol.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Negócios",
-        "published_at": "2026-12-30T09:21:00-03:00",
-        "fetched_at": "2026-12-30T13:30:39-03:00",
-        "boosted": false,
         "ai_processed": false
       }
     ]
