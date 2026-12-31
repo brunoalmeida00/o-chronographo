@@ -1,69 +1,54 @@
 {
-  "edition_id": "2026-12-30-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-30",
-  "updated_at": "2026-12-30T17:30:52-03:00",
+  "edition_id": "2026-12-31-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2026-12-31",
+  "updated_at": "2026-12-31T05:30:35-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "A reunião de emergência do Conselho de Segurança da ONU após ataque dos EUA a Cuba, a sanção da lei do streaming por Lula e o fechamento do dólar a R$ 5,72 concentram as atenções desta noite.",
+  "lead": "A definição da nova composição ministerial do governo federal e a abertura de linhas de crédito com garantia da União para o setor aéreo concentram as atenções desta edição.",
   "epigraph": {
-    "text": "Não podemos ensinar nada a um homem; só podemos ajudá-lo a encontrar a resposta dentro de si.",
-    "author": "Galileu Galilei"
+    "text": "A liberdade começa onde termina a ignorância.",
+    "author": "Victor Hugo"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "ONU realiza reunião de emergência sobre ataque a Cuba",
-      "body": "O Conselho de Segurança da Organização das Nações Unidas convocou uma sessão de emergência para debater os desdobramentos do recente ataque militar dos Estados Unidos a Cuba. Paralelamente, o grupo Escudo das Américas reuniu-se para avaliar medidas diplomáticas e de segurança regional diante da escalada de tensões na área caribenha. Em outra frente legislativa, o presidente Luiz Inácio Lula da Silva sancionou a nova lei do setor de streaming, estabelecendo cota nacional de conteúdo e uma contribuição sobre a receita das plataformas.",
+      "kicker": "POLÍTICA & GOVERNO",
+      "headline": "Governo federal define composição ministerial para o novo mandato",
+      "body": "O Palácio do Planalto confirmou a nominata completa dos ministros que integrarão o primeiro escalão do governo federal a partir de 2027. O arranjo político exigiu acomodações partidárias adicionais para contemplar aliados que ficaram inicialmente de fora da Esplanada dos Ministérios. Paralelamente, o levantamento oficial apontou que a nova estrutura executiva contará com ao menos onze ministros autodeclarados negros.",
       "sources": [
         {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYjFDR3A3REtBN1pBM0E3NmtLN0I5aUZXQ3RjNlNRUHhZMEtTSDVrSlU0TlJfWlRwNEFTYXRDdWVLeE5UZFJoTGIyWXNpbEN5WTNxYUYydk9iWEZZcEp4RjAwTnhiSDRqSHJKYjNiMDlDYUViamxZQ1g4N3BhYTVuSVJsaGlLLW9CRzVzaFlJaU56bk5HOXI0a1l3d0ZPRFRmd2ZvZjNCWlJmTVVKM29lN3NSbGQyT0JVZzVFRUh4TzVDWG5qWmFmNnZqQzl2TE1KTnFBbTBSY0hEUXR6aEJMMkNvc0RzNEE"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/lula-sanciona-lei-do-streaming-com-cota-nacional-de-10"
+          "url": "https://www.poder360.com.br/poder-governo/saiba-quem-sao-os-41-ministros-do-lula-4"
         }
       ]
     },
     {
       "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Dólar encerra o ano cotado a R$ 5,72 com alta acumulada",
-      "body": "A moeda norte-americana encerrou a última sessão do ano cotada a R$ 5,72, registrando uma valorização acumulada de 4,34% no acumulado de 2026. No mercado de juros futuros, os contratos de DI fecharam o dia em leve baixa após a divulgação de indicadores de emprego e da ata do Federal Reserve. Paralelamente, o BNDES e o BID firmaram estudos conjuntos para estruturar um novo mecanismo financeiro voltado a ampliar investimentos em projetos ambientais no país.",
+      "headline": "Linhas de crédito para companhias aéreas e alta da dívida pública",
+      "body": "O governo federal instituiu um programa de até R$ 3 bilhões em linhas de crédito com risco da União voltado ao capital de giro das empresas aéreas, mitigando a alta nos custos com combustíveis. Em outra frente, a dívida pública federal registrou alta de 1,82% no penúltimo mês do ano, impulsionada por novas emissões de títulos e pela incorporação de juros ao principal acumulado.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & CONSUMO",
-      "headline": "Varejo físico registra queda natalina enquanto e-commerce avança",
-      "body": "As vendas do varejo físico brasileiro registraram recuo no período natalino, marcando a primeira retração neste canal de vendas desde o período da pandemia. Em contraste direto com o desempenho das lojas tradicionais, o comércio eletrônico nacional apresentou expansão de 15,9% nas transações online. Além disso, o Ministério do Trabalho apontou que fatores do cenário macroeconômico externo e tarifas comerciais impactaram o ritmo de geração de vagas no mercado de trabalho brasileiro.",
-      "sources": [
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/aereas-terao-ate-r-3-bilhoes-em-credito-com-risco-da-uniao"
+        },
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/30/12/2026/noticias-varejo/varejo-fisico-tem-primeira-queda-no-natal-desde-a-pandemia-e-commerce-cresce-159"
+          "url": "https://mercadoeconsumo.com.br/30/12/2026/economia/divida-publica-federal-sobre-182-em-novembro-e-vai-a-r-967-tri"
         }
       ]
     },
     {
-      "kicker": "TECNOLOGIA & ESPAÇO",
-      "headline": "Disputa corporativa envolve restrições de acesso a dados de IA",
-      "body": "Empresas do setor tecnológico intensificaram restrições ao compartilhamento de dados voltados ao treinamento de inteligência artificial após controvérsias envolvendo bases consideradas contaminadas. No campo espacial, a Nasa realizou um teste de transmissão de imagem por feixe de laser direcionado à Lua, superando falhas técnicas durante o envio. Enquanto isso, o mercado corporativo contabilizou novos recordes em transações de fusões e aquisições voltadas ao segmento de cibersegurança.",
+      "kicker": "TECNOLOGIA & INOVAÇÃO",
+      "headline": "Sancionada nova legislação para o setor de streaming no país",
+      "body": "A nova Lei do Streaming foi oficialmente sancionada com a introdução de um tributo específico e a exigência de cota de 10% para produções audiovisuais nacionais nas plataformas digitais. As novas regras regulatórias entram em vigor integralmente em dezembro do próximo ano. Em outra frente, investigações apontaram o uso indevido de tecnologias de inteligência artificial de terceiros no treinamento de sistemas concorrentes.",
       "sources": [
         {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KWDVaMUFZU2xpQTBhUEJzbXhRNFFGQTJYaGhLSmY3NzN2NTZ3OGNzWGdXbkRYNjRQbm5hcWl2dXVCalJ0N2xLTlFiaDZxSlE3TFJ4QjVsbjliY3VTaWI4ZDhHSlp2Umd2RkM0VENlTFdXWHFwbzdr"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNanJQd25aNlQ4UFJVdFV1NjNJQmlmWW1vdkdfcWRQbEc2ekV2UHF3Skh5YjJaSjJldlotbTJZbzFydGQ4bFFiNEhGMDIwRXN6Z0JVbjNaSU9SUVlOc05wTmhiRi1lbU05YlExQUQzNGRoc3VlOWdZbHdvdXlOLXU0Z2JqSUczZExfYV85MFNac0NvWW1w"
-        },
-        {
-          "name": "Brasil Inovador",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjVnM0tLcUhZaXRxWEU4ZmlIMEVaUENwcGx1bXRXZFU1UmN4XzRGVlNXcDUtNW84OTk2Rk1tblBaRkZtWk4xeFZyQ09wZGZKN2RObVVWSHVoQkc3elp1NEFWcnBLcjkxX1cwSURMY0JhaHVGY2gzOWluUnlIM1BFN05nSVQwTTIwdi1FS3R1TTcxVEtNZTA5Z0tSV19jcTFyNzVFYy1nVWd6UnNWMWpqRWpfaVJLamRZ"
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/lei-do-streaming-e-sancionada-com-novo-tributo-e-cota-de-10-para-obras-nacionais"
         }
       ]
     }
