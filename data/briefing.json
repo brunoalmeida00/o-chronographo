@@ -1,25 +1,36 @@
 {
-  "edition_id": "2027-01-01-manha",
-  "edition_label": "Edição da Manhã",
+  "edition_id": "2027-01-01-meio-dia",
+  "edition_label": "Edição do Meio-Dia",
   "edition_date": "2027-01-01",
-  "updated_at": "2027-01-01T05:30:54-03:00",
+  "updated_at": "2027-01-01T11:30:27-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O fim da isenção tributária para novas LCI e LCA, as novas diretrizes para a Esplanada e agências reguladoras, e o crescimento expressivo nas importações de remessas internacionais pautam o início de 2027.",
+  "lead": "As novas tarifas comerciais impostas pelos Estados Unidos aos automóveis chineses, a exoneração de comissionados no Distrito Federal e o crescimento das remessas internacionais concentram as atenções desta edição.",
   "epigraph": {
     "text": "Onde falta informação de qualidade, sobra ruído travestido de certeza.",
     "author": "Nassim Nicholas Taleb"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Fim da isenção para novas LCI e LCA altera o mercado de renda fixa em 2027",
-      "body": "A partir de janeiro de 2027, as novas emissões de Letras de Crédito Imobiliário e do Agronegócio perdem a tradicional isenção de imposto de renda, alterando a dinâmica de captação da renda fixa. Em outra frente, o volume médio mensal de declarações de importação de remessas internacionais registrou alta de 73,8% após a eliminação da taxa federal sobre compras externas de menor valor.",
+      "kicker": "POLÍTICA & MUNDO",
+      "headline": "EUA sancionam restrições a carros chineses e DF exonera comissionados",
+      "body": "O governo dos Estados Unidos formalizou novas barreiras regulatórias e comerciais contra veículos fabricados na China, gerando reações de retaliação de Pequim. Paralelamente, no âmbito regional brasileiro, o governo do Distrito Federal determinou a exoneração de todos os servidores comissionados, bloqueando vinte por cento das vagas e instituindo o cadastro facial obrigatório.",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-china/china-diz-que-retaliara-eua-apos-proibicao-de-carros-chineses"
         },
+        {
+          "name": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2027/internacional/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-por-no-minimo-15-anos-davs"
+        }
+      ]
+    },
+    {
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Remessas internacionais disparam e varejo projeta cautela em 2027",
+      "body": "O volume mensal de remessas internacionais registrou alta expressiva após a eliminação da cobrança de impostos federais sobre compras de menor valor. Em outra frente, grandes redes varejistas anunciaram a desaceleração de projetos de expansão e novos investimentos físicos ao longo do ano de 2027, priorizando a estabilização financeira.",
+      "sources": [
         {
           "name": "Mercado & Consumo",
           "url": "https://mercadoeconsumo.com.br/01/01/2027/ecommerce/importacoes-crescem-738-em-2026-apos-fim-da-taxa-das-blusinhas-e-pressionam-varejo"
@@ -27,32 +38,17 @@
       ]
     },
     {
-      "kicker": "BRASÍLIA & GOVERNO",
-      "headline": "Executivo define nomes para a Esplanada e articula indicações a bancos e agências",
-      "body": "Com a composição da Esplanada dos Ministérios consolidada, o governo federal articula reuniões com aliados para definir as indicações remanescentes em bancos públicos e agências reguladoras. Paralelamente, alterações na estrutura ministerial ganham tração com a confirmação de novos secretários e titulares em pastas estratégicas da administração federal.",
+      "kicker": "TECNOLOGIA & CIÊNCIA",
+      "headline": "Coreia do Sul bate recorde exportador e setor de IA define prioridades",
+      "body": "A Coreia do Sul alcançou o seu melhor desempenho exportador no setor tecnológico em mais de cinco décadas, impulsionada pela demanda global por componentes eletrônicos. No cenário nacional, entidades do setor debateram as prioridades estratégicas para o desenvolvimento de infraestrutura e bases autônomas de inteligência artificial.",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMzVJY1dRX2lYZDk5eGxBd0Z5M09lUk1heEVkUUkwV3BxTnFNdmg0ZUR3bkZETXFzU0tmaExHSGRTd05QS29EZUhSdXQ0ZnB0eVpjdXprekNyRVpWX09wN2thcmFWdk1jVGlSdmptelppTktnVTZCTHpobm4zNmI3ZXRDazhlOUgyM0dWOUtTN05icDdyVTVabXo2dUYwc2NxX001OUFoM1p2REZGZ3h3a05pTjV4YVBJd0Q0ZG9MR2l3M3VncjNVR1lmNnBVLUJ5UF9xeEJ2RklWMjJjVVB5cERkcWlrUDA"
+          "name": "Portal Terra da Luz",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnFIcUZQbmJRcjVOUmJydkFpd2w5dGFRMmNDSzNaSERSWXRIUXhaQVJIT1ZxN1VOS0NVdWRFNFFQdkJndXd2Zmx4YVBVUlVMc3NVd1h4QXpsUGY0cXRheDVLRmZ0NERNbHowVmxUNUVnUWU2LWZhMGhZSEo1dS1TWnFYMDRfQkJoRDE3bWQtbEdEenZzeUFUN05ITmtPcVdVX0l2T0o0Qm8"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/olavo-noleto-sera-secretario-executivo-da-secom"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec"
-        }
-      ]
-    },
-    {
-      "kicker": "NEGÓCIOS & VAREJO",
-      "headline": "Varejistas moderam ritmo de expansão enquanto shoppings celebram alta nas vendas natalinas",
-      "body": "O elevado endividamento das famílias e o custo elevado do crédito devem levar as principais redes varejistas do país a adotarem uma postura mais cautelosa em seus planos de expansão física ao longo de 2027. Por outro lado, o setor de shopping centers encerrou o último ciclo festivo com alta de 14,6% no faturamento, puxado principalmente pelos resultados nas regiões Sudeste e Sul.",
-      "sources": [
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/01/01/2027/mc-capital/varejistas-devem-moderar-expansao-em-2027-veja-analise-de-assai-renner-smartfit-rd-e-vivara"
+          "name": "TV Sim Brasil",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHRfZmhnYnE3X1JVNGQ1TFZsWUFUcTJtRURzVF9nc3h3YUh5d0V1VkZQQmpEZEZwRGpxWXV4d01DVU94ajBtdUNLTlJRdkYtWkZGMngwWDEtV2JZVnpPc2pZQUNKQ3BzRkNVZWVCaEFuaHo3R2k5QmpxVWtSVEpKT1U1YW9LWjFmY0hGc3dqZDB6M2N0b0J2cGczc0Nfc3VXZDZHUzBEcw"
         }
       ]
     }
