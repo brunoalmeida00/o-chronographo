@@ -1,54 +1,54 @@
 {
-  "edition_id": "2027-01-01-meio-dia",
-  "edition_label": "Edição do Meio-Dia",
+  "edition_id": "2027-01-01-noite",
+  "edition_label": "Edição da Noite",
   "edition_date": "2027-01-01",
-  "updated_at": "2027-01-01T11:30:27-03:00",
+  "updated_at": "2027-01-01T17:30:32-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "As novas tarifas comerciais impostas pelos Estados Unidos aos automóveis chineses, a exoneração de comissionados no Distrito Federal e o crescimento das remessas internacionais concentram as atenções desta edição.",
+  "lead": "O início do recebimento de pedidos de salário-paternidade pelo INSS e a transição tributária para investimentos em LCIs e LCAs concentram as atenções desta noite.",
   "epigraph": {
     "text": "Onde falta informação de qualidade, sobra ruído travestido de certeza.",
     "author": "Nassim Nicholas Taleb"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & MUNDO",
-      "headline": "EUA sancionam restrições a carros chineses e DF exonera comissionados",
-      "body": "O governo dos Estados Unidos formalizou novas barreiras regulatórias e comerciais contra veículos fabricados na China, gerando reações de retaliação de Pequim. Paralelamente, no âmbito regional brasileiro, o governo do Distrito Federal determinou a exoneração de todos os servidores comissionados, bloqueando vinte por cento das vagas e instituindo o cadastro facial obrigatório.",
+      "kicker": "ECONOMIA & TRABALHO",
+      "headline": "INSS inicia tramitação do salário-paternidade e novo imposto afeta LCIs",
+      "body": "O Instituto Nacional del Seguro Social começou a receber solicitações referentes ao salário-paternidade, aplicável a casos de nascimento, adoção e guarda judicial. Em outra frente, as novas Letras de Crédito Imobiliário e do Agronegócio passaram a incidir imposto de renda de cinco por cento a partir desta sexta-feira.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-china/china-diz-que-retaliara-eua-apos-proibicao-de-carros-chineses"
+          "url": "https://www.poder360.com.br/poder-economia/inss-comeca-a-receber-pedidos-de-salario-paternidade"
         },
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2027/internacional/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-por-no-minimo-15-anos-davs"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/01/01/2027/economia/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADOS",
-      "headline": "Remessas internacionais disparam e varejo projeta cautela em 2027",
-      "body": "O volume mensal de remessas internacionais registrou alta expressiva após a eliminação da cobrança de impostos federais sobre compras de menor valor. Em outra frente, grandes redes varejistas anunciaram a desaceleração de projetos de expansão e novos investimentos físicos ao longo do ano de 2027, priorizando a estabilização financeira.",
+      "kicker": "INTERNACIONAL",
+      "headline": "Cuba confirma produção de drones militares e reflete sobre cenário político",
+      "body": "Autoridades cubanas confirmaram a fabricação de equipamentos aéreos e navais de uso defensivo em uma área recentemente atingida por operações dos Estados Unidos. Paralelamente, relatos locais detalham as expectativas e reações da população civil de Havana diante das transformações institucionais no país.",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/cuba-confirma-producao-de-drones-militares-em-area-atacada-pelos-eua"
+        },
+        {
+          "name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/c39wwggjzrp2o"
+        }
+      ]
+    },
+    {
+      "kicker": "NEGÓCIOS & MERCADOS",
+      "headline": "Financial Times aponta desafios fiscais do Brasil e varejo debate inteligência artificial",
+      "body": "Uma análise recente do jornal Financial Times destacou os juros elevados, a inadimplência e os efeitos da Reforma Tributária como os principais obstáculos econômicos do Brasil. No setor corporativo, grandes empresas preparam debates voltados à inovação digital e ao comportamento do consumidor para o início do ano.",
       "sources": [
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/01/01/2027/ecommerce/importacoes-crescem-738-em-2026-apos-fim-da-taxa-das-blusinhas-e-pressionam-varejo"
-        }
-      ]
-    },
-    {
-      "kicker": "TECNOLOGIA & CIÊNCIA",
-      "headline": "Coreia do Sul bate recorde exportador e setor de IA define prioridades",
-      "body": "A Coreia do Sul alcançou o seu melhor desempenho exportador no setor tecnológico em mais de cinco décadas, impulsionada pela demanda global por componentes eletrônicos. No cenário nacional, entidades do setor debateram as prioridades estratégicas para o desenvolvimento de infraestrutura e bases autônomas de inteligência artificial.",
-      "sources": [
-        {
-          "name": "Portal Terra da Luz",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnFIcUZQbmJRcjVOUmJydkFpd2w5dGFRMmNDSzNaSERSWXRIUXhaQVJIT1ZxN1VOS0NVdWRFNFFQdkJndXd2Zmx4YVBVUlVMc3NVd1h4QXpsUGY0cXRheDVLRmZ0NERNbHowVmxUNUVnUWU2LWZhMGhZSEo1dS1TWnFYMDRfQkJoRDE3bWQtbEdEenZzeUFUN05ITmtPcVdVX0l2T0o0Qm8"
-        },
-        {
-          "name": "TV Sim Brasil",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHRfZmhnYnE3X1JVNGQ1TFZsWUFUcTJtRURzVF9nc3h3YUh5d0V1VkZQQmpEZEZwRGpxWXV4d01DVU94ajBtdUNLTlJRdkYtWkZGMngwWDEtV2JZVnpPc2pZQUNKQ3BzRkNVZWVCaEFuaHo3R2k5QmpxVWtSVEpKT1U1YW9LWjFmY0hGc3dqZDB6M2N0b0J2cGczc0Nfc3VXZDZHUzBEcw"
+          "url": "https://mercadoeconsumo.com.br/01/01/2027/destaque-do-dia/inadimplencia-e-reforma-tributaria-os-desafios-do-brasil-em-2027-sob-o-olhar-do-financial-times"
         }
       ]
     }
