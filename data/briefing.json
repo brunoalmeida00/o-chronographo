@@ -1,58 +1,58 @@
 {
-  "edition_id": "2026-12-31-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2026-12-31",
-  "updated_at": "2026-12-31T17:30:35-03:00",
+  "edition_id": "2027-01-01-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2027-01-01",
+  "updated_at": "2027-01-01T05:30:54-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "As tarifas comerciais anunciadas pelos Estados Unidos sobre cobre e aeronaves brasileiras, somadas às novas diretrizes ministeriais em Brasília, concentram as atenções desta noite.",
+  "lead": "O fim da isenção tributária para novas LCI e LCA, as novas diretrizes para a Esplanada e agências reguladoras, e o crescimento expressivo nas importações de remessas internacionais pautam o início de 2027.",
   "epigraph": {
-    "text": "A liberdade começa onde termina a ignorância.",
-    "author": "Victor Hugo"
+    "text": "Onde falta informação de qualidade, sobra ruído travestido de certeza.",
+    "author": "Nassim Nicholas Taleb"
   },
   "sections": [
     {
-      "kicker": "POLÍTICA & INTERNACIONAL",
-      "headline": "EUA impõem tarifas sobre cobre e geram reação de aéreas contra taxas sobre jatos brasileiros",
-      "body": "O governo norte-americano anunciou a aplicação de uma tarifa de 15% sobre o cobre refinado a partir de janeiro, com previsão de alta para 2028. Em outra frente, companhias aéreas dos Estados Unidos manifestaram oposição a barreiras alfandegárias contra aeronaves da Embraer. Paralelamente, em Brasília, o governo federal promoveu mudanças na composição ministerial com a chegada de novos nomes à Esplanada.",
+      "kicker": "ECONOMIA & MERCADOS",
+      "headline": "Fim da isenção para novas LCI e LCA altera o mercado de renda fixa em 2027",
+      "body": "A partir de janeiro de 2027, as novas emissões de Letras de Crédito Imobiliário e do Agronegócio perdem a tradicional isenção de imposto de renda, alterando a dinâmica de captação da renda fixa. Em outra frente, o volume médio mensal de declarações de importação de remessas internacionais registrou alta de 73,8% após a eliminação da taxa federal sobre compras externas de menor valor.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/trump-anuncia-tarifa-de-15-sobre-cobre-refinado"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027"
         },
         {
-          "name": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/seu-negocio/quem-e-luciana-santos-nova-ministra-do-empreendedorismo-no-governo-lula-cbcb"
+          "name": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/01/01/2027/ecommerce/importacoes-crescem-738-em-2026-apos-fim-da-taxa-das-blusinhas-e-pressionam-varejo"
         }
       ]
     },
     {
-      "kicker": "ECONOMIA & MERCADO",
-      "headline": "Vendas natalinas crescem no varejo nacional enquanto o mercado monitora ativos digitais",
-      "body": "O faturamento dos shopping centers brasileiros registrou alta de 14,6% nas vendas de Natal, com maior volume concentrado na região Sudeste. Analistas financeiros ajustaram projeções para o bitcoin, apontando cenário de cautela para o próximo ano. Em outra frente regulatória, órgãos competentes liberaram estoques industriais de produtos de limpeza fabricados no período anterior.",
+      "kicker": "BRASÍLIA & GOVERNO",
+      "headline": "Executivo define nomes para a Esplanada e articula indicações a bancos e agências",
+      "body": "Com a composição da Esplanada dos Ministérios consolidada, o governo federal articula reuniões com aliados para definir as indicações remanescentes em bancos públicos e agências reguladoras. Paralelamente, alterações na estrutura ministerial ganham tração com a confirmação de novos secretários e titulares em pastas estratégicas da administração federal.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/31/12/2026/shopping-centers-artigos/vendas-de-natal-nos-shopping-centers-crescem-146-diz-abrasce-sudeste-lidera"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMzVJY1dRX2lYZDk5eGxBd0Z5M09lUk1heEVkUUkwV3BxTnFNdmg0ZUR3bkZETXFzU0tmaExHSGRTd05QS29EZUhSdXQ0ZnB0eVpjdXprekNyRVpWX09wN2thcmFWdk1jVGlSdmptelppTktnVTZCTHpobm4zNmI3ZXRDazhlOUgyM0dWOUtTN05icDdyVTVabXo2dUYwc2NxX001OUFoM1p2REZGZ3h3a05pTjV4YVBJd0Q0ZG9MR2l3M3VncjNVR1lmNnBVLUJ5UF9xeEJ2RklWMjJjVVB5cERkcWlrUDA"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/olavo-noleto-sera-secretario-executivo-da-secom"
         },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas"
+          "url": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec"
         }
       ]
     },
     {
-      "kicker": "SUSTENTABILIDADE & INFRAESTRUTURA",
-      "headline": "Governo destina recursos para combate a incêndios e decreta auxílio a áreas afetadas por temporais",
-      "body": "A administração federal anunciou a liberação de R$ 100 milhões para ações de prevenção e combate a queimadas no estado do Pará, incluindo o reforço de brigadistas. No Sul do país, fortes temporais atingiram centenas de municípios no Rio Grande do Sul, deixando desalojados e prejuízos materiais contabilizados pela Defesa Civil.",
+      "kicker": "NEGÓCIOS & VAREJO",
+      "headline": "Varejistas moderam ritmo de expansão enquanto shoppings celebram alta nas vendas natalinas",
+      "body": "O elevado endividamento das famílias e o custo elevado do crédito devem levar as principais redes varejistas do país a adotarem uma postura mais cautelosa em seus planos de expansão física ao longo de 2027. Por outro lado, o setor de shopping centers encerrou o último ciclo festivo com alta de 14,6% no faturamento, puxado principalmente pelos resultados nas regiões Sudeste e Sul.",
       "sources": [
         {
           "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/31/12/2026/sustentabilidade/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/temporais-atingem-157-cidades-do-rs-e-deixam-2-mortos"
+          "url": "https://mercadoeconsumo.com.br/01/01/2027/mc-capital/varejistas-devem-moderar-expansao-em-2027-veja-analise-de-assai-renner-smartfit-rd-e-vivara"
         }
       ]
     }
