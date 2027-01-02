@@ -1,54 +1,54 @@
 {
-  "edition_id": "2027-01-01-noite",
-  "edition_label": "Edição da Noite",
-  "edition_date": "2027-01-01",
-  "updated_at": "2027-01-01T17:30:32-03:00",
+  "edition_id": "2027-01-02-manha",
+  "edition_label": "Edição da Manhã",
+  "edition_date": "2027-01-02",
+  "updated_at": "2027-01-02T05:30:33-03:00",
   "ai_generated": true,
   "ai_model": "gemini-3.5-flash-lite",
-  "lead": "O início do recebimento de pedidos de salário-paternidade pelo INSS e a transição tributária para investimentos em LCIs e LCAs concentram as atenções desta noite.",
+  "lead": "A preparação para a posse presidencial em 5 de janeiro no Brasil e a divulgação de relatórios de inteligência dos Estados Unidos sobre ameaças do Irã concentram as atenções desta manhã.",
   "epigraph": {
-    "text": "Onde falta informação de qualidade, sobra ruído travestido de certeza.",
-    "author": "Nassim Nicholas Taleb"
+    "text": "A atenção é a forma mais rara e mais pura de generosidade.",
+    "author": "Simone Weil"
   },
   "sections": [
     {
-      "kicker": "ECONOMIA & TRABALHO",
-      "headline": "INSS inicia tramitação do salário-paternidade e novo imposto afeta LCIs",
-      "body": "O Instituto Nacional del Seguro Social começou a receber solicitações referentes ao salário-paternidade, aplicável a casos de nascimento, adoção e guarda judicial. Em outra frente, as novas Letras de Crédito Imobiliário e do Agronegócio passaram a incidir imposto de renda de cinco por cento a partir desta sexta-feira.",
+      "kicker": "BRASÍLIA & POLÍTICA",
+      "headline": "Roteiro inédito define a posse presidencial marcada para 5 de janeiro",
+      "body": "O Brasil se prepara para realizar, pela primeira vez na história, uma posse presidencial em 5 de janeiro, com um roteiro completo já divulgado pelas autoridades. Em outra frente de articulação política, o governo busca consolidar o apoio da maioria na Câmara e no Senado por meio da distribuição de ministérios entre partidos aliados.",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/inss-comeca-a-receber-pedidos-de-salario-paternidade"
-        },
-        {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/01/01/2027/economia/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVRsVndjVlJpdFlKQzZVd2dLak9tTF9raHhKWVY0bHVGMGF0TVVlZ2loX3VOcHY1azZha2pJOVp0S3ZOZDBET3J0NEV3V0NWVGdhZWx3U3dHMGhxUkFwNExHODRZaTFRWVRrdTYxSV9BTHh4bnJOb3Z4dW9kZHJ1ZFBVLXhxY2NrMTRfU2dweTg0TndwZkFYenpodnMzSi1WZ1BzMWZDRTQteFR4dUsyb3FOU0VNZU81NUtaX0RTT0dXV3RfaUNN"
         }
       ]
     },
     {
-      "kicker": "INTERNACIONAL",
-      "headline": "Cuba confirma produção de drones militares e reflete sobre cenário político",
-      "body": "Autoridades cubanas confirmaram a fabricação de equipamentos aéreos e navais de uso defensivo em uma área recentemente atingida por operações dos Estados Unidos. Paralelamente, relatos locais detalham as expectativas e reações da população civil de Havana diante das transformações institucionais no país.",
+      "kicker": "MUNDO & GEOPOLÍTICA",
+      "headline": "Casa Branca aponta planos acelerados do Irã contra autoridades dos EUA",
+      "body": "A Casa Branca divulgou um relatório de inteligência do Centro Nacional de Contraterrorismo que acusa o Irã de acelerar planos para atentar contra autoridades norte-americanas. Paralelamente, especialistas apontam que Cuba não representa um perigo iminente para o país, ecoando avaliações de relatórios anteriores de segurança.",
       "sources": [
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/cuba-confirma-producao-de-drones-militares-em-area-atacada-pelos-eua"
+          "url": "https://www.poder360.com.br/poder-internacional/especialista-explica-por-que-cuba-nao-representa-ameaca-aos-eua"
         },
         {
-          "name": "BBC News Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/c39wwggjzrp2o"
+          "name": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObEdhOXRuUFA3RWpZOUd3OVFIOHdoS3R4NXc4SzZIUmdEUkZ1UFJpMkpSc0JiRFRELTBkOTA2c3RfR2JuemU4RVpVNEpEWnN6MDhNNG1xUTFfRk9Nd2MtTF8xbFFLZkxBMEp6RXhkZ1BUYl9NOUF4Z1dfNW4xTlB1OFNZV29rTmNqN09mMXNYYUd0NUJXWlF5bV9RdHBBSEQtS19IbjBzd2xEV2hGeFFtRGV5V1hLYzdxOEpMYUxNZl9iTmJw"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/casa-branca-relatorio-inteligencia-operacoes-ira"
         }
       ]
     },
     {
-      "kicker": "NEGÓCIOS & MERCADOS",
-      "headline": "Financial Times aponta desafios fiscais do Brasil e varejo debate inteligência artificial",
-      "body": "Uma análise recente do jornal Financial Times destacou os juros elevados, a inadimplência e os efeitos da Reforma Tributária como os principais obstáculos econômicos do Brasil. No setor corporativo, grandes empresas preparam debates voltados à inovação digital e ao comportamento do consumidor para o início do ano.",
+      "kicker": "ECONOMIA & TRIBUTOS",
+      "headline": "Novas regras do Imposto de Renda e calendário salarial mobilizam o mercado",
+      "body": "O início de 2027 traz expectativas sobre o impacto das novas regras de isenção do Imposto de Renda para quem ganha até R$ 5 mil e a tributação de altas rendas. Enquanto isso, trabalhadores aguardam o pagamento do primeiro salário do ano, cuja contagem para o quinto dia útil de janeiro foi alterada pelo feriado de Ano-Novo.",
       "sources": [
         {
-          "name": "Mercado & Consumo",
-          "url": "https://mercadoeconsumo.com.br/01/01/2027/destaque-do-dia/inadimplencia-e-reforma-tributaria-os-desafios-do-brasil-em-2027-sob-o-olhar-do-financial-times"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/quinto-dia-util-janeiro-2027"
         }
       ]
     }
