@@ -1,10 +1,10 @@
 {
   "meta": {
     "publication": "O Chronographo",
-    "generated_at": "2027-01-01T21:30:54-03:00",
+    "generated_at": "2027-01-01T23:30:33-03:00",
     "timezone": "America/Sao_Paulo",
     "ai_enabled": true,
-    "total_items": 161
+    "total_items": 158
   },
   "sections": [
     {
@@ -13,6 +13,261 @@
       "default_open": true,
       "retention_hours": 36,
       "items": [
+        {
+          "id": "e376c88929b3a88a",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ3M5NmRFWE9OaXJrNUZoOGVWeUdCQzBZMVlnZDh2M1ZGV1hIRDk0NFlXZnRTNjdfcjZOYkdMNzlESEl1cXNpbXFQZEh2TUV0X0lCZnRsNmh2anBNTUI5TG84WFJKd2hjckMtbmFVUTdSNGNjekJmRlJUWC1oTk5FaTJjQjZuaDRQMU0yR2hLWXVCT2lGX1N6cTgzWFF5Uk1KOFZiQjdxSmdfUThHQmZVckZrR3dPRmtHMTAwY3FteEJkRlRldDVhQnJR",
+          "title": "Trump afirma que os EUA “provavelmente” atacarão o Monte Picareta “antes que tudo termine”",
+          "title_pt": "Trump afirma que os EUA “provavelmente” atacarão o Monte Picareta “antes que tudo termine”",
+          "summary_raw": "",
+          "summary_pt": "O ex-presidente norte-americano declarou que o país poderá realizar uma ofensiva contra a região.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T23:24:06-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "478e7c0c431e672d",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRUdEVERuZ1NVNjFtMGRKaFJmSFRGSmFTdFVhdDZVd2FtNWlOd2dkSjdNaXlVUlNOd05VSjVncnE1MGdRemptdG1XNjZKcF81RV9PMkdqeUxhaFlTRG9VTWdmT3hrRTdpSVFER0MyYlU2UE0zck11aWtjV0JtQkFaaHVHQW1kWGZPcVAwSGpWQ3RzTk9Bay1fbTVybGQ2ampWS0dPbzl4LXB2UURLcXZOUEw1b1ZGRXAxSHJiZjIta3V1TU0",
+          "title": "Saiba quais equipamentos, caças e navios os EUA estão utilizando para atacar o Irã",
+          "title_pt": "Saiba quais equipamentos, caças e navios os EUA estão utilizando para atacar o Irã",
+          "summary_raw": "",
+          "summary_pt": "Forças armadas americanas empregam diversos recursos bélicos em operações militares contra o Irã.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T23:18:08-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "bc74de7de4fbabb5",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS043ZjdwOWEyZWRZcEpEaW1mZG5EX3BUblBZaHg2RmdFT0Q4ejhlTmF5WWdJMTYzaWpLVHhVREx1QjEzcE4xd0RXU0VzLWR4bUp5VXBsRmZsaW5USHM1dHozRHdZVEw1WUQ5ckI5dV9DTjNMV0NXWHBoQTlNa21tVXRNMlJQWmtpMGVyRHRxaW9aNi1BRUJPaE53M25pSkhsMXpwcmJtMnNKbGZpVWc",
+          "title": "Ex-negociador nuclear do Irã é morto em ataque, diz mídia iraniana",
+          "title_pt": "Ex-negociador nuclear do Irã é morto em ataque, diz mídia iraniana",
+          "summary_raw": "",
+          "summary_pt": "Veículos de imprensa do Irã relataram o falecimento de uma importante figura ligada ao programa nuclear.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T23:13:16-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "871b1d50e4a2259d",
+          "url": "https://www.poder360.com.br/poder-internacional/onu-aprova-orcamento-de-us-339-bilhoes-com-cortes",
+          "title": "ONU aprova orçamento de US$ 3,39 bilhões com cortes",
+          "title_pt": "ONU aprova orçamento de US$ 3,39 bilhões com cortes",
+          "summary_raw": "Verba para 2027 estabelece congelamento de salários por 2 anos e altera benefícios concedidos a funcionários internacionais",
+          "summary_pt": "A Assembleia Geral definiu o orçamento anual com medidas de contenção de gastos e congelamento salarial.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:52:37-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "727bf56f753582ba",
+          "url": "https://www.poder360.com.br/poder-seguranca-publica/feminicidios-na-capital-paulista-caem-178-em-2026",
+          "title": "Feminicídios na capital paulista caem 17,8% em 2026",
+          "title_pt": "Feminicídios na capital paulista caem 17,8% em 2026",
+          "summary_raw": "De janeiro a novembro, prisões por violência doméstica aumentaram 40,4% em relação ao mesmo período de 2025",
+          "summary_pt": "Dados oficiais apontam redução nos casos fatais na capital, enquanto prisões por violência doméstica cresceram.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:45:05-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "b3e26ceaddf5853e",
+          "url": "https://www.poder360.com.br/poder-internacional/chegou-a-hora-de-uma-nova-realidade-no-oriente-medio-diz-eisenkot",
+          "title": "Chegou a hora de uma nova realidade no Oriente Médio, diz Eisenkot",
+          "title_pt": "Chegou a hora de uma nova realidade no Oriente Médio, diz Eisenkot",
+          "summary_raw": "Primeiro-ministro israelense afirma que retomada das operações militares contra o Irã “pode ser um esforço prolongado”",
+          "summary_pt": "Autoridade política aponta mudança na dinâmica regional e indica que operações militares podem se estender.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:34:27-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "c45190d9eb3b188a",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWDlWajJjN2hVX09FS1pUVmowYjdQcGxMNFhxTzJsYVlxV3Exak9xU0VFb0piZGVpYlRsZkQ1dWNhZ3g3dHpVZDlkT2Vla29BS3lFQ2tScXMtRzNSNDlHZ0xGOVJyVHdwX3FyNVB6cnB4WkJobHZyN3FBUnZpak5YUDBKNXozMUdtOWxpZmMxWEx4TUhKY2hiQ3pLQ182M0NFRkp4bHJyc296ZktyNzNQTFUtV1pYN2RPVGlwdDVhVEpkNThsWWtsak4wb0FPVC1KZ2h1cXpjNmNsTVdJbVl3WVJCSHlyZw",
+          "title": "Secretário de Defesa anuncia ataque dos EUA e reitera alegações de Trump sobre planos terroristas iranianos",
+          "title_pt": "Secretário de Defesa anuncia ataque dos EUA e reitera alegações de Trump sobre planos terroristas iranianos",
+          "summary_raw": "",
+          "summary_pt": "O Pentágono confirmou operações militares e justificou a ação com base em supostas ameaças terroristas.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:28:52-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "0d2bc8733577fd44",
+          "url": "https://www.poder360.com.br/poder-economia/rendimento-de-titulo-dos-eua-tem-maior-fechamento-anual-desde-1999",
+          "title": "Rendimento de título dos EUA tem maior fechamento anual desde 1999",
+          "title_pt": "Rendimento de título dos EUA tem maior fechamento anual desde 1999",
+          "summary_raw": "Taxa dos papéis do Tesouro norte-americano com vencimento em 10 anos encerrou 2026 em 5,2%",
+          "summary_pt": "O mercado financeiro registrou patamares elevados para os títulos públicos norte-americanos no encerramento do ano.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:18:08-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "f84f9064ad54d4ca",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX2ljTnFXMDE1ejdZeXNyQXdCYTBjd1FMTjNLbnRjdGZoNHBDcDV4UlBMYkFIYmlKeGVteFBqRG83ajRWTFFhWk5QSGUzRFo1TzV6OUVhVW5RVkRRX3dqeC0tVTY5cFNqNTRhRlRucl9XTlBnZmtfeTdSSkxsV0MxZFFmVExCRzFCSjV1dktZMmtXVmxWcXBQbGZWc3hQcFZ5bjhrTGg0dUx2V1FXdEV1am1hN05ONkZhdjNYbW9pWUl5TnRfSkZQSU9raXM4MThOSGtJZ1NrUQ",
+          "title": "Irã afirma estar realizando ataques \"pesados ​​e devastadores\" contra alvos americanos e israelenses",
+          "title_pt": "Irã afirma estar realizando ataques \"pesados ​​e devastadores\" contra alvos americanos e israelenses",
+          "summary_raw": "",
+          "summary_pt": "O Irã relatou a execução de ataques intensos contra alvos dos Estados Unidos e de Israel na região.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:16:01-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "11d26f3c01f05bfe",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUklzbXp4MGJiRE1nYU04cEdwLVpGVTgwY2RuVzllOHVySmVCQzNpZlRybGZTYmlsc3pnYk0yb2U5S2pEdjV5cWNSNXpPSnNFXzBfT1FhLTBYWWJlMDNxakdNbnV5RlM2Y0lHelZSM2ZwbUtJSGxodFR3X21FaUxKZWJ2d1FKZzR5aDhFRUNiWjZTQ05iV1VZMl8xUk90ajIzdkhRTzZZVEVyTWEzamJQMk03c015R0g4OHFsRWhNMV9wak10dmZFQTg0OFYxc3VsaEY0VG9aWGhUemNTMVJwR3o1R3d2LVZHSmZQOFZZdFVrYnpvSVVuaEFn",
+          "title": "Iraque afirma que quatro locais, incluindo quartel-general das Forças de Mobilização Popular em Bagdá, foram alvo de ataques",
+          "title_pt": "Iraque afirma que quatro locais, incluindo quartel-general das Forças de Mobilização Popular em Bagdá, foram alvo de ataques",
+          "summary_raw": "",
+          "summary_pt": "Autoridades iraquianas informaram que quatro locais sofreram bombardeios, incluindo uma base militar em Bagdá.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:11:45-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "a03f4650a9bb0885",
+          "url": "https://www.poder360.com.br/poder-internacional/veja-fotos-e-videos-da-ofensiva-dos-eua-contra-o-ira",
+          "title": "Veja fotos e vídeos da ofensiva dos EUA contra o Irã",
+          "title_pt": "Veja fotos e vídeos da ofensiva dos EUA contra o Irã",
+          "summary_raw": "Ataque conjunto com Israel atingiu instalações militares e provocou explosões em diferentes cidades iranianas",
+          "summary_pt": "Uma ofensiva militar conjunta dos EUA e de Israel atingiu instalações militares e causou explosões no Irã.",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:10:03-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "740b73ca33e9c320",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZEZEV1ZzRG93YURpRWZrZGVWaFBzWm9ySlN5cDFidHBvdjFqdGdPMWsyNVZtSVBwNHRWam8wVDQyb1BGWUphZmZEMnJ2aXhYSkdIcXUybzV0R1hnZ2Y4UWM5cEtNNExtSU1oeWlxQU95Zjd1OERHblVSNlRnOVJpVjd6Qmo5WE5yWVJBTUxKZkdxTGljT2JwaVVLY3RZRDh1Vldxd1lZOGdHMTJoc0RuTWVqVDU0cENjTHFPcnRzUTdGYmV2RktwengzaW1jaEdMaWJoS3phZUh6T215bW9NUUdWWlNiQTBUcExvaVZGLWhhT3cxRU5UemgydnJRUUg4RkE",
+          "title": "Irã convoca população para ir às ruas protestar contra ataques; EUA orientam que pessoas não se aproximem da Guarda Revolucionária",
+          "title_pt": "Irã convoca população para ir às ruas protestar contra ataques; EUA orientam que pessoas não se aproximem da Guarda Revolucionária",
+          "summary_raw": "",
+          "summary_pt": "O governo iraniano convocou protestos públicos. Os EUA recomendaram distância de bases da Guarda Revolucionária.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:05:51-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
+        {
+          "id": "319e52abdb3aa379",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa1gzSDN4Q251bkp2T3lpRFNBWEcxc1Y4ZTYxU2lFRGxXN3Y3R3FTZ0hFQTZVa0RUQUc4QmpxSDM2WEhLc0Y4WVpKaDRCVG9DazVhRFFSZVU1eGcwTVI4WldwTm1Eb1picm4xTlRuUVF1YzFEZGlKTFhrdjZ0NTlXMjZwWmVYY1pLMjMyT2ZTenp0T21rb0s1RVJNd1B4X1VwbFJjRUJHaGpJbTI2NEZONU52WXJjRDhTWmlXbUM5ZWczRXFGbGt0RXBxbERpVWpWWkhzMWJEQ1dSZw",
+          "title": "Rubio e diretor da CIA notificaram principais legisladores sobre os ataques dos EUA, afirmam fontes",
+          "title_pt": "Rubio e diretor da CIA notificaram principais legisladores sobre os ataques dos EUA, afirmam fontes",
+          "summary_raw": "",
+          "summary_pt": "Fontes indicam que o secretário de Estado e o diretor da CIA informaram líderes legislativos sobre as ações.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T21:50:44-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "d2edbb7554d7826a",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREl1MVNNYWxrZVVXZTVuMTdSX2N2bGRPNV9Dc0h2ei0xY3R3eU9Ec2htb2p5YUhTUHBidkVDSmNnTVRvdjktU3VmdVN0bG5Cb3hvZjNLRWpuS0lLR2RKRERpRlRVS3I4WldaVzVwUDkwR2RUWTh6UDFZd0xyeU9PWEZTd2U2WG8w",
+          "title": "Mais de 130 países e 37 organismos internacionais confirmam presença em posse de Lula",
+          "title_pt": "Mais de 130 países e 37 organismos internacionais confirmam presença em posse de Lula",
+          "summary_raw": "",
+          "summary_pt": "Mais de 130 países e dezenas de organizações internacionais confirmaram participação na cerimônia de posse presidencial.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T21:46:01-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "d2bccd16e0ff2347",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVJScm52c19sZDFCd2VCLUlqMElPSjNzb2VEc291N2Vkemc0ZlJXNkY3c1FSQnVsUHV4S0V4ZG4yUEVjaWJOWTQybFRQRDY3dy04UXRXTEV6dlNRRHltZzFjZUktNFVnYkMzbzdtXzVDalJvNDJGUlFVbnNxYThVc3R2ZjA0MWpkeEFKb3piQUhuZ05UaEpaaWJxZ1Y0ZDg",
+          "title": "Emirados Árabes detectam potenciais ameaças de mísseis",
+          "title_pt": "Emirados Árabes detectam potenciais ameaças de mísseis",
+          "summary_raw": "",
+          "summary_pt": "O governo dos Emirados Árabes Unidos identificou a presença de possíveis ameaças com mísseis em seu território.",
+          "source": "CNN Brasil",
+          "source_domain": "cnnbrasil.com.br",
+          "lang": "pt",
+          "section_id": "politica-mundo",
+          "subtopic": null,
+          "published_at": "2027-01-01T21:39:26-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
         {
           "id": "92a143098e264140",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYU93Wmg2YVpmbE9xbFFqS2JjTzZheF9iVi1ObXkyQWp1SjVMbm5WNkY2TGdjbXhpMnZiRkhPSDRWTmg1ZkhaZ2tvN2JBaDF5ZDllalVCci1zbGd5bU5SX2VEZ2V2ZmdCb2IwcVE1aWg3SG5JZ25Ndy12NmdlTjdENl9EWWZRZDliczRUU0xOTjFfVlMzWHU5NjFJLWUyeUx0ZHh2dG9jLXY3WVFUTXhpN0VCdTV0ckh3MU04eDRiVVpneUVHUDdBcTdEOERfMGxXdjdMOA",
@@ -83,11 +338,11 @@
           "related_sources": [
             {
               "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-internacional/trump-diz-nao-ter-planos-iminentes-de-nova-ofensiva-contra-ira"
+              "url": "https://www.poder360.com.br/poder-internacional/trump-anuncia-que-eua-retomaram-ofensiva-militar-contra-o-ira"
             },
             {
               "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUnlWbGZlazFFMU5vMWtlRklUQk5xeGZwbUo0cXBYOWw5VjNfSFhjWnVieGZsaVFBZFJuYmtybERFMkpUdUhIUENJaGM1MnFIRFBMcVVTeGVvZktrMVJtd2Zzd21TMERyTWU0ZGZHUFFLOGpMaFdSTUo1QU5VSDNHdEpZbkpmV01hd0luYmY3NDdXSGt6TUhGVlBoWF83anVVdXUyYUZDdTlWQU9QR1ZkWi03ODU1NVNwdUVyLXpRM1JiMmNkSU5UaE9EdWlIUDM1LWc"
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTnlwTXlfbzRsdUpwZVcwZTE2aHRvTWctQjZqUi1ydnZ1X2tLRE1ubFNIeEtsZVU0VERrMzZQSjNQWXdYcHBjZWlVY1c0aUs3N19USllSMVFKTTZmMkJDSnZFNXJfZWd2VEx5RlhuZGhQeUx6V0haQjhmLUlRUHItSHlUeGR5S2ljYjZpYTQyZEd3aVFZQkpYOW1SQUNkbE52VzdSV2U0MW5pRjJJRmlpSElVeV8wQVZpRld1YVNjZk9GUEt0ZTQ0ZlpmYV8zRlFZNVBhZWtIUV9IbGVuLU1NMg"
             }
           ]
         },
@@ -190,273 +445,6 @@
           "subtopic": null,
           "published_at": "2027-01-01T20:22:31-03:00",
           "fetched_at": "2027-01-01T21:30:54-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "a6878eafe7176763",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2RlUHI2TXB3cFBDV0xtWmxPZm9MS296TERlM09uSXBsOFhTbnpJNzBzaDV6ZF9pVkN3YUpKemVlRjJkRDdNcUUwMmVYNGViY2FfaHhXZy12N2tpSmdLU2dhRnlCSkVjeGl5bFpMY2NXQnduSmhDcmVMcWU0Qm1XVGlSWmROUUdPemZVbWhBNlB2UndvcXlVWVMtVWFJSDBRc1Frb010MVFLREp4T1hMMg",
-          "title": "Sirenes são acionadas em Israel para alerta preventivo, diz exército",
-          "title_pt": "Sirenes são acionadas em Israel para alerta preventivo, diz exército",
-          "summary_raw": "",
-          "summary_pt": "O exército de Israel acionou sirenes de alerta preventivo em diferentes regiões do país.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T20:11:26-03:00",
-          "fetched_at": "2027-01-01T21:30:54-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "ac651b5aab241937",
-          "url": "https://www.poder360.com.br/poder-china/byd-vende-mais-de-18-milhao-de-veiculos-no-exterior-pela-1a-vez",
-          "title": "BYD vende mais de 1,8 milhão de veículos no exterior pela 1ª vez",
-          "title_pt": "BYD vende mais de 1,8 milhão de veículos no exterior pela 1ª vez",
-          "summary_raw": "Montadora chinesa registrou alta de 76,5% nos mercados internacionais em 2026, mas não atingiu a meta global",
-          "summary_pt": "Montadora chinesa registrou alta de 76,5% nos mercados internacionais em 2026, mas não atingiu a meta global",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T19:38:39-03:00",
-          "fetched_at": "2027-01-01T21:30:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "160ef852087204d1",
-          "url": "https://www.poder360.com.br/poder-governo/aos-81-anos-lula-segue-como-o-lider-mais-velho-do-g20-em-2027",
-          "title": "Aos 81 anos, Lula segue como o líder mais velho do G20 em 2027",
-          "title_pt": "Aos 81 anos, Lula segue como o líder mais velho do G20 em 2027",
-          "summary_raw": "Petista toma posse para o 4º mandato em 5 de janeiro e terá 85 anos ao fim da gestão, em 2031",
-          "summary_pt": "Petista toma posse para o 4º mandato em 5 de janeiro e terá 85 anos ao fim da gestão, em 2031",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T19:36:26-03:00",
-          "fetched_at": "2027-01-01T21:30:54-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "a103bfcc11d730d7",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJRjFIOFpjSEZ4Y2N4akkzWUhpMUM5YlJCVEs3UVBNSlE4d1dMcjNKQ1o4U25PaENWMU9fUUdBVmc1dWd2QXl0UC1wLTVHWEpwakEtUVcyRXRwaFJMN05LTmxkOFBsb1MzbUx2UWh3azlmUQ",
-          "title": "Mídia estatal do Irã relata explosões em Teerã e Masshad; causa não foi determinada",
-          "title_pt": "Mídia estatal do Irã relata explosões em Teerã e Masshad; causa não foi determinada",
-          "summary_raw": "",
-          "summary_pt": "Mídia estatal do Irã relata explosões em Teerã e Masshad; causa não foi determinada",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T19:27:50-03:00",
-          "fetched_at": "2027-01-01T21:30:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "88a386f22834f22a",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmVjUjVtb2lmb3NNdmVTLXJGY04yTWwtclRmZkpQbXBkWE1aMGdZTzFyVk05eU5PWEwtQTFvRjJvOUlQZmROQ0puaHdEamRxQU42RWhGUm03U2lacDVfSEQ3ME1BbnVMR1A4OFQxLUN2V0dUYWZEZGJnNE40bzZzNDNLSWJCTldwRk5Ka0xqeHUxOWxXQ1JEdERVRFRrbWxVdG56NWo3Q2QzTWYyS0diaE1qSW5rZE9BSmc",
-          "title": "EUA se preparam para possível segunda rodada de ataques em Cuba, diz jornal",
-          "title_pt": "EUA se preparam para possível segunda rodada de ataques em Cuba, diz jornal",
-          "summary_raw": "",
-          "summary_pt": "Segundo jornal, autoridades norte-americanas preparam-se para uma possível nova série de bombardeios em território cubano.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T19:13:59-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "a272d499cc04e0c8",
-          "url": "https://www.poder360.com.br/poder-governo/professor-e-a-ocupacao-mais-comum-entre-os-ministros-de-lula-4",
-          "title": "Professor é a ocupação mais comum entre os ministros de Lula 4",
-          "title_pt": "Professor é a ocupação mais comum entre os ministros de Lula 4",
-          "summary_raw": "O governo federal divulgou na 4ª feira (30.dez.2026) a composição do 1º escalão do novo mandato do petista",
-          "summary_pt": "O governo federal divulgou a composição do primeiro escalão para o novo mandato presidencial.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T19:12:13-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "4f0f22f980f1383c",
-          "url": "https://www.poder360.com.br/poder-governo/lula-tera-39-ministros-com-ensino-superior-completo-no-4o-mandato",
-          "title": "Lula terá 39 ministros com ensino superior completo no 4º mandato",
-          "title_pt": "Lula terá 39 ministros com ensino superior completo no 4º mandato",
-          "summary_raw": "Levantamento do Drive/Poder360 mostra o nível de escolaridade dos 41 integrantes do 1º escalão do novo governo",
-          "summary_pt": "Levantamento detalha o nível de escolaridade dos integrantes do primeiro escalão da nova gestão federal.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T19:08:18-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "c142a22246a75551",
-          "url": "https://www.bbc.com/portuguese/articles/c6wyywx505jgo",
-          "title": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
-          "title_pt": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
-          "summary_raw": "Enquanto acompanhava a imprensa pelos prédios bombardeados, responsável pelo complexo militar Granma afirmou que o local abrigava até 30 drones aéreos e 50 drones navais que não poderiam, \"de forma alguma, ser ofensivos\".",
-          "summary_pt": "Responsável por complexo militar em Cuba afirmou que drones encontrados no local tinham apenas finalidade defensiva.",
-          "source": "BBC News Brasil",
-          "source_domain": "bbc.com",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T18:59:36-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa21RckEzQ3Z4ZEFCelcwRG14dlAxdkVuTzBxX1cxRlU5YTNjb21PcmpjN2ZEY0JhdWthS2E5dXVNYWRaazhiS0NRTTRudE93dTZ3VENxVmZOSS0tT3VHazlicC03YjNES2dBNTNCMVllQ1kyNGZXYWRxbUJMVTExV3R3dTUteUJydU1PTVpvQnhucS11S2dFR3N4dHEyanpVQkx6bGdJNTBmQmU2SlFEeWFOcVloYUptN2NGb01EYTc2cnhPNXA0cWxQd25GcVFZZEF5VWMxZ04"
-            }
-          ]
-        },
-        {
-          "id": "526a56be2889ef18",
-          "url": "https://www.poder360.com.br/poder-governo/governo-lula-tera-ao-menos-12-ministros-de-grupos-minoritarios-em-2027",
-          "title": "Governo Lula terá ao menos 12 ministros de grupos minoritários em 2027",
-          "title_pt": "Governo Lula terá ao menos 12 ministros de grupos minoritários em 2027",
-          "summary_raw": "O governo federal divulgou na 4ª feira (30.dez.2026) a composição do 1º escalão do novo mandato do petista",
-          "summary_pt": "A composição do primeiro escalão do novo governo federal foi divulgada oficialmente na quarta-feira.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T18:58:29-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "6454fbe168a6a423",
-          "url": "https://www.poder360.com.br/poder-governo/ministros-do-lula-4-terao-em-media-56-anos-na-posse",
-          "title": "Ministros do Lula 4 terão, em média, 56 anos na posse",
-          "title_pt": "Ministros do Lula 4 terão, em média, 56 anos na posse",
-          "summary_raw": "Os 41 titulares do novo governo assumem os cargos em 5 de janeiro de 2027",
-          "summary_pt": "Os titulares das pastas do novo governo assumem oficialmente os cargos no início de janeiro de 2027.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T18:41:48-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "df4e398807531c5f",
-          "url": "https://www.poder360.com.br/poder-governo/lula-veta-regra-que-livrava-congresso-de-cortes-no-orcamento",
-          "title": "Lula veta regra que livrava Congresso de cortes no Orçamento",
-          "title_pt": "Lula veta regra que livrava Congresso de cortes no Orçamento",
-          "summary_raw": "LDO de 2027 também impede que ex-congressistas indiquem beneficiários de emendas depois do fim do mandato",
-          "summary_pt": "A nova LDO também proíbe que ex-congressistas indiquem beneficiários de emendas parlamentares após o mandato.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T18:30:10-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "a6b11a483ead0394",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnNzM2o5WEpCZE04aVJORkpEbTgxaGY4OWJtS0hfMTNyZkhIUDNOZHgya1ZDcVFudG1BRWlGYWUzRjNCN19kbzY4QnFzN2lxRlU1RnFjYzBBSkZ1S1UxVGxqRUZpaFRMMGxfdnF0ek95SEtBeWVIQlF5ZFBTYm1LTm1IRC14OTZOYThZcWk2WGdFUGFHZ0owSEl1czUwQ3VpU2tMUTRQY25hek1BbnlJZWFDQQ",
-          "title": "Reino Unido retira funcionários do Irã por preocupações com segurança",
-          "title_pt": "Reino Unido retira funcionários do Irã por preocupações com segurança",
-          "summary_raw": "",
-          "summary_pt": "O governo britânico decidiu retirar parte de seus funcionários diplomáticos do território iraniano devido a crescentes riscos de segurança.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T17:57:27-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "4f5a543fd4bbc990",
-          "url": "https://www.poder360.com.br/poder-sustentavel/nordeste-e-parte-do-sudeste-devem-ter-chuva-acima-da-media-em-janeiro",
-          "title": "Nordeste e parte do Sudeste devem ter chuva acima da média em janeiro",
-          "title_pt": "Nordeste e parte do Sudeste devem ter chuva acima da média em janeiro",
-          "summary_raw": "Temperaturas podem ficar mais de 2 °C acima do habitual em algumas regiões, segundo o Instituto Nacional de Meteorologia",
-          "summary_pt": "O Instituto Nacional de Meteorologia prevê precipitações acima da média para o Nordeste e parte do Sudeste. As temperaturas podem superar o limite habitual.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T17:44:38-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true
-        },
-        {
-          "id": "26ca94f52ad01df0",
-          "url": "https://www.poder360.com.br/poder-brasil/inmet-emite-aviso-de-perigo-para-tempestade-em-21-estados-no-sabado",
-          "title": "Inmet emite aviso de perigo para tempestade em 21 Estados no sábado",
-          "title_pt": "Inmet emite aviso de perigo para tempestade em 21 Estados no sábado",
-          "summary_raw": "São esperados neste dia chuvas que podem chegar a 50mm/dia, ventos de até 40 quilômetros por hora e até queda de granizo",
-          "summary_pt": "O Inmet emitiu um alerta meteorológico válido para vinte e um Estados. A previsão inclui chuvas intensas, ventos fortes e possível queda de granizo.",
-          "source": "Poder360",
-          "source_domain": "poder360.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T17:43:40-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": false,
-          "ai_processed": true,
-          "related_sources": [
-            {
-              "name": "Agência Brasil",
-              "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
-            }
-          ]
-        },
-        {
-          "id": "55b34244e114dfe9",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GTmhPbzVHOGlKSDZTbUMwSlZjZE9fVktCeHhFU01PbkdwSnNCSWs4UTVDTlRta0ktWXJ2NVYzaTFNOHo1eTZENGdnMEF6ajB2V3lXOC1XRWdPeTd5XzVubnF3NA",
-          "title": "Últimas Notícias de São Paulo",
-          "title_pt": "Últimas Notícias de São Paulo",
-          "summary_raw": "",
-          "summary_pt": "Acompanhe as principais atualizações e os fatos mais recentes ocorridos no estado de São Paulo.",
-          "source": "CNN Brasil",
-          "source_domain": "cnnbrasil.com.br",
-          "lang": "pt",
-          "section_id": "politica-mundo",
-          "subtopic": null,
-          "published_at": "2027-01-01T17:40:38-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
           "boosted": false,
           "ai_processed": true
         }
@@ -686,74 +674,6 @@
           "subtopic": null,
           "published_at": "2026-12-31T13:58:46-03:00",
           "fetched_at": "2026-12-31T15:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "f212a55435d536f1",
-          "url": "https://mercadoeconsumo.com.br/31/12/2026/noticias/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
-          "title": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
-          "title_pt": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
-          "summary_raw": "O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de janeiro. Com o anúncio, ficam confirmados 41 ministérios. Entre os anunciados estão o advogado Marco Aurélio de Carvalho para a pasta da Justiça e o governador […]",
-          "summary_pt": "O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de…",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-31T10:31:29-03:00",
-          "fetched_at": "2026-12-31T13:30:37-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "6cf30a2b48b2ef9b",
-          "url": "https://mercadoeconsumo.com.br/31/12/2026/economia/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-          "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-          "title_pt": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-          "summary_raw": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) para contestar a proposta de tarifa de 10% sobre aeronaves prontas fabricadas no Brasil. No documento, o País argumenta que a medida também prejudicaria os Estados Unidos e rebate as justificativas do governo de Donald Trump […]",
-          "summary_pt": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) para contestar a proposta de tarifa de 10%…",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-31T10:23:37-03:00",
-          "fetched_at": "2026-12-31T13:30:37-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "7e445a7fe12f9e54",
-          "url": "https://mercadoeconsumo.com.br/31/12/2026/economia/mais-de-100-especialistas-dos-eua-chamam-ataque-a-cuba-de-ilegal",
-          "title": "Mais de 100 especialistas dos EUA chamam ataque a Cuba de ilegal",
-          "title_pt": "Mais de 100 especialistas dos EUA chamam ataque a Cuba de ilegal",
-          "summary_raw": "Mais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA) classificaram a agressão militar do governo Donald Trump contra Cuba como “ilegal” e uma violação da Carta das Nações Unidas (ONU). “O recurso da força pelos EUA contra Cuba é claramente ilegal. Após os ataques ilegais contra a Venezuela e o Irã, esta […]",
-          "summary_pt": "Mais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA) classificaram a agressão militar do governo Donald Trump contra Cuba como “ilegal” e uma…",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-31T10:08:42-03:00",
-          "fetched_at": "2026-12-31T13:30:37-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "9df493710da66378",
-          "url": "https://mercadoeconsumo.com.br/31/12/2026/economia/cmn-define-em-r-2875-bi-teto-para-operacoes-de-credito-a-orgaos-do-setor-publico-em-2027",
-          "title": "CMN define em R$ 2,875 bi teto para operações de crédito a órgãos do setor público em 2027",
-          "title_pt": "CMN define em R$ 2,875 bi teto para operações de crédito a órgãos do setor público em 2027",
-          "summary_raw": "O Conselho Monetário Nacional (CMN) definiu hoje, em R$ 2,875 bilhões, o teto para a contratação de operações de crédito por órgãos e entidades do setor público em 2027. Desse total, R$ 1 bilhão é destinado a operações com garantia da União. Outra parcela, também de R$ 1 bilhão, é destinada a órgãos e entidades […]",
-          "summary_pt": "O Conselho Monetário Nacional (CMN) definiu hoje, em R$ 2,875 bilhões, o teto para a contratação de operações de crédito por órgãos e entidades do setor público em 2027.",
-          "source": "Mercado & Consumo",
-          "source_domain": "mercadoeconsumo.com.br",
-          "lang": "pt",
-          "section_id": "negocios-carreira",
-          "subtopic": null,
-          "published_at": "2026-12-31T09:53:30-03:00",
-          "fetched_at": "2026-12-31T13:30:37-03:00",
           "boosted": false,
           "ai_processed": false
         }
@@ -1199,6 +1119,140 @@
       "retention_hours": 36,
       "items": [
         {
+          "id": "d80febb66dc874f2",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGtIZy1OM1NUaGVUamtlcGNoU05pazdPdTR2ZjIyUWFLWF8wQWtNb0MxdlVBUWgweUM4Sm5nSHE5VWpHNjkwTmJvUVgwS2l2cmpJM1FvOGt2V1JnTTQtSUpUTjkwaHNnWUhYUVdybnpIc2VzazZGU2pkRi1Ob1FUcUk1ZDFPX2dsWWdGaHlEX21CUWd6VlRnVWdrWDdDUVdESElIYlA3UldBRDFZZ2paTG5sSXpDMTlT0gG-AUFVX3lxTE9KSmV2N3BSYnJ1Y09JOHZScHA0NEhudVRoR3NySjU1eWhNcUpOOG52WkpHdmlXZlNJSVEteFd4Yi10WHE5RngtcDVIRVBSUEdqZjFjNzJtbFJDbVVjYW0tSnB2UkhoWlhBNm5NaTZwbFNWcnloV2dRMkpQR1pNODYyYlVJeTNsTG9tZGNBU3RZVjliaWR4bXU1eGFhZVFMVUtBYXpqYjYweXlrcUV0Z3lEdGJRZ0s5V2hpZTdFd2c",
+          "title": "Chefe de inteligência artificial da Meta chamou humanos de “retardados” que serão substituídos",
+          "title_pt": "Chefe de inteligência artificial da Meta chamou humanos de “retardados” que serão substituídos",
+          "summary_raw": "",
+          "summary_pt": "Declarações polêmicas do executivo da empresa geraram repercussão sobre o futuro da inteligência artificial.",
+          "source": "Jornal O Sul",
+          "source_domain": "osul.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T22:32:16-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Espaço do Povo",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGlIY1pJM2NTZ3h1aURhX3hpOHBlLVZrQW5YNFhnQ0ViV2t2bnNYRFN2c3dNbEFDZmJTZ0N1T2Z0OTN6MkVGbmVQRlM4SS01TU9FQXRFRkktTkpSUHJtbUVLY0RqYnJjSUNkV25laDgwN3JMQkpzX3ZSamI0Y3JZZg"
+            }
+          ]
+        },
+        {
+          "id": "3eed6118929ca189",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLWExZkZ3ZlJwUUNkQ0NVOFZZMHBpRW4tVHU5MG5ac3FubXFZM2tVcDlBeWVvQXpHZUpZVVByeU83WDJxWUdoeU9LNFp6M0Q4REhGXzQxbG92MW03Nm5hejlJVVhGSDZGdFpzNjk4SElOU2R5aGF4Uk1zZHNmbHFCSUlWU3Q0RFRSN3pmNDBnUkVLSlZ2THM5dC1qVlBoZ1BCVzFWdGtueWlkMk1lWmU0OXdYU2NjbzNFZnBkX9IBwgFBVV95cUxPNE5tZzZVdlprdUVkdE51TV9ELVY5bzJWR1dWSEJhbzBkMFRxdjBkWUVXYnZmNWpiUVNoMHA0RllyY0s0ZUlRaXhOekYzZ1ZkSUJaakxSdnhyN3czOHJmYWdXTEVNamNxQ0NIazVWLW9NbGl5SmRvcHRtdG0yUFc4RjVVdng1MEw3d2JJelk3ZE90ZS1nMGNSY0dyVnRlR01hVW5tSGx2SVhyWDdxTjhhRlhEUDVPbTBtcFUyWHZnWGpHUQ",
+          "title": "Inteligência artificial contra golpe digital: ferramenta grátis no WhatsApp alerta contra fraude",
+          "title_pt": "Inteligência artificial contra golpe digital: ferramenta grátis no WhatsApp alerta contra fraude",
+          "summary_raw": "",
+          "summary_pt": "Uma nova ferramenta gratuita disponibilizada no WhatsApp utiliza inteligência artificial para alertar contra fraudes digitais.",
+          "source": "Jornal O Sul",
+          "source_domain": "osul.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T21:39:21-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true,
+          "related_sources": [
+            {
+              "name": "Capital Política",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NQnpya3YxWnVEYk04Uk9Gbk9Lc3VZcjh3MHlNeFNlY3BZdVpaWTVCSllXMmc1TjdodzBkaGZnWmV3QllMXzRWMTN1bno1MEpKa0p4MDZMLVpRcGhLdFpVdUltSHNFaXZsR3JIMzk3TC0zNjJ3"
+            },
+            {
+              "name": "G1",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObk5XcmVjcU9MRzhnR0FGajBIbHFYNnE4OEdhMHhVbTk0UmlpaXRxMkZXWThyRlZKUV9FOU5LQk9BaEZzTHhrMGQ4WUZubTg3clBXMVF1c0twTlowTEQ4dTRPMjZRSS1GS0pHdkNNZUNOTlc5Mmt3cm9FSXc3a3EyZ0NhTlZ3NHlHc21vb3dkZk81QmdLdkdNaDUxZUt3QXVGT0hCQ0MzcDQwRmRjaHhBaW1SWExCZWpoeGJGT1JoTktnTXFMSHlTQV9QUEowdno1X1lHaWpqYjFQUU1fY1VSZDZEbHozZ9IB9AFBVV95cUxQWG05eVVVb2ZIX0piVFZEQ1oxdUlVWjhjcEswVE5UbEcweFNKdGVCeDZsdHk2Qlh0RnpJYXNiUTEwWHdXaDN3N3JLWjlxZGE5ekZZNWl1V1JXdDV1dEpWX3lWaVNnOENMejRGTmFhdnNDMTRuelZiTVlQQnJiaGhlMUtEZVJ0YlJEdDVoYXpWQUE0QUVKOGZldk9XLWIwNEdrTkNrSVRXMVQwT2V4VS1wbE1tbUg0R1JFdTIzeDVrZnZqLXc3OUdMcDVkTm45YW9rYU4xTlhWbUVwd2p4TWlsMjBWcUUzVmdfWk1iX01MNEhwSXJw"
+            },
+            {
+              "name": "Gazeta Digital",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTGFLNWgxRGdFU0hGai11bVhFN2pPS0txR1REdlo0UmpTZ29OMkVpanpXbWRFV2Q1NXZSQ3paVGRWOWtEaTg5aGNhck50SGlDd1VVQVotVEZ4XzB3ajdBTU9ZcHpBd0diX1VPWXRtc3hLUWpSTUFpcC1NSEdtUFJnVWNZLWxHM3Axank2RWM5alg4eEExX0QwbXFwa0ljOG14MUNyTUtZdGM1U29sNkk0cnBKRDZ6QVE0SVRGSDVIdzZCMm52cHVtalVPci1sdXpTejFERG52UndYQQ"
+            }
+          ]
+        },
+        {
+          "id": "e6d8ecdf7515f35e",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWx6dmxVTmt5NEhBcmNhOG0ydHNydDVGZklCM3lycEJmOUhuVmdDRFVyYUEtaFIwbTVabnBrUWtFVlhUT1V3dVVhV2xPY3N2VjF3LV9RUzNaZnVyWm1UOHpMM1dpSUlMMmtmMEZnVEo5ZTBGRFN1eHl2Y2hiU3RCNTV5Y1dwWTlYVHNsTVpnNG1aSVlIY0RUZXlLRDhZYlFQZUgtY2ptakFabFB4eVNtaW93",
+          "title": "Grandes economias devem resistir ao impacto da IA no emprego em 2027",
+          "title_pt": "Grandes economias devem resistir ao impacto da IA no emprego em 2027",
+          "summary_raw": "",
+          "summary_pt": "Grandes economias devem resistir ao impacto da IA no emprego em 2027",
+          "source": "Poder360",
+          "source_domain": "poder360.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T21:22:13-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "cc40809c3e8778df",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEowOUpKSW8xaHExOG44YTF3Xy1SZjZVdnZ6NWZER2tFY1EzczdBdGt4YlVDaUZGSk4waWlFeWw4eUpHZmpmZkwxMmd6MFFGeVZoVU82S2Zpa3h0Y0VWbkZnTHM3dWpGclpidzVqbnBDNGJYSEpMeWZ4S2tyX2F5ZVZmaXV2YkJuVENzNVJGaWRTM2hHaUc4azBzMGs2aFRldm03TVlOaFo2UQ",
+          "title": "Pulse Mais e Clear IT formam 80 jovens em inteligência artificial",
+          "title_pt": "Pulse Mais e Clear IT formam 80 jovens em inteligência artificial",
+          "summary_raw": "",
+          "summary_pt": "Pulse Mais e Clear IT formam 80 jovens em inteligência artificial",
+          "source": "www.guairanews.com",
+          "source_domain": "guairanews.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T20:16:37-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Space Today",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUldhTkgyd0RqNXBoOHowN0wtTnpzN05YU1Q4LUxpUGI4Z1FlVG5Td1liOFlXcVV3TkN0ZC1JdlduRHNGdll6V3ZvVlBlOF9DdUdjdkJmaGtlZ3V0dGk0ekxMVFJSYzZid3J0elVqcUx4YjBPbkxDSlNGQ2FMZDBlV3A3WVpiVlJZTEpaUHhZaHMzM2NkSl9EcWhUQTlUQnM"
+            }
+          ]
+        },
+        {
+          "id": "33256be1519b3282",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3dVeUx1MjVVNWNLWVpMd0JkZENaUTYzTHlBd0tuMmhDWUkzLUQ4WF8zMDduQ2lJdGJpeC1nVWJFam4xZGNiblZpQVlHNy13WEROX1ZUWWZVYnlZRDZZWk8zY1ppUHBITWdYbjNJcUN3QUZYSFBNX2cwSDdlOUlhbDc3bE1ZSTA",
+          "title": "Progic lança Superagente de IA para comunicação interna",
+          "title_pt": "Progic lança Superagente de IA para comunicação interna",
+          "summary_raw": "",
+          "summary_pt": "Progic lança Superagente de IA para comunicação interna",
+          "source": "www.guairanews.com",
+          "source_domain": "guairanews.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T20:06:19-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
+          "id": "2963d9b75c92ffb0",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVJZNkNTOUx5Zkt5TGFoOWllbklpUWtHV3Y0ZWl6cWpLOUo4TVB5TDB3dUhSVHF2MWRiRFR5LUhZc0haNDEtdzRFMGdsTC01YmNLWGRZaF9zVEFFRVlacEkydzNJOFlEcWYyQVhSYXhFbE9ZWkYzNDZIZHpUZnRJa0d5QUw1ZWRPSjgxVmpYRVpmQnFnM3IyQ3BVQ2pTNVBnWkJjLVhqSXNmR2lnekJWbzJR",
+          "title": "Reforma Tributária: Receita e CFC lançam plataforma de perguntas e respostas com IA",
+          "title_pt": "Reforma Tributária: Receita e CFC lançam plataforma de perguntas e respostas com IA",
+          "summary_raw": "",
+          "summary_pt": "Reforma Tributária: Receita e CFC lançam plataforma de perguntas e respostas com IA",
+          "source": "Portal do Marcos Santos",
+          "source_domain": "portalmarcossantos.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T20:02:14-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "A Crítica de Campo Grande",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTW11V0xxZ3FyQWhDay1DYVAtbTBpNEVJRWo1WnpoSE9ZZUhVLWtZdC1MbTZXUmFfVFJUMEwwaXJKVFlDVldja2o0ZlpBQThtNkxLZ19QM2NzYnZEUUlKZzZlUUlzVjVRcVItLTBlN3RDQjVDYUZ4SExzb3FmN1BqN3M1NlpBaXliNTl2R3RMTVJlNmNwVlVhQlJKZXNZOVlhNEIyb1NtQkxHRndWZkFXeFZPazRrYzVXU2hfMHQwZE02UFlLcHprdjNzcEV3Qms"
+            }
+          ]
+        },
+        {
           "id": "1a3af471cfc6f6fb",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdW5HU1hPeXUxTGdoM0lISlNzZUZhVFJUZUFzTFRPdDRZLTZ3NVFMRjEzNVpvQ3g4MENHVFhzNWYxQVl4UGhzTnlHdU5mbG9zNnRuLXljbkFsZHpIVFB4MUZtTXVyeFRQX1N3YXRrX0xxSE9xWXZZTVpUM19xaVNhVlE5enU",
           "title": "8 apps e serviços que completam 10 anos em 2027",
@@ -1232,6 +1286,14 @@
           "boosted": true,
           "ai_processed": true,
           "related_sources": [
+            {
+              "name": "cadernomercado.com.br",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVlE1QkFHWUNKM0RmSTdjZERsUmNReVJEVXZNM0dET19PZU4zc0hxTlNuMzNTbVgzWGUxZ0EyTEpVVVJVLVlXeDQ0ZjdfSW9KakpaODYzWXZLUmNUek40ODQwQ3JBeFc0VnNUWHRoZExCdm5hSTlHWEJHN1EwVVZuTXFGXzNyZ2x5a3hoQll1bWRGOE9XOGhGTk80RkxSTmZtdi11Qk5OcnpKbHR3YlRpbzBOd2NzMWRPNnVQdDFmTHNpSnRiMXFDSDVB"
+            },
+            {
+              "name": "Vero Notícias",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEtSRXd2QjRud21waE02TVU3Uk1MQm45X3RvMjhkRU5tTlhMQTBWU3NaQld0ZzVFUzlWbkxXaE5heDI3ZkplYkFZRmdTSTM2NmV5eHJWbndabkxtVmN4LTVlUVcxRy0xSi1MUzBXMmpEZEZUQlRjRGlnamFka3NMeEUwQ3p1cEQwd20tLU5jMi02dFJ0b0t3cXFnQTFoNFBSMWxsR3lic1VkblI5SGFlMVNwVV94RHlndlN6eldsenFpNFBiS0E"
+            },
             {
               "name": "Brasil Inovador",
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTjBxbldZU29IQkdOaVlJczVZNkFIRzFvREQzQUhaLUJUcG9iRlktRGp3bjRLWTVMR1VEcDFCbEh1TGk1eW4wY0dXYXZGbWlQTk5yT1RBanZqM05TdGxXWTlCZFE5d0tuZ3ZVQVd2WkVXekpVM1BabkFyQ2pyLUVuWG5nRTdTZ2pHdG9PTHo5WVBaLS1WZEo2cnNvV2tBaV9lcXlEY2trdmE5Q0xjcmJn"
@@ -1307,16 +1369,16 @@
           "ai_processed": true,
           "related_sources": [
             {
-              "name": "IT Forum",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hT003aW1fTDdPZlpXbktEZGczaGNsVnBYeklUVnhBTGZwSTFKajJCeGFFc1Y1MWlvNHdxdWJIa0hKVnlWUFNsbzlON2ZNZlF0LWltZWpRMGx2TmVwQmxHMTdLT0ozeVU4M3VqQVZ2MkxoLW1JRVRfMmdaY9IBgAFBVV95cUxPc3ZSMHBsNWlrWXRwNTlLcEpVYjMyX2ItQjdXd1k0dXJkMGpUMjY3bzRPbTRIa1ZwVXBBY1lRZzJpZU82UnZXOUVxSHlwdEIwNzFiMllXX3daY0dBRE1JV181QWtKT3NEUEx4Zk5fSWpqMjdiQkNvT2lQQWU3bElfRA"
+              "name": "Notícia Exata",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVUJqeDBOeVlLSnAwUUEzRnpkY19oaDZzdVMwZzcyNDZSZHVVS0haVHFPUVI2QXpzRDBzVDFjX05JbjNhUEg0VzRGNUMtT2FNXzdzTHdqdXNRd2xhVUFjZzZiVUhsT0IxVWlFLTB1YUtOUUt0WkdTOHVwc2laUWF0OVdzNWtFMl9hMGZoSlZIUjQtb0tpMm9DMlBxWHFwdHFORjRWMTg2bkNaQTN6eElYN25aQjY4T2tzQklMT0ZtV2ZwSFRSZHZzbnJqeWhjNmxLaWFtT2VuUmN6cWFtTTFka0g0RUhuV0U3c3lDZ0RJcWcwQQ"
+            },
+            {
+              "name": "Brasil Inovador",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTB2a3BjV25QN09Qc3pvbG13cGpyUTQwcnUzNzNOb2VYSWJPcVRJblZXaEhYby0xV3VPSVVQOXpQSzRTRExraENndWQ5ZE04WUNqN1lLeEdicVkzRzNfOUFxeDBueEZOS2twY0lnd21RSnBsbGlib3dndzI3dGdWOUpfTXZVclMzMGFlbzRwVzQyZmgxaldkOVVCXzRtQnZtU2ltYy1PWlpIbXRBRlVsQWl1UUVNNDRaVmRtNkI4VUU1RTJxU3FfSg"
             },
             {
               "name": "O Cafezinho",
               "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOEhmc1ZYWE1vbFd6bE8tOGdGanVSaUkyTEVnbnhfdnRucWZQbDd0cW1TQ0VkdmxQYXNSNWtBSGEtNWF4QlFHWkNULWRXMHlUWFdtOUo5a0hKMS02MEJTZG1ZUlR3TW5rMlFHUjA3RVlUb0k0a0R2QVJ6OTctVHNGTHpVajJoM2g0X2luM0F6Zk9DNUdtUVN5VG9JYXd1dVlDdl9uRU53MkHSAa4BQVVfeXFMTzRVY0JCYXo3QmFXS0J0bTJGZHgyZnRZb2U2bWk0N3R3RXFYaUVZSDFqc0k3UHhpa2NKUVlhRGtLMmVnSUVLcVd5QnI4QVFHLVFDZExGY0pYbjMwRWwzcnhPVlQ1TV81TWV1ZG9uSnB5TmJjUlo1VVBheExpaDNWa3JlOTA0T2ZDczRLUTdrc1RDb2ZMU1JLc0R1eHlVMllYTFRnRENGQzVKVTNHSl9B"
-            },
-            {
-              "name": "Pimenta Blog",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlY4WjBuUlZKaU43Q1VrV1dyWnRWSnItN2MzQUdpMjhCTTBZekwySDE4azJacTlaTmlJWW16dUpmVi05YlFRc25ob0RUcnVrRmdfdmszSXZOMkthVzc0Mi1wTlY0eWRQczYyTmp0RWlOalZBWVdzaTlZRjFPMXk0eFAwaHhtNDhycjVZMUNENjctV2V2S2lxQ3NjSkoxenlXN1B2UjNlS21jNTFTdF9hM2pIbw"
             }
           ]
         },
@@ -1355,6 +1417,23 @@
           "ai_processed": false
         },
         {
+          "id": "92dfa906f8c4f626",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3o5SnJpckcwVmhEV3E0RHpJV2RqSHB1YzAyUmVtZHhsejRqN3ROWVRmT2ZBMlpualFBRDJ6QXJyMUk3M2ctS2loT0JKT25na0hkTzY0dHR1MXVKdDZZMC03QTNOajR5TUExVXh5MkhVZ0RjRmU4MWJvVkJfOFVTRGZ2TzVzV1U",
+          "title": "Quais carros a BYD vai lançar no Brasil em 2027?",
+          "title_pt": "Quais carros a BYD vai lançar no Brasil em 2027?",
+          "summary_raw": "",
+          "summary_pt": "Quais carros a BYD vai lançar no Brasil em 2027?",
+          "source": "Canaltech",
+          "source_domain": "canaltech.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T17:01:00-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": false
+        },
+        {
           "id": "50ae74d2d55923af",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckNmd194c3VxcWtVVTFfd0UxWU5teWVnRlFGcUtXMmcwM1NEbDNSQnZoTVRfRXdoQU8wbm41dUd3TWVsZTVjdnhUbFRfSndza1BxaVNhbm9MSzNyaFA2c05HMmxScUFYbjhFX053VDhvcEMtcXktVVVpT0xCaElGcXlPYXhoTUJhdHJIeXI3WG8takNldmc4MEpWXzBiakpfR1BnT0pLdFZRQQ",
           "title": "Inteligência artificial: quais profissões serão mais afetadas em 2027?",
@@ -1370,37 +1449,6 @@
           "fetched_at": "2027-01-01T17:30:32-03:00",
           "boosted": true,
           "ai_processed": true
-        },
-        {
-          "id": "99bb23a805c1230c",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NQnpya3YxWnVEYk04Uk9Gbk9Lc3VZcjh3MHlNeFNlY3BZdVpaWTVCSllXMmc1TjdodzBkaGZnWmV3QllMXzRWMTN1bno1MEpKa0p4MDZMLVpRcGhLdFpVdUltSHNFaXZsR3JIMzk3TC0zNjJ3",
-          "title": "Inteligência artificial salva mulher de perigo iminente em MT",
-          "title_pt": "Inteligência artificial salva mulher de perigo iminente em MT",
-          "summary_raw": "",
-          "summary_pt": "Inteligência artificial salva mulher de perigo iminente em MT",
-          "source": "Capital Política",
-          "source_domain": "capitalpolitica.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T16:23:32-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": true,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Gazeta Digital",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTGFLNWgxRGdFU0hGai11bVhFN2pPS0txR1REdlo0UmpTZ29OMkVpanpXbWRFV2Q1NXZSQ3paVGRWOWtEaTg5aGNhck50SGlDd1VVQVotVEZ4XzB3ajdBTU9ZcHpBd0diX1VPWXRtc3hLUWpSTUFpcC1NSEdtUFJnVWNZLWxHM3Axank2RWM5alg4eEExX0QwbXFwa0ljOG14MUNyTUtZdGM1U29sNkk0cnBKRDZ6QVE0SVRGSDVIdzZCMm52cHVtalVPci1sdXpTejFERG52UndYQQ"
-            },
-            {
-              "name": "G1",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObk5XcmVjcU9MRzhnR0FGajBIbHFYNnE4OEdhMHhVbTk0UmlpaXRxMkZXWThyRlZKUV9FOU5LQk9BaEZzTHhrMGQ4WUZubTg3clBXMVF1c0twTlowTEQ4dTRPMjZRSS1GS0pHdkNNZUNOTlc5Mmt3cm9FSXc3a3EyZ0NhTlZ3NHlHc21vb3dkZk81QmdLdkdNaDUxZUt3QXVGT0hCQ0MzcDQwRmRjaHhBaW1SWExCZWpoeGJGT1JoTktnTXFMSHlTQV9QUEowdno1X1lHaWpqYjFQUU1fY1VSZDZEbHozZ9IB9AFBVV95cUxQWG05eVVVb2ZIX0piVFZEQ1oxdUlVWjhjcEswVE5UbEcweFNKdGVCeDZsdHk2Qlh0RnpJYXNiUTEwWHdXaDN3N3JLWjlxZGE5ekZZNWl1V1JXdDV1dEpWX3lWaVNnOENMejRGTmFhdnNDMTRuelZiTVlQQnJiaGhlMUtEZVJ0YlJEdDVoYXpWQUE0QUVKOGZldk9XLWIwNEdrTkNrSVRXMVQwT2V4VS1wbE1tbUg0R1JFdTIzeDVrZnZqLXc3OUdMcDVkTm45YW9rYU4xTlhWbUVwd2p4TWlsMjBWcUUzVmdfWk1iX01MNEhwSXJw"
-            },
-            {
-              "name": "Notícia Exata",
-              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVUJqeDBOeVlLSnAwUUEzRnpkY19oaDZzdVMwZzcyNDZSZHVVS0haVHFPUVI2QXpzRDBzVDFjX05JbjNhUEg0VzRGNUMtT2FNXzdzTHdqdXNRd2xhVUFjZzZiVUhsT0IxVWlFLTB1YUtOUUt0WkdTOHVwc2laUWF0OVdzNWtFMl9hMGZoSlZIUjQtb0tpMm9DMlBxWHFwdHFORjRWMTg2bkNaQTN6eElYN25aQjY4T2tzQklMT0ZtV2ZwSFRSZHZzbnJqeWhjNmxLaWFtT2VuUmN6cWFtTTFka0g0RUhuV0U3c3lDZ0RJcWcwQQ"
-            }
-          ]
         },
         {
           "id": "98988682c7e58b66",
@@ -1451,29 +1499,6 @@
           "ai_processed": false
         },
         {
-          "id": "6b3a4e82bfddc42c",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGlIY1pJM2NTZ3h1aURhX3hpOHBlLVZrQW5YNFhnQ0ViV2t2bnNYRFN2c3dNbEFDZmJTZ0N1T2Z0OTN6MkVGbmVQRlM4SS01TU9FQXRFRkktTkpSUHJtbUVLY0RqYnJjSUNkV25laDgwN3JMQkpzX3ZSamI0Y3JZZg",
-          "title": "Chefe de IA da Meta se desculpa por chamar humanos de “retardados”",
-          "title_pt": "Chefe de IA da Meta se desculpa por chamar humanos de “retardados”",
-          "summary_raw": "",
-          "summary_pt": "Chefe de IA da Meta se desculpa por chamar humanos de “retardados”",
-          "source": "Espaço do Povo",
-          "source_domain": "espacodopovo.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T15:55:07-03:00",
-          "fetched_at": "2027-01-01T17:30:32-03:00",
-          "boosted": false,
-          "ai_processed": false,
-          "related_sources": [
-            {
-              "name": "Estado de Minas",
-              "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQR1FsMzF0emVlQk9UcGszMXkyMGF2VzNRNUdMVWUxczNUYnNIOTBDb3djZG9nTHYzRWlKWV9HbUtKWmVydkszSnlxR3pUVV9oSG9xWGRPWUNXUzdBUDNSZ3FBQ0NROEVrOWhEcGlBbG1fMW5wSXIyVUQycVVrbERUdll0cWhJSnZuVnBFUjd3WHpBXy02QVRZdHU4aFBrUy11a1NMeXlfQ3VhTVVVS2I0UXN5ejdWV0RzTzgtanhrMW1RXzM1UHZPRzNWY3E2NlF4QzlRSTR1OVRoN1JTN3pSZUdfQ1pYUkFMZURLTVk1WVI4TlZhdHprUXhYRW94NVQ5bkNVbnBvRUJzbFBvM2M5NE9MaGs2T1gtbkN2NnFTSUY4ZkxmWHJuN0F2c05yR2_SAbQCQVVfeXFMTU1MaFVMVHdjMmlkS0o2ZE9KOFNaRE1PMDRCZEhBNGh5Z0lXTVd1azMza2tGR2NldmxwS0RtMlVHZzRpTFlRWF9xcVZiUExjUFlOenpKdUdwYURQeElwQmdXOWg0NVFhNXZxNWpUQVh6TnpybEE4Szk0UURZd3FUUkdlNVBZa09IX0JMcTZQdnZSMFdlcm0xMzR4X0tOT0NWVzJJSlZrRUgwejVzSFJ3enExMkJ2NU9fdkNZbFhmc3BSdlZNR1BCSF9TeFozOGZQd3h1Y2wyVFFCY0ZWODQ2ZG5Ya1JRUW1kUWNyQXVoZVpUTjJWVkw3bWUzMU1TZ3EzVTRxQlRkdllXSVJJdmh1c0tUUVcycUF6a1pqYlNoRmdJT3JpaFlDd1pIWWxVR18wUjZWUC0"
-            }
-          ]
-        },
-        {
           "id": "d98477ba7e049d23",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYWplQkU5TWVjeWUxb3RuVEhEdjBWdTFWcno2dHk4RnVQckhod2tKRGN1bGt4cWEwNUFLdlJ1LTR2RmV4bWNtLUpJdzY3aHNna3lEUUNLdS1LNDBpV2Q4VGZtNk93enVHZnhtVDZtTDMxSXJvenhLOGZxOXpmZmdLajFDeW83QmI3RFdSWS1sTk5Vam5qeEwxZ3JZMG5Lak4tU2N3YzgtNWJMWk5BMVdtdDdyZnJhLWZuV3RLYXRqY0xWNEU",
           "title": "Disciplinas para um curriculum educacional na era da Inteligência Artificial e da Segurança",
@@ -1501,23 +1526,6 @@
           ]
         },
         {
-          "id": "ef152e2b6f55836d",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUldhTkgyd0RqNXBoOHowN0wtTnpzN05YU1Q4LUxpUGI4Z1FlVG5Td1liOFlXcVV3TkN0ZC1JdlduRHNGdll6V3ZvVlBlOF9DdUdjdkJmaGtlZ3V0dGk0ekxMVFJSYzZid3J0elVqcUx4YjBPbkxDSlNGQ2FMZDBlV3A3WVpiVlJZTEpaUHhZaHMzM2NkSl9EcWhUQTlUQnM",
-          "title": "Setor espacial capta 160 bilhões de dólares com interesse em inteligência artificial",
-          "title_pt": "Setor espacial capta 160 bilhões de dólares com interesse em inteligência artificial",
-          "summary_raw": "",
-          "summary_pt": "Setor espacial capta 160 bilhões de dólares com interesse em inteligência artificial",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T15:31:05-03:00",
-          "fetched_at": "2027-01-01T17:30:32-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
           "id": "f9e8e570226daede",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUIwbkZNTVhSU2tvXzBqZ3JRaWNaU3pYVklINk52RlQ4SG9Pd1A0c2Z4M0FqOHk3eHpxWEtlREhkNVBvT2lFSUF1bEZRY2dUVzBYZjJUY2RlZ2wwMF92RjA2TFF6YmpVY1pvRjhvMHJRY2FJYzE4SlRvMEh2dllOSnNaOG5rYnFXYnJfRTBuRXU4dzlFSXJhR2o2MTZsRVloSWc",
           "title": "Player One Space capta recursos para evitar colisões de satélites",
@@ -1533,6 +1541,23 @@
           "fetched_at": "2027-01-01T15:30:35-03:00",
           "boosted": false,
           "ai_processed": true
+        },
+        {
+          "id": "79d9472bd6315d4f",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUWdRVkV4TDduazJWd0xMenl4ZmQyN3d6SjlaaWRSLXJsU3A2SVF4emRLcjE1LTRpN1NLdXhPMEN1VWZkc1NtYUZ2ZjBJZHJ3akZWbGlJZnNsMENiMWNfTXdpWGRMRG4tMFdPZ2JIUEpoZVRoSWstVnBwZGVTYk0wS3pwTE1TMVkxRXhBU0lPb1N0ejlvVkVCOThHZzlsZldJVk5wYlE0UUR4Y29OMlU1SmpPdmlPUTdjV3Rxb1NTcE1TOWZmYUwwM3FJalN3QmVPbl9LSWtTVHVHSjRZV1MxWXRCcGs",
+          "title": "IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft",
+          "title_pt": "IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft",
+          "summary_raw": "",
+          "summary_pt": "IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft",
+          "source": "Olhar Digital",
+          "source_domain": "olhardigital.com.br",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T15:15:00-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": false
         },
         {
           "id": "3bf091b1cbc0073b",
@@ -1552,6 +1577,52 @@
           "ai_processed": false
         },
         {
+          "id": "44f63ca2796d3739",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNGE2NGh6UWtYTk9Ua0VUQlZMUW80amZYNkQ3UzlzYlhRV3drUVY5QXJjRkloX0pLNnFVckV3Z0NYWnF5OE80NG9xdGZFUFRLYVBrcy0xM05YZmVTTTI5M1Z3NHdHV3IwNzVRMUJnNl94SVBDU1M1ZlpxREdnWmJxb3pHVWpVNjdsOXA4Vg",
+          "title": "Salários de chefes de cibersegurança sobem até 50%",
+          "title_pt": "Salários de chefes de cibersegurança sobem até 50%",
+          "summary_raw": "",
+          "summary_pt": "Salários de chefes de cibersegurança sobem até 50%",
+          "source": "Vero Notícias",
+          "source_domain": "veronoticias.com",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T14:40:00-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "TV Sim Brasil",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkNDdUV5UzFJZUdCRjQwQTVXMGxack1Nc200cjFhVUdLNWpzczQ2VVplX2JuQklUX21RZFUtdElsSG5ibjBSVmhZODhJMHo0ZzBodmMxblZ0R0M0ckFJVXZlYl9BUVRtRWFhT1lKLUJGRTNEVndDc0ZGUXFIbFBiUTdYNDlZNFhaSy1fSVpuTWZrSklITTV4cUFGazFQbmE0VkxLLUYtc1hXZ0dza29Ka2g4dw"
+            }
+          ]
+        },
+        {
+          "id": "204bfeafdb7e4393",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVloyUXpXT2djdU9TQkk2dkJuWEhBQ0RXS3VGNWlCVi00RmpwTUM5UjRwcWxMVUc3c0F2eGVZakM4bk1nVTVQcHVOZGlOUERqZFZrX0RmeGVSSEp2bTU0eU5TdjhtaklZekwwLVBnTE9CUXR4dHlDb2Rxdkd0d0ZDT2djemNkamZMTTBkQUdwQTB0aWVQb19HREhKYXFYbmRmZk93R0tkVmVtRUxETEhJ",
+          "title": "Computação fotônica pode reduzir demanda de energia da IA - Notícias e Estatísticas",
+          "title_pt": "Computação fotônica pode reduzir demanda de energia da IA - Notícias e Estatísticas",
+          "summary_raw": "",
+          "summary_pt": "Computação fotônica pode reduzir demanda de energia da IA - Notícias e Estatísticas",
+          "source": "IndexBox",
+          "source_domain": "indexbox.io",
+          "lang": "pt",
+          "section_id": "tecnologia-inovacao",
+          "subtopic": null,
+          "published_at": "2027-01-01T14:38:44-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": false,
+          "related_sources": [
+            {
+              "name": "Euronews.com",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXlQcklOZGl0cjlRdEszeW1NYm5fUWc4ZEM0Q1FUQTMxaDVSa0xCaEJFWUllVUg2OThYTXhyTkZnakV0OG1UWldvbTMtT0otVW5KeHE1MS1DNmlzUHdhY0RFVnljczZWc1Rkc1RSTFFUZ3pwX0RjQ1h5bkpzajdvMm43WUk5Q01nU3VmcHJOZGtqa2J1dDZFeVEzcndZYlp0eWY5UlFxbGluQ01GcWhLY00xcW9keWdNOVNv"
+            }
+          ]
+        },
+        {
           "id": "070ae1ef2b85aa70",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0FwLWtOenMxQVozSmgxd2g0Y0lOcVVXeVVZVGlsaWpsSHhlaXhNdHBKWmFiYXAtZlhaQnZnTU51ZXZsUHQwU0JZWTJSZVE4Vk9LejFWRmZJcUl2dTl6TlZJZDBnekN0VDNkMHhvZ3lXenpNY016MjBfdU9UUHVQTmpSY05HajhLNkxwNQ",
           "title": "Associação mundial do biogás prepara a edição de 2027 de guia técnico com seção inédita de inteligência artificial e casos reais de digestão anaeróbia",
@@ -1567,125 +1638,6 @@
           "fetched_at": "2027-01-01T19:30:37-03:00",
           "boosted": true,
           "ai_processed": false
-        },
-        {
-          "id": "dd6182567c5b20ec",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWtrODFnZU5tSm1ndU52V1h4WmEzRjZINXY0bWNuaWpJdi01Qm81SjVlVVRaeHVObHVJa0hMU2Eya1hzWVpWRGtidkZJUUI5ODFqYjRsbS1ZaVBPS2R1YUJKZmROam96dEVuLWVSSXRVN0VSLU1DNnZUTUtOQWRsSi1EZ0UxaTUtSlBrVnBjc3dJMUJMQTRUQ1JEbDZwTDdHemtZODhUREhlVmo3Y0JKVFh5RQ",
-          "title": "Android se prepara para proteger celulares contra ameaças da computação quântica; entenda",
-          "title_pt": "Android se prepara para proteger celulares contra ameaças da computação quântica; entenda",
-          "summary_raw": "",
-          "summary_pt": "O sistema operacional Android desenvolve medidas para proteger dispositivos contra futuras ameaças da computação quântica.",
-          "source": "Site GLP4",
-          "source_domain": "glp4.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T14:07:45-03:00",
-          "fetched_at": "2027-01-01T15:30:35-03:00",
-          "boosted": true,
-          "ai_processed": true
-        },
-        {
-          "id": "1254eba1e8d58d05",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXlQcklOZGl0cjlRdEszeW1NYm5fUWc4ZEM0Q1FUQTMxaDVSa0xCaEJFWUllVUg2OThYTXhyTkZnakV0OG1UWldvbTMtT0otVW5KeHE1MS1DNmlzUHdhY0RFVnljczZWc1Rkc1RSTFFUZ3pwX0RjQ1h5bkpzajdvMm43WUk5Q01nU3VmcHJOZGtqa2J1dDZFeVEzcndZYlp0eWY5UlFxbGluQ01GcWhLY00xcW9keWdNOVNv",
-          "title": "Alemanha explora computação fotónica para acelerar a IA e reduzir consumo de energia",
-          "title_pt": "Alemanha explora computação fotónica para acelerar a IA e reduzir consumo de energia",
-          "summary_raw": "",
-          "summary_pt": "Alemanha explora computação fotónica para acelerar a IA e reduzir consumo de energia",
-          "source": "Euronews.com",
-          "source_domain": "pt.euronews.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T14:06:09-03:00",
-          "fetched_at": "2027-01-01T15:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "5cfdfdab8d52fcd2",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlN4Y1FCbDBvNHBkb3hCY2VhZlFVOVZFd3FQRUZXSDhOSUFEbDVWZEhscVlmc1V1MDJvZWFKYnl5U2ZKeV83OWlXU2FaNGpuR3NEMXJWWHhLaWtWZUoydjEtWC13a0Z4YkV2OEFrVzcwSGx1b0RCdU9GUHp5Q2xDSV9OU1FjaUZIM19qeGFUWld6RXNo",
-          "title": "Por que o Harvard Dataverse está offline e a fraude científica com IA",
-          "title_pt": "Por que o Harvard Dataverse está offline e a fraude científica com IA",
-          "summary_raw": "",
-          "summary_pt": "Por que o Harvard Dataverse está offline e a fraude científica com IA",
-          "source": "Pasquale Pillitteri",
-          "source_domain": "pasqualepillitteri.it",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T14:01:33-03:00",
-          "fetched_at": "2027-01-01T15:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "d3ec8da26a3c2b49",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkR1U29ZUFVpMk5sdjF1TnpwTUgyV1RvaTVjRjAtWmdiTHVja0RTZGx1UGFDc3NyNjlMYzljekZQS0U0NWZjN3BFOVRQZDJfWTBuR2VQbDduNEVtUUQ4WkMyZlBFejZ2WGZTSWNWSW9JMlROQkVzcHI2aEZOVWs4RUhFcXV6SWdTeUQ4d1dtZDZOUVBBdVIw",
-          "title": "Criptomoedas resistentes à computação quântica em 2027: quais estão prontas?",
-          "title_pt": "Criptomoedas resistentes à computação quântica em 2027: quais estão prontas?",
-          "summary_raw": "",
-          "summary_pt": "Criptomoedas resistentes à computação quântica em 2027: quais estão prontas?",
-          "source": "CoinMarketCap",
-          "source_domain": "coinmarketcap.com",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T14:00:00-03:00",
-          "fetched_at": "2027-01-01T15:30:35-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "36fc603417e8498e",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYWYxelBjREx1Xy1WMXpqS3dMUUVrTGFna2VGamQtYmVPRnRYUzNtS0NjREtLS1NZcE0zY1NMUGJoOGNxR2FYQ0Rkeno3Z1ZqRURvX1Z2cXpLRHY3Vld4a0p3NHRHczFkX1Q2OEZJbHgtdzFLbGVkWnlJRW1sU3drLWxRNzhFU1oySmVDUnNaZnhvRTlvYnZoLTl1b3Yxdkt0VTVCdm14SVNFaVYzdWpla1hYUFhINGhrUFctWnJlRzQ2UWJ2",
-          "title": "AJAP lança em março módulos gratuitos sobre drones, inteligência artificial e agricultura circular",
-          "title_pt": "AJAP lança em março módulos gratuitos sobre drones, inteligência artificial e agricultura circular",
-          "summary_raw": "",
-          "summary_pt": "AJAP lança em março módulos gratuitos sobre drones, inteligência artificial e agricultura circular",
-          "source": "greensavers.sapo.pt",
-          "source_domain": "greensavers.sapo.pt",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T13:37:00-03:00",
-          "fetched_at": "2027-01-01T15:30:35-03:00",
-          "boosted": true,
-          "ai_processed": false
-        },
-        {
-          "id": "241a55605d927ed5",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZzlXWmJrdTJFcDkyRzVfQUtVV2lONTJvT3p5RW83UVpGM21Vb0VXUzVYRWJ5clVXaEFPNnY5UWJBdUlQSXlfSDFTQU1WSlN6OF96VF9xZExwamh1ZjZRaUdNenUwd2loY1lxOUdFbGhXN0hUckZNMkMwTmJwVzA2R281YkwyVnUzbXc",
-          "title": "Venturus destaca 75 tecnologias para 2027 em novo radar",
-          "title_pt": "Venturus destaca 75 tecnologias para 2027 em novo radar",
-          "summary_raw": "",
-          "summary_pt": "Venturus destaca 75 tecnologias para 2027 em novo radar",
-          "source": "Jornal Trindade",
-          "source_domain": "jornaltrindade.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T13:33:19-03:00",
-          "fetched_at": "2027-01-01T15:30:35-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
-          "id": "30a62f08165fd45c",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkNDdUV5UzFJZUdCRjQwQTVXMGxack1Nc200cjFhVUdLNWpzczQ2VVplX2JuQklUX21RZFUtdElsSG5ibjBSVmhZODhJMHo0ZzBodmMxblZ0R0M0ckFJVXZlYl9BUVRtRWFhT1lKLUJGRTNEVndDc0ZGUXFIbFBiUTdYNDlZNFhaSy1fSVpuTWZrSklITTV4cUFGazFQbmE0VkxLLUYtc1hXZ0dza29Ka2g4dw",
-          "title": "Salário de chefe de cibersegurança sobe 50% com ameaça de IA",
-          "title_pt": "Salário de chefe de cibersegurança sobe 50% com ameaça de IA",
-          "summary_raw": "",
-          "summary_pt": "Salário de chefe de cibersegurança sobe 50% com ameaça de IA",
-          "source": "TV Sim Brasil",
-          "source_domain": "tvsimbrasil.com.br",
-          "lang": "pt",
-          "section_id": "tecnologia-inovacao",
-          "subtopic": null,
-          "published_at": "2027-01-01T13:26:52-03:00",
-          "fetched_at": "2027-01-01T19:30:37-03:00",
-          "boosted": true,
-          "ai_processed": false
         }
       ]
     },
@@ -1695,6 +1647,40 @@
       "default_open": false,
       "retention_hours": 72,
       "items": [
+        {
+          "id": "d63e4e769dd6a55d",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUpMOTlLTTdNWjJmM05PcF9YS2pTbEdFVlMwTDVkclFIVWNKbEw1MExkTERsNGVZWUljVDZuN28wM2xObzJDX2VoWkJRbFAwYnd2akYzSGNKRDZYbnBwQmp3aTBkT083dC14WVpMZGNRWlBOeUl1YUF4RHhaTTNyb2lKVWdhTDhHTHVyX3RSTlZsU2FrcVE",
+          "title": "Space.com seleciona 12 missões espaciais para acompanhar em 2027",
+          "title_pt": "Space.com seleciona 12 missões espaciais para acompanhar em 2027",
+          "summary_raw": "",
+          "summary_pt": "O portal Space.com divulgou uma seleção com doze missões espaciais de destaque para acompanhamento ao longo de 2027.",
+          "source": "Space Today",
+          "source_domain": "spacetoday.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2027-01-01T21:33:19-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": false,
+          "ai_processed": true
+        },
+        {
+          "id": "38ddd878fa3ba6c3",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDlMSnZYTWNFaHNYZHRWWDhHV0NsQy10bjA0blJoNkZJV2xfQVBFUm5oT01VRFo1NGVDekdoMVJYOHk3YjE4anRGTkE1LThJRDBGOXBEbkk3a2prd0Q0OUgxanpudkprNGY0RFExZW9BNjBNeXhpVF83LWZlc0wwSkkySTlwTFJIal94UTVYZkZSdmFiVmJF",
+          "title": "A Voyager 1 passou mais de um mês sem mandar dados de ciência; a mais de 25 bilhões de quilômetros, a Nasa conseguiu fazê-la voltar a falar",
+          "title_pt": "A Voyager 1 passou mais de um mês sem mandar dados de ciência; a mais de 25 bilhões de quilômetros, a Nasa conseguiu fazê-la voltar a falar",
+          "summary_raw": "",
+          "summary_pt": "A Voyager 1 passou mais de um mês sem mandar dados de ciência; a mais de 25 bilhões de quilômetros, a Nasa conseguiu fazê-la voltar a falar",
+          "source": "Correio Braziliense",
+          "source_domain": "correiobraziliense.com.br",
+          "lang": "pt",
+          "section_id": "ciencia-espaco",
+          "subtopic": null,
+          "published_at": "2027-01-01T20:10:00-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": false
+        },
         {
           "id": "b86fb60a63c3766c",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWjJZS3U3b1I4ZmExdWRnMWtqckg4eDktMWRzR2lwRFIxdFRvcmg2aEpsV3VmMmJYdzJseG5FeTQ5cVlQZE1CUVluWmo1WDU5dkhUT3dJYS1GSUx2bTl6ZlFsYWZyOHBfUDNPVjBwNENHT1RQU2Y2cm9fSHhLaDF3U1lhZDVzYXp5Tk0xbFlXc21mUQ",
@@ -2063,23 +2049,6 @@
           "ai_processed": false
         },
         {
-          "id": "e9734996f8a0579c",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPblhLZ0Etd2lBcFo0MGJyUnFyZ01XR2k0elh0bE9pcGxycV9naVVrVVUtZlRhSVMtX2JBV19pdUt5MzhKYWxQVmprWFdVSVZUdFhKSDBFOXRKaE1QajhVbU5PRHMzX25SSEF5R1dKMDdLcGhkUEc3OEdUMG5ieWJ3NWJQR0w5U1NDNnRmTHlZNzR5Nl85SzZRSWVB",
-          "title": "SpaceQ seleciona dez acontecimentos do setor espacial canadense em 2026",
-          "title_pt": "SpaceQ seleciona dez acontecimentos do setor espacial canadense em 2026",
-          "summary_raw": "",
-          "summary_pt": "SpaceQ seleciona dez acontecimentos do setor espacial canadense em 2026",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2027-01-01T17:34:54-03:00",
-          "fetched_at": "2027-01-01T21:30:54-03:00",
-          "boosted": false,
-          "ai_processed": false
-        },
-        {
           "id": "3c69b9870acdf934",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2loNXFCSXc1b0ZzWklHd3FzekUzUkRQWVVYLXF6VEVMRnZtUTY2Ymg0QUt2dTR1RzYycjdIWlZ0cWVGa0k5dHNjX1lSN0lfTER0SWV3a0tFZVpVVm9STlZkdEdYR1JRVVFwMkRUd0VVRFNkVGZ0c2pWbTA5aTNiNmxvODA3allNYm9mSWxR",
           "title": "Blue Origin planeja implantar constelação TeraWave a partir de 2027",
@@ -2112,23 +2081,6 @@
           "fetched_at": "2027-01-01T21:30:54-03:00",
           "boosted": false,
           "ai_processed": false
-        },
-        {
-          "id": "e2b2e63affbd8240",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1dnc210cERtdGpkYjBQWjJGSWR3U1UxWjBSLWdyUXdXSl85bnkzel9WdUJHQTBSR09HM0FsN0JQY2JoY1ZLWjkyWDV3cWZHOHpmY3MtNk9WdUt4MUc4Z2JLbWp2R0ZvUzIwOVQza25wSnBOcGxFSE5XeDZ0X0N1WUJQdzc1TTVDb0RwUTBQR0E3azctTm1paDk0X2RpR2l0bFlWVmxvSQ",
-          "title": "Cientistas ampliam métodos para buscar sinais de civilizações extraterrestres",
-          "title_pt": "Cientistas ampliam métodos para buscar sinais de civilizações extraterrestres",
-          "summary_raw": "",
-          "summary_pt": "Cientistas ampliam métodos para buscar sinais de civilizações extraterrestres",
-          "source": "Space Today",
-          "source_domain": "spacetoday.com.br",
-          "lang": "pt",
-          "section_id": "ciencia-espaco",
-          "subtopic": null,
-          "published_at": "2027-01-01T15:31:19-03:00",
-          "fetched_at": "2027-01-01T17:30:32-03:00",
-          "boosted": false,
-          "ai_processed": false
         }
       ]
     },
@@ -2138,6 +2090,23 @@
       "default_open": false,
       "retention_hours": 168,
       "items": [
+        {
+          "id": "3dcb0df5d6c341d8",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUWhiUFBORmVwVmJENENONUdybTJZOFVzdHR5OFJnVzRsMjY2YXZvY183ODk5Ync4N09VZjlEckV3R054dC1qY2pxNVBUTHcxMWQ3TnRydVRNaUpMekY1bzB2TnRjX2w2UFhNOTBQOUp2YVBQXzFEQ29SOE54eWR3cmJra3lhNmpEVFHSAY8BQVVfeXFMUHhKb1F1b1Q3THB0MXkxdnpmODhfX0M0b1VXWTdKZEVrSkxheVdVd1dIN3ZoSTh4cXpxZzBvbmExLWN6ZEQtd1c4eU5lUFg4c3hEZ3pTUFU5amhqRC11Mk43emlkSURhbm5EeS1RMU50c21TNkd1ZHlIZW5ONWdfNnEzMGkxTDN5akhaeklfdzQ",
+          "title": "Dior Sauvage Eau de Toilette vale a pena? O que testar antes de comprar",
+          "title_pt": "Dior Sauvage Eau de Toilette vale a pena? O que testar antes de comprar",
+          "summary_raw": "",
+          "summary_pt": "Análise avalia o desempenho e os principais aspectos a considerar antes de adquirir o perfume Dior Sauvage.",
+          "source": "Manual do Homem Moderno",
+          "source_domain": "manualdohomemmoderno.com.br",
+          "lang": "pt",
+          "section_id": "nichos",
+          "subtopic": "Perfumaria",
+          "published_at": "2027-01-01T21:24:54-03:00",
+          "fetched_at": "2027-01-01T23:30:33-03:00",
+          "boosted": true,
+          "ai_processed": true
+        },
         {
           "id": "e1bf2c3757661f82",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMGllb1AwODdHRmVKNVNlQm1ueU9Va1pfckVjYkdldnJIWnNaMGx5TkxYMUgyTFQzWFBkT0FIWXZ0Z0hmdm0xYWhHMGxEQXlWSTVEcGZOMW92RjV6aURjenNwYnk4NGY3S3pQOEtiSG9ZMng4cUdXVi0xTG9TSkgwcTZxOWJYUnZpWHg4azVjWllsR1dmakNBVHRjWVdOZDFGT3lEdWc1RFp1TmxBSWxJamZIV1k3WDBGYzJtaG1VT2Zmc2xaWW15dzBneDBmUmsyM1ZwZTgzUG96OEZnSjRTNnpvX2N1UUNSdWxJ",
@@ -2389,6 +2358,23 @@
     "title": "Banca",
     "items": [
       {
+        "id": "531715a8436930c7",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcHZvZGdCeVMwU2dfTWRpNGFfTzFHR1dZbnV4STRHcnVNZnhucWFHM3BhRHZLQnJMbDlTQl9MbFZhZFMxNHE3cnMyOHBpb3VyWklKcEFRSDltT1FfQTRpV2otMzlxbTFQSjZ3Y1NfODN6SWpYUUlGUXRoLXBRX2M2ZVFYdTVmVU9QNG9HM3dYSzlpXzQ1MldSdU9ISUtyczh0c2oxbkxoRURJZU84NUI4SnJVZXlpRkJyWkR4STNxb1BMSEdHMUxDSWJrTFE",
+        "title": "Colunistas do C-Level recomendam cautela e adaptação na preparação para 2027",
+        "title_pt": "Colunistas do C-Level recomendam cautela e adaptação na preparação para 2027",
+        "summary_raw": "",
+        "summary_pt": "Especialistas orientam empresas a adotarem postura prudente e flexível para os cenários futuros.",
+        "source": "c-level.folha.uol.com.br",
+        "source_domain": "c-level.folha.uol.com.br",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Negócios",
+        "published_at": "2027-01-01T23:00:00-03:00",
+        "fetched_at": "2027-01-01T23:30:33-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
         "id": "2ae4c194e9d12be6",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeV9VVUxFZFVCTGVPR0FRdnVqbVZ5Znhmc19nSXJucVhpQ01uME1FT2dhTU5RalFMOXpmc0ZHSnlXRVAyOG5OU2Z3blNpQ1JqZ0E4ZUhOcGFId1VwWElDRFhwMXAtTnVwTnVRQzdnUFBzT2NGblRobDJqbUo3ZUVkb0ZlVlVOelhaZWJDbWFqV251LUVYYzNFSm1IWEVyQmM1NFF0TTBsQjZ0THVkdUMydGhNZjd1S1hs",
         "title": "Agente de carreira comandará Secretaria de Políticas Penais do DF",
@@ -2499,6 +2485,10 @@
           {
             "name": "G1",
             "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw"
+          },
+          {
+            "name": "Valor Econômico",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQTlVZzVvaWNwMVFmS2U1WHVVNjlLdmZyOUVFUDNQMnYwY1AwNEJ0MXVEekdKTlllMERycHNWQmIwb0RRX0lSenFGZHZ6WGtZanBMU3czUnJCWkQwZ0FaMjlzWlozV1hIODlJQ3B6MGtQMUQ1dzBkaUJCNHBSMFcwRlVXTFZxTUhEVXlzcmRMM2tLbzZhdkVsSXdRVGRNSUJEZnB0anp5ZTgyZmxjYnF5UkJtTHRoTTBESm1tZVpQRG9ZUXdMeVpKSVVkampPcWw4WjZPRkJOQllMZWhtYkhRY3dwMVc0Q3VwQVkw0gH6AUFVX3lxTE5JcnhHLXoyNV9sS0NQOEV3Q3VrTjV0eF9lem9sM094NjFvV3VMMm1lNkh2S09CWUJBeFM1YzIzLXFtZF9LSDVvS3dtcUpvZzg4b0IybnhGYlY2aEJnTWp2c212eWtHbi1Oc2ZRTXdFWHNwZDB4ZzFFUHV5UU5rb2ZIWmNFY3VyRktkMTU3Vl9DVnVGczV6REs1X1N4Y2xDbElKRTVIX28wSkxHckhaSDhBZmpaSkIzOFN0WXAxVUs4T2s2aDZlN1hoTEFTZC1MOU44bmZ3RDAxZnVfc21lOU9pQTQyaTVWbndVcEZIQnY1WTdkNG9HR3o0dEE"
           }
         ]
       },
@@ -2520,21 +2510,27 @@
         "ai_processed": true
       },
       {
-        "id": "2e8ef79756e57fcc",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObk5XcmVjcU9MRzhnR0FGajBIbHFYNnE4OEdhMHhVbTk0UmlpaXRxMkZXWThyRlZKUV9FOU5LQk9BaEZzTHhrMGQ4WUZubTg3clBXMVF1c0twTlowTEQ4dTRPMjZRSS1GS0pHdkNNZUNOTlc5Mmt3cm9FSXc3a3EyZ0NhTlZ3NHlHc21vb3dkZk81QmdLdkdNaDUxZUt3QXVGT0hCQ0MzcDQwRmRjaHhBaW1SWExCZWpoeGJGT1JoTktnTXFMSHlTQV9QUEowdno1X1lHaWpqYjFQUU1fY1VSZDZEbHozZ9IB9AFBVV95cUxQWG05eVVVb2ZIX0piVFZEQ1oxdUlVWjhjcEswVE5UbEcweFNKdGVCeDZsdHk2Qlh0RnpJYXNiUTEwWHdXaDN3N3JLWjlxZGE5ekZZNWl1V1JXdDV1dEpWX3lWaVNnOENMejRGTmFhdnNDMTRuelZiTVlQQnJiaGhlMUtEZVJ0YlJEdDVoYXpWQUE0QUVKOGZldk9XLWIwNEdrTkNrSVRXMVQwT2V4VS1wbE1tbUg0R1JFdTIzeDVrZnZqLXc3OUdMcDVkTm45YW9rYU4xTlhWbUVwd2p4TWlsMjBWcUUzVmdfWk1iX01MNEhwSXJw",
-        "title": "Inteligência artificial alerta polícia sobre mensagens que indicavam perigo a mulher em MT",
-        "title_pt": "Inteligência artificial alerta polícia sobre mensagens que indicavam perigo a mulher em MT",
+        "id": "15823a4bde7d1fd5",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTGFLNWgxRGdFU0hGai11bVhFN2pPS0txR1REdlo0UmpTZ29OMkVpanpXbWRFV2Q1NXZSQ3paVGRWOWtEaTg5aGNhck50SGlDd1VVQVotVEZ4XzB3ajdBTU9ZcHpBd0diX1VPWXRtc3hLUWpSTUFpcC1NSEdtUFJnVWNZLWxHM3Axank2RWM5alg4eEExX0QwbXFwa0ljOG14MUNyTUtZdGM1U29sNkk0cnBKRDZ6QVE0SVRGSDVIdzZCMm52cHVtalVPci1sdXpTejFERG52UndYQQ",
+        "title": "Inteligência artificial alerta polícia sobre ameaça a mulher e homem vira alvo em MT",
+        "title_pt": "Inteligência artificial alerta polícia sobre ameaça a mulher e homem vira alvo em MT",
         "summary_raw": "",
-        "summary_pt": "Inteligência artificial alerta polícia sobre mensagens que indicavam perigo a mulher em MT",
-        "source": "G1",
-        "source_domain": "g1.globo.com",
+        "summary_pt": "Inteligência artificial alerta polícia sobre ameaça a mulher e homem vira alvo em MT",
+        "source": "Gazeta Digital",
+        "source_domain": "gazetadigital.com.br",
         "lang": "pt",
         "section_id": "banca",
         "subtopic": "Tecnologia",
-        "published_at": "2027-01-01T15:51:28-03:00",
-        "fetched_at": "2027-01-01T19:30:37-03:00",
+        "published_at": "2027-01-01T15:58:00-03:00",
+        "fetched_at": "2027-01-01T23:30:33-03:00",
         "boosted": true,
-        "ai_processed": false
+        "ai_processed": false,
+        "related_sources": [
+          {
+            "name": "G1",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObk5XcmVjcU9MRzhnR0FGajBIbHFYNnE4OEdhMHhVbTk0UmlpaXRxMkZXWThyRlZKUV9FOU5LQk9BaEZzTHhrMGQ4WUZubTg3clBXMVF1c0twTlowTEQ4dTRPMjZRSS1GS0pHdkNNZUNOTlc5Mmt3cm9FSXc3a3EyZ0NhTlZ3NHlHc21vb3dkZk81QmdLdkdNaDUxZUt3QXVGT0hCQ0MzcDQwRmRjaHhBaW1SWExCZWpoeGJGT1JoTktnTXFMSHlTQV9QUEowdno1X1lHaWpqYjFQUU1fY1VSZDZEbHozZ9IB9AFBVV95cUxQWG05eVVVb2ZIX0piVFZEQ1oxdUlVWjhjcEswVE5UbEcweFNKdGVCeDZsdHk2Qlh0RnpJYXNiUTEwWHdXaDN3N3JLWjlxZGE5ekZZNWl1V1JXdDV1dEpWX3lWaVNnOENMejRGTmFhdnNDMTRuelZiTVlQQnJiaGhlMUtEZVJ0YlJEdDVoYXpWQUE0QUVKOGZldk9XLWIwNEdrTkNrSVRXMVQwT2V4VS1wbE1tbUg0R1JFdTIzeDVrZnZqLXc3OUdMcDVkTm45YW9rYU4xTlhWbUVwd2p4TWlsMjBWcUUzVmdfWk1iX01MNEhwSXJw"
+          }
+        ]
       },
       {
         "id": "8a5a62cf199e1418",
@@ -2730,23 +2726,6 @@
         "ai_processed": true
       },
       {
-        "id": "b957b90e7af615a3",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbWcyNnc5Tm9wUHlnbWFxejVMLUFwc1BYQVhKMzZBd2N6OTZKMkRDbHdSdGJYcGVrQkxWaFRnSGhmWEQ4aGdEeHRxalFlMmhnbzlRZWhuQ19jWWRRbjUxeUF5SWFkcDdRN0loLXRDalJOSU1ObXdDS0RaLWxXdWF0X2ZXeFJrYWtVY2FtSVMyTHhENTdQZWZTazc5WXQ0S2gwb1M4UnphMUUyM0dZUmtiLWJUOXluTTQ1Z0ZpZ1FERkppSjVMaHNoVHRjeFNWTENKZE9QOWZ6VUtUWVktSk9vV2QtRWRrNkdvUGNpbnNR0gH8AUFVX3lxTE05bWNveWRVZUZnTHp1cDVmczBmeGFPZ3dyUml5NEMxcktPWG5TVUV6Wml4cjBSTl84V3Y0cGltOVhIaWlVMzRtTEM1ZmJOdXZodHdYdW1iMDhFSkVjUFFwSzE1SUIwYk0xc0pta21HVXF2YlZJWFZYSHdMbGxVVmJQS2V3UHphdXpDVW5fVkFpNFMxR2F3Smt4T1dDRXNKLWw0S0pjOW1xb2ROMWdhREhYY3VxSFA1RXVsUUswakR1b2EzYXB0d1ZucDZZcnlhdUVZRGwwOFNPRWo3STQyTDQySE50T2drbDFFdkhXaEpkQWRCN0xqNHlhbWhCaA",
-        "title": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
-        "title_pt": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
-        "summary_raw": "",
-        "summary_pt": "Guia apresenta a programação dos principais eventos de tecnologia e negócios programados para o ano de 2027.",
-        "source": "Valor Econômico",
-        "source_domain": "valor.globo.com",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2027-01-01T06:00:00-03:00",
-        "fetched_at": "2027-01-01T07:30:32-03:00",
-        "boosted": false,
-        "ai_processed": true
-      },
-      {
         "id": "a311876183a220d0",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGNOWC0yckZSTU9UUnR0cHoxdjQtNDN6S25vRWM0WmdLUVZvaTlvRXc5aHkyOFd3Q0JzNGJxd3g0M0Rrczg5NzR6M0Z1Z3JUcjhrRVoxY1NvZHV1dFducmxsa0pmb0QwQUE0bEtyeEhUTEpLOE9QQjJHSWR3dlFjXzhuUWdocnNXdHk3TExkeTl2NzBVZWdBREpJM080dFlpdS1sUU1CSEUxYTB4WXNrN2k2S3JtV0hQZDZKRmh6X0pPZHJlOTVwSlpCVVB3Zw",
         "title": "Casa que abrigou operação para salvar tripulação ilhada na Antártida é restaurada",
@@ -2758,6 +2737,23 @@
         "lang": "pt",
         "section_id": "banca",
         "subtopic": "Ciência",
+        "published_at": "2027-01-01T06:00:00-03:00",
+        "fetched_at": "2027-01-01T07:30:32-03:00",
+        "boosted": false,
+        "ai_processed": true
+      },
+      {
+        "id": "b957b90e7af615a3",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbWcyNnc5Tm9wUHlnbWFxejVMLUFwc1BYQVhKMzZBd2N6OTZKMkRDbHdSdGJYcGVrQkxWaFRnSGhmWEQ4aGdEeHRxalFlMmhnbzlRZWhuQ19jWWRRbjUxeUF5SWFkcDdRN0loLXRDalJOSU1ObXdDS0RaLWxXdWF0X2ZXeFJrYWtVY2FtSVMyTHhENTdQZWZTazc5WXQ0S2gwb1M4UnphMUUyM0dZUmtiLWJUOXluTTQ1Z0ZpZ1FERkppSjVMaHNoVHRjeFNWTENKZE9QOWZ6VUtUWVktSk9vV2QtRWRrNkdvUGNpbnNR0gH8AUFVX3lxTE05bWNveWRVZUZnTHp1cDVmczBmeGFPZ3dyUml5NEMxcktPWG5TVUV6Wml4cjBSTl84V3Y0cGltOVhIaWlVMzRtTEM1ZmJOdXZodHdYdW1iMDhFSkVjUFFwSzE1SUIwYk0xc0pta21HVXF2YlZJWFZYSHdMbGxVVmJQS2V3UHphdXpDVW5fVkFpNFMxR2F3Smt4T1dDRXNKLWw0S0pjOW1xb2ROMWdhREhYY3VxSFA1RXVsUUswakR1b2EzYXB0d1ZucDZZcnlhdUVZRGwwOFNPRWo3STQyTDQySE50T2drbDFFdkhXaEpkQWRCN0xqNHlhbWhCaA",
+        "title": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
+        "title_pt": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
+        "summary_raw": "",
+        "summary_pt": "Guia apresenta a programação dos principais eventos de tecnologia e negócios programados para o ano de 2027.",
+        "source": "Valor Econômico",
+        "source_domain": "valor.globo.com",
+        "lang": "pt",
+        "section_id": "banca",
+        "subtopic": "Tecnologia",
         "published_at": "2027-01-01T06:00:00-03:00",
         "fetched_at": "2027-01-01T07:30:32-03:00",
         "boosted": false,
@@ -2891,23 +2887,6 @@
         "summary_pt": "Debate aborda a interseção entre acordos de paz, diretrizes políticas e avanços tecnológicos.",
         "source": "Estado de Minas",
         "source_domain": "em.com.br",
-        "lang": "pt",
-        "section_id": "banca",
-        "subtopic": "Tecnologia",
-        "published_at": "2027-01-01T02:00:00-03:00",
-        "fetched_at": "2027-01-01T05:30:54-03:00",
-        "boosted": false,
-        "ai_processed": true
-      },
-      {
-        "id": "bfe2a40258927d03",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTXNpVjJUcVRWQUpPT0FXNzM3YkN0RjJDSVZILU1QbVB5dENoZUdSOXBmZUNBc0ptUFJBVmdfTUR0ajluMXB4OUw5OXJrRFdBSndGanp0X0lIX3V0QjVkb3RtaGktR3o3dHI5NzNWdHUwM2pNYmRYUFNOWXQ2T0hLcER4R2VBUkZCLVVWZjc4Y3otVTV6VnMzNV9vWlJyeEUtYlZPN1RSRmg4QThyS04wd05sd3hvSkZmTllGTlFTcEtuc25SN0lxNzZEMHZISDM4N0NnQk96QXNva0dwWjFITDF3",
-        "title": "Tecnologia e sustentabilidade: inovação para salvar o planeta ou um novo desafio ambiental?",
-        "title_pt": "Tecnologia e sustentabilidade: inovação para salvar o planeta ou um novo desafio ambiental?",
-        "summary_raw": "",
-        "summary_pt": "Discussão analisa se inovações tecnológicas ajudam a preservar o meio ambiente ou geram novos impactos.",
-        "source": "R7",
-        "source_domain": "noticias.r7.com",
         "lang": "pt",
         "section_id": "banca",
         "subtopic": "Tecnologia",
